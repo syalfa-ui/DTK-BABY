@@ -12,10 +12,18 @@
 - Setiap video ditutup kartu: informasi membantu memahami, bukan diagnosis; bila khawatir atau ada tanda bahaya, hubungi tenaga kesehatan.
 - Label "Suara narasi dibuat dengan AI" tampil di pemutar artikel dan video.
 
-## Item yang ditahan (BLOCKED, protocol-gated)
+## Konten terbatas (protocol-gated)
 
-ART-C07, ART-C08, ART-C09, ART-C12, VTOP-C05, VTOP-C06, VTOP-C07, VTOP-C09 tetap ada di katalog dengan ID-nya,
-berstatus `blocked`, tanpa file konten, dan tidak pernah ditampilkan. Tidak ada instruksi NAM, stent, atau pasca-operasi.
+Keputusan PIC 22 Desember 2026 (koreksi cakupan final): konten dan audio ART-C07, ART-C08, ART-C09, ART-C12 serta
+VTOP-C05, VTOP-C06, VTOP-C07, VTOP-C09 disiapkan, tetapi publikasinya dibatasi.
+
+- `PUBLICATION_STATUS` = `RESTRICTED_PROTOCOL_GATED`, availability `blocked`: tidak tampil bagi pengguna. Item ini hanya
+  tampil bila aplikasi host mengembalikan `isClinicalReviewMode = true` (untuk peninjau klinis), dengan banner mode review.
+- Isi ditulis pada tingkat prinsip sesuai BATASAN INTERNAL blueprint: tanpa langkah memasang, melepas, atau menyesuaikan
+  NAM/nasal stent, tanpa jadwal, ukuran, atau instruksi pasca-operasi di luar "ikuti petunjuk tertulis tim yang merawat".
+  Setiap klaim memakai sumber register [Sxx]; contoh perawatan retainer dari S20 diberi label contoh.
+- Video menampilkan area wajah dan ikon umum; alat tidak digambarkan secara teknis.
+- Status klinis tidak berubah: tetap memerlukan protokol dan review klinis sebelum dipublikasikan.
 
 ## Keputusan PIC yang diterapkan (22 Desember 2026)
 
@@ -38,6 +46,7 @@ berstatus `blocked`, tanpa file konten, dan tidak pernah ditampilkan. Tidak ada 
 
 ## Yang perlu direview tenaga kesehatan
 
-Semua artikel (`content/articles/*/*_clinical_review_questions.md`), narasi, dan 16 video. Fokus khusus: animasi fototerapi
+Semua 28 artikel (`content/articles/*/*_clinical_review_questions.md`), narasinya, dan 20 video. Fokus khusus: isi tingkat prinsip
+ART-C07/C08/C09/C12 dan VTOP-C05/C06/C07/C09 (tidak boleh menjadi langkah protokol), animasi fototerapi
 (pelindung mata digambarkan), alat bantu minum pada VTOP-C03/C04, ilustrasi wajah dan langit-langit pada VTOP-C01/C08,
 dan daftar tanda bahaya VTOP-B05.
