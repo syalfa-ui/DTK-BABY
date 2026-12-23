@@ -1,0 +1,486 @@
+{
+ "id": "ART-C10",
+ "type": "article",
+ "title": "Evaluasi Awal dan Persiapan Operasi",
+ "module": "Cleft",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-C10.script.txt",
+  "spoken": "ART-C10.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-C10/ART-C10.json",
+   "sha256": "2541c4d835ea8f133b872e0caecf64f1476db479cc8a49c7e8703c876fb782ba",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-C10.mp3",
+   "bytes": 4911597,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "dc19ed511fd49ecd44cd7392b224de74d5e1f911f6fab2431367b795121436db"
+  },
+  "wav": {
+   "file": "ART-C10.wav",
+   "bytes": 19640780,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "a5b08462f70a125679e9197c3bd2d2cc995161858362bd7a288c6633edbe3a03",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-C10.words.json",
+  "pauses": "ART-C10.pauses.json",
+  "paragraphs": "ART-C10.paragraphs.json"
+ },
+ "duration_s": 204.59,
+ "words": 478,
+ "words_per_minute": 140.2,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 44,
+   "start_ms": 120,
+   "end_ms": 17391
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 45,
+   "last_word": 69,
+   "start_ms": 18191,
+   "end_ms": 28261
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 70,
+   "last_word": 117,
+   "start_ms": 28928,
+   "end_ms": 47948
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 118,
+   "last_word": 172,
+   "start_ms": 48701,
+   "end_ms": 71995
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 173,
+   "last_word": 185,
+   "start_ms": 72773,
+   "end_ms": 78073
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 186,
+   "last_word": 237,
+   "start_ms": 78978,
+   "end_ms": 100754
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 238,
+   "last_word": 279,
+   "start_ms": 101484,
+   "end_ms": 118926
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 280,
+   "last_word": 324,
+   "start_ms": 119616,
+   "end_ms": 139125
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 325,
+   "last_word": 370,
+   "start_ms": 139857,
+   "end_ms": 156714
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 371,
+   "last_word": 382,
+   "start_ms": 157569,
+   "end_ms": 161529
+  },
+  {
+   "index": 11,
+   "label": "Paragraf 11",
+   "first_word": 383,
+   "last_word": 398,
+   "start_ms": 162252,
+   "end_ms": 169853
+  },
+  {
+   "index": 12,
+   "label": "Paragraf 12",
+   "first_word": 399,
+   "last_word": 434,
+   "start_ms": 170550,
+   "end_ms": 185157
+  },
+  {
+   "index": 13,
+   "label": "Paragraf 13",
+   "first_word": 435,
+   "last_word": 477,
+   "start_ms": 185799,
+   "end_ms": 204241
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.031,
+  "whisper_transcript": "Hari -hari pertama setelah bayi lahir dapat terasa penuh dengan informasi baru. Bila bayi memiliki celah, salah satu langkah awal yang penting adalah bertemu dengan tim yang akan merawatnya. Evaluasi tim sebaiknya dilakukan dalam beberapa minggu pertama setelah lahir, dan bila memungkinkan dalam beberapa hari pertama. Evaluasi awal membantu tim memahami kondisi bayi dan menyusun rencana perawatan bersama keluarga. Bunda tidak perlu menyiapkan semuanya sendiri, tim akan memandu langkah demi langkah. Mengapa evaluasi perlu dilakukan sedini mungkin? Evaluasi yang dilakukan lebih awal memberi kesempatan bagi tim untuk membantu hal -hal yang paling dibutuhkan bayi sejak awal, terutama cara minum. Bayi dengan celah langit -langit biasanya memerlukan sistem minum khusus, sehingga tim dapat membantu memilih alat dan posisi yang sesuai sejak awal. Apa yang biasanya diperiksa? Pada evaluasi awal, tim biasanya memeriksa beberapa hal, jenis celah dan kondisi mulut bayi. Cara bayi minum, termasuk alat dan posisi yang sesuai. Pertumbuhan bayi, misalnya berat badan dan panjang badan. Pendengaran bayi melalui screening pendengaran. Bila hasil screening belum lolos, evaluasi pendengaran lengkap sebaiknya dilakukan sebelum bayi berusia 3 bulan. Tim juga akan menanyakan kesehatan bayi secara umum dan menjelaskan rencana perawatan berikutnya. Bagaimana tim menilai kesiapan operasi? Operasi untuk memperbaiki celah dilakukan bertahap dan waktunya ditentukan oleh tim. Sebelum operasi, tim akan menilai apakah kondisi bayi sudah siap. Salah satu acuan yang dipakai PNPK untuk operasi bibir adalah berat badan bayi sekitar 5 kg. Selain berat badan, tim juga mempertimbangkan kesehatan bayi secara keseluruhan. Angka ini adalah acuan umum dalam pedoman, bukan target yang harus bunda kejar sendiri. Bila bunda khawatir tentang berat badan bayi, bicarakan dengan tim. Mereka akan membantu menyesuaikan rencana pemberian minum. Perkiraan usia operasi dijelaskan di artikel operasi bibir dan operasi langit -langit. Persiapan yang dapat bunda lakukan. Untuk membantu kunjungan evaluasi dan persiapan operasi, bunda dapat menyiapkan buku KIA dan dokumen kesehatan bayi, termasuk hasil pemeriksaan sebelumnya. Catatan minum dan berat badan bayi. Daftar obat atau perawatan yang sedang dijalani bayi, bila ada. Daftar pertanyaan untuk tim. Contoh pertanyaan yang dapat diajukan. Apa jenis celah bayi saya, dan apa artinya bagi rencana perawatan. Cara minum apa yang paling sesuai untuk bayi saya saat ini. Kapan perkiraan operasi pertama, dan apa yang perlu dipenuhi sebelumnya. Apa yang perlu kami siapkan sebelum dan sesudah operasi. Siapa yang dapat kami hubungi bila ada pertanyaan di antara jadwal kontrol. Pertanyaan tentang perawatan setelah operasi sebaiknya ditanyakan langsung kepada tim, karena petunjuknya mengikuti protokol masing -masing fasilitas. Bila bayi sulit minum sebelum evaluasi. Bila bayi sering tersedak, batuk saat minum, napasnya cepat, atau menolak minum, hubungi tenaga kesehatan tanpa menunggu jadwal evaluasi. Bila bayi tampak membiru atau sulit bernapas, segera cari pertolongan darurat. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD. Jika kondisi bayi tampak di sini, segera cari pertolongan di IGD.",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.17,
+   0.19,
+   0.17,
+   0.22,
+   0.2,
+   0.15,
+   0.16,
+   0.15,
+   0.15,
+   0.17,
+   0.15,
+   0.15,
+   0.17,
+   0.17,
+   0.18,
+   0.15,
+   0.17,
+   0.18,
+   0.16,
+   0.16,
+   0.15,
+   0.2,
+   0.16,
+   0.15,
+   0.15,
+   0.17,
+   0.18,
+   0.2,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.41,
+   0.43,
+   0.43,
+   0.38,
+   0.35,
+   0.36,
+   0.38,
+   0.38,
+   0.38,
+   0.36,
+   0.37,
+   0.42,
+   0.39,
+   0.45,
+   0.38,
+   0.35,
+   0.38,
+   0.37,
+   0.36,
+   0.37,
+   0.35,
+   0.38,
+   0.42,
+   0.37,
+   0.38,
+   0.38,
+   0.44,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.65,
+   0.64,
+   0.71,
+   0.69,
+   0.72,
+   0.65,
+   0.7,
+   0.62,
+   0.66,
+   0.72,
+   0.64,
+   0.61
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 48,
+   "onset_err_ms_max": 99,
+   "first_word_vs_sound_ms": 20,
+   "last_word_vs_sound_ms": -249,
+   "fa_vs_whisper_start_ms_median": 48,
+   "low_score_words": [
+    {
+     "i": 3,
+     "text": "bayi",
+     "start_ms": 1580,
+     "end_ms": 1720,
+     "score": 0.347
+    },
+    {
+     "i": 5,
+     "text": "dapat",
+     "start_ms": 2160,
+     "end_ms": 2380,
+     "score": 0.18
+    },
+    {
+     "i": 51,
+     "text": "bayi",
+     "start_ms": 20671,
+     "end_ms": 20831,
+     "score": 0.216
+    },
+    {
+     "i": 246,
+     "text": "target",
+     "start_ms": 104327,
+     "end_ms": 104647,
+     "score": 0.313
+    },
+    {
+     "i": 310,
+     "text": "bayi.",
+     "start_ms": 133021,
+     "end_ms": 133181,
+     "score": 0.173
+    },
+    {
+     "i": 318,
+     "text": "bayi,",
+     "start_ms": 136166,
+     "end_ms": 136346,
+     "score": 0.142
+    },
+    {
+     "i": 324,
+     "text": "tim.",
+     "start_ms": 138985,
+     "end_ms": 139125,
+     "score": 0.203
+    },
+    {
+     "i": 387,
+     "text": "operasi",
+     "start_ms": 164012,
+     "end_ms": 164392,
+     "score": 0.489
+    },
+    {
+     "i": 406,
+     "text": "bayi",
+     "start_ms": 173415,
+     "end_ms": 173575,
+     "score": 0.48
+    },
+    {
+     "i": 425,
+     "text": "bayi",
+     "start_ms": 181414,
+     "end_ms": 181554,
+     "score": 0.401
+    },
+    {
+     "i": 470,
+     "text": "bayi",
+     "start_ms": 201529,
+     "end_ms": 201669,
+     "score": 0.25
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.914,
+   "sim_sample_B": 0.894,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-C10",
+    "paragraf": 1,
+    "kata": 45,
+    "durasi_bicara_s": 17.27,
+    "kata_per_menit_tanpa_jeda_paragraf": 156.3,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.5,
+    "sim_sampelC": 0.87,
+    "sim_sampelB": 0.848
+   },
+   {
+    "audio": "ART-C10",
+    "paragraf": 2,
+    "kata": 25,
+    "durasi_bicara_s": 10.07,
+    "kata_per_menit_tanpa_jeda_paragraf": 149.0,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.02,
+    "sim_sampelC": 0.885,
+    "sim_sampelB": 0.873
+   },
+   {
+    "audio": "ART-C10",
+    "paragraf": 3,
+    "kata": 48,
+    "durasi_bicara_s": 19.02,
+    "kata_per_menit_tanpa_jeda_paragraf": 151.4,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 3.18,
+    "sim_sampelC": 0.876,
+    "sim_sampelB": 0.86
+   },
+   {
+    "audio": "ART-C10",
+    "paragraf": 4,
+    "kata": 55,
+    "durasi_bicara_s": 23.29,
+    "kata_per_menit_tanpa_jeda_paragraf": 141.7,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.86,
+    "sim_sampelC": 0.878,
+    "sim_sampelB": 0.862
+   },
+   {
+    "audio": "ART-C10",
+    "paragraf": 5,
+    "kata": 13,
+    "durasi_bicara_s": 5.3,
+    "kata_per_menit_tanpa_jeda_paragraf": 147.2,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 2.74,
+    "sim_sampelC": 0.854,
+    "sim_sampelB": 0.837
+   },
+   {
+    "audio": "ART-C10",
+    "paragraf": 6,
+    "kata": 52,
+    "durasi_bicara_s": 21.78,
+    "kata_per_menit_tanpa_jeda_paragraf": 143.3,
+    "f0_median_hz": 222.5,
+    "f0_sd_semitone": 3.31,
+    "sim_sampelC": 0.894,
+    "sim_sampelB": 0.876
+   },
+   {
+    "audio": "ART-C10",
+    "paragraf": 7,
+    "kata": 42,
+    "durasi_bicara_s": 17.44,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.5,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.75,
+    "sim_sampelC": 0.91,
+    "sim_sampelB": 0.889
+   },
+   {
+    "audio": "ART-C10",
+    "paragraf": 8,
+    "kata": 45,
+    "durasi_bicara_s": 19.51,
+    "kata_per_menit_tanpa_jeda_paragraf": 138.4,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.74,
+    "sim_sampelC": 0.887,
+    "sim_sampelB": 0.871
+   },
+   {
+    "audio": "ART-C10",
+    "paragraf": 9,
+    "kata": 46,
+    "durasi_bicara_s": 16.86,
+    "kata_per_menit_tanpa_jeda_paragraf": 163.7,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.45,
+    "sim_sampelC": 0.889,
+    "sim_sampelB": 0.867
+   },
+   {
+    "audio": "ART-C10",
+    "paragraf": 10,
+    "kata": 12,
+    "durasi_bicara_s": 3.96,
+    "kata_per_menit_tanpa_jeda_paragraf": 181.8,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 2.66,
+    "sim_sampelC": 0.834,
+    "sim_sampelB": 0.809
+   },
+   {
+    "audio": "ART-C10",
+    "paragraf": 11,
+    "kata": 16,
+    "durasi_bicara_s": 7.6,
+    "kata_per_menit_tanpa_jeda_paragraf": 126.3,
+    "f0_median_hz": 235.7,
+    "f0_sd_semitone": 3.26,
+    "sim_sampelC": 0.869,
+    "sim_sampelB": 0.858
+   },
+   {
+    "audio": "ART-C10",
+    "paragraf": 12,
+    "kata": 36,
+    "durasi_bicara_s": 14.61,
+    "kata_per_menit_tanpa_jeda_paragraf": 147.9,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.51,
+    "sim_sampelC": 0.891,
+    "sim_sampelB": 0.865
+   },
+   {
+    "audio": "ART-C10",
+    "paragraf": 13,
+    "kata": 43,
+    "durasi_bicara_s": 18.44,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.9,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.12,
+    "sim_sampelC": 0.892,
+    "sim_sampelB": 0.877
+   }
+  ]
+ },
+ "produced_at": "2026-12-23T00:23:43+00:00",
+ "gen_seconds": 515.6,
+ "chunk_history": []
+}

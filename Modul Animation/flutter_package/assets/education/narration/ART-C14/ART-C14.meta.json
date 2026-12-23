@@ -1,0 +1,523 @@
+{
+ "id": "ART-C14",
+ "type": "article",
+ "title": "Dukungan untuk Orang Tua dan Persiapan Kontrol",
+ "module": "Cleft",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-C14.script.txt",
+  "spoken": "ART-C14.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-C14/ART-C14.json",
+   "sha256": "6df0a3360f13ecb2d8cd0d78688ac82e8a0f6bbb7313283ffe7e2753cf0e8c1b",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-C14.mp3",
+   "bytes": 5671341,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "d995d8d69bc9b3a1fa843e02019d6213ede6f5c83c980cebc6f4bf73fce16771"
+  },
+  "wav": {
+   "file": "ART-C14.wav",
+   "bytes": 22678508,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "4540d0fe598401abeaded85c82b7a3c8e7ae60b36f48eae77eb4baaf5f397239",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-C14.words.json",
+  "pauses": "ART-C14.pauses.json",
+  "paragraphs": "ART-C14.paragraphs.json"
+ },
+ "duration_s": 236.23,
+ "words": 523,
+ "words_per_minute": 132.8,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 47,
+   "start_ms": 80,
+   "end_ms": 21556
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 48,
+   "last_word": 65,
+   "start_ms": 22404,
+   "end_ms": 29879
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 66,
+   "last_word": 108,
+   "start_ms": 30636,
+   "end_ms": 49871
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 109,
+   "last_word": 159,
+   "start_ms": 50688,
+   "end_ms": 72092
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 160,
+   "last_word": 199,
+   "start_ms": 72882,
+   "end_ms": 91882
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 200,
+   "last_word": 237,
+   "start_ms": 92725,
+   "end_ms": 108393
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 238,
+   "last_word": 278,
+   "start_ms": 109211,
+   "end_ms": 125404
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 279,
+   "last_word": 332,
+   "start_ms": 126132,
+   "end_ms": 147985
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 333,
+   "last_word": 360,
+   "start_ms": 148770,
+   "end_ms": 160568
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 361,
+   "last_word": 373,
+   "start_ms": 161328,
+   "end_ms": 166388
+  },
+  {
+   "index": 11,
+   "label": "Paragraf 11",
+   "first_word": 374,
+   "last_word": 423,
+   "start_ms": 167298,
+   "end_ms": 191079
+  },
+  {
+   "index": 12,
+   "label": "Paragraf 12",
+   "first_word": 424,
+   "last_word": 442,
+   "start_ms": 191756,
+   "end_ms": 200874
+  },
+  {
+   "index": 13,
+   "label": "Paragraf 13",
+   "first_word": 443,
+   "last_word": 479,
+   "start_ms": 201624,
+   "end_ms": 216600
+  },
+  {
+   "index": 14,
+   "label": "Paragraf 14",
+   "first_word": 480,
+   "last_word": 522,
+   "start_ms": 217382,
+   "end_ms": 235884
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.002,
+  "whisper_transcript": "Perasaan sedih, cemas, bingung, atau lelah setelah mengetahui bayi memiliki celah adalah hal yang wajar. Perasaan itu dapat muncul di awal, menjelang operasi, atau kapan saja selama perjalanan perawatan. Bunda tidak perlu menghadapinya sendirian. Standar perawatan tim celah ACPA memasukkan dukungan untuk penyesuaian keluarga sebagai bagian dari perawatan. Artikel ini membahas dukungan yang dapat bunda cari, cara menyiapkan kunjungan kontrol, dan gambaran perjalanan perawatan secara utuh. Dukungan adalah bagian dari perawatan. Perawatan celah tidak hanya menyangkut operasi dan pemeriksaan. Tim juga memperhatikan bagaimana keluarga menyesuaikan diri dengan kebutuhan perawatan anak. Karena itu, bunda boleh menyampaikan kepada tim bila merasa kewalahan, kesulitan membagi waktu, atau membutuhkan seseorang untuk diajak bicara. Dukungan dapat datang dari berbagai arah, pasangan dan keluarga. Misalnya, dengan berbagi tugas memberi minum, mengantar kontrol, atau menjaga kakak. Tim tenaga kesehatan, yang dapat menjelaskan rencana perawatan dan menjawab pertanyaan. Konselor atau psikolog, bila perasaan cemas atau sedih terasa berat dan berlangsung lama. Kelompok sesama orang tua dengan pengalaman serupa. Dukungan emosional dan praktis. Selain dukungan emosional, banyak keluarga juga membutuhkan dukungan praktis, misalnya informasi tentang biaya perawatan, pembiayaan, transportasi ke fasilitas rujukan, atau izin kerja menjelang operasi. Tim dapat membantu bunda mengenali sumber dukungan emosional dan finansial yang tersedia. Bunda dapat menanyakan kepada tim, apakah ada pekerja sosial, konselor, atau petugas yang dapat membantu urusan pembiayaan. Apakah ada kelompok orang tua atau organisasi yang dapat kami hubungi? Dokumen apa yang perlu kami siapkan untuk rujukan atau pembiayaan? Bila perasaan terasa sangat berat. Bila perasaan sedih atau cemas terasa sangat berat atau mulai mengganggu keseharian bunda, bicarakan dengan tenaga kesehatan. Bunda juga dapat meminta tim merujuk ke layanan konseling. Meminta bantuan adalah bagian dari merawat diri dan merawat anak. Menyiapkan kunjungan kontrol. Kunjungan kontrol akan lebih bermanfaat bila bunda datang dengan persiapan. Beberapa hal yang dapat membantu. Tulis pertanyaan sejak beberapa hari sebelumnya. Setiap kali ada hal yang ingin ditanyakan. Bawa catatan minum, berat badan, dan hal -hal yang bunda amati di rumah. Bawa buku KIA, hasil pemeriksaan sebelumnya, dan surat rujukan bila ada. Bila bunda mendokumentasikan perkembangan anak dengan foto, bawa foto tersebut untuk ditunjukkan kepada tim. Ajak pasangan atau anggota keluarga, bila memungkinkan, agar ada yang membantu mencatat penjelasan tim. Setelah kontrol, catat jadwal berikutnya dan anjuran tim di buku KIA atau aplikasi. Gambaran perjalanan perawatan. Perjalanan perawatan celah biasanya meliputi beberapa tahap. Setiap tahap dibahas dalam artikel tersendiri. Evaluasi awal oleh tim dan dukungan pemberian minum. Artikel, evaluasi awal dan persiapan operasi. Serta, mengapa minum bisa sulit dan pilihan pemberian asih. Operasi bibir dan operasi langit -langit. Artikel operasi bibir dan operasi langit -langit. Pemantauan jangka panjang untuk pertumbuhan, pendengaran, bicara, dan gigi. Artikel pemantauan jangka panjang, tumbuh kembang, telinga, bicara, dan gigi. Penutup. Setiap keluarga menjalani perjalanan ini dengan caranya sendiri. Tidak ada cara yang salah untuk merasa. Yang penting, bunda tahu bahwa dukungan tersedia dan boleh dicari kapan saja. Baik dari keluarga, tim perawatan, maupun sesama orang tua. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD.",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.15,
+   0.15,
+   0.15,
+   0.17,
+   0.15,
+   0.17,
+   0.16,
+   0.15,
+   0.18,
+   0.15,
+   0.16,
+   0.15,
+   0.16,
+   0.15,
+   0.15,
+   0.15,
+   0.15,
+   0.17,
+   0.16,
+   0.09,
+   0.16,
+   0.16,
+   0.16,
+   0.15,
+   0.21,
+   0.18,
+   0.18,
+   0.15,
+   0.15,
+   0.15,
+   0.15,
+   0.18,
+   0.16,
+   0.15,
+   0.17,
+   0.17,
+   0.18,
+   0.18,
+   0.18,
+   0.13,
+   0.15,
+   0.17,
+   0.18,
+   0.17,
+   0.17,
+   0.13,
+   0.11,
+   0.21,
+   0.17,
+   0.15,
+   0.2,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.41,
+   0.38,
+   0.37,
+   0.37,
+   0.39,
+   0.42,
+   0.35,
+   0.39,
+   0.41,
+   0.35,
+   0.37,
+   0.38,
+   0.43,
+   0.37,
+   0.36,
+   0.4,
+   0.35,
+   0.41,
+   0.38,
+   0.39,
+   0.38,
+   0.35,
+   0.38,
+   0.45,
+   0.35,
+   0.4,
+   0.39,
+   0.43,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.74,
+   0.64,
+   0.64,
+   0.65,
+   0.71,
+   0.69,
+   0.68,
+   0.62,
+   0.65,
+   0.7,
+   0.64,
+   0.6,
+   0.62
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 42,
+   "onset_err_ms_max": 190,
+   "first_word_vs_sound_ms": 0,
+   "last_word_vs_sound_ms": -256,
+   "fa_vs_whisper_start_ms_median": 51,
+   "low_score_words": [
+    {
+     "i": 14,
+     "text": "wajar.",
+     "start_ms": 5790,
+     "end_ms": 6170,
+     "score": 0.448
+    },
+    {
+     "i": 128,
+     "text": "kakak.",
+     "start_ms": 58762,
+     "end_ms": 59042,
+     "score": 0.155
+    },
+    {
+     "i": 142,
+     "text": "psikolog,",
+     "start_ms": 65344,
+     "end_ms": 65784,
+     "score": 0.085
+    },
+    {
+     "i": 186,
+     "text": "menjelang",
+     "start_ms": 85995,
+     "end_ms": 86375,
+     "score": 0.348
+    },
+    {
+     "i": 204,
+     "text": "tim:",
+     "start_ms": 94385,
+     "end_ms": 94545,
+     "score": 0.314
+    },
+    {
+     "i": 264,
+     "text": "tim",
+     "start_ms": 119894,
+     "end_ms": 119994,
+     "score": 0.177
+    },
+    {
+     "i": 278,
+     "text": "anak.",
+     "start_ms": 125184,
+     "end_ms": 125404,
+     "score": 0.358
+    },
+    {
+     "i": 363,
+     "text": "catat",
+     "start_ms": 162413,
+     "end_ms": 162628,
+     "score": 0.361
+    },
+    {
+     "i": 470,
+     "text": "saja,",
+     "start_ms": 212459,
+     "end_ms": 212699,
+     "score": 0.149
+    },
+    {
+     "i": 474,
+     "text": "tim",
+     "start_ms": 214355,
+     "end_ms": 214460,
+     "score": 0.339
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.909,
+   "sim_sample_B": 0.889,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-C14",
+    "paragraf": 1,
+    "kata": 48,
+    "durasi_bicara_s": 21.48,
+    "kata_per_menit_tanpa_jeda_paragraf": 134.1,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.41,
+    "sim_sampelC": 0.902,
+    "sim_sampelB": 0.883
+   },
+   {
+    "audio": "ART-C14",
+    "paragraf": 2,
+    "kata": 18,
+    "durasi_bicara_s": 7.48,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.5,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 3.0,
+    "sim_sampelC": 0.866,
+    "sim_sampelB": 0.848
+   },
+   {
+    "audio": "ART-C14",
+    "paragraf": 3,
+    "kata": 43,
+    "durasi_bicara_s": 19.24,
+    "kata_per_menit_tanpa_jeda_paragraf": 134.1,
+    "f0_median_hz": 219.9,
+    "f0_sd_semitone": 3.29,
+    "sim_sampelC": 0.885,
+    "sim_sampelB": 0.859
+   },
+   {
+    "audio": "ART-C14",
+    "paragraf": 4,
+    "kata": 51,
+    "durasi_bicara_s": 21.4,
+    "kata_per_menit_tanpa_jeda_paragraf": 143.0,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.48,
+    "sim_sampelC": 0.897,
+    "sim_sampelB": 0.878
+   },
+   {
+    "audio": "ART-C14",
+    "paragraf": 5,
+    "kata": 40,
+    "durasi_bicara_s": 19.0,
+    "kata_per_menit_tanpa_jeda_paragraf": 126.3,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.0,
+    "sim_sampelC": 0.869,
+    "sim_sampelB": 0.859
+   },
+   {
+    "audio": "ART-C14",
+    "paragraf": 6,
+    "kata": 38,
+    "durasi_bicara_s": 15.67,
+    "kata_per_menit_tanpa_jeda_paragraf": 145.5,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.55,
+    "sim_sampelC": 0.887,
+    "sim_sampelB": 0.865
+   },
+   {
+    "audio": "ART-C14",
+    "paragraf": 7,
+    "kata": 41,
+    "durasi_bicara_s": 16.19,
+    "kata_per_menit_tanpa_jeda_paragraf": 151.9,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 3.26,
+    "sim_sampelC": 0.878,
+    "sim_sampelB": 0.865
+   },
+   {
+    "audio": "ART-C14",
+    "paragraf": 8,
+    "kata": 54,
+    "durasi_bicara_s": 21.85,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.3,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.92,
+    "sim_sampelC": 0.888,
+    "sim_sampelB": 0.864
+   },
+   {
+    "audio": "ART-C14",
+    "paragraf": 9,
+    "kata": 28,
+    "durasi_bicara_s": 11.8,
+    "kata_per_menit_tanpa_jeda_paragraf": 142.4,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.7,
+    "sim_sampelC": 0.869,
+    "sim_sampelB": 0.847
+   },
+   {
+    "audio": "ART-C14",
+    "paragraf": 10,
+    "kata": 13,
+    "durasi_bicara_s": 5.06,
+    "kata_per_menit_tanpa_jeda_paragraf": 154.2,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 2.81,
+    "sim_sampelC": 0.845,
+    "sim_sampelB": 0.818
+   },
+   {
+    "audio": "ART-C14",
+    "paragraf": 11,
+    "kata": 50,
+    "durasi_bicara_s": 23.78,
+    "kata_per_menit_tanpa_jeda_paragraf": 126.2,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.59,
+    "sim_sampelC": 0.881,
+    "sim_sampelB": 0.862
+   },
+   {
+    "audio": "ART-C14",
+    "paragraf": 12,
+    "kata": 19,
+    "durasi_bicara_s": 9.12,
+    "kata_per_menit_tanpa_jeda_paragraf": 125.0,
+    "f0_median_hz": 216.7,
+    "f0_sd_semitone": 3.22,
+    "sim_sampelC": 0.85,
+    "sim_sampelB": 0.824
+   },
+   {
+    "audio": "ART-C14",
+    "paragraf": 13,
+    "kata": 37,
+    "durasi_bicara_s": 14.98,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.2,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.41,
+    "sim_sampelC": 0.884,
+    "sim_sampelB": 0.861
+   },
+   {
+    "audio": "ART-C14",
+    "paragraf": 14,
+    "kata": 43,
+    "durasi_bicara_s": 18.5,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.4,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.19,
+    "sim_sampelC": 0.889,
+    "sim_sampelB": 0.873
+   }
+  ]
+ },
+ "produced_at": "2026-12-23T00:13:27+00:00",
+ "gen_seconds": 603.8,
+ "chunk_history": []
+}

@@ -1,0 +1,486 @@
+{
+ "id": "ART-C13",
+ "type": "article",
+ "title": "Pemantauan Jangka Panjang: Tumbuh Kembang, Telinga, Bicara, dan Gigi",
+ "module": "Cleft",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-C13.script.txt",
+  "spoken": "ART-C13.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-C13/ART-C13.json",
+   "sha256": "1fc107417dcbdf14d8f1ec14b44a9d3e415f1b91e3c528c0593a0d42e2a399c2",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-C13.mp3",
+   "bytes": 4561389,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "690388f718294a171d6825fce8dd9d0120ad01217a68f3f599015ff7d9ce408b"
+  },
+  "wav": {
+   "file": "ART-C13.wav",
+   "bytes": 18240044,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "9a22e9f1dc508d6319e6d92d37cf0dc84855ce2508e69f147dabed90cafe220d",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-C13.words.json",
+  "pauses": "ART-C13.pauses.json",
+  "paragraphs": "ART-C13.paragraphs.json"
+ },
+ "duration_s": 190.0,
+ "words": 421,
+ "words_per_minute": 132.9,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 45,
+   "start_ms": 160,
+   "end_ms": 20383
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 46,
+   "last_word": 58,
+   "start_ms": 21226,
+   "end_ms": 26306
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 59,
+   "last_word": 88,
+   "start_ms": 27161,
+   "end_ms": 40298
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 89,
+   "last_word": 118,
+   "start_ms": 41018,
+   "end_ms": 54721
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 119,
+   "last_word": 149,
+   "start_ms": 55479,
+   "end_ms": 69257
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 150,
+   "last_word": 186,
+   "start_ms": 70039,
+   "end_ms": 86236
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 187,
+   "last_word": 205,
+   "start_ms": 87069,
+   "end_ms": 94549
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 206,
+   "last_word": 247,
+   "start_ms": 95469,
+   "end_ms": 113679
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 248,
+   "last_word": 263,
+   "start_ms": 114522,
+   "end_ms": 120681
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 264,
+   "last_word": 302,
+   "start_ms": 121433,
+   "end_ms": 137987
+  },
+  {
+   "index": 11,
+   "label": "Paragraf 11",
+   "first_word": 303,
+   "last_word": 333,
+   "start_ms": 138657,
+   "end_ms": 150818
+  },
+  {
+   "index": 12,
+   "label": "Paragraf 12",
+   "first_word": 334,
+   "last_word": 377,
+   "start_ms": 151601,
+   "end_ms": 170428
+  },
+  {
+   "index": 13,
+   "label": "Paragraf 13",
+   "first_word": 378,
+   "last_word": 420,
+   "start_ms": 171238,
+   "end_ms": 189670
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.005,
+  "whisper_transcript": "Setelah operasi bibir dan langit -langit, banyak orang tua bertanya, apakah perawatannya sudah selesai? Jawabannya, perawatan celah biasanya berlanjut sepanjang masa tumbuh kembang anak. PNPK Kementerian Kesehatan mencakup perawatan sejak masa kehamilan sampai usia remaja, dan standar perawatan tim celah ACPA mencakup individu sejak lahir sampai dewasa. Artikel ini menjelaskan apa saja yang biasanya dipantau dan bagaimana bunda dapat membantu. Pertumbuhan Sejak bayi, tim memantau pertumbuhan anak dengan mengukur berat badan, panjang atau tinggi badan, dan perbandingan keduanya. Penilaian pertumbuhan dilakukan oleh tim, bukan dengan membandingkan sendiri dengan anak lain. Telinga, pendengaran, dan bicara Pendengaran anak dengan celah dievaluasi secara berkala oleh tim. Bila screening pendengaran saat bayi belum lolos, evaluasi audiologi lengkap, sebaiknya dilakukan sebelum bayi berusia 3 bulan. Perkembangan bicara juga dievaluasi sesuai jadwal. Bila diperlukan, anak dapat dirujuk ke terapis bicara. Bunda dapat membantu dengan memperhatikan bagaimana anak mendengar dan mulai bersuara atau berbicara, lalu menyampaikannya saat kontrol. Gigi dan mulut Perawatan gigi adalah bagian dari perawatan jangka panjang. ACPA menganjurkan perawatan gigi dimulai dalam 6 bulan setelah gigi pertama tumbuh. Seiring pertumbuhan, sebagian anak juga memerlukan perawatan ortodonti untuk mengatur susunan gigi dan rahang. Bunda dapat menanyakan kepada tim kapan kunjungan gigi pertama sebaiknya dilakukan dan bagaimana merawat gigi dan mulut anak sehari -hari. Jadwal pemantauan PNPK memuat jadwal evaluasi pendengaran, bicara dan gigi untuk anak dengan celah. Jadwal untuk setiap anak dapat berbeda, tergantung jenis celah, operasi yang sudah dijalani, dan perkembangan anak. Tim akan menyampaikan kapan anak perlu kembali dan pemeriksaan apa yang direncanakan. Simpan jadwal tersebut di buku KIA atau aplikasi, dan bawa catatan perkembangan anak setiap kali kontrol. Mendokumentasikan perkembangan Foto dapat membantu bunda dan tim melihat perkembangan anak dari waktu ke waktu, misalnya sebelum dan sesudah operasi. Bila bunda ingin mendokumentasikan, ambil foto dengan sudut dan pencahayaan yang kurang lebih sama setiap kali, agar mudah dibandingkan. Foto anak adalah data pribadi. Simpan foto dengan aman, dan bagikan hanya kepada tim atau orang yang bunda percayai. Foto di aplikasi tidak dipakai untuk menilai hasil operasi atau menentukan perawatan. Penutup Perawatan celah adalah perjalanan panjang yang dijalani bersama tim. Dengan mengikuti jadwal pemantauan dan mencatat perkembangan anak, bunda membantu tim memberikan perawatan yang tepat pada setiap tahap. Dukungan bagi keluarga selama perjalanan ini dibahas dalam artikel. Dukungan untuk orang tua dan persiapan kontrol. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD.",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.16,
+   0.15,
+   0.15,
+   0.19,
+   0.15,
+   0.18,
+   0.16,
+   0.16,
+   0.15,
+   0.15,
+   0.18,
+   0.15,
+   0.21,
+   0.15,
+   0.17,
+   0.07,
+   0.17,
+   0.15,
+   0.16,
+   0.18,
+   0.21,
+   0.16,
+   0.2,
+   0.16,
+   0.18,
+   0.2,
+   0.16
+  ],
+  "pause_sentence_s": [
+   0.35,
+   0.4,
+   0.35,
+   0.35,
+   0.35,
+   0.4,
+   0.38,
+   0.37,
+   0.35,
+   0.39,
+   0.43,
+   0.35,
+   0.38,
+   0.35,
+   0.35,
+   0.37,
+   0.37,
+   0.41,
+   0.35,
+   0.4,
+   0.41,
+   0.44,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.72,
+   0.73,
+   0.65,
+   0.69,
+   0.62,
+   0.72,
+   0.75,
+   0.73,
+   0.66,
+   0.6,
+   0.72,
+   0.75
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 36,
+   "onset_err_ms_max": 110,
+   "first_word_vs_sound_ms": 20,
+   "last_word_vs_sound_ms": -230,
+   "fa_vs_whisper_start_ms_median": 41,
+   "low_score_words": [
+    {
+     "i": 20,
+     "text": "tumbuh",
+     "start_ms": 9536,
+     "end_ms": 9756,
+     "score": 0.355
+    },
+    {
+     "i": 124,
+     "text": "jadwal.",
+     "start_ms": 57799,
+     "end_ms": 58179,
+     "score": 0.216
+    },
+    {
+     "i": 132,
+     "text": "wicara.",
+     "start_ms": 61314,
+     "end_ms": 61654,
+     "score": 0.499
+    },
+    {
+     "i": 159,
+     "text": "jangka",
+     "start_ms": 73779,
+     "end_ms": 74059,
+     "score": 0.229
+    },
+    {
+     "i": 186,
+     "text": "rahang.",
+     "start_ms": 85956,
+     "end_ms": 86236,
+     "score": 0.293
+    },
+    {
+     "i": 208,
+     "text": "PNPK",
+     "start_ms": 96909,
+     "end_ms": 97429,
+     "score": 0.379
+    },
+    {
+     "i": 279,
+     "text": "misalnya",
+     "start_ms": 128101,
+     "end_ms": 128541,
+     "score": 0.429
+    },
+    {
+     "i": 316,
+     "text": "tim",
+     "start_ms": 143810,
+     "end_ms": 143910,
+     "score": 0.112
+    },
+    {
+     "i": 343,
+     "text": "tim.",
+     "start_ms": 155771,
+     "end_ms": 155911,
+     "score": 0.387
+    },
+    {
+     "i": 354,
+     "text": "tim",
+     "start_ms": 160830,
+     "end_ms": 160890,
+     "score": 0.006
+    },
+    {
+     "i": 361,
+     "text": "tahap.",
+     "start_ms": 163150,
+     "end_ms": 163430,
+     "score": 0.341
+    },
+    {
+     "i": 413,
+     "text": "bayi",
+     "start_ms": 186968,
+     "end_ms": 187128,
+     "score": 0.359
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.91,
+   "sim_sample_B": 0.89,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-C13",
+    "paragraf": 1,
+    "kata": 46,
+    "durasi_bicara_s": 20.22,
+    "kata_per_menit_tanpa_jeda_paragraf": 136.5,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.26,
+    "sim_sampelC": 0.902,
+    "sim_sampelB": 0.879
+   },
+   {
+    "audio": "ART-C13",
+    "paragraf": 2,
+    "kata": 13,
+    "durasi_bicara_s": 5.08,
+    "kata_per_menit_tanpa_jeda_paragraf": 153.5,
+    "f0_median_hz": 229.6,
+    "f0_sd_semitone": 3.2,
+    "sim_sampelC": 0.858,
+    "sim_sampelB": 0.846
+   },
+   {
+    "audio": "ART-C13",
+    "paragraf": 3,
+    "kata": 30,
+    "durasi_bicara_s": 13.14,
+    "kata_per_menit_tanpa_jeda_paragraf": 137.0,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.73,
+    "sim_sampelC": 0.857,
+    "sim_sampelB": 0.836
+   },
+   {
+    "audio": "ART-C13",
+    "paragraf": 4,
+    "kata": 30,
+    "durasi_bicara_s": 13.7,
+    "kata_per_menit_tanpa_jeda_paragraf": 131.4,
+    "f0_median_hz": 237.0,
+    "f0_sd_semitone": 4.0,
+    "sim_sampelC": 0.859,
+    "sim_sampelB": 0.838
+   },
+   {
+    "audio": "ART-C13",
+    "paragraf": 5,
+    "kata": 31,
+    "durasi_bicara_s": 13.78,
+    "kata_per_menit_tanpa_jeda_paragraf": 135.0,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 3.02,
+    "sim_sampelC": 0.884,
+    "sim_sampelB": 0.861
+   },
+   {
+    "audio": "ART-C13",
+    "paragraf": 6,
+    "kata": 37,
+    "durasi_bicara_s": 16.2,
+    "kata_per_menit_tanpa_jeda_paragraf": 137.1,
+    "f0_median_hz": 217.4,
+    "f0_sd_semitone": 3.46,
+    "sim_sampelC": 0.864,
+    "sim_sampelB": 0.846
+   },
+   {
+    "audio": "ART-C13",
+    "paragraf": 7,
+    "kata": 19,
+    "durasi_bicara_s": 7.48,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.4,
+    "f0_median_hz": 218.6,
+    "f0_sd_semitone": 2.76,
+    "sim_sampelC": 0.839,
+    "sim_sampelB": 0.821
+   },
+   {
+    "audio": "ART-C13",
+    "paragraf": 8,
+    "kata": 42,
+    "durasi_bicara_s": 18.21,
+    "kata_per_menit_tanpa_jeda_paragraf": 138.4,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.36,
+    "sim_sampelC": 0.886,
+    "sim_sampelB": 0.863
+   },
+   {
+    "audio": "ART-C13",
+    "paragraf": 9,
+    "kata": 16,
+    "durasi_bicara_s": 6.16,
+    "kata_per_menit_tanpa_jeda_paragraf": 155.9,
+    "f0_median_hz": 234.3,
+    "f0_sd_semitone": 3.64,
+    "sim_sampelC": 0.885,
+    "sim_sampelB": 0.877
+   },
+   {
+    "audio": "ART-C13",
+    "paragraf": 10,
+    "kata": 39,
+    "durasi_bicara_s": 16.55,
+    "kata_per_menit_tanpa_jeda_paragraf": 141.4,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.6,
+    "sim_sampelC": 0.88,
+    "sim_sampelB": 0.862
+   },
+   {
+    "audio": "ART-C13",
+    "paragraf": 11,
+    "kata": 31,
+    "durasi_bicara_s": 12.16,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.9,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.39,
+    "sim_sampelC": 0.88,
+    "sim_sampelB": 0.86
+   },
+   {
+    "audio": "ART-C13",
+    "paragraf": 12,
+    "kata": 44,
+    "durasi_bicara_s": 18.83,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.2,
+    "f0_median_hz": 218.6,
+    "f0_sd_semitone": 3.12,
+    "sim_sampelC": 0.906,
+    "sim_sampelB": 0.883
+   },
+   {
+    "audio": "ART-C13",
+    "paragraf": 13,
+    "kata": 43,
+    "durasi_bicara_s": 18.43,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.0,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.14,
+    "sim_sampelC": 0.892,
+    "sim_sampelB": 0.877
+   }
+  ]
+ },
+ "produced_at": "2026-12-23T00:33:39+00:00",
+ "gen_seconds": 494.3,
+ "chunk_history": []
+}

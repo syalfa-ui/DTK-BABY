@@ -1,0 +1,566 @@
+{
+ "id": "ART-C11",
+ "type": "article",
+ "title": "Operasi Bibir dan Operasi Langit-Langit",
+ "module": "Cleft",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-C11.script.txt",
+  "spoken": "ART-C11.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-C11/ART-C11.json",
+   "sha256": "5333073c9a3a2553692c4a56399b1df7cfcf0159a086316d71c8cee6f5dd7615",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-C11.mp3",
+   "bytes": 4789485,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "e19bb632e11ea6bc6b09f9497873ec6e65685ef7c07e77f02907e1ba6b109d95"
+  },
+  "wav": {
+   "file": "ART-C11.wav",
+   "bytes": 19151660,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "fce4dd37b00d037c303fcbace4e0f3157f94ddc5e023c06f2256132a15d2a279",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-C11.words.json",
+  "pauses": "ART-C11.pauses.json",
+  "paragraphs": "ART-C11.paragraphs.json"
+ },
+ "duration_s": 199.5,
+ "words": 446,
+ "words_per_minute": 134.1,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 47,
+   "start_ms": 100,
+   "end_ms": 21059
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 48,
+   "last_word": 69,
+   "start_ms": 21764,
+   "end_ms": 30264
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 70,
+   "last_word": 112,
+   "start_ms": 31024,
+   "end_ms": 51257
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 113,
+   "last_word": 161,
+   "start_ms": 51954,
+   "end_ms": 76316
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 162,
+   "last_word": 213,
+   "start_ms": 77206,
+   "end_ms": 98760
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 214,
+   "last_word": 237,
+   "start_ms": 99550,
+   "end_ms": 108413
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 238,
+   "last_word": 273,
+   "start_ms": 109160,
+   "end_ms": 124157
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 274,
+   "last_word": 322,
+   "start_ms": 125007,
+   "end_ms": 144840
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 323,
+   "last_word": 345,
+   "start_ms": 145665,
+   "end_ms": 153933
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 346,
+   "last_word": 369,
+   "start_ms": 154731,
+   "end_ms": 165540
+  },
+  {
+   "index": 11,
+   "label": "Paragraf 11",
+   "first_word": 370,
+   "last_word": 402,
+   "start_ms": 166242,
+   "end_ms": 180042
+  },
+  {
+   "index": 12,
+   "label": "Paragraf 12",
+   "first_word": 403,
+   "last_word": 445,
+   "start_ms": 180694,
+   "end_ms": 199156
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.034,
+  "whisper_transcript": "Operasi adalah bagian penting dari perawatan celah bibir dan langit -langit. Dua operasi yang paling sering dibicarakan adalah CLplasty, yaitu operasi perbaikan celah bibir dan paletoplasty, yaitu operasi perbaikan celah langit -langit. Kedua operasi ini biasanya dilakukan pada usia yang berbeda, dan waktunya ditentukan oleh tim berdasarkan kondisi masing -masing anak. Artikel ini membantu bunda memahami tujuan setiap operasi dan rentang usia yang tercantum dalam pedoman. Rentang ini bukan jadwal pribadi bayi bunda. CLplasty, operasi bibir. CLplasty adalah operasi untuk memperbaiki celah pada bibir. Menurut PNPK Kementerian Kesehatan, operasi bibir umumnya dilakukan sekitar usia 3 bulan, dengan acuan berat badan sekitar 5 kg. Acuan ini membantuti menilai kesiapan bayi, bersama pertimbangan kesehatan bayi secara keseluruhan. Palatoplasty, operasi langit -langit. Palatoplasty adalah operasi untuk memperbaiki celah pada langit -langit. Menurut PNPK, operasi langit -langit dilakukan pada rentang usia 6 bulan sampai 2 tahun, dan dapat dilakukan secara bertahap. Protokol menyusui dari Academy of Breastfeeding Medicine, ABM, menyebut bahwa perbaikan primer celah langit -langit umumnya dilakukan dalam 18 bulan pertama. Mengapa sumber menyebut usia yang berbeda? Pedoman dan pusat layanan dapat menyebut waktu operasi yang sedikit berbeda, seperti terlihat pada PNPK dan ABM di atas. Karena itu, aplikasi ini menampilkan waktu operasi sebagai rentang umum, bukan tanggal pasti. Waktu operasi bayi bunda ditentukan oleh tim berdasarkan jenis celah, pertumbuhan dan kesehatan bayi. Bila tim menyarankan waktu yang berbeda dari rentang di atas, hal itu bisa saja sesuai dengan kondisi bayi. Bunda dapat menanyakan alasannya kepada tim. Tujuan operasi Secara umum, operasi bertujuan memperbaiki bentuk dan fungsi bagian yang terkena celah. Rincian tujuan, teknik, dan hasil yang diharapkan berbeda untuk setiap anak, dan sebaiknya dijelaskan langsung oleh dokter bedah yang akan melakukan operasi. Menyiapkan diri menjelang operasi Menjelang operasi, wajar bila bunda merasa cemas. Berbicara dengan tim dapat membantu. Beberapa pertanyaan yang dapat diajukan. Operasi apa yang akan dilakukan, dan apa tujuannya untuk bayi saya. Berapa lama bayi perlu dirawat di rumah sakit? Bagaimana bayi akan diberi minum sebelum dan sesudah operasi? Apa yang perlu kami perhatikan setelah pulang, dan siapa yang dapat kami hubungi? Apakah akan ada operasi atau tindakan lanjutan di kemudian hari? Petunjuk perawatan setelah operasi berbeda antar fasilitas. Ikuti petunjuk tertulis dari tim dan fasilitas yang melakukan operasi. Bila petunjuk belum jelas, tanyakan sebelum bayi pulang. Hubungi tim bila ada yang mengkhawatirkan. Setelah operasi, hubungi tim atau fasilitas kesehatan bila bunda khawatir tentang kondisi bayi atau luka operasinya. Bila bayi tampak membiru atau sulit bernapas, segera cari pertolongan darurat. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD. Jika kondisi bayi tampak darurat, segera hubungi penyakit.",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.18,
+   0.0,
+   0.15,
+   0.18,
+   0.15,
+   0.16,
+   0.17,
+   0.17,
+   0.15,
+   0.15,
+   0.19,
+   0.15,
+   0.18,
+   0.19,
+   0.0,
+   0.19,
+   0.15,
+   0.16,
+   0.15,
+   0.18,
+   0.15,
+   0.16,
+   0.17,
+   0.17,
+   0.19,
+   0.16,
+   0.2,
+   0.2,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.41,
+   0.37,
+   0.45,
+   0.35,
+   0.39,
+   0.38,
+   0.35,
+   0.39,
+   0.45,
+   0.37,
+   0.39,
+   0.35,
+   0.4,
+   0.35,
+   0.41,
+   0.36,
+   0.37,
+   0.37,
+   0.38,
+   0.39,
+   0.37,
+   0.37,
+   0.41,
+   0.38,
+   0.45,
+   0.44,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.68,
+   0.65,
+   0.63,
+   0.75,
+   0.6,
+   0.64,
+   0.7,
+   0.68,
+   0.69,
+   0.62,
+   0.61
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [
+   "bibir,",
+   "pertumbuhan,"
+  ],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 44,
+   "onset_err_ms_max": 210,
+   "first_word_vs_sound_ms": 20,
+   "last_word_vs_sound_ms": -244,
+   "fa_vs_whisper_start_ms_median": 44,
+   "low_score_words": [
+    {
+     "i": 17,
+     "text": "cheiloplasty,",
+     "start_ms": 6898,
+     "end_ms": 7478,
+     "score": 0.018
+    },
+    {
+     "i": 24,
+     "text": "palatoplasty,",
+     "start_ms": 10127,
+     "end_ms": 10807,
+     "score": 0.4
+    },
+    {
+     "i": 43,
+     "text": "tim",
+     "start_ms": 18819,
+     "end_ms": 18919,
+     "score": 0.35
+    },
+    {
+     "i": 70,
+     "text": "Cheiloplasty:",
+     "start_ms": 31024,
+     "end_ms": 31644,
+     "score": 0.185
+    },
+    {
+     "i": 73,
+     "text": "Cheiloplasty",
+     "start_ms": 33164,
+     "end_ms": 33744,
+     "score": 0.094
+    },
+    {
+     "i": 103,
+     "text": "tim",
+     "start_ms": 46824,
+     "end_ms": 46924,
+     "score": 0.008
+    },
+    {
+     "i": 106,
+     "text": "bayi,",
+     "start_ms": 47884,
+     "end_ms": 48064,
+     "score": 0.21
+    },
+    {
+     "i": 113,
+     "text": "Palatoplasty:",
+     "start_ms": 51954,
+     "end_ms": 52734,
+     "score": 0.41
+    },
+    {
+     "i": 116,
+     "text": "Palatoplasty",
+     "start_ms": 54524,
+     "end_ms": 55284,
+     "score": 0.415
+    },
+    {
+     "i": 142,
+     "text": "Protokol",
+     "start_ms": 66936,
+     "end_ms": 67416,
+     "score": 0.421
+    },
+    {
+     "i": 145,
+     "text": "Academy",
+     "start_ms": 68256,
+     "end_ms": 68696,
+     "score": 0.043
+    },
+    {
+     "i": 147,
+     "text": "Breastfeeding",
+     "start_ms": 68996,
+     "end_ms": 69476,
+     "score": 0.042
+    },
+    {
+     "i": 148,
+     "text": "Medicine",
+     "start_ms": 69536,
+     "end_ms": 69996,
+     "score": 0.077
+    },
+    {
+     "i": 149,
+     "text": "(ABM)",
+     "start_ms": 70376,
+     "end_ms": 70816,
+     "score": 0.094
+    },
+    {
+     "i": 184,
+     "text": "ABM",
+     "start_ms": 86148,
+     "end_ms": 86488,
+     "score": 0.021
+    },
+    {
+     "i": 206,
+     "text": "tim",
+     "start_ms": 95549,
+     "end_ms": 95649,
+     "score": 0.275
+    },
+    {
+     "i": 215,
+     "text": "tim",
+     "start_ms": 99830,
+     "end_ms": 99950,
+     "score": 0.031
+    },
+    {
+     "i": 231,
+     "text": "bayi.",
+     "start_ms": 105301,
+     "end_ms": 105501,
+     "score": 0.478
+    },
+    {
+     "i": 237,
+     "text": "tim.",
+     "start_ms": 108273,
+     "end_ms": 108413,
+     "score": 0.273
+    },
+    {
+     "i": 278,
+     "text": "Menjelang",
+     "start_ms": 127145,
+     "end_ms": 127485,
+     "score": 0.225
+    },
+    {
+     "i": 293,
+     "text": "dapat",
+     "start_ms": 133809,
+     "end_ms": 134029,
+     "score": 0.193
+    },
+    {
+     "i": 315,
+     "text": "bayi",
+     "start_ms": 142380,
+     "end_ms": 142540,
+     "score": 0.438
+    },
+    {
+     "i": 328,
+     "text": "setelah",
+     "start_ms": 147245,
+     "end_ms": 147525,
+     "score": 0.228
+    },
+    {
+     "i": 329,
+     "text": "pulang,",
+     "start_ms": 147605,
+     "end_ms": 147905,
+     "score": 0.161
+    },
+    {
+     "i": 438,
+     "text": "bayi",
+     "start_ms": 196414,
+     "end_ms": 196574,
+     "score": 0.47
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.909,
+   "sim_sample_B": 0.889,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-C11",
+    "paragraf": 1,
+    "kata": 48,
+    "durasi_bicara_s": 20.96,
+    "kata_per_menit_tanpa_jeda_paragraf": 137.4,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.15,
+    "sim_sampelC": 0.887,
+    "sim_sampelB": 0.864
+   },
+   {
+    "audio": "ART-C11",
+    "paragraf": 2,
+    "kata": 22,
+    "durasi_bicara_s": 8.5,
+    "kata_per_menit_tanpa_jeda_paragraf": 155.3,
+    "f0_median_hz": 217.4,
+    "f0_sd_semitone": 2.79,
+    "sim_sampelC": 0.874,
+    "sim_sampelB": 0.858
+   },
+   {
+    "audio": "ART-C11",
+    "paragraf": 3,
+    "kata": 43,
+    "durasi_bicara_s": 20.23,
+    "kata_per_menit_tanpa_jeda_paragraf": 127.5,
+    "f0_median_hz": 237.0,
+    "f0_sd_semitone": 3.48,
+    "sim_sampelC": 0.882,
+    "sim_sampelB": 0.865
+   },
+   {
+    "audio": "ART-C11",
+    "paragraf": 4,
+    "kata": 49,
+    "durasi_bicara_s": 24.36,
+    "kata_per_menit_tanpa_jeda_paragraf": 120.7,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.13,
+    "sim_sampelC": 0.87,
+    "sim_sampelB": 0.847
+   },
+   {
+    "audio": "ART-C11",
+    "paragraf": 5,
+    "kata": 52,
+    "durasi_bicara_s": 21.55,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.8,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.18,
+    "sim_sampelC": 0.878,
+    "sim_sampelB": 0.859
+   },
+   {
+    "audio": "ART-C11",
+    "paragraf": 6,
+    "kata": 24,
+    "durasi_bicara_s": 8.86,
+    "kata_per_menit_tanpa_jeda_paragraf": 162.5,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.38,
+    "sim_sampelC": 0.891,
+    "sim_sampelB": 0.876
+   },
+   {
+    "audio": "ART-C11",
+    "paragraf": 7,
+    "kata": 36,
+    "durasi_bicara_s": 15.0,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.0,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.25,
+    "sim_sampelC": 0.897,
+    "sim_sampelB": 0.877
+   },
+   {
+    "audio": "ART-C11",
+    "paragraf": 8,
+    "kata": 49,
+    "durasi_bicara_s": 19.83,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.2,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.66,
+    "sim_sampelC": 0.898,
+    "sim_sampelB": 0.877
+   },
+   {
+    "audio": "ART-C11",
+    "paragraf": 9,
+    "kata": 23,
+    "durasi_bicara_s": 8.27,
+    "kata_per_menit_tanpa_jeda_paragraf": 166.9,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.01,
+    "sim_sampelC": 0.857,
+    "sim_sampelB": 0.834
+   },
+   {
+    "audio": "ART-C11",
+    "paragraf": 10,
+    "kata": 24,
+    "durasi_bicara_s": 10.81,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.2,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.14,
+    "sim_sampelC": 0.872,
+    "sim_sampelB": 0.852
+   },
+   {
+    "audio": "ART-C11",
+    "paragraf": 11,
+    "kata": 33,
+    "durasi_bicara_s": 13.8,
+    "kata_per_menit_tanpa_jeda_paragraf": 143.5,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.68,
+    "sim_sampelC": 0.886,
+    "sim_sampelB": 0.863
+   },
+   {
+    "audio": "ART-C11",
+    "paragraf": 12,
+    "kata": 43,
+    "durasi_bicara_s": 18.46,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.7,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.15,
+    "sim_sampelC": 0.892,
+    "sim_sampelB": 0.877
+   }
+  ]
+ },
+ "produced_at": "2026-12-23T00:22:37+00:00",
+ "gen_seconds": 492.7,
+ "chunk_history": []
+}

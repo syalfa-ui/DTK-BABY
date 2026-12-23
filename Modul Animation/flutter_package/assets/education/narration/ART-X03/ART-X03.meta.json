@@ -1,0 +1,509 @@
+{
+ "id": "ART-X03",
+ "type": "article",
+ "title": "Memerah dan Memberikan ASI Perah",
+ "module": "Shared",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-X03.script.txt",
+  "spoken": "ART-X03.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-X03/ART-X03.json",
+   "sha256": "b4ca8198878ae89a97157fb257ddabed0234e53349e40c91ee0c35b8592366b3",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-X03.mp3",
+   "bytes": 5189229,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "e0ec01ffae9835359026737e4bbf8e1d95042ee0a815d6c7fee0a532c8054f97"
+  },
+  "wav": {
+   "file": "ART-X03.wav",
+   "bytes": 20751596,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "bec705fbccff36bc3e53f97233162781e315cf642a89fd564bb90b543e231f32",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-X03.words.json",
+  "pauses": "ART-X03.pauses.json",
+  "paragraphs": "ART-X03.paragraphs.json"
+ },
+ "duration_s": 216.16,
+ "words": 490,
+ "words_per_minute": 136.0,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 45,
+   "start_ms": 140,
+   "end_ms": 20354
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 46,
+   "last_word": 80,
+   "start_ms": 21089,
+   "end_ms": 35922
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 81,
+   "last_word": 133,
+   "start_ms": 36650,
+   "end_ms": 58387
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 134,
+   "last_word": 181,
+   "start_ms": 59104,
+   "end_ms": 80404
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 182,
+   "last_word": 204,
+   "start_ms": 81111,
+   "end_ms": 90249
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 205,
+   "last_word": 232,
+   "start_ms": 91129,
+   "end_ms": 102295
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 233,
+   "last_word": 261,
+   "start_ms": 103100,
+   "end_ms": 115556
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 262,
+   "last_word": 307,
+   "start_ms": 116281,
+   "end_ms": 134508
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 308,
+   "last_word": 359,
+   "start_ms": 135348,
+   "end_ms": 158664
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 360,
+   "last_word": 374,
+   "start_ms": 159396,
+   "end_ms": 165171
+  },
+  {
+   "index": 11,
+   "label": "Paragraf 11",
+   "first_word": 375,
+   "last_word": 415,
+   "start_ms": 165858,
+   "end_ms": 182695
+  },
+  {
+   "index": 12,
+   "label": "Paragraf 12",
+   "first_word": 416,
+   "last_word": 446,
+   "start_ms": 183327,
+   "end_ms": 196525
+  },
+  {
+   "index": 13,
+   "label": "Paragraf 13",
+   "first_word": 447,
+   "last_word": 489,
+   "start_ms": 197380,
+   "end_ms": 215822
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.0,
+  "whisper_transcript": "Bunda mungkin sudah membayangkan menyusui bayi secara langsung sejak awal. Namun, ada keadaan ketika menyusu langsung belum cukup atau perlu dihentikan sementara. Dalam keadaan seperti ini, Bunda tetap dapat memberikan asi dengan memerahnya. Memerah membantu mempertahankan produksi asi selama bayi belum dapat menyusu langsung dengan cukup. Artikel ini menjelaskan kapan asi perah dapat membantu, bagaimana asi perah dapat diberikan, dan mengapa rencananya sebaiknya disepakati bersama tenaga kesehatan. Artikel ini dipakai bersama oleh modul bilirubin dan modul bibir sumbing dan celah langit -langit. Kapan asi perah dapat membantu? Beberapa keadaan yang sering membuat asi perah menjadi bagian dari rencana pemberian minum. Bayi dengan celah, terutama celah langit -langit, menyusu langsung secara eksklusif sangat menantang pada bayi dengan celah langit -langit. Bila menyusu langsung tidak cukup, asi perah lebih diutamakan daripada susu formula. Bayi kuning yang memerlukan tambahan minum. Keputusan pemberian minum tambahan dibuat oleh tenaga kesehatan untuk masing -masing bayi, dan pilihannya dapat berupa asi perah, asi donor, atau susu formula. Saat menyusu langsung perlu dihentikan sementara. Pada kuning yang berkaitan dengan asi, penghentian sementara jarang diperlukan. Bila tenaga kesehatan memintanya, produksi asi dapat dipertahankan dengan memerah. Mengapa memerah secara teratur? Memerah secara teratur selama bayi belum menyusu langsung dengan cukup membantu menjaga produksi asi. Sampai bayi siap menyusu lagi. Cara memerah, baik dengan tangan maupun dengan pompa, serta seberapa sering memerah, sebaiknya dibicarakan dengan bidan atau konselor laktasi. Mereka dapat menyesuaikan anjuran dengan kondisi bunda dan bayi. Cara memberikan asi perah. Asi perah dapat diberikan kepada bayi melalui beberapa cara. Cangkir kecil. Sendok. Botol. Termasuk botol khusus untuk bayi dengan celah. Spuit. Alat suntik tanpa jarum. Setiap cara memerlukan teknik yang aman, terutama untuk bayi dengan celah langit -langit. Karena itu, pilih cara bersama tenaga kesehatan dan minta mereka menunjukkan caranya. Bukti penelitian tentang alat minum untuk bayi dengan celah masih terbatas, sehingga pilihan alat perlu disesuaikan dengan bayi dan dipantau bersama tim. Menyusun rencana bersama tenaga kesehatan. Rencana pemberian minum sebaiknya disusun bersama tenaga kesehatan. Misalnya bidan, konselor laktasi, dokter anak, atau tim celah. Rencana ini dapat mencakup. Cara memberikan asi perah yang dipilih. Kapan bayi dicoba menyusu langsung. Kapan tambahan minum lain diperlukan. Bila ada. Bagaimana kecukupan minum dan berat badan bayi dipantau. Catat rencana dan perkembangannya di buku KIA atau aplikasi, dan bawa catatan tersebut saat kontrol. Hentikan dan cari bantuan bila bayi kesulitan. Saat memberikan asi perah, hentikan sejenak bila bayi tersedak, batuk terus, napasnya cepat, atau menolak minum, lalu hubungi tenaga kesehatan bila sering terjadi. Bila bayi tampak membiru atau sulit bernapas, segera cari pertolongan darurat. Penutup, asi perah memungkinkan bunda tetap memberikan asi saat menyusu langsung sulit. Dengan memerah secara teratur dan menyusun rencana bersama tenaga kesehatan, bunda dapat menyesuaikan cara pemberian minum dengan kebutuhan bayi. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD.",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.15,
+   0.16,
+   0.17,
+   0.17,
+   0.21,
+   0.15,
+   0.16,
+   0.2,
+   0.17,
+   0.15,
+   0.17,
+   0.15,
+   0.15,
+   0.17,
+   0.16,
+   0.18,
+   0.15,
+   0.16,
+   0.15,
+   0.2,
+   0.18,
+   0.16,
+   0.15,
+   0.15,
+   0.16,
+   0.16,
+   0.18,
+   0.18,
+   0.16,
+   0.15,
+   0.15,
+   0.15,
+   0.17,
+   0.2,
+   0.2,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.41,
+   0.41,
+   0.39,
+   0.39,
+   0.36,
+   0.35,
+   0.41,
+   0.38,
+   0.35,
+   0.37,
+   0.35,
+   0.36,
+   0.38,
+   0.36,
+   0.35,
+   0.35,
+   0.38,
+   0.37,
+   0.41,
+   0.37,
+   0.35,
+   0.37,
+   0.37,
+   0.35,
+   0.39,
+   0.38,
+   0.35,
+   0.42,
+   0.43,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.73,
+   0.74,
+   0.63,
+   0.64,
+   0.75,
+   0.68,
+   0.63,
+   0.7,
+   0.67,
+   0.63,
+   0.62,
+   0.68
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 50,
+   "onset_err_ms_max": 210,
+   "first_word_vs_sound_ms": 50,
+   "last_word_vs_sound_ms": -248,
+   "fa_vs_whisper_start_ms_median": 48,
+   "low_score_words": [
+    {
+     "i": 5,
+     "text": "bayi",
+     "start_ms": 2380,
+     "end_ms": 2560,
+     "score": 0.422
+    },
+    {
+     "i": 62,
+     "text": "sebaiknya",
+     "start_ms": 27720,
+     "end_ms": 28120,
+     "score": 0.4
+    },
+    {
+     "i": 79,
+     "text": "Celah",
+     "start_ms": 35062,
+     "end_ms": 35282,
+     "score": 0.479
+    },
+    {
+     "i": 201,
+     "text": "bayi",
+     "start_ms": 89069,
+     "end_ms": 89229,
+     "score": 0.472
+    },
+    {
+     "i": 232,
+     "text": "bayi.",
+     "start_ms": 102135,
+     "end_ms": 102295,
+     "score": 0.253
+    },
+    {
+     "i": 257,
+     "text": "Spuit",
+     "start_ms": 113516,
+     "end_ms": 113876,
+     "score": 0.326
+    },
+    {
+     "i": 303,
+     "text": "bayi",
+     "start_ms": 132848,
+     "end_ms": 133048,
+     "score": 0.357
+    },
+    {
+     "i": 307,
+     "text": "tim.",
+     "start_ms": 134348,
+     "end_ms": 134508,
+     "score": 0.194
+    },
+    {
+     "i": 358,
+     "text": "bayi",
+     "start_ms": 157904,
+     "end_ms": 158064,
+     "score": 0.158
+    },
+    {
+     "i": 389,
+     "text": "bayi",
+     "start_ms": 171627,
+     "end_ms": 171747,
+     "score": 0.128
+    },
+    {
+     "i": 406,
+     "text": "bayi",
+     "start_ms": 178902,
+     "end_ms": 179062,
+     "score": 0.479
+    },
+    {
+     "i": 446,
+     "text": "bayi.",
+     "start_ms": 196345,
+     "end_ms": 196525,
+     "score": 0.253
+    },
+    {
+     "i": 482,
+     "text": "bayi",
+     "start_ms": 213060,
+     "end_ms": 213220,
+     "score": 0.486
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.909,
+   "sim_sample_B": 0.891,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-X03",
+    "paragraf": 1,
+    "kata": 46,
+    "durasi_bicara_s": 20.21,
+    "kata_per_menit_tanpa_jeda_paragraf": 136.5,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.7,
+    "sim_sampelC": 0.89,
+    "sim_sampelB": 0.875
+   },
+   {
+    "audio": "ART-X03",
+    "paragraf": 2,
+    "kata": 35,
+    "durasi_bicara_s": 14.83,
+    "kata_per_menit_tanpa_jeda_paragraf": 141.6,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 2.94,
+    "sim_sampelC": 0.893,
+    "sim_sampelB": 0.872
+   },
+   {
+    "audio": "ART-X03",
+    "paragraf": 3,
+    "kata": 53,
+    "durasi_bicara_s": 21.74,
+    "kata_per_menit_tanpa_jeda_paragraf": 146.3,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.48,
+    "sim_sampelC": 0.896,
+    "sim_sampelB": 0.874
+   },
+   {
+    "audio": "ART-X03",
+    "paragraf": 4,
+    "kata": 48,
+    "durasi_bicara_s": 21.3,
+    "kata_per_menit_tanpa_jeda_paragraf": 135.2,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.76,
+    "sim_sampelC": 0.88,
+    "sim_sampelB": 0.867
+   },
+   {
+    "audio": "ART-X03",
+    "paragraf": 5,
+    "kata": 23,
+    "durasi_bicara_s": 9.14,
+    "kata_per_menit_tanpa_jeda_paragraf": 151.0,
+    "f0_median_hz": 237.0,
+    "f0_sd_semitone": 3.4,
+    "sim_sampelC": 0.851,
+    "sim_sampelB": 0.835
+   },
+   {
+    "audio": "ART-X03",
+    "paragraf": 6,
+    "kata": 28,
+    "durasi_bicara_s": 11.17,
+    "kata_per_menit_tanpa_jeda_paragraf": 150.5,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.3,
+    "sim_sampelC": 0.887,
+    "sim_sampelB": 0.873
+   },
+   {
+    "audio": "ART-X03",
+    "paragraf": 7,
+    "kata": 29,
+    "durasi_bicara_s": 12.46,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.7,
+    "f0_median_hz": 238.4,
+    "f0_sd_semitone": 3.9,
+    "sim_sampelC": 0.873,
+    "sim_sampelB": 0.853
+   },
+   {
+    "audio": "ART-X03",
+    "paragraf": 8,
+    "kata": 46,
+    "durasi_bicara_s": 18.23,
+    "kata_per_menit_tanpa_jeda_paragraf": 151.4,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.33,
+    "sim_sampelC": 0.895,
+    "sim_sampelB": 0.873
+   },
+   {
+    "audio": "ART-X03",
+    "paragraf": 9,
+    "kata": 52,
+    "durasi_bicara_s": 23.32,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.8,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.62,
+    "sim_sampelC": 0.892,
+    "sim_sampelB": 0.876
+   },
+   {
+    "audio": "ART-X03",
+    "paragraf": 10,
+    "kata": 15,
+    "durasi_bicara_s": 5.78,
+    "kata_per_menit_tanpa_jeda_paragraf": 155.8,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 2.95,
+    "sim_sampelC": 0.869,
+    "sim_sampelB": 0.853
+   },
+   {
+    "audio": "ART-X03",
+    "paragraf": 11,
+    "kata": 41,
+    "durasi_bicara_s": 16.84,
+    "kata_per_menit_tanpa_jeda_paragraf": 146.1,
+    "f0_median_hz": 235.7,
+    "f0_sd_semitone": 3.61,
+    "sim_sampelC": 0.878,
+    "sim_sampelB": 0.856
+   },
+   {
+    "audio": "ART-X03",
+    "paragraf": 12,
+    "kata": 31,
+    "durasi_bicara_s": 13.2,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.9,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.26,
+    "sim_sampelC": 0.858,
+    "sim_sampelB": 0.843
+   },
+   {
+    "audio": "ART-X03",
+    "paragraf": 13,
+    "kata": 43,
+    "durasi_bicara_s": 18.44,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.9,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.18,
+    "sim_sampelC": 0.889,
+    "sim_sampelB": 0.873
+   }
+  ]
+ },
+ "produced_at": "2026-12-23T00:17:48+00:00",
+ "gen_seconds": 546.0,
+ "chunk_history": []
+}
