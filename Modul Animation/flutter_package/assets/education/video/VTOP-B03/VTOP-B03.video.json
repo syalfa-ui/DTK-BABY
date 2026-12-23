@@ -1,0 +1,164 @@
+{
+ "video_topic_id": "VTOP-B03",
+ "title": "Penyebab dan Faktor Risiko Bayi Kuning",
+ "module": "Bilirubin",
+ "duration_ms": 38520,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-B03/VTOP-B03.mp4",
+ "poster_file": "assets/education/videos/VTOP-B03/VTOP-B03.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-B03/VTOP-B03.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-B03.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-B03",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Pembuka: tidak semua bayi sama",
+   "start_ms": 0,
+   "end_ms": 9379,
+   "narration_start_ms": 2179,
+   "narration_end_ms": 8959,
+   "narration": "Penyebab dan faktor risiko bayi kuning dapat berbeda. Karena itu, setiap bayi perlu dinilai berdasarkan kondisinya.",
+   "onscreen_text": "Faktor risiko setiap bayi dapat berbeda.",
+   "visual_direction": "Dua bayi baru lahir ditampilkan dalam konteks perawatan berbeda; narator menekankan bahwa kondisi setiap bayi perlu dinilai individual.",
+   "camera": "Wide shot ruang perawatan dengan camera pan antarboks bayi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Usia gestasi dan kondisi lahir",
+   "start_ms": 9379,
+   "end_ms": 15520,
+   "narration_start_ms": 9680,
+   "narration_end_ms": 15020,
+   "narration": "Kelahiran prematur merupakan salah satu faktor yang dapat meningkatkan perhatian terhadap risiko ikterus.",
+   "onscreen_text": "Kelahiran prematur perlu diperhatikan.",
+   "visual_direction": "Kalender kehamilan ilustratif dan suasana persalinan ditampilkan, lalu fokus pada bayi yang lahir lebih awal.",
+   "camera": "Camera track dari kalender menuju ruang neonatal, tanpa menampilkan angka risiko yang tidak disahkan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Faktor darah dan kondisi medis",
+   "start_ms": 15520,
+   "end_ms": 24040,
+   "narration_start_ms": 15820,
+   "narration_end_ms": 23520,
+   "narration": "Perbedaan golongan darah ibu dan bayi serta kondisi medis tertentu dapat berperan. Riwayat perlu disampaikan kepada tenaga kesehatan.",
+   "onscreen_text": "Riwayat ibu dan bayi penting.",
+   "visual_direction": "Visual diagram sederhana memperlihatkan dua tipe sel darah berbeda dan interaksi imunologis simbolik; bukan dramatisasi kerusakan.",
+   "camera": "Macro shot diagram, lalu tilt ke tenaga kesehatan yang memeriksa riwayat.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Riwayat dan pengamatan",
+   "start_ms": 24040,
+   "end_ms": 30020,
+   "narration_start_ms": 24340,
+   "narration_end_ms": 29639,
+   "narration": "Catat informasi yang diketahui. Jika ada hal yang tidak diketahui, sampaikan apa adanya.",
+   "onscreen_text": "Sampaikan riwayat yang diketahui.",
+   "visual_direction": "Orang tua menyampaikan informasi kelahiran, menyusu, dan kondisi bayi kepada petugas.",
+   "camera": "Over-the-shoulder shot catatan KIA; rack focus ke percakapan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Pesan utama",
+   "start_ms": 30020,
+   "end_ms": 38519,
+   "narration_start_ms": 30320,
+   "narration_end_ms": 35280,
+   "narration": "Faktor risiko bukan diagnosis. Penilaian dan pemeriksaan ditentukan sesuai kondisi bayi.",
+   "onscreen_text": "Faktor risiko bukan diagnosis.",
+   "visual_direction": "Tenaga kesehatan menyusun penilaian individual dan berdiskusi dengan keluarga.",
+   "camera": "Slow dolly-out memperlihatkan keluarga dan petugas dalam satu frame.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-B03-Q1",
+   "video_topic_id": "VTOP-B03",
+   "after_shot": 2,
+   "question": "Manakah yang dapat menjadi faktor risiko bayi kuning?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lahir prematur"
+    },
+    {
+     "id": "b",
+     "text": "Warna pakaian bayi"
+    },
+    {
+     "id": "c",
+     "text": "Waktu mandi"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_correct": "Tepat sekali! Usia gestasi lebih rendah dapat memengaruhi risiko dan pemantauan.",
+   "feedback_incorrect": "Belum tepat. Faktor risiko berkaitan dengan kondisi klinis bayi.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S02",
+    "S05",
+    "S07",
+    "S09"
+   ],
+   "timestamp_ms": 15370
+  },
+  {
+   "quiz_id": "VTOP-B03-Q2",
+   "video_topic_id": "VTOP-B03",
+   "after_shot": 4,
+   "question": "Apa yang dilakukan jika riwayat keluarga tidak diketahui?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anggap tidak ada risiko"
+    },
+    {
+     "id": "b",
+     "text": "Sampaikan bahwa informasinya belum diketahui"
+    },
+    {
+     "id": "c",
+     "text": "Mengisi jawaban acak"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Tidak tahu bukan berarti tidak ada; sampaikan apa yang diketahui.",
+   "feedback_incorrect": "Belum tepat. Sampaikan ketidakpastian kepada tenaga kesehatan.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S02",
+    "S05",
+    "S07",
+    "S09"
+   ],
+   "timestamp_ms": 29919
+  }
+ ],
+ "cues": 10,
+ "narration_package": "content/videos/narration/VTOP-B03/"
+}

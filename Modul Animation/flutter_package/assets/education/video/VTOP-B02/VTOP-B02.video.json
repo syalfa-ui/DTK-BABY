@@ -1,0 +1,164 @@
+{
+ "video_topic_id": "VTOP-B02",
+ "title": "Kapan Bayi Kuning Perlu Diperiksa?",
+ "module": "Bilirubin",
+ "duration_ms": 40490,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-B02/VTOP-B02.mp4",
+ "poster_file": "assets/education/videos/VTOP-B02/VTOP-B02.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-B02/VTOP-B02.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-B02.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-B02",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Bayi baru lahir",
+   "start_ms": 0,
+   "end_ms": 9340,
+   "narration_start_ms": 2200,
+   "narration_end_ms": 8820,
+   "narration": "Pada masa awal kehidupan, sebagian bayi mengalami perubahan warna kulit dan mata yang dikenal sebagai ikterus neonatal.",
+   "onscreen_text": "Mengenal ikterus neonatal.",
+   "visual_direction": "Adegan ruang perawatan bayi yang hangat. Bayi baru lahir beristirahat dalam pengawasan orang tua dan tenaga kesehatan.",
+   "camera": "Wide establishing shot lalu dolly-in perlahan ke bayi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Mengapa warna kuning terlihat",
+   "start_ms": 9340,
+   "end_ms": 17479,
+   "narration_start_ms": 9640,
+   "narration_end_ms": 16980,
+   "narration": "Bilirubin yang meningkat dapat membuat kulit dan bagian putih mata tampak kekuningan. Tampilan warna tidak menunjukkan kadar secara pasti.",
+   "onscreen_text": "Kulit dan sklera dapat tampak kekuningan.",
+   "visual_direction": "Visual edukatif memperlihatkan bilirubin meningkat secara konseptual, lalu warna kekuningan pada kulit dan sklera digambarkan secara ilustratif, bukan sebagai alat ukur.",
+   "camera": "Rack focus dari ilustrasi aliran bilirubin menuju wajah bayi; pencahayaan netral.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Kuning yang perlu dinilai",
+   "start_ms": 17479,
+   "end_ms": 23319,
+   "narration_start_ms": 17779,
+   "narration_end_ms": 22759,
+   "narration": "Kuning yang terlihat dalam 24 jam pertama perlu segera dinilai oleh tenaga kesehatan.",
+   "onscreen_text": "Kuning sebelum 24 jam perlu segera diperiksa.",
+   "visual_direction": "Timeline kehidupan bayi muncul sebagai elemen grafis 3D; penanda sebelum 24 jam menjadi fokus, kemudian visual tenaga kesehatan melakukan evaluasi.",
+   "camera": "Kamera mengikuti penanda waktu ke titik 24 jam; cut ke ruang pemeriksaan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Perbedaan pola dan evaluasi",
+   "start_ms": 23319,
+   "end_ms": 29679,
+   "narration_start_ms": 23619,
+   "narration_end_ms": 29180,
+   "narration": "Waktu munculnya kuning, usia bayi, faktor risiko, dan hasil pemeriksaan perlu dinilai bersama.",
+   "onscreen_text": "Penilaian tidak hanya berdasarkan tampilan.",
+   "visual_direction": "Dua ilustrasi waktu menunjukkan pola yang berbeda secara konseptual, tanpa menyebut satu pola otomatis aman.",
+   "camera": "Split composition berubah menjadi satu frame; kamera bergerak menuju tenaga kesehatan yang meninjau kondisi bayi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Pesan utama",
+   "start_ms": 29679,
+   "end_ms": 40490,
+   "narration_start_ms": 29979,
+   "narration_end_ms": 37400,
+   "narration": "Jika Bunda melihat bayi tampak kuning, sampaikan kepada tenaga kesehatan. Jangan menilai kadar hanya dari foto atau warna kulit.",
+   "onscreen_text": "Amati, sampaikan, dan periksakan.",
+   "visual_direction": "Orang tua berbicara dengan tenaga kesehatan dan menerima penjelasan mengenai pemeriksaan yang sesuai.",
+   "camera": "Medium two-shot, camera pull-back ke ruang perawatan.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-B02-Q1",
+   "video_topic_id": "VTOP-B02",
+   "after_shot": 2,
+   "question": "Bayi tampak kuning sebelum berusia 24 jam. Apa yang sebaiknya dilakukan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menunggu kontrol berikutnya"
+    },
+    {
+     "id": "b",
+     "text": "Segera mencari evaluasi tenaga kesehatan"
+    },
+    {
+     "id": "c",
+     "text": "Mengulang foto beberapa kali"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Kuning dalam 24 jam pertama memerlukan evaluasi segera.",
+   "feedback_incorrect": "Belum tepat. Jangan menunggu; bayi perlu segera dinilai tenaga kesehatan.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S04",
+    "S06",
+    "S07"
+   ],
+   "timestamp_ms": 17330
+  },
+  {
+   "quiz_id": "VTOP-B02-Q2",
+   "video_topic_id": "VTOP-B02",
+   "after_shot": 4,
+   "question": "Apakah warna kulit dapat menentukan kadar bilirubin?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ya, cukup dilihat"
+    },
+    {
+     "id": "b",
+     "text": "Tidak, perlu pemeriksaan yang sesuai"
+    },
+    {
+     "id": "c",
+     "text": "Bisa dipastikan dari foto ponsel"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Pengamatan visual tidak dapat menentukan kadar bilirubin.",
+   "feedback_incorrect": "Belum tepat. Kadar bilirubin perlu ditentukan melalui pemeriksaan yang sesuai.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S04",
+    "S06",
+    "S07"
+   ],
+   "timestamp_ms": 29530
+  }
+ ],
+ "cues": 10,
+ "narration_package": "content/videos/narration/VTOP-B02/"
+}

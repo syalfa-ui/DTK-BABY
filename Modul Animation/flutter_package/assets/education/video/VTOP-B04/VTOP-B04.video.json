@@ -1,0 +1,164 @@
+{
+ "video_topic_id": "VTOP-B04",
+ "title": "Menyusu, Asupan, dan Popok Bayi",
+ "module": "Bilirubin",
+ "duration_ms": 39010,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-B04/VTOP-B04.mp4",
+ "poster_file": "assets/education/videos/VTOP-B04/VTOP-B04.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-B04/VTOP-B04.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-B04.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-B04",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Momen menyusu",
+   "start_ms": 0,
+   "end_ms": 10200,
+   "narration_start_ms": 2260,
+   "narration_end_ms": 9740,
+   "narration": "Asupan yang cukup penting untuk bayi baru lahir. Mengamati pola menyusu dapat membantu orang tua berdiskusi dengan tenaga kesehatan.",
+   "onscreen_text": "Perhatikan pola menyusu.",
+   "visual_direction": "Orang tua menggendong bayi dan memulai proses menyusu dalam suasana tenang.",
+   "camera": "Medium shot, kamera bergerak lembut mengikuti posisi bayi dan pengasuh.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Mengamati proses minum",
+   "start_ms": 10200,
+   "end_ms": 16639,
+   "narration_start_ms": 10500,
+   "narration_end_ms": 16180,
+   "narration": "Perhatikan apakah bayi tampak dapat menyusu atau minum dengan baik, dan apakah ada kesulitan yang berulang.",
+   "onscreen_text": "Catat bila bayi sulit minum.",
+   "visual_direction": "Close-up visual bayi menyusu atau menerima ASI perah dengan cara yang disepakati keluarga bersama tenaga kesehatan; tidak mendemonstrasikan teknik khusus tanpa konteks.",
+   "camera": "Rack focus dari wajah bayi ke gerakan pengasuh, natural motion.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Catatan popok",
+   "start_ms": 16639,
+   "end_ms": 21759,
+   "narration_start_ms": 16939,
+   "narration_end_ms": 21200,
+   "narration": "Catatan popok dan pola menyusu memberikan informasi tambahan saat konsultasi.",
+   "onscreen_text": "Catatan menyusu dan popok membantu.",
+   "visual_direction": "Kalender harian dengan ikon grafis popok yang terisi sebagai catatan, bukan emoji; orang tua mencatat waktu dan jumlah sesuai anjuran petugas.",
+   "camera": "Top-down shot buku catatan, camera slide sepanjang garis waktu.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "ASI perah sebagai opsi",
+   "start_ms": 21759,
+   "end_ms": 29339,
+   "narration_start_ms": 22060,
+   "narration_end_ms": 28759,
+   "narration": "Dalam kondisi tertentu, ASI perah dapat menjadi bagian dari rencana pemberian minum yang disepakati dengan tenaga kesehatan.",
+   "onscreen_text": "ASI perah dapat menjadi bagian dari rencana.",
+   "visual_direction": "Visual alat pompa dan wadah penyimpanan ASI yang bersih sebagai ilustrasi umum; label mengingatkan ikuti pedoman penyimpanan dan anjuran petugas.",
+   "camera": "Close-up cinematic pada proses persiapan wadah, lalu pan ke keluarga.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Diskusi dengan tim",
+   "start_ms": 29339,
+   "end_ms": 39010,
+   "narration_start_ms": 29639,
+   "narration_end_ms": 35780,
+   "narration": "Jika bayi sulit menyusu, asupan tampak kurang, atau Bunda khawatir, mintalah pendampingan tenaga kesehatan.",
+   "onscreen_text": "Diskusikan kesulitan menyusu.",
+   "visual_direction": "Orang tua menunjukkan catatan kepada bidan atau konselor laktasi.",
+   "camera": "Two-shot, kamera over-the-shoulder pada catatan dan percakapan.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-B04-Q1",
+   "video_topic_id": "VTOP-B04",
+   "after_shot": 2,
+   "question": "Catatan apa yang membantu saat konsultasi tentang asupan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pola menyusu dan popok"
+    },
+    {
+     "id": "b",
+     "text": "Warna baju bayi"
+    },
+    {
+     "id": "c",
+     "text": "Jumlah foto"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_correct": "Tepat sekali! Catatan menyusu dan popok membantu percakapan dengan tenaga kesehatan.",
+   "feedback_incorrect": "Belum tepat. Catat pola menyusu, popok, dan perubahan kondisi bayi.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S02",
+    "S05",
+    "S12"
+   ],
+   "timestamp_ms": 16530
+  },
+  {
+   "quiz_id": "VTOP-B04-Q2",
+   "video_topic_id": "VTOP-B04",
+   "after_shot": 4,
+   "question": "Jika menyusu langsung sulit, apa langkah yang tepat?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mengganti metode sendiri"
+    },
+    {
+     "id": "b",
+     "text": "Mendiskusikan pilihan dengan tenaga kesehatan"
+    },
+    {
+     "id": "c",
+     "text": "Menghentikan semua pemberian minum"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Pilihan pemberian minum disesuaikan dengan kondisi bayi bersama tim.",
+   "feedback_incorrect": "Belum tepat. Mintalah pendampingan tenaga kesehatan atau konselor laktasi.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S02",
+    "S05",
+    "S12"
+   ],
+   "timestamp_ms": 29110
+  }
+ ],
+ "cues": 10,
+ "narration_package": "content/videos/narration/VTOP-B04/"
+}

@@ -1,0 +1,164 @@
+{
+ "video_topic_id": "VTOP-B01",
+ "title": "Perjalanan Bilirubin: Dari Sel Darah Merah hingga Keluar dari Tubuh",
+ "module": "Bilirubin",
+ "duration_ms": 35210,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-B01/VTOP-B01.mp4",
+ "poster_file": "assets/education/videos/VTOP-B01/VTOP-B01.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-B01/VTOP-B01.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-B01.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-B01",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Pembuka: dari sel darah merah",
+   "start_ms": 0,
+   "end_ms": 7720,
+   "narration_start_ms": 2239,
+   "narration_end_ms": 7199,
+   "narration": "Bilirubin adalah zat kuning-jingga yang terbentuk ketika komponen heme dari sel darah merah dipecah.",
+   "onscreen_text": "Bilirubin berasal dari pemecahan heme.",
+   "visual_direction": "Di dalam pembuluh darah 3D, sel darah merah bergerak mengalir. Satu sel divisualisasikan mengalami siklus pemecahan secara simbolik; partikel heme berwarna kuning-jingga muncul sebagai representasi bilirubin.",
+   "camera": "Kamera macro tracking mengikuti sel darah merah, lalu orbit kecil saat partikel muncul.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Menuju hati",
+   "start_ms": 7720,
+   "end_ms": 11440,
+   "narration_start_ms": 8020,
+   "narration_end_ms": 11020,
+   "narration": "Bilirubin dibawa oleh darah menuju hati untuk diproses.",
+   "onscreen_text": "Bilirubin dibawa ke hati.",
+   "visual_direction": "Partikel bilirubin bergerak mengikuti aliran darah menuju organ hati yang ditampilkan sebagai model anatomi bersih.",
+   "camera": "Kamera mengikuti partikel melalui transisi pembuluh darah menuju wide shot organ hati.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Proses pengolahan",
+   "start_ms": 11440,
+   "end_ms": 17499,
+   "narration_start_ms": 11740,
+   "narration_end_ms": 17000,
+   "narration": "Hati mengolah bilirubin melalui proses yang disebut konjugasi, sehingga lebih mudah dikeluarkan.",
+   "onscreen_text": "Hati membantu mengolah bilirubin.",
+   "visual_direction": "Di dalam visualisasi hati, partikel bilirubin ditangkap dan diperlihatkan melalui proses konjugasi secara sederhana, tanpa detail biokimia yang berlebihan.",
+   "camera": "Dolly-in ke model hepatosit 3D; partikel berubah menjadi bentuk yang diberi label “telah dikonjugasikan”.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Keluar melalui empedu dan usus",
+   "start_ms": 17499,
+   "end_ms": 23240,
+   "narration_start_ms": 17799,
+   "narration_end_ms": 22639,
+   "narration": "Bilirubin yang telah diproses dialirkan bersama empedu ke usus dan dikeluarkan bersama feses.",
+   "onscreen_text": "Dikeluarkan melalui empedu dan usus.",
+   "visual_direction": "Partikel bergerak dari hati melalui saluran empedu menuju usus, lalu divisualisasikan keluar bersama feses.",
+   "camera": "Kamera tracking mengikuti alur organ; transisi halus dari hati ke usus.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Ketika terjadi penumpukan",
+   "start_ms": 23240,
+   "end_ms": 35210,
+   "narration_start_ms": 23540,
+   "narration_end_ms": 32000,
+   "narration": "Jika bilirubin terbentuk lebih banyak daripada yang dapat diolah dan dikeluarkan, kadarnya dapat meningkat. Warna kulit saja tidak dapat menentukan kadarnya.",
+   "onscreen_text": "Penumpukan bilirubin dapat menyebabkan ikterus.",
+   "visual_direction": "Visual alur menjadi lebih lambat; partikel yang menumpuk digambarkan sebagai konsep, kemudian transisi ke bayi dengan ilustrasi warna kulit yang tidak dipakai untuk menilai kadar.",
+   "camera": "Pull-back dari visual metabolisme ke medium shot keluarga dan bayi; hindari dramatisasi berlebihan.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-B01-Q1",
+   "video_topic_id": "VTOP-B01",
+   "after_shot": 2,
+   "question": "Bilirubin terutama terbentuk dari proses apa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pemecahan sel darah merah"
+    },
+    {
+     "id": "b",
+     "text": "Pencernaan ASI"
+    },
+    {
+     "id": "c",
+     "text": "Paparan sinar matahari"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_correct": "Tepat sekali! Bilirubin terbentuk dari pemecahan komponen heme pada sel darah merah.",
+   "feedback_incorrect": "Belum tepat. Bilirubin berasal dari pemecahan komponen heme pada sel darah merah.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S07",
+    "S08",
+    "S09",
+    "S31"
+   ],
+   "timestamp_ms": 11340
+  },
+  {
+   "quiz_id": "VTOP-B01-Q2",
+   "video_topic_id": "VTOP-B01",
+   "after_shot": 4,
+   "question": "Organ apa yang berperan mengolah bilirubin?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Paru-paru"
+    },
+    {
+     "id": "b",
+     "text": "Hati"
+    },
+    {
+     "id": "c",
+     "text": "Ginjal"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Hati membantu mengolah bilirubin agar dapat dikeluarkan.",
+   "feedback_incorrect": "Belum tepat. Hati memiliki peran penting dalam pengolahan bilirubin.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S07",
+    "S08",
+    "S09",
+    "S31"
+   ],
+   "timestamp_ms": 22990
+  }
+ ],
+ "cues": 10,
+ "narration_package": "content/videos/narration/VTOP-B01/"
+}
