@@ -1,0 +1,614 @@
+{
+ "id": "ART-B14",
+ "type": "article",
+ "title": "Memahami Fototerapi",
+ "module": "Bilirubin",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-B14.script.txt",
+  "spoken": "ART-B14.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-B14/ART-B14.json",
+   "sha256": "81e230e97906170cdafd9757a06d8e5863c4c5ceee15a59fcfec0ddb13519372",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-B14.mp3",
+   "bytes": 5679981,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "2a1ac3955dbd6a9347348b29f29d5bc2686aa5fa2e815d708e7053b17a8d02e1"
+  },
+  "wav": {
+   "file": "ART-B14.wav",
+   "bytes": 22713548,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "095288047516ce88bfd3e4cd5c9956d7c85248dac0a90b3f5ba258b62999d8ae",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-B14.words.json",
+  "pauses": "ART-B14.pauses.json",
+  "paragraphs": "ART-B14.paragraphs.json"
+ },
+ "duration_s": 236.6,
+ "words": 506,
+ "words_per_minute": 128.3,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 32,
+   "start_ms": 120,
+   "end_ms": 13103
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 33,
+   "last_word": 52,
+   "start_ms": 13868,
+   "end_ms": 21619
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 53,
+   "last_word": 78,
+   "start_ms": 22367,
+   "end_ms": 36493
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 79,
+   "last_word": 98,
+   "start_ms": 37195,
+   "end_ms": 46725
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 99,
+   "last_word": 142,
+   "start_ms": 47480,
+   "end_ms": 67349
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 143,
+   "last_word": 168,
+   "start_ms": 68117,
+   "end_ms": 79032
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 169,
+   "last_word": 198,
+   "start_ms": 79835,
+   "end_ms": 94047
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 199,
+   "last_word": 227,
+   "start_ms": 94769,
+   "end_ms": 106757
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 228,
+   "last_word": 265,
+   "start_ms": 107507,
+   "end_ms": 124939
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 266,
+   "last_word": 288,
+   "start_ms": 125771,
+   "end_ms": 135517
+  },
+  {
+   "index": 11,
+   "label": "Paragraf 11",
+   "first_word": 289,
+   "last_word": 334,
+   "start_ms": 136192,
+   "end_ms": 157315
+  },
+  {
+   "index": 12,
+   "label": "Paragraf 12",
+   "first_word": 335,
+   "last_word": 383,
+   "start_ms": 158130,
+   "end_ms": 180868
+  },
+  {
+   "index": 13,
+   "label": "Paragraf 13",
+   "first_word": 384,
+   "last_word": 417,
+   "start_ms": 181650,
+   "end_ms": 196174
+  },
+  {
+   "index": 14,
+   "label": "Paragraf 14",
+   "first_word": 418,
+   "last_word": 462,
+   "start_ms": 196982,
+   "end_ms": 216925
+  },
+  {
+   "index": 15,
+   "label": "Paragraf 15",
+   "first_word": 463,
+   "last_word": 505,
+   "start_ms": 217707,
+   "end_ms": 236209
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.015,
+  "whisper_transcript": "Mendengar bahwa bayi perlu disinar dapat membuat bunda cemas. Kecemasan itu wajar. Fototerapi adalah salah satu terapi untuk bayi dengan kadar bilirubin yang tinggi, dan terapi ini diberikan serta dipantau oleh tenaga kesehatan. Artikel ini membantu bunda memahami apa yang terjadi selama fototerapi, sehingga bunda dapat bertanya dan mendampingi bayi dengan lebih tenang. Apa itu fototerapi? Fototerapi adalah terapi memakai lampu khusus. Lampu ini memancarkan cahaya biru dengan panjang gelombang tertentu, yaitu sekitar 430 -490 nanometer, dengan intensitas yang terukur. Lampu fototerapi berbeda dengan lampu biasa atau sinar matahari. Cahaya, intensitas, dan lamanya fototerapi diatur dan dipantau oleh tenaga kesehatan. Siapa yang memutuskan? Keputusan untuk memulai dan menghentikan fototerapi diambil oleh dokter. Keputusan ini didasarkan pada hasil pemeriksaan bilirubin darah, TSB, usia bayi dalam jam, usia kehamilan, dan faktor risiko bayi. Pada bayi prematur, ambang untuk memulai fototerapi berbeda dan ditentukan dengan grafik tersendiri. Karena itu, bunda tidak perlu mencari tahu sendiri apakah angka hasil pemeriksaan memerlukan fototerapi. Tanyakan kepada dokter alasan fototerapi diberikan dan kapan bayi akan diperiksa ulang. Selama fototerapi Selama fototerapi, tenaga kesehatan akan memantau bayi dan memeriksa kadar bilirubinnya secara berkala. Pengaturan lain, seperti pelindung mata bayi dan cara menjaga suhu tubuhnya, mengikuti protokol fasilitas kesehatan. Bunda dapat bertanya kepada tenaga kesehatan tentang berapa lama kira -kira fototerapi akan diberikan, kapan dan bagaimana bunda dapat menyusui atau menggendong bayi. Apa yang perlu bunda perhatikan dan laporkan? Menyusui tetap dilanjutkan. Selama fototerapi, menyusui umumnya tetap dilanjutkan. Menyusu membantu bayi tetap mendapat asupan yang cukup. Bila bayi memerlukan minum tambahan, misalnya asih perah, asih donor, atau susu formula, keputusannya dibuat oleh tenaga kesehatan untuk masing -masing bayi. Bila bayi sementara tidak dapat menyusu langsung, bunda dapat memerah asih untuk mempertahankan produksinya. Caranya dijelaskan dalam artikel memerah dan memberikan asih perah. Fototerapi di rumah Pada kondisi tertentu, fototerapi dapat diberikan di rumah. PNPK, Kementerian Kesehatan menyebut fototerapi di rumah, hanya untuk bayi dengan risiko lebih rendah, dan keputusannya dibuat oleh tenaga kesehatan. Bila bayi mendapat fototerapi di rumah, ikuti petunjuk dari tenaga kesehatan dan fasilitas yang memberikannya. Menjemur bayi bukan pengganti fototerapi. Di sebagian keluarga masih ada kebiasaan menjemur bayi di bawah sinar matahari, agar kuningnya hilang. Pedoman tidak menganjurkan sinar matahari sebagai terapi kuning. PNPK juga tidak menganjurkan paparan sinar matahari langsung. Menjemur bayi tidak sama dengan fototerapi, karena cahaya, intensitas, dan pemantauannya tidak terkendali. Menjemur bayi tidak dianjurkan. Jangan menjemur bayi untuk menurunkan kuning. Bila bayi tampak kuning, bawa bayi untuk diperiksa. Bila dokter menyatakan bayi perlu fototerapi, terapi diberikan dengan lampu khusus di bawah pengawasan tenaga kesehatan. Setelah fototerapi. Setelah fototerapi selesai, dokter mungkin meminta pemeriksaan ulang. Tindak lanjut ini bergantung pada hasil pemeriksaan, usia bayi dalam jam, usia kehamilan, dan faktor risiko. Catat jadwal dan hasil pemeriksaan di buku KIA atau di aplikasi, dan tetap perhatikan tanda bahaya setelah bayi pulang. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD. Jika kondisi bayi,",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.2,
+   0.19,
+   0.18,
+   0.16,
+   0.15,
+   0.15,
+   0.19,
+   0.16,
+   0.15,
+   0.15,
+   0.15,
+   0.15,
+   0.15,
+   0.18,
+   0.18,
+   0.15,
+   0.16,
+   0.15,
+   0.15,
+   0.15,
+   0.17,
+   0.15,
+   0.21,
+   0.17,
+   0.18,
+   0.17,
+   0.15,
+   0.15,
+   0.18,
+   0.15,
+   0.19,
+   0.18,
+   0.15,
+   0.19,
+   0.2,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.4,
+   0.35,
+   0.35,
+   0.38,
+   0.4,
+   0.35,
+   0.4,
+   0.35,
+   0.42,
+   0.35,
+   0.42,
+   0.38,
+   0.4,
+   0.35,
+   0.35,
+   0.4,
+   0.38,
+   0.35,
+   0.37,
+   0.37,
+   0.37,
+   0.45,
+   0.4,
+   0.39,
+   0.36,
+   0.38,
+   0.36,
+   0.35,
+   0.37,
+   0.35,
+   0.43,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.67,
+   0.69,
+   0.61,
+   0.68,
+   0.69,
+   0.71,
+   0.61,
+   0.65,
+   0.66,
+   0.67,
+   0.68,
+   0.61,
+   0.69,
+   0.67
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 44,
+   "onset_err_ms_max": 98,
+   "first_word_vs_sound_ms": 30,
+   "last_word_vs_sound_ms": -271,
+   "fa_vs_whisper_start_ms_median": 53,
+   "low_score_words": [
+    {
+     "i": 33,
+     "text": "Artikel",
+     "start_ms": 13868,
+     "end_ms": 14288,
+     "score": 0.075
+    },
+    {
+     "i": 48,
+     "text": "mendampingi",
+     "start_ms": 19919,
+     "end_ms": 20439,
+     "score": 0.463
+    },
+    {
+     "i": 52,
+     "text": "tenang.",
+     "start_ms": 21339,
+     "end_ms": 21619,
+     "score": 0.368
+    },
+    {
+     "i": 71,
+     "text": "yaitu",
+     "start_ms": 30737,
+     "end_ms": 31057,
+     "score": 0.414
+    },
+    {
+     "i": 74,
+     "text": "nanometer,",
+     "start_ms": 34197,
+     "end_ms": 34737,
+     "score": 0.166
+    },
+    {
+     "i": 119,
+     "text": "(TSB),",
+     "start_ms": 57000,
+     "end_ms": 57360,
+     "score": 0.275
+    },
+    {
+     "i": 127,
+     "text": "faktor",
+     "start_ms": 60561,
+     "end_ms": 60841,
+     "score": 0.415
+    },
+    {
+     "i": 129,
+     "text": "bayi.",
+     "start_ms": 61301,
+     "end_ms": 61481,
+     "score": 0.485
+    },
+    {
+     "i": 187,
+     "text": "pelindung",
+     "start_ms": 89142,
+     "end_ms": 89462,
+     "score": 0.441
+    },
+    {
+     "i": 189,
+     "text": "bayi",
+     "start_ms": 89822,
+     "end_ms": 90002,
+     "score": 0.162
+    },
+    {
+     "i": 193,
+     "text": "suhu",
+     "start_ms": 91042,
+     "end_ms": 91202,
+     "score": 0.387
+    },
+    {
+     "i": 205,
+     "text": "tentang:",
+     "start_ms": 97189,
+     "end_ms": 97529,
+     "score": 0.354
+    },
+    {
+     "i": 212,
+     "text": "Kapan",
+     "start_ms": 100727,
+     "end_ms": 100987,
+     "score": 0.284
+    },
+    {
+     "i": 220,
+     "text": "bayi.",
+     "start_ms": 103747,
+     "end_ms": 103927,
+     "score": 0.374
+    },
+    {
+     "i": 264,
+     "text": "masing-masing",
+     "start_ms": 124159,
+     "end_ms": 124699,
+     "score": 0.47
+    },
+    {
+     "i": 265,
+     "text": "bayi.",
+     "start_ms": 124779,
+     "end_ms": 124939,
+     "score": 0.336
+    },
+    {
+     "i": 395,
+     "text": "bayi",
+     "start_ms": 186863,
+     "end_ms": 187023,
+     "score": 0.126
+    },
+    {
+     "i": 412,
+     "text": "khusus",
+     "start_ms": 193954,
+     "end_ms": 194234,
+     "score": 0.158
+    },
+    {
+     "i": 427,
+     "text": "ulang.",
+     "start_ms": 202022,
+     "end_ms": 202262,
+     "score": 0.165
+    },
+    {
+     "i": 442,
+     "text": "faktor",
+     "start_ms": 208618,
+     "end_ms": 208898,
+     "score": 0.257
+    },
+    {
+     "i": 444,
+     "text": "Catat",
+     "start_ms": 209808,
+     "end_ms": 210108,
+     "score": 0.468
+    },
+    {
+     "i": 498,
+     "text": "bayi",
+     "start_ms": 233427,
+     "end_ms": 233567,
+     "score": 0.371
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.909,
+   "sim_sample_B": 0.89,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-B14",
+    "paragraf": 1,
+    "kata": 33,
+    "durasi_bicara_s": 12.98,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.5,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.42,
+    "sim_sampelC": 0.889,
+    "sim_sampelB": 0.864
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 2,
+    "kata": 20,
+    "durasi_bicara_s": 7.75,
+    "kata_per_menit_tanpa_jeda_paragraf": 154.8,
+    "f0_median_hz": 219.9,
+    "f0_sd_semitone": 3.44,
+    "sim_sampelC": 0.855,
+    "sim_sampelB": 0.837
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 3,
+    "kata": 26,
+    "durasi_bicara_s": 14.13,
+    "kata_per_menit_tanpa_jeda_paragraf": 110.4,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.34,
+    "sim_sampelC": 0.878,
+    "sim_sampelB": 0.859
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 4,
+    "kata": 20,
+    "durasi_bicara_s": 9.53,
+    "kata_per_menit_tanpa_jeda_paragraf": 125.9,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.48,
+    "sim_sampelC": 0.868,
+    "sim_sampelB": 0.856
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 5,
+    "kata": 44,
+    "durasi_bicara_s": 19.87,
+    "kata_per_menit_tanpa_jeda_paragraf": 132.9,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.36,
+    "sim_sampelC": 0.876,
+    "sim_sampelB": 0.858
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 6,
+    "kata": 26,
+    "durasi_bicara_s": 10.91,
+    "kata_per_menit_tanpa_jeda_paragraf": 142.9,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.04,
+    "sim_sampelC": 0.893,
+    "sim_sampelB": 0.874
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 7,
+    "kata": 30,
+    "durasi_bicara_s": 14.21,
+    "kata_per_menit_tanpa_jeda_paragraf": 126.7,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.65,
+    "sim_sampelC": 0.877,
+    "sim_sampelB": 0.859
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 8,
+    "kata": 29,
+    "durasi_bicara_s": 11.99,
+    "kata_per_menit_tanpa_jeda_paragraf": 145.1,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.67,
+    "sim_sampelC": 0.887,
+    "sim_sampelB": 0.873
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 9,
+    "kata": 38,
+    "durasi_bicara_s": 17.43,
+    "kata_per_menit_tanpa_jeda_paragraf": 130.8,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.91,
+    "sim_sampelC": 0.883,
+    "sim_sampelB": 0.869
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 10,
+    "kata": 23,
+    "durasi_bicara_s": 9.75,
+    "kata_per_menit_tanpa_jeda_paragraf": 141.6,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.32,
+    "sim_sampelC": 0.886,
+    "sim_sampelB": 0.871
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 11,
+    "kata": 46,
+    "durasi_bicara_s": 21.12,
+    "kata_per_menit_tanpa_jeda_paragraf": 130.7,
+    "f0_median_hz": 248.3,
+    "f0_sd_semitone": 3.27,
+    "sim_sampelC": 0.854,
+    "sim_sampelB": 0.834
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 12,
+    "kata": 49,
+    "durasi_bicara_s": 22.74,
+    "kata_per_menit_tanpa_jeda_paragraf": 129.3,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.21,
+    "sim_sampelC": 0.89,
+    "sim_sampelB": 0.874
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 13,
+    "kata": 34,
+    "durasi_bicara_s": 14.52,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.5,
+    "f0_median_hz": 234.3,
+    "f0_sd_semitone": 3.98,
+    "sim_sampelC": 0.881,
+    "sim_sampelB": 0.853
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 14,
+    "kata": 45,
+    "durasi_bicara_s": 19.94,
+    "kata_per_menit_tanpa_jeda_paragraf": 135.4,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 4.02,
+    "sim_sampelC": 0.898,
+    "sim_sampelB": 0.874
+   },
+   {
+    "audio": "ART-B14",
+    "paragraf": 15,
+    "kata": 43,
+    "durasi_bicara_s": 18.5,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.4,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.2,
+    "sim_sampelC": 0.891,
+    "sim_sampelB": 0.872
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T21:33:24+00:00",
+ "gen_seconds": 638.8,
+ "chunk_history": []
+}

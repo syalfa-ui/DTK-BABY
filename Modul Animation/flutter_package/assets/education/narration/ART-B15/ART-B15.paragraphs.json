@@ -1,0 +1,98 @@
+[
+ {
+  "paragraph": 1,
+  "first_word": 0,
+  "last_word": 54,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk01.wav"
+ },
+ {
+  "paragraph": 2,
+  "first_word": 55,
+  "last_word": 78,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk02.wav"
+ },
+ {
+  "paragraph": 3,
+  "first_word": 79,
+  "last_word": 130,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk03.wav"
+ },
+ {
+  "paragraph": 4,
+  "first_word": 131,
+  "last_word": 179,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk04.wav"
+ },
+ {
+  "paragraph": 5,
+  "first_word": 180,
+  "last_word": 209,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk05.wav"
+ },
+ {
+  "paragraph": 6,
+  "first_word": 210,
+  "last_word": 254,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk06.wav"
+ },
+ {
+  "paragraph": 7,
+  "first_word": 255,
+  "last_word": 288,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk07.wav"
+ },
+ {
+  "paragraph": 8,
+  "first_word": 289,
+  "last_word": 329,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk08.wav"
+ },
+ {
+  "paragraph": 9,
+  "first_word": 330,
+  "last_word": 344,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk09.wav"
+ },
+ {
+  "paragraph": 10,
+  "first_word": 345,
+  "last_word": 396,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk10.wav"
+ },
+ {
+  "paragraph": 11,
+  "first_word": 397,
+  "last_word": 447,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk11.wav"
+ },
+ {
+  "paragraph": 12,
+  "first_word": 448,
+  "last_word": 493,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk12.wav"
+ },
+ {
+  "paragraph": 13,
+  "first_word": 494,
+  "last_word": 516,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk13.wav"
+ },
+ {
+  "paragraph": 14,
+  "first_word": 517,
+  "last_word": 548,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk14.wav"
+ },
+ {
+  "paragraph": 15,
+  "first_word": 549,
+  "last_word": 581,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk15.wav"
+ },
+ {
+  "paragraph": 16,
+  "first_word": 582,
+  "last_word": 624,
+  "chunk": "ART-B15.BUMILIY-VOICE-ARTICLE-C.chunk16.wav"
+ }
+]

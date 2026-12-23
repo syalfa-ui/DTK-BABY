@@ -1,0 +1,512 @@
+{
+ "id": "ART-B13",
+ "type": "article",
+ "title": "Jadwal Kontrol dan Arahan Tenaga Kesehatan",
+ "module": "Bilirubin",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-B13.script.txt",
+  "spoken": "ART-B13.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-B13/ART-B13.json",
+   "sha256": "343573d2dd96145be59a5cc988d298cc7541347f1e36122adb2a31d2255f1e77",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-B13.mp3",
+   "bytes": 4945581,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "4e7f2208b0526bbd3a81133907e223f853f073dd7ce9f936e76242f6bd22a929"
+  },
+  "wav": {
+   "file": "ART-B13.wav",
+   "bytes": 19775660,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "41f3ac2f72e74a16fd5437761d4c277c418d97848bf54007af0a57630cffebc4",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-B13.words.json",
+  "pauses": "ART-B13.pauses.json",
+  "paragraphs": "ART-B13.paragraphs.json"
+ },
+ "duration_s": 206.0,
+ "words": 462,
+ "words_per_minute": 134.6,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 33,
+   "start_ms": 160,
+   "end_ms": 14084
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 34,
+   "last_word": 53,
+   "start_ms": 14851,
+   "end_ms": 24299
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 54,
+   "last_word": 105,
+   "start_ms": 25066,
+   "end_ms": 47120
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 106,
+   "last_word": 150,
+   "start_ms": 47845,
+   "end_ms": 64628
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 151,
+   "last_word": 159,
+   "start_ms": 65408,
+   "end_ms": 68468
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 160,
+   "last_word": 194,
+   "start_ms": 69223,
+   "end_ms": 85012
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 195,
+   "last_word": 216,
+   "start_ms": 85672,
+   "end_ms": 95090
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 217,
+   "last_word": 244,
+   "start_ms": 95902,
+   "end_ms": 108371
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 245,
+   "last_word": 262,
+   "start_ms": 109301,
+   "end_ms": 116724
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 263,
+   "last_word": 309,
+   "start_ms": 117499,
+   "end_ms": 135917
+  },
+  {
+   "index": 11,
+   "label": "Paragraf 11",
+   "first_word": 310,
+   "last_word": 320,
+   "start_ms": 136627,
+   "end_ms": 140707
+  },
+  {
+   "index": 12,
+   "label": "Paragraf 12",
+   "first_word": 321,
+   "last_word": 365,
+   "start_ms": 141527,
+   "end_ms": 161510
+  },
+  {
+   "index": 13,
+   "label": "Paragraf 13",
+   "first_word": 366,
+   "last_word": 389,
+   "start_ms": 162242,
+   "end_ms": 173080
+  },
+  {
+   "index": 14,
+   "label": "Paragraf 14",
+   "first_word": 390,
+   "last_word": 418,
+   "start_ms": 173908,
+   "end_ms": 186406
+  },
+  {
+   "index": 15,
+   "label": "Paragraf 15",
+   "first_word": 419,
+   "last_word": 461,
+   "start_ms": 187154,
+   "end_ms": 205636
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.01,
+  "whisper_transcript": "Setelah bayi diperiksa karena kuning, tenaga kesehatan mungkin meminta bunda kembali untuk kontrol. Jadwal ini penting karena tindak lanjut bayi yang kuning bergantung pada hasil pemeriksaan dan kondisinya, sehingga tenaga kesehatan perlu menilainya kembali. Aplikasi dapat membantu bunda mencatat dan mengingat jadwal tersebut. Namun, aplikasi tidak menentukan jadwal. Jadwal tetap berasal dari tenaga kesehatan. Dari mana jadwal kontrol berasal? Tenaga kesehatan menentukan perlu tidaknya pemeriksaan ulang dan kapan waktunya. Keputusan ini didasarkan pada hasil pemeriksaan bilirubin, usia bayi dalam jam saat diperiksa, usia kehamilan saat lahir, dan faktor risiko bayi. Karena itu, jadwal kontrol satu bayi dapat berbeda dengan bayi lain, walaupun keduanya sama -sama tampak kuning. Bila bunda belum mendapat penjelasan tentang kapan harus kembali, tanyakan kepada bidan atau dokter sebelum pulang. Bunda dapat menanyakan, kapan bayi perlu diperiksa ulang, dan di mana. Pemeriksaan apa yang akan dilakukan saat kontrol. Tanda apa yang membuat bayi perlu dibawa lebih cepat dari jadwal. Catat jawaban tersebut di buku KIA atau di aplikasi. Pengingat di aplikasi. Setelah jadwal dimasukkan, aplikasi dapat mengirim pengingat. Pengingat hanya membantu dan tidak selalu dapat diandalkan. Notifikasi dapat terlambat atau tidak muncul, misalnya bila ponsel mati, tidak terhubung ke internet, atau notifikasi dimatikan. Karena itu, jadwal kontrol juga ditampilkan di beranda aplikasi. Biasakan memeriksa jadwal di beranda dan di buku KIA, bukan hanya menunggu notifikasi. Bila jadwal terlewat. Bila bunda melewatkan jadwal kontrol, jangan menunggu sampai jadwal berikutnya. Hubungi tenaga kesehatan atau fasilitas tempat bayi diperiksa untuk menanyakan kapan bayi dapat diperiksa kembali. Bila ada tanda bahaya, jangan menunggu jadwal sama sekali. Segera bawa bayi ke IGD atau fasilitas kesehatan terdekat. Jangan menunggu jadwal bila ada tanda bahaya. Segera bawa bayi ke fasilitas kesehatan bila bayi kuning dalam 24 jam pertama. Kuning menyebar sampai ke kaki, telapak tangan atau kaki tampak kuning. Tidak mau menyusu, sangat lemas atau sulit dibangunkan. Menangis melengking, tubuh kaku atau melengkung, atau kejang. Daftar lengkapnya ada di artikel tanda bahaya dan kapan mencari pertolongan. Menyiapkan kunjungan kontrol. Agar kunjungan kontrol berjalan lancar, siapkan hal -hal berikut. Buku KIA dan lembar hasil pemeriksaan sebelumnya. Catatan menyusu dan popok bayi. Bila ada. Rapor Billy Rubin di aplikasi, bila bunda memakainya. Pertanyaan yang ingin bunda tanyakan, misalnya tentang hasil pemeriksaan atau perawatan di rumah. Setelah kontrol, catat hasil pemeriksaan beserta satuannya, tanggal dan jam pemeriksaan, serta anjuran berikutnya. Cara mencatat hasil dijelaskan di artikel pemeriksaan TCB dan TSB. Penutup. Jadwal kontrol adalah bagian dari perawatan bayi yang kuning. Ikuti jadwal dari tenaga kesehatan. Pakai pengingat sebagai bantuan, dan hubungi tenaga kesehatan bila jadwal terlewat atau bunda khawatir. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD.",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.16,
+   0.22,
+   0.15,
+   0.17,
+   0.16,
+   0.15,
+   0.15,
+   0.19,
+   0.19,
+   0.15,
+   0.16,
+   0.15,
+   0.17,
+   0.16,
+   0.15,
+   0.15,
+   0.18,
+   0.16,
+   0.16,
+   0.21,
+   0.17,
+   0.16,
+   0.15,
+   0.16,
+   0.17,
+   0.15,
+   0.19,
+   0.15,
+   0.16,
+   0.16,
+   0.16,
+   0.16,
+   0.18,
+   0.16,
+   0.18,
+   0.16,
+   0.2,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.39,
+   0.4,
+   0.36,
+   0.36,
+   0.41,
+   0.35,
+   0.38,
+   0.35,
+   0.38,
+   0.35,
+   0.36,
+   0.39,
+   0.38,
+   0.35,
+   0.37,
+   0.36,
+   0.38,
+   0.35,
+   0.38,
+   0.35,
+   0.35,
+   0.35,
+   0.35,
+   0.4,
+   0.43,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.64,
+   0.64,
+   0.62,
+   0.7,
+   0.68,
+   0.6,
+   0.62,
+   0.75,
+   0.67,
+   0.6,
+   0.7,
+   0.66,
+   0.69,
+   0.69
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 42,
+   "onset_err_ms_max": 100,
+   "first_word_vs_sound_ms": 50,
+   "last_word_vs_sound_ms": -244,
+   "fa_vs_whisper_start_ms_median": 48,
+   "low_score_words": [
+    {
+     "i": 122,
+     "text": "Bunda",
+     "start_ms": 54253,
+     "end_ms": 54493,
+     "score": 0.338
+    },
+    {
+     "i": 150,
+     "text": "jadwal?",
+     "start_ms": 64248,
+     "end_ms": 64628,
+     "score": 0.365
+    },
+    {
+     "i": 184,
+     "text": "misalnya",
+     "start_ms": 80360,
+     "end_ms": 80800,
+     "score": 0.437
+    },
+    {
+     "i": 258,
+     "text": "IGD",
+     "start_ms": 114204,
+     "end_ms": 114524,
+     "score": 0.455
+    },
+    {
+     "i": 339,
+     "text": "Catatan",
+     "start_ms": 150220,
+     "end_ms": 150620,
+     "score": 0.341
+    },
+    {
+     "i": 371,
+     "text": "beserta",
+     "start_ms": 164602,
+     "end_ms": 164942,
+     "score": 0.484
+    },
+    {
+     "i": 389,
+     "text": "TSB\".",
+     "start_ms": 172720,
+     "end_ms": 173080,
+     "score": 0.35
+    },
+    {
+     "i": 414,
+     "text": "jadwal",
+     "start_ms": 184446,
+     "end_ms": 184766,
+     "score": 0.072
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.911,
+   "sim_sample_B": 0.891,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-B13",
+    "paragraf": 1,
+    "kata": 34,
+    "durasi_bicara_s": 13.92,
+    "kata_per_menit_tanpa_jeda_paragraf": 146.5,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.26,
+    "sim_sampelC": 0.868,
+    "sim_sampelB": 0.848
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 2,
+    "kata": 20,
+    "durasi_bicara_s": 9.45,
+    "kata_per_menit_tanpa_jeda_paragraf": 127.0,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.5,
+    "sim_sampelC": 0.869,
+    "sim_sampelB": 0.862
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 3,
+    "kata": 52,
+    "durasi_bicara_s": 22.05,
+    "kata_per_menit_tanpa_jeda_paragraf": 141.5,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.55,
+    "sim_sampelC": 0.897,
+    "sim_sampelB": 0.873
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 4,
+    "kata": 45,
+    "durasi_bicara_s": 16.78,
+    "kata_per_menit_tanpa_jeda_paragraf": 160.9,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.5,
+    "sim_sampelC": 0.887,
+    "sim_sampelB": 0.862
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 5,
+    "kata": 9,
+    "durasi_bicara_s": 3.06,
+    "kata_per_menit_tanpa_jeda_paragraf": 176.5,
+    "f0_median_hz": 225.7,
+    "f0_sd_semitone": 2.54,
+    "sim_sampelC": 0.813,
+    "sim_sampelB": 0.798
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 6,
+    "kata": 35,
+    "durasi_bicara_s": 15.79,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.0,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.55,
+    "sim_sampelC": 0.87,
+    "sim_sampelB": 0.862
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 7,
+    "kata": 22,
+    "durasi_bicara_s": 9.42,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.2,
+    "f0_median_hz": 222.5,
+    "f0_sd_semitone": 3.7,
+    "sim_sampelC": 0.867,
+    "sim_sampelB": 0.838
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 8,
+    "kata": 28,
+    "durasi_bicara_s": 12.47,
+    "kata_per_menit_tanpa_jeda_paragraf": 134.7,
+    "f0_median_hz": 228.3,
+    "f0_sd_semitone": 3.47,
+    "sim_sampelC": 0.89,
+    "sim_sampelB": 0.863
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 9,
+    "kata": 18,
+    "durasi_bicara_s": 7.42,
+    "kata_per_menit_tanpa_jeda_paragraf": 145.5,
+    "f0_median_hz": 235.0,
+    "f0_sd_semitone": 3.05,
+    "sim_sampelC": 0.868,
+    "sim_sampelB": 0.842
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 10,
+    "kata": 47,
+    "durasi_bicara_s": 18.42,
+    "kata_per_menit_tanpa_jeda_paragraf": 153.1,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.74,
+    "sim_sampelC": 0.89,
+    "sim_sampelB": 0.87
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 11,
+    "kata": 11,
+    "durasi_bicara_s": 4.08,
+    "kata_per_menit_tanpa_jeda_paragraf": 161.8,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 2.92,
+    "sim_sampelC": 0.859,
+    "sim_sampelB": 0.838
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 12,
+    "kata": 45,
+    "durasi_bicara_s": 19.98,
+    "kata_per_menit_tanpa_jeda_paragraf": 135.1,
+    "f0_median_hz": 235.7,
+    "f0_sd_semitone": 3.94,
+    "sim_sampelC": 0.898,
+    "sim_sampelB": 0.873
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 13,
+    "kata": 24,
+    "durasi_bicara_s": 10.84,
+    "kata_per_menit_tanpa_jeda_paragraf": 132.9,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.29,
+    "sim_sampelC": 0.887,
+    "sim_sampelB": 0.872
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 14,
+    "kata": 29,
+    "durasi_bicara_s": 12.5,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.2,
+    "f0_median_hz": 213.6,
+    "f0_sd_semitone": 3.31,
+    "sim_sampelC": 0.882,
+    "sim_sampelB": 0.861
+   },
+   {
+    "audio": "ART-B13",
+    "paragraf": 15,
+    "kata": 43,
+    "durasi_bicara_s": 18.48,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.6,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.17,
+    "sim_sampelC": 0.891,
+    "sim_sampelB": 0.872
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T21:28:42+00:00",
+ "gen_seconds": 586.9,
+ "chunk_history": []
+}

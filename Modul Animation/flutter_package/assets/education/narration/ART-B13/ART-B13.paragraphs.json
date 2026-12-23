@@ -1,0 +1,92 @@
+[
+ {
+  "paragraph": 1,
+  "first_word": 0,
+  "last_word": 33,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk01.wav"
+ },
+ {
+  "paragraph": 2,
+  "first_word": 34,
+  "last_word": 53,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk02.wav"
+ },
+ {
+  "paragraph": 3,
+  "first_word": 54,
+  "last_word": 105,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk03.wav"
+ },
+ {
+  "paragraph": 4,
+  "first_word": 106,
+  "last_word": 150,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk04.wav"
+ },
+ {
+  "paragraph": 5,
+  "first_word": 151,
+  "last_word": 159,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk05.wav"
+ },
+ {
+  "paragraph": 6,
+  "first_word": 160,
+  "last_word": 194,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk06.wav"
+ },
+ {
+  "paragraph": 7,
+  "first_word": 195,
+  "last_word": 216,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk07.wav"
+ },
+ {
+  "paragraph": 8,
+  "first_word": 217,
+  "last_word": 244,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk08.wav"
+ },
+ {
+  "paragraph": 9,
+  "first_word": 245,
+  "last_word": 262,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk09.wav"
+ },
+ {
+  "paragraph": 10,
+  "first_word": 263,
+  "last_word": 309,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk10.wav"
+ },
+ {
+  "paragraph": 11,
+  "first_word": 310,
+  "last_word": 320,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk11.wav"
+ },
+ {
+  "paragraph": 12,
+  "first_word": 321,
+  "last_word": 365,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk12.wav"
+ },
+ {
+  "paragraph": 13,
+  "first_word": 366,
+  "last_word": 389,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk13.wav"
+ },
+ {
+  "paragraph": 14,
+  "first_word": 390,
+  "last_word": 418,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk14.wav"
+ },
+ {
+  "paragraph": 15,
+  "first_word": 419,
+  "last_word": 461,
+  "chunk": "ART-B13.BUMILIY-VOICE-ARTICLE-C.chunk15.wav"
+ }
+]

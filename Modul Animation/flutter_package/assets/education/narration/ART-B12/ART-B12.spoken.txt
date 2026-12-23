@@ -1,0 +1,29 @@
+Rapor bilirubin adalah tempat aplikasi mengumpulkan catatan tentang kuning pada bayi: hasil pemeriksaan, sesi foto penelitian, catatan dari tenaga kesehatan, dan jadwal berikutnya. Rapor membantu Bunda melihat riwayat bayi di satu tempat dan menunjukkannya saat kontrol.
+
+Rapor adalah catatan, bukan penilaian. Rapor tidak menyatakan apakah bayi normal atau tidak, dan tidak menggantikan penjelasan dari tenaga kesehatan.
+
+Bagian-bagian rapor. Setiap catatan di rapor memuat beberapa keterangan: Identitas bayi, agar catatan tidak tertukar. Tanggal dan jam pemeriksaan. Usia bayi dalam jam saat pemeriksaan. Pada hari-hari pertama, hasil pemeriksaan bilirubin dinilai menurut usia dalam jam. Jenis catatan, misalnya pemeriksaan te-ce-be, pemeriksaan te-es-be, sesi foto penelitian, atau catatan tenaga kesehatan.
+
+Sumber data, yaitu dari mana catatan itu berasal. Status verifikasi catatan.
+
+Bagian atas rapor biasanya menampilkan tindakan berikutnya, misalnya jadwal kontrol yang sudah ditentukan tenaga kesehatan. Bagian ini dijelaskan lebih lanjut di artikel "Jadwal Kontrol dan Arahan Tenaga Kesehatan".
+
+Mengenal penanda di garis waktu. Garis waktu rapor memakai penanda yang berbeda untuk setiap jenis catatan: Persegi kosong: sesi foto penelitian, sesi citra. Belah ketupat: hasil pemeriksaan te-ce-be melalui kulit. Lingkaran penuh: hasil pemeriksaan te-es-be melalui darah. Ikon pesan: catatan dari tenaga kesehatan.
+
+Penanda sesi citra hanya muncul bagi peserta Mode Penelitian. Sesi foto penelitian tidak memiliki nilai bilirubin. Karena itu, penanda sesi citra tidak memiliki angka dan tidak dapat dibandingkan dengan hasil te-ce-be atau te-es-be.
+
+Membaca riwayat dan grafik. Grafik di rapor menampilkan setiap hasil sebagai titik menurut usia bayi dalam jam. Hasil dari sumber yang berbeda, misalnya te-ce-be dan te-es-be, ditampilkan terpisah dan tidak digabung menjadi satu garis. Alasannya, te-ce-be adalah perkiraan melalui kulit, sedangkan te-es-be adalah pemeriksaan definitif melalui darah.
+
+Menyambungkan keduanya dalam satu garis dapat memberi kesan yang keliru.
+
+Grafik membantu Bunda melihat urutan pemeriksaan. Grafik tidak menunjukkan ambang terapi dan tidak menyatakan apakah suatu hasil aman. Tanyakan arti setiap hasil kepada tenaga kesehatan yang merawat bayi.
+
+Status verifikasi. Setiap catatan memiliki status verifikasi. catatan yang diisi sendiri oleh orang tua, misalnya hasil yang disalin dari Buku ka-i-a atau lembar laboratorium, berstatus "belum diverifikasi". Status ini bukan berarti catatannya salah. Status ini hanya menunjukkan bahwa catatan belum dicocokkan oleh pihak yang berwenang dengan dokumen aslinya.
+
+Saat kontrol, bawalah dokumen asli, misalnya Buku ka-i-a atau lembar hasil laboratorium, agar tenaga kesehatan dapat melihat hasilnya langsung.
+
+Data rapor adalah data pribadi. catatan kesehatan bayi termasuk data pribadi yang bersifat spesifik dan pemrosesannya memerlukan persetujuan orang tua atau wali. Bagikan rapor hanya kepada tenaga kesehatan atau orang yang Bunda percayai.
+
+Rapor tidak menggantikan tanda bahaya. Walaupun rapor tampak lengkap, segera bawa bayi ke fasilitas kesehatan bila bayi kuning dalam dua puluh empat jam pertama, kuning menyebar sampai ke kaki, tidak mau menyusu, sangat lemas, menangis melengking, atau kejang. Jangan menunggu rapor diperbarui.
+
+Informasi ini bertujuan membantu Bunda memahami kesehatan si Kecil dan bukan merupakan diagnosis. Jika Bunda khawatir dengan kondisi si Kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di i-ge-de.
