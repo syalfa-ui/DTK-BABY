@@ -1,0 +1,105 @@
+{
+ "id": "GREET-SIANG",
+ "type": "greeting",
+ "title": "Sapaan siang",
+ "module": "Shared",
+ "batch": "batch01",
+ "content_review_status": "DRAFT — sapaan, bukan konten klinis",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "GREET-SIANG.script.txt",
+  "spoken": "GREET-SIANG.spoken.txt",
+  "source": {
+   "document": "Standar desain artikel (02_ARTICLE_BLUEPRINTS): \"Audio: sapaan waktu lokal/umum lalu narasi otomatis\""
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "GREET-SIANG.mp3",
+   "bytes": 41517,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "9c411afb32cf74606f7929a08f12497b51f532c2029c31d00796168ac06e4224"
+  },
+  "wav": {
+   "file": "GREET-SIANG.wav",
+   "bytes": 161324,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "bfc94b181cd67ffb122eddc3831ed15bbb9f91957079e0781995fe998f603b66",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "GREET-SIANG.words.json",
+  "pauses": "GREET-SIANG.pauses.json",
+  "paragraphs": "GREET-SIANG.paragraphs.json"
+ },
+ "duration_s": 1.68,
+ "words": 3,
+ "words_per_minute": 107.1,
+ "segments": [
+  {
+   "index": 1,
+   "label": null,
+   "first_word": 0,
+   "last_word": 2,
+   "start_ms": 180,
+   "end_ms": 1460
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.0,
+  "whisper_transcript": "Selamat siang, Bunda.",
+  "pause_comma_s": [
+   0.15
+  ],
+  "pause_sentence_s": [],
+  "pause_paragraph_s": [],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 70,
+   "onset_err_ms_max": 70,
+   "first_word_vs_sound_ms": 90,
+   "last_word_vs_sound_ms": -140,
+   "fa_vs_whisper_start_ms_median": 100,
+   "low_score_words": []
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.677,
+   "sim_sample_B": 0.659,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "GREET-SIANG",
+    "paragraf": 1,
+    "kata": 3,
+    "durasi_bicara_s": 1.28,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.6,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 2.78,
+    "sim_sampelC": 0.714,
+    "sim_sampelB": 0.691
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T06:58:51+00:00",
+ "gen_seconds": 64.6,
+ "chunk_history": []
+}

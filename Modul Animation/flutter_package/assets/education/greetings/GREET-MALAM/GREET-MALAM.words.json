@@ -1,0 +1,29 @@
+{
+ "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+ "audio": "GREET-MALAM.mp3",
+ "sample_rate": 48000,
+ "aligner": "CTC forced alignment, indonesian-nlp/wav2vec2-large-xlsr-indonesian (20 ms frames)",
+ "words": [
+  {
+   "i": 0,
+   "text": "Selamat",
+   "start_ms": 180,
+   "end_ms": 560,
+   "score": 0.961
+  },
+  {
+   "i": 1,
+   "text": "malam,",
+   "start_ms": 660,
+   "end_ms": 920,
+   "score": 1.0
+  },
+  {
+   "i": 2,
+   "text": "Bunda.",
+   "start_ms": 1000,
+   "end_ms": 1280,
+   "score": 1.0
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "GREET-PAGI",
+ "type": "greeting",
+ "title": "Sapaan pagi",
+ "module": "Shared",
+ "batch": "batch01",
+ "content_review_status": "DRAFT — sapaan, bukan konten klinis",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "GREET-PAGI.script.txt",
+  "spoken": "GREET-PAGI.spoken.txt",
+  "source": {
+   "document": "Standar desain artikel (02_ARTICLE_BLUEPRINTS): \"Audio: sapaan waktu lokal/umum lalu narasi otomatis\""
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "GREET-PAGI.mp3",
+   "bytes": 45549,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "ec3fbf45d47834d8ff27c01a1a4348b8d669d4c8eb27881d244f4b23440558c1"
+  },
+  "wav": {
+   "file": "GREET-PAGI.wav",
+   "bytes": 175724,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "550495aadb8a87ab7d22c7d1bddcd4e780b6ca7b1b189807c9ca9383e3a0d248",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "GREET-PAGI.words.json",
+  "pauses": "GREET-PAGI.pauses.json",
+  "paragraphs": "GREET-PAGI.paragraphs.json"
+ },
+ "duration_s": 1.83,
+ "words": 3,
+ "words_per_minute": 98.4,
+ "segments": [
+  {
+   "index": 1,
+   "label": null,
+   "first_word": 0,
+   "last_word": 2,
+   "start_ms": 180,
+   "end_ms": 1580
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.0,
+  "whisper_transcript": "Selamat pagi, Bunda.",
+  "pause_comma_s": [
+   0.15
+  ],
+  "pause_sentence_s": [],
+  "pause_paragraph_s": [],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 70,
+   "onset_err_ms_max": 70,
+   "first_word_vs_sound_ms": 90,
+   "last_word_vs_sound_ms": -150,
+   "fa_vs_whisper_start_ms_median": 80,
+   "low_score_words": []
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.752,
+   "sim_sample_B": 0.728,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "GREET-PAGI",
+    "paragraf": 1,
+    "kata": 3,
+    "durasi_bicara_s": 1.4,
+    "kata_per_menit_tanpa_jeda_paragraf": 128.6,
+    "f0_median_hz": 236.4,
+    "f0_sd_semitone": 3.65,
+    "sim_sampelC": 0.74,
+    "sim_sampelB": 0.707
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T06:58:31+00:00",
+ "gen_seconds": 64.4,
+ "chunk_history": []
+}

@@ -1,0 +1,105 @@
+{
+ "id": "GREET-SORE",
+ "type": "greeting",
+ "title": "Sapaan sore",
+ "module": "Shared",
+ "batch": "batch01",
+ "content_review_status": "DRAFT — sapaan, bukan konten klinis",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "GREET-SORE.script.txt",
+  "spoken": "GREET-SORE.spoken.txt",
+  "source": {
+   "document": "Standar desain artikel (02_ARTICLE_BLUEPRINTS): \"Audio: sapaan waktu lokal/umum lalu narasi otomatis\""
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "GREET-SORE.mp3",
+   "bytes": 43245,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "8cc312bd3dab04f326588527c24367e1e3bcaf3b4389cbb78339e92e679efd27"
+  },
+  "wav": {
+   "file": "GREET-SORE.wav",
+   "bytes": 166124,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "a597d118b1e90fb944955396456131a8be993f58c22dbe1d1457b7e4c0ba32ff",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "GREET-SORE.words.json",
+  "pauses": "GREET-SORE.pauses.json",
+  "paragraphs": "GREET-SORE.paragraphs.json"
+ },
+ "duration_s": 1.73,
+ "words": 3,
+ "words_per_minute": 104.0,
+ "segments": [
+  {
+   "index": 1,
+   "label": null,
+   "first_word": 0,
+   "last_word": 2,
+   "start_ms": 180,
+   "end_ms": 1500
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.0,
+  "whisper_transcript": "Selamat sore, Bunda.",
+  "pause_comma_s": [
+   0.15
+  ],
+  "pause_sentence_s": [],
+  "pause_paragraph_s": [],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 70,
+   "onset_err_ms_max": 70,
+   "first_word_vs_sound_ms": 80,
+   "last_word_vs_sound_ms": -160,
+   "fa_vs_whisper_start_ms_median": 100,
+   "low_score_words": []
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.688,
+   "sim_sample_B": 0.678,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "GREET-SORE",
+    "paragraf": 1,
+    "kata": 3,
+    "durasi_bicara_s": 1.32,
+    "kata_per_menit_tanpa_jeda_paragraf": 136.4,
+    "f0_median_hz": 239.8,
+    "f0_sd_semitone": 3.4,
+    "sim_sampelC": 0.651,
+    "sim_sampelB": 0.642
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T06:59:09+00:00",
+ "gen_seconds": 65.1,
+ "chunk_history": []
+}

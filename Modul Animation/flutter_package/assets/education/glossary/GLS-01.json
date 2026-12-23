@@ -1,0 +1,392 @@
+{
+  "glossary_id": "GLS-01",
+  "title": "Istilah dalam Artikel",
+  "language": "id-ID",
+  "entries": [
+    {
+      "term_id": "GLS-BIL-01",
+      "term": "Bilirubin",
+      "plain_definition": "Zat berwarna kuning-jingga yang terbentuk ketika tubuh memecah komponen heme, terutama dari sel darah merah yang sudah tua.",
+      "expanded_note": "Bilirubin akan diproses oleh hati dan dikeluarkan melalui empedu. Jika menumpuk, kulit dan bagian putih mata dapat tampak kekuningan.",
+      "source_ids": [
+        "S07",
+        "S08",
+        "S31"
+      ],
+      "related_articles": [
+        "ART-B01",
+        "ART-B02",
+        "ART-B03"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-02",
+      "term": "Ikterus neonatal",
+      "plain_definition": "Kondisi ketika kulit dan/atau bagian putih mata bayi baru lahir tampak kekuningan karena bilirubin meningkat.",
+      "expanded_note": "Tampilan kuning tidak dapat dipakai untuk memastikan kadar bilirubin. Penilaian memerlukan pemeriksaan yang sesuai.",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S06",
+        "S07"
+      ],
+      "related_articles": [
+        "ART-B02",
+        "ART-B03",
+        "ART-B06",
+        "ART-B07"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-03",
+      "term": "Heme",
+      "plain_definition": "Bagian dari hemoglobin di dalam sel darah merah yang mengandung zat besi dan ikut membawa oksigen.",
+      "expanded_note": "Ketika heme dipecah, salah satu hasilnya adalah bilirubin.",
+      "source_ids": [
+        "S08",
+        "S31"
+      ],
+      "related_articles": [
+        "ART-B01"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-04",
+      "term": "Konjugasi bilirubin",
+      "plain_definition": "Proses pengolahan bilirubin di hati agar lebih mudah dikeluarkan dari tubuh.",
+      "expanded_note": "Proses ini melibatkan enzim hati, termasuk UGT1A1. Penjelasan rinci hanya diberikan bila relevan dengan artikel.",
+      "source_ids": [
+        "S09",
+        "S31"
+      ],
+      "related_articles": [
+        "ART-B01"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-05",
+      "term": "Empedu",
+      "plain_definition": "Cairan yang diproduksi hati dan membantu membawa zat tertentu, termasuk bilirubin yang telah diproses, menuju usus.",
+      "expanded_note": "Bilirubin yang sudah diproses dapat keluar bersama feses.",
+      "source_ids": [
+        "S08",
+        "S31"
+      ],
+      "related_articles": [
+        "ART-B01"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-06",
+      "term": "Sklera",
+      "plain_definition": "Bagian putih pada mata.",
+      "expanded_note": "Warna kekuningan pada sklera dapat menjadi salah satu tanda ikterus, tetapi tidak menentukan kadar bilirubin.",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S06"
+      ],
+      "related_articles": [
+        "ART-B06",
+        "ART-B07"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-07",
+      "term": "TcB (Transcutaneous Bilirubin)",
+      "plain_definition": "Pemeriksaan perkiraan bilirubin menggunakan alat khusus yang mengukur melalui kulit, tanpa mengambil darah.",
+      "expanded_note": "Hasil TcB dapat memerlukan pemeriksaan konfirmasi berdasarkan usia bayi, hasil, dan penilaian klinis.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "related_articles": [
+        "ART-B08"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-08",
+      "term": "TSB (Total Serum Bilirubin)",
+      "plain_definition": "Pemeriksaan kadar bilirubin dari sampel darah bayi.",
+      "expanded_note": "TSB merupakan pemeriksaan laboratorium yang digunakan sesuai indikasi klinis.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "related_articles": [
+        "ART-B08",
+        "ART-B12"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-09",
+      "term": "Fototerapi",
+      "plain_definition": "Terapi menggunakan cahaya khusus untuk membantu menurunkan kadar bilirubin pada bayi yang memenuhi indikasi.",
+      "expanded_note": "Fototerapi dilakukan dengan pemantauan tenaga kesehatan; menjemur bayi bukan penggantinya.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "related_articles": [
+        "ART-B14",
+        "ART-B15"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-10",
+      "term": "Hiperbilirubinemia",
+      "plain_definition": "Keadaan ketika kadar bilirubin dalam darah lebih tinggi dari yang diharapkan untuk kondisi bayi.",
+      "expanded_note": "Penentuan dan penanganannya mempertimbangkan usia bayi dalam jam, usia gestasi, faktor risiko, dan pemeriksaan klinis.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "related_articles": [
+        "ART-B01",
+        "ART-B02",
+        "ART-B03",
+        "ART-B08"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-11",
+      "term": "Flash-off image",
+      "plain_definition": "Foto yang diambil tanpa menyalakan lampu kilat kamera.",
+      "expanded_note": "Dalam alur penelitian pencitraan, foto ini dapat digunakan untuk menangkap kontribusi pencahayaan lingkungan.",
+      "source_ids": [
+        "S22",
+        "S23"
+      ],
+      "related_articles": [
+        "ART-B09",
+        "ART-B10"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-12",
+      "term": "Flash-on image",
+      "plain_definition": "Foto yang diambil dengan lampu kilat kamera menyala.",
+      "expanded_note": "Dalam alur penelitian pencitraan, foto ini dibandingkan dengan foto flash-off untuk mengkaji pengaruh pencahayaan. Ini tidak berarti hasil foto dapat mendiagnosis bayi.",
+      "source_ids": [
+        "S22",
+        "S23"
+      ],
+      "related_articles": [
+        "ART-B09",
+        "ART-B10"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-13",
+      "term": "Baseline individual",
+      "plain_definition": "Data awal milik satu bayi yang dipakai sebagai pembanding terhadap pengamatan berikutnya.",
+      "expanded_note": "Baseline warna kulit adalah pembanding karakteristik citra, bukan pengukuran kadar bilirubin yang telah tervalidasi.",
+      "source_ids": [
+        "S22",
+        "S23",
+        "S27"
+      ],
+      "related_articles": [
+        "ART-B09",
+        "ART-B10"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-14",
+      "term": "Buku KIA",
+      "plain_definition": "Buku Kesehatan Ibu dan Anak yang digunakan keluarga untuk mencatat dan mengikuti informasi kesehatan ibu serta anak.",
+      "expanded_note": "Bawa buku ini saat konsultasi jika tersedia.",
+      "source_ids": [
+        "S01"
+      ],
+      "related_articles": [
+        "ART-B07",
+        "ART-B13",
+        "ART-B15"
+      ]
+    },
+    {
+      "term_id": "GLS-BIL-15",
+      "term": "IGD",
+      "plain_definition": "Instalasi Gawat Darurat, yaitu bagian fasilitas kesehatan yang menangani kondisi darurat.",
+      "expanded_note": "Bila bayi menunjukkan tanda bahaya, cari pertolongan medis segera sesuai akses layanan setempat.",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S06"
+      ],
+      "related_articles": [
+        "ART-B07"
+      ]
+    },
+    {
+      "term_id": "GLS-CLP-01",
+      "term": "Cleft lip (celah bibir)",
+      "plain_definition": "Celah atau bukaan pada bibir atas yang terjadi ketika bagian wajah tidak menyatu sepenuhnya selama perkembangan janin.",
+      "expanded_note": "Celah dapat terjadi pada satu sisi atau kedua sisi bibir.",
+      "source_ids": [
+        "S10",
+        "S11",
+        "S14",
+        "S15"
+      ],
+      "related_articles": [
+        "ART-C01",
+        "ART-C02"
+      ]
+    },
+    {
+      "term_id": "GLS-CLP-02",
+      "term": "Cleft palate (celah langit-langit)",
+      "plain_definition": "Celah pada atap rongga mulut yang terjadi ketika bagian langit-langit tidak menyatu sepenuhnya selama perkembangan janin.",
+      "expanded_note": "Kondisi ini dapat memengaruhi proses minum dan membutuhkan penilaian serta dukungan yang sesuai.",
+      "source_ids": [
+        "S10",
+        "S11",
+        "S14"
+      ],
+      "related_articles": [
+        "ART-C01",
+        "ART-C02",
+        "ART-C04"
+      ]
+    },
+    {
+      "term_id": "GLS-CLP-03",
+      "term": "Unilateral cleft",
+      "plain_definition": "Celah yang terdapat pada satu sisi struktur bibir atau langit-langit yang dibahas.",
+      "expanded_note": "Istilah ini digunakan untuk menjelaskan sisi yang terlibat dalam klasifikasi celah.",
+      "source_ids": [
+        "S10",
+        "S11"
+      ],
+      "related_articles": [
+        "ART-C02"
+      ]
+    },
+    {
+      "term_id": "GLS-CLP-04",
+      "term": "Bilateral cleft",
+      "plain_definition": "Celah yang terdapat pada kedua sisi struktur bibir atau area terkait.",
+      "expanded_note": "Klasifikasi tepat ditentukan melalui pemeriksaan tenaga kesehatan.",
+      "source_ids": [
+        "S10",
+        "S11"
+      ],
+      "related_articles": [
+        "ART-C02"
+      ]
+    },
+    {
+      "term_id": "GLS-CLP-05",
+      "term": "NAM (Nasoalveolar Molding)",
+      "plain_definition": "Pendekatan praoperasi yang menggunakan alat khusus untuk membantu membentuk area hidung dan alveolus pada bayi tertentu dengan celah.",
+      "expanded_note": "Jenis alat, kebutuhan, pemasangan, dan pemantauannya ditentukan serta diajarkan oleh tim yang merawat bayi.",
+      "source_ids": [
+        "S10",
+        "S11",
+        "S16",
+        "S21"
+      ],
+      "related_articles": [
+        "ART-C07"
+      ]
+    },
+    {
+      "term_id": "GLS-CLP-06",
+      "term": "Nasal stent",
+      "plain_definition": "Istilah untuk komponen atau alat yang digunakan di area hidung dalam konteks perawatan celah tertentu.",
+      "expanded_note": "Istilah ini dapat merujuk pada perangkat dan tujuan yang berbeda. Pastikan jenis alat dan instruksi khusus dari tim perawatan; jangan menerapkan panduan umum sebagai prosedur.",
+      "source_ids": [
+        "S10",
+        "S11",
+        "S20",
+        "S21"
+      ],
+      "related_articles": [
+        "ART-C07",
+        "ART-C08",
+        "ART-C09"
+      ]
+    },
+    {
+      "term_id": "GLS-CLP-07",
+      "term": "Retainer / conformer",
+      "plain_definition": "Alat yang pada konteks tertentu dapat digunakan untuk membantu mempertahankan bentuk area hidung setelah tindakan.",
+      "expanded_note": "Penggunaan dan perawatannya bergantung pada jenis perangkat serta instruksi fasilitas.",
+      "source_ids": [
+        "S10",
+        "S11",
+        "S19",
+        "S20"
+      ],
+      "related_articles": [
+        "ART-C07",
+        "ART-C08"
+      ]
+    },
+    {
+      "term_id": "GLS-CLP-08",
+      "term": "Cheiloplasty",
+      "plain_definition": "Istilah medis untuk operasi perbaikan celah bibir.",
+      "expanded_note": "Waktu dan rencana tindakan ditentukan oleh tim berdasarkan kondisi anak.",
+      "source_ids": [
+        "S10",
+        "S11"
+      ],
+      "related_articles": [
+        "ART-C10",
+        "ART-C11"
+      ]
+    },
+    {
+      "term_id": "GLS-CLP-09",
+      "term": "Palatoplasty",
+      "plain_definition": "Istilah medis untuk operasi perbaikan celah langit-langit.",
+      "expanded_note": "Waktu dan rencana tindakan ditentukan oleh tim berdasarkan kondisi anak.",
+      "source_ids": [
+        "S10",
+        "S11"
+      ],
+      "related_articles": [
+        "ART-C10",
+        "ART-C11"
+      ]
+    },
+    {
+      "term_id": "GLS-CLP-10",
+      "term": "Aspirasi",
+      "plain_definition": "Masuknya cairan, makanan, atau benda asing ke saluran napas.",
+      "expanded_note": "Risiko dan tanda yang harus diperhatikan perlu dijelaskan berdasarkan kondisi bayi dan arahan tenaga kesehatan.",
+      "source_ids": [
+        "S10",
+        "S12"
+      ],
+      "related_articles": [
+        "ART-C04",
+        "ART-C05"
+      ]
+    },
+    {
+      "term_id": "GLS-SH-01",
+      "term": "ASI perah",
+      "plain_definition": "Air susu ibu yang dikeluarkan dari payudara dengan tangan atau pompa untuk diberikan kepada bayi kemudian.",
+      "expanded_note": "Cara pengumpulan, penyimpanan, dan pemberian perlu mengikuti panduan kesehatan yang berlaku.",
+      "source_ids": [
+        "S05",
+        "S12",
+        "S13"
+      ],
+      "related_articles": [
+        "ART-X03",
+        "ART-B05",
+        "ART-C04"
+      ]
+    }
+  ],
+  "usage_note": "Definisi disederhanakan untuk orang tua. Istilah klinis harus tetap dijelaskan dalam konteks artikel dan disesuaikan dengan sumber yang tercantum."
+}
