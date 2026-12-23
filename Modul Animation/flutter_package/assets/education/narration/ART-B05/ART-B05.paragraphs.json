@@ -1,0 +1,104 @@
+[
+ {
+  "paragraph": 1,
+  "first_word": 0,
+  "last_word": 52,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk01.wav"
+ },
+ {
+  "paragraph": 2,
+  "first_word": 53,
+  "last_word": 84,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk02.wav"
+ },
+ {
+  "paragraph": 3,
+  "first_word": 85,
+  "last_word": 135,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk03.wav"
+ },
+ {
+  "paragraph": 4,
+  "first_word": 136,
+  "last_word": 172,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk04.wav"
+ },
+ {
+  "paragraph": 5,
+  "first_word": 173,
+  "last_word": 197,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk05.wav"
+ },
+ {
+  "paragraph": 6,
+  "first_word": 198,
+  "last_word": 236,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk06.wav"
+ },
+ {
+  "paragraph": 7,
+  "first_word": 237,
+  "last_word": 278,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk07.wav"
+ },
+ {
+  "paragraph": 8,
+  "first_word": 279,
+  "last_word": 320,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk08.wav"
+ },
+ {
+  "paragraph": 9,
+  "first_word": 321,
+  "last_word": 341,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk09.wav"
+ },
+ {
+  "paragraph": 10,
+  "first_word": 342,
+  "last_word": 358,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk10.wav"
+ },
+ {
+  "paragraph": 11,
+  "first_word": 359,
+  "last_word": 389,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk11.wav"
+ },
+ {
+  "paragraph": 12,
+  "first_word": 390,
+  "last_word": 442,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk12.wav"
+ },
+ {
+  "paragraph": 13,
+  "first_word": 443,
+  "last_word": 467,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk13.wav"
+ },
+ {
+  "paragraph": 14,
+  "first_word": 468,
+  "last_word": 514,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk14.wav"
+ },
+ {
+  "paragraph": 15,
+  "first_word": 515,
+  "last_word": 551,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk15.wav"
+ },
+ {
+  "paragraph": 16,
+  "first_word": 552,
+  "last_word": 582,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk16.wav"
+ },
+ {
+  "paragraph": 17,
+  "first_word": 583,
+  "last_word": 625,
+  "chunk": "ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk17.wav"
+ }
+]

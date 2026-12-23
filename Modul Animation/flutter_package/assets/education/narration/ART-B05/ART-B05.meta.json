@@ -1,0 +1,647 @@
+{
+ "id": "ART-B05",
+ "type": "article",
+ "title": "Menyusu, Asupan, dan Popok Bayi",
+ "module": "Bilirubin",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-B05.script.txt",
+  "spoken": "ART-B05.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-B05/ART-B05.json",
+   "sha256": "fbf18704975d8b9cd214a9a44dc4187989baba945beb0d0382f3a2c0a470ec3b",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-B05.mp3",
+   "bytes": 6509421,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "144fd39807c3b8c4766946828a64d7e203da528c67319618575453baada37a40"
+  },
+  "wav": {
+   "file": "ART-B05.wav",
+   "bytes": 26031404,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "e9f961cb8be8d7e0b28b21f8254e9246fca529109365b2449e13dc0c54c171b9",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-B05.words.json",
+  "pauses": "ART-B05.pauses.json",
+  "paragraphs": "ART-B05.paragraphs.json"
+ },
+ "duration_s": 271.16,
+ "words": 626,
+ "words_per_minute": 138.5,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 52,
+   "start_ms": 80,
+   "end_ms": 19510
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 53,
+   "last_word": 84,
+   "start_ms": 20290,
+   "end_ms": 32584
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 85,
+   "last_word": 135,
+   "start_ms": 33331,
+   "end_ms": 54049
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 136,
+   "last_word": 172,
+   "start_ms": 54862,
+   "end_ms": 73534
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 173,
+   "last_word": 197,
+   "start_ms": 74284,
+   "end_ms": 84634
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 198,
+   "last_word": 236,
+   "start_ms": 85326,
+   "end_ms": 100565
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 237,
+   "last_word": 278,
+   "start_ms": 101345,
+   "end_ms": 118599
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 279,
+   "last_word": 320,
+   "start_ms": 119456,
+   "end_ms": 135910
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 321,
+   "last_word": 341,
+   "start_ms": 136703,
+   "end_ms": 144343
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 342,
+   "last_word": 358,
+   "start_ms": 145243,
+   "end_ms": 152588
+  },
+  {
+   "index": 11,
+   "label": "Paragraf 11",
+   "first_word": 359,
+   "last_word": 389,
+   "start_ms": 153318,
+   "end_ms": 165228
+  },
+  {
+   "index": 12,
+   "label": "Paragraf 12",
+   "first_word": 390,
+   "last_word": 442,
+   "start_ms": 165968,
+   "end_ms": 189858
+  },
+  {
+   "index": 13,
+   "label": "Paragraf 13",
+   "first_word": 443,
+   "last_word": 467,
+   "start_ms": 190545,
+   "end_ms": 200906
+  },
+  {
+   "index": 14,
+   "label": "Paragraf 14",
+   "first_word": 468,
+   "last_word": 514,
+   "start_ms": 201646,
+   "end_ms": 222565
+  },
+  {
+   "index": 15,
+   "label": "Paragraf 15",
+   "first_word": 515,
+   "last_word": 551,
+   "start_ms": 223443,
+   "end_ms": 238229
+  },
+  {
+   "index": 16,
+   "label": "Paragraf 16",
+   "first_word": 552,
+   "last_word": 582,
+   "start_ms": 239094,
+   "end_ms": 251283
+  },
+  {
+   "index": 17,
+   "label": "Paragraf 17",
+   "first_word": 583,
+   "last_word": 625,
+   "start_ms": 252168,
+   "end_ms": 271470
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.006,
+  "whisper_transcript": "Pada hari -hari pertama setelah lahir, menyusu bukan hanya soal kenyang. Menyusu yang lebih sering dapat menurunkan risiko kuning pada bayi, sedangkan asupan yang kurang pada bayi yang menyusu eksklusif termasuk faktor risiko kuning yang lebih berat. Karena itu, mengamati cara bayi menyusu dan isi popoknya adalah bagian penting dari merawat bayi baru lahir. Kabar baiknya, sebagian besar bayi yang tampak kuning tetap dapat terus menyusu. Artikel ini menjelaskan seberapa sering bayi dianjurkan menyusu, apa saja yang dapat bunda amati, dan apa yang sebaiknya tidak dilakukan. Menyusu dan kuning saling berkaitan. Bilirubin dibuang dari tubuh antara lain melalui fesis. Ketika bayi menyusu dengan baik, asupannya mencukupi dan proses ini dapat berjalan lebih lancar. Sebaliknya, bila bayi belum cukup minum, risiko kuning yang lebih berat meningkat. Pedoman lembaga kesehatan menyebut bahwa menyusu lebih sering dapat menurunkan risiko kuning. Seberapa sering bayi menyusu? Pedoman AAP 2022 menganjurkan bayi menyusu paling sedikit 8 kali dalam 24 jam. PNPK, Kementerian Kesehatan menyebut 8 -12 kali per hari. Artinya, pada hari -hari pertama, bayi biasanya menyusu cukup sering, siang maupun malam. Bila jadwal atau anjuran dari bidan, dokter, atau konselor laktasi yang mendampingi bunda berbeda, ikuti arahan mereka. Mereka mengetahui kondisi bunda dan bayi secara langsung. Tanda bayi cukup minum. Tenaga kesehatan menilai kecukupan asupan bayi dari beberapa hal, seberapa sering bayi menyusu, berapa kali bayi buang air besar dan buang air kecil, popok kotor dan popok basah, serta perubahan berat badannya pada hari -hari pertama. Bunda dapat membantu dengan mencatat setiap kali bayi menyusu, serta setiap kali popoknya basah atau kotor. Catatan ini dapat diisi di aplikasi atau di buku KIA, lalu ditunjukkan saat kontrol. Catatan bukan target yang harus dicapai, melainkan bahan diskusi dengan tenaga kesehatan. Ijang tidak dianjurkan, air putih atau air gula. Di sebagian keluarga masih ada anjuran memberi air putih atau air gula, agar kuning bayi cepat hilang. Pedoman tidak menganjurkan hal ini. Air putih atau air gula? Tidak diberikan untuk mencegah atau menurunkan bilirubin. PNPK juga menyebut bahwa air atau cairan gula dextrosa tidak diberikan secara rutin pada bayi yang menyusu dan tidak mengalami dehidrasi. Bila bunda khawatir bayi kekurangan cairan, jangan menambahkan minum sendiri. Hubungi tenaga kesehatan agar bayi dapat dinilai. Jangan memberi air putih atau air gula untuk menurunkan kuning. Air putih atau air gula tidak membantu menurunkan bilirubin dan tidak dianjurkan oleh pedoman. Teruskan menyusu dan ikuti arahan tenaga kesehatan. Kuning yang berkaitan dengan ASI Pada sebagian bayi, kuning dapat berkaitan dengan ASI. Kuning jenis ini biasanya muncul pada minggu kedua atau setelahnya dan dapat berlangsung beberapa minggu. Pada keadaan ini, sebagian besar bayi tetap dapat menyusu. Menghentikan menyusu untuk sementara jarang diperlukan. Bila tenaga kesehatan memintanya, produksi ASI dapat dipertahankan dengan memerah. Meski begitu, kuning yang berlangsung lama tetap perlu diperiksa untuk memastikan penyebabnya. Penjelasannya ada di artikel kuning yang wajar, yang perlu diperiksa, dan yang berkepanjangan. Bila bayi memerlukan minum tambahan. Ada kalanya bayi memerlukan tambahan minum, selain menyusu langsung. Keputusan ini dibuat oleh tenaga kesehatan untuk masing -masing bayi. Pilihannya dapat berupa ASI perah, ASI donor, atau susu formula. Artikel memerah dan memberikan ASI perah. Menjelaskan cara mempertahankan produksi ASI dan cara memberikannya. Kapan meminta bantuan. Hubungi bidan, dokter, atau konselor laktasi bila bunda merasa bayi belum menyusu dengan baik. Popok basahnya jauh berkurang. Atau bunda ragu apakah bayi cukup minum. Asupan yang kurang dapat dinilai dan dibantu sejak dini. Segera bawa bayi ke fasilitas kesehatan bila bayi tidak mau menyusu. Isapannya sangat lemah. Atau bayi tampak sangat lemas atau sulit dibangunkan. Tanda -tanda ini termasuk tanda bahaya yang tidak boleh ditunggu. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD.",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.16,
+   0.17,
+   0.15,
+   0.15,
+   0.18,
+   0.16,
+   0.16,
+   0.13,
+   0.17,
+   0.15,
+   0.18,
+   0.17,
+   0.15,
+   0.17,
+   0.19,
+   0.16,
+   0.22,
+   0.19,
+   0.19,
+   0.17,
+   0.15,
+   0.17,
+   0.16,
+   0.15,
+   0.17,
+   0.17,
+   0.18,
+   0.15,
+   0.18,
+   0.16,
+   0.15,
+   0.17,
+   0.2,
+   0.19,
+   0.2,
+   0.17,
+   0.2,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.37,
+   0.45,
+   0.4,
+   0.36,
+   0.39,
+   0.4,
+   0.37,
+   0.36,
+   0.43,
+   0.4,
+   0.35,
+   0.36,
+   0.38,
+   0.36,
+   0.37,
+   0.45,
+   0.36,
+   0.35,
+   0.41,
+   0.45,
+   0.37,
+   0.37,
+   0.45,
+   0.37,
+   0.38,
+   0.41,
+   0.37,
+   0.4,
+   0.4,
+   0.35,
+   0.35,
+   0.39,
+   0.39,
+   0.44,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.75,
+   0.63,
+   0.71,
+   0.6,
+   0.66,
+   0.65,
+   0.64,
+   0.71,
+   0.75,
+   0.65,
+   0.65,
+   0.63,
+   0.6,
+   0.74,
+   0.68,
+   0.68
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 60,
+   "onset_err_ms_max": 98,
+   "first_word_vs_sound_ms": -10,
+   "last_word_vs_sound_ms": 420,
+   "fa_vs_whisper_start_ms_median": 52,
+   "low_score_words": [
+    {
+     "i": 19,
+     "text": "bayi,",
+     "start_ms": 7519,
+     "end_ms": 7719,
+     "score": 0.255
+    },
+    {
+     "i": 21,
+     "text": "asupan",
+     "start_ms": 8570,
+     "end_ms": 8910,
+     "score": 0.311
+    },
+    {
+     "i": 44,
+     "text": "popoknya",
+     "start_ms": 16450,
+     "end_ms": 16850,
+     "score": 0.474
+    },
+    {
+     "i": 97,
+     "text": "feses.",
+     "start_ms": 38258,
+     "end_ms": 38598,
+     "score": 0.391
+    },
+    {
+     "i": 141,
+     "text": "AAP",
+     "start_ms": 57210,
+     "end_ms": 57490,
+     "score": 0.381
+    },
+    {
+     "i": 153,
+     "text": "PNPK",
+     "start_ms": 63253,
+     "end_ms": 63833,
+     "score": 0.347
+    },
+    {
+     "i": 181,
+     "text": "konselor",
+     "start_ms": 77471,
+     "end_ms": 77831,
+     "score": 0.075
+    },
+    {
+     "i": 182,
+     "text": "laktasi",
+     "start_ms": 77931,
+     "end_ms": 78311,
+     "score": 0.213
+    },
+    {
+     "i": 225,
+     "text": "(popok",
+     "start_ms": 96015,
+     "end_ms": 96255,
+     "score": 0.215
+    },
+    {
+     "i": 228,
+     "text": "popok",
+     "start_ms": 96915,
+     "end_ms": 97175,
+     "score": 0.309
+    },
+    {
+     "i": 303,
+     "text": "hilang.",
+     "start_ms": 128183,
+     "end_ms": 128483,
+     "score": 0.209
+    },
+    {
+     "i": 317,
+     "text": "mencegah",
+     "start_ms": 134150,
+     "end_ms": 134530,
+     "score": 0.4
+    },
+    {
+     "i": 320,
+     "text": "bilirubin.",
+     "start_ms": 135410,
+     "end_ms": 135910,
+     "score": 0.416
+    },
+    {
+     "i": 440,
+     "text": "dipertahankan",
+     "start_ms": 188478,
+     "end_ms": 189158,
+     "score": 0.472
+    },
+    {
+     "i": 535,
+     "text": "berkurang,",
+     "start_ms": 232040,
+     "end_ms": 232460,
+     "score": 0.22
+    },
+    {
+     "i": 559,
+     "text": "bayi",
+     "start_ms": 241674,
+     "end_ms": 241854,
+     "score": 0.203
+    },
+    {
+     "i": 618,
+     "text": "bayi",
+     "start_ms": 267948,
+     "end_ms": 268108,
+     "score": 0.362
+    },
+    {
+     "i": 625,
+     "text": "IGD.",
+     "start_ms": 270470,
+     "end_ms": 271470,
+     "score": 0.063
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.905,
+   "sim_sample_B": 0.884,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-B05",
+    "paragraf": 1,
+    "kata": 53,
+    "durasi_bicara_s": 19.43,
+    "kata_per_menit_tanpa_jeda_paragraf": 163.7,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 3.17,
+    "sim_sampelC": 0.888,
+    "sim_sampelB": 0.863
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 2,
+    "kata": 32,
+    "durasi_bicara_s": 12.29,
+    "kata_per_menit_tanpa_jeda_paragraf": 156.2,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.4,
+    "sim_sampelC": 0.895,
+    "sim_sampelB": 0.876
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 3,
+    "kata": 51,
+    "durasi_bicara_s": 20.72,
+    "kata_per_menit_tanpa_jeda_paragraf": 147.7,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.6,
+    "sim_sampelC": 0.876,
+    "sim_sampelB": 0.864
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 4,
+    "kata": 37,
+    "durasi_bicara_s": 18.67,
+    "kata_per_menit_tanpa_jeda_paragraf": 118.9,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.45,
+    "sim_sampelC": 0.877,
+    "sim_sampelB": 0.856
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 5,
+    "kata": 25,
+    "durasi_bicara_s": 10.35,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.9,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.39,
+    "sim_sampelC": 0.885,
+    "sim_sampelB": 0.865
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 6,
+    "kata": 39,
+    "durasi_bicara_s": 15.24,
+    "kata_per_menit_tanpa_jeda_paragraf": 153.6,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.5,
+    "sim_sampelC": 0.875,
+    "sim_sampelB": 0.853
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 7,
+    "kata": 42,
+    "durasi_bicara_s": 17.25,
+    "kata_per_menit_tanpa_jeda_paragraf": 146.1,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.48,
+    "sim_sampelC": 0.874,
+    "sim_sampelB": 0.853
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 8,
+    "kata": 42,
+    "durasi_bicara_s": 16.45,
+    "kata_per_menit_tanpa_jeda_paragraf": 153.2,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.48,
+    "sim_sampelC": 0.836,
+    "sim_sampelB": 0.8
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 9,
+    "kata": 21,
+    "durasi_bicara_s": 7.64,
+    "kata_per_menit_tanpa_jeda_paragraf": 164.9,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 2.87,
+    "sim_sampelC": 0.878,
+    "sim_sampelB": 0.855
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 10,
+    "kata": 17,
+    "durasi_bicara_s": 7.34,
+    "kata_per_menit_tanpa_jeda_paragraf": 138.9,
+    "f0_median_hz": 217.4,
+    "f0_sd_semitone": 3.47,
+    "sim_sampelC": 0.867,
+    "sim_sampelB": 0.844
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 11,
+    "kata": 31,
+    "durasi_bicara_s": 11.91,
+    "kata_per_menit_tanpa_jeda_paragraf": 156.2,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.09,
+    "sim_sampelC": 0.816,
+    "sim_sampelB": 0.791
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 12,
+    "kata": 53,
+    "durasi_bicara_s": 23.89,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.1,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.38,
+    "sim_sampelC": 0.884,
+    "sim_sampelB": 0.869
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 13,
+    "kata": 25,
+    "durasi_bicara_s": 10.36,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.8,
+    "f0_median_hz": 238.4,
+    "f0_sd_semitone": 3.19,
+    "sim_sampelC": 0.883,
+    "sim_sampelB": 0.861
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 14,
+    "kata": 47,
+    "durasi_bicara_s": 20.92,
+    "kata_per_menit_tanpa_jeda_paragraf": 134.8,
+    "f0_median_hz": 238.4,
+    "f0_sd_semitone": 3.57,
+    "sim_sampelC": 0.894,
+    "sim_sampelB": 0.88
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 15,
+    "kata": 37,
+    "durasi_bicara_s": 14.79,
+    "kata_per_menit_tanpa_jeda_paragraf": 150.1,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.59,
+    "sim_sampelC": 0.868,
+    "sim_sampelB": 0.846
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 16,
+    "kata": 31,
+    "durasi_bicara_s": 12.19,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.6,
+    "f0_median_hz": 239.8,
+    "f0_sd_semitone": 3.6,
+    "sim_sampelC": 0.89,
+    "sim_sampelB": 0.875
+   },
+   {
+    "audio": "ART-B05",
+    "paragraf": 17,
+    "kata": 43,
+    "durasi_bicara_s": 19.3,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.7,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.2,
+    "sim_sampelC": 0.89,
+    "sim_sampelB": 0.874
+   }
+  ]
+ },
+ "produced_at": "2026-12-23T00:07:22+00:00",
+ "gen_seconds": 824.3000000000001,
+ "chunk_history": [
+  {
+   "chunk": 4,
+   "replaced_at": "20261222190549",
+   "old_spoken_text": "Seberapa sering bayi menyusu? Pedoman a-a-pe dua ribu dua puluh dua menganjurkan bayi menyusu paling sedikit delapan kali dalam dua puluh empat jam. Pe-en-pe-ka Kementerian Kesehatan menyebut 8–12 kali per hari. Artinya, pada hari-hari pertama bayi biasanya menyusu cukup sering, siang maupun malam.",
+   "old_file": "replaced/20261222190549_ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk04.wav",
+   "reason": "QA paragraf: bentuk lisan diperbaiki ('Seberapa sering bayi menyusu? Pedoman a-a-pe dua ribu dua puluh dua menganjurkan bayi menyusu paling sedikit delapan kali dalam dua puluh empat jam. Pe-en-pe-ka Kementerian Kesehatan menyebut 8–12 kali per hari. Artinya, pada hari-hari pertama bayi biasanya menyusu cukup sering, siang maupun malam.' -> leksikon baru); dibuat ulang jalur tunggal seed 42"
+  },
+  {
+   "chunk": 6,
+   "replaced_at": "20261222215740",
+   "old_spoken_text": "Tanda bayi cukup minum. Tenaga kesehatan menilai kecukupan asupan bayi dari beberapa hal: seberapa sering bayi menyusu, berapa kali bayi buang air besar dan buang air kecil (popok kotor dan popok basah), serta perubahan berat badannya pada hari-hari pertama.",
+   "old_file": "replaced/20261222215740_ART-B05.BUMILIY-VOICE-ARTICLE-C.chunk06.wav",
+   "reason": "QA paragraf: bentuk lisan diperbaiki ('Tanda bayi cukup minum. Tenaga kesehatan menilai kecukupan asupan bayi dari beberapa hal: seberapa sering bayi menyusu, berapa kali bayi buang air besar dan buang air kecil (popok kotor dan popok basah), serta perubahan berat badannya pada hari-hari pertama.' -> leksikon baru); dibuat ulang batch seed 42"
+  }
+ ],
+ "timestamps_clamped_to_audio_end": 1
+}

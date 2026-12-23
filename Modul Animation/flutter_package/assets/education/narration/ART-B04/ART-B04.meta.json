@@ -1,0 +1,773 @@
+{
+ "id": "ART-B04",
+ "type": "article",
+ "title": "Penyebab dan Faktor Risiko Bayi Kuning",
+ "module": "Bilirubin",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-B04.script.txt",
+  "spoken": "ART-B04.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-B04/ART-B04.json",
+   "sha256": "52fe803dadb417d46ed60333f14d547cb1e0d6f32df3c5f34f753a7621d18037",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-B04.mp3",
+   "bytes": 6933357,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "4cd3341bf9a20abd70f8f2f506da10f4048485516573c96c9410685066297ed7"
+  },
+  "wav": {
+   "file": "ART-B04.wav",
+   "bytes": 27726572,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "ed1edec73439851f81e2b7136b1c80ad358098158eb753a9458fcd2694cce0a1",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-B04.words.json",
+  "pauses": "ART-B04.pauses.json",
+  "paragraphs": "ART-B04.paragraphs.json"
+ },
+ "duration_s": 288.82,
+ "words": 663,
+ "words_per_minute": 137.7,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 39,
+   "start_ms": 100,
+   "end_ms": 16733
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 40,
+   "last_word": 76,
+   "start_ms": 17526,
+   "end_ms": 32835
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 77,
+   "last_word": 121,
+   "start_ms": 33500,
+   "end_ms": 51580
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 122,
+   "last_word": 159,
+   "start_ms": 52375,
+   "end_ms": 68722
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 160,
+   "last_word": 195,
+   "start_ms": 69424,
+   "end_ms": 83166
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 196,
+   "last_word": 246,
+   "start_ms": 83876,
+   "end_ms": 105267
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 247,
+   "last_word": 273,
+   "start_ms": 106049,
+   "end_ms": 118230
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 274,
+   "last_word": 302,
+   "start_ms": 118997,
+   "end_ms": 130436
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 303,
+   "last_word": 347,
+   "start_ms": 131191,
+   "end_ms": 148967
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 348,
+   "last_word": 367,
+   "start_ms": 149725,
+   "end_ms": 158727
+  },
+  {
+   "index": 11,
+   "label": "Paragraf 11",
+   "first_word": 368,
+   "last_word": 417,
+   "start_ms": 159479,
+   "end_ms": 179214
+  },
+  {
+   "index": 12,
+   "label": "Paragraf 12",
+   "first_word": 418,
+   "last_word": 446,
+   "start_ms": 180154,
+   "end_ms": 192185
+  },
+  {
+   "index": 13,
+   "label": "Paragraf 13",
+   "first_word": 447,
+   "last_word": 493,
+   "start_ms": 192963,
+   "end_ms": 212618
+  },
+  {
+   "index": 14,
+   "label": "Paragraf 14",
+   "first_word": 494,
+   "last_word": 513,
+   "start_ms": 213318,
+   "end_ms": 221116
+  },
+  {
+   "index": 15,
+   "label": "Paragraf 15",
+   "first_word": 514,
+   "last_word": 542,
+   "start_ms": 221914,
+   "end_ms": 234683
+  },
+  {
+   "index": 16,
+   "label": "Paragraf 16",
+   "first_word": 543,
+   "last_word": 588,
+   "start_ms": 235418,
+   "end_ms": 254008
+  },
+  {
+   "index": 17,
+   "label": "Paragraf 17",
+   "first_word": 589,
+   "last_word": 619,
+   "start_ms": 254848,
+   "end_ms": 268828
+  },
+  {
+   "index": 18,
+   "label": "Paragraf 18",
+   "first_word": 620,
+   "last_word": 662,
+   "start_ms": 269736,
+   "end_ms": 288418
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.031,
+  "whisper_transcript": "Kuning pada bayi baru lahir dapat terjadi karena beberapa sebab. Sebagian besar merupakan bagian dari penyesuaian tubuh yang wajar. Tetapi ada keadaan yang membuat bilirubin lebih mudah meningkat. Mengenal keadaan -keadaan ini membantu bunda menyampaikan informasi yang tepat kepada tenaga kesehatan. Artikel ini tidak dimaksudkan untuk menghitung risiko bayi sendiri. Faktor risiko bukan diagnosis. Bayi yang memiliki faktor risiko, belum tentu mengalami kuning berat, dan bayi tanpa faktor risiko pun tetap bisa kuning. Penilaian dilakukan oleh tenaga kesehatan. Penyebab kuning yang umum. Beberapa penyebab kuning yang sering dibahas tenaga kesehatan antara lain. Proses fisiologis, yaitu penyesuaian tubuh bayi setelah lahir yang membuat bilirubin sementara lebih tinggi. Asupan yang belum cukup, misalnya pada bayi yang menyusu eksklusif. Tetapi jumlah asih yang diminum masih kurang. Kuning yang berkaitan dengan asih, breast milk jaundice, yang biasanya muncul pada minggu kedua atau setelahnya, dan dapat berlangsung beberapa minggu. Pemecahan sel darah merah yang berlebihan, hemolysis, dan infeksi, yang memerlukan pemeriksaan dan penanganan oleh tenaga kesehatan. Penyebab pasti kuning yang berkaitan dengan asih belum diketahui dengan jelas, dan pada keadaan ini sebagian besar bayi tetap dapat menyusu. Hubungan antara menyusu dan kuning dibahas lebih rinci dalam artikel menyusu, asupan dan popok bayi. Faktor risiko menurut pedoman. Pedoman American Academy of Pediatrics, bahat tahun 2022 untuk bayi yang lahir pada usia kehamilan 35 minggu, atau lebih menyebut sejumlah faktor yang membuat kuning lebih mungkin menjadi berat. Beberapa di antaranya, Usia kehamilan saat lahir yang lebih rendah. Kuning yang sudah terlihat dalam 24 jam pertama. Hemolysis, termasuk karena defisiensi G6PD. Orang tua atau saudara kandung bayi pernah menjalani fototerapi. Memar yang luas atau sefal hematoma saat lahir. Menyusu eksklusif dengan asupan yang kurang. Daftar di pedoman lebih panjang daripada yang ditulis di sini. Dan tenaga kesehatan menilai faktor -faktor tersebut, bersama hasil pemeriksaan bayi. Aplikasi ini tidak membuat skor risiko dari daftar tersebut. Bayi yang lahir prematur. Bayi yang lahir pada usia kehamilan lebih rendah memiliki risiko kuning berat yang lebih tinggi. Ambang untuk memulai terapi pada bayi prematur juga berbeda, karena bergantung pada usia kehamilan saat lahir. PNPK Kementerian Kesehatan memiliki grafik terpisah untuk bayi prematur. Karena itu, angka hasil pemeriksaan bayi prematur tidak dapat dibandingkan begitu saja dengan bayi cukup bulan. Tenaga kesehatan lah yang menafsirkannya. Bila golongan darah ibu dan bayi berbeda. Pada sebagian bayi, perbedaan golongan darah dengan ibu dapat menyebabkan sel darah merah bayi dipecah lebih cepat. Keadaan ini termasuk hemolisis yang menjadi faktor risiko kuning. Bila diperlukan, tenaga kesehatan dapat memeriksa golongan darah bayi dan melakukan tes darah tambahan yang disebut DAT. Bila bunda mengetahui golongan darah dan resus bunda, informasi ini bermanfaat untuk disampaikan saat pemeriksaan bayi. Bila belum tahu, bunda dapat menanyakannya kepada bidan atau dokter yang mendampingi persalinan. Informasi yang perlu disampaikan kepada tenaga kesehatan. Saat bayi diperiksa karena kuning, bunda dapat membantu dengan menyiapkan informasi berikut. Usia kehamilan saat bayi lahir dan tanggal serta jam lahir. Apakah kakak bayi atau orang tua pernah menjalani fototerapi saat bayi? Golongan darah dan resus ibu. Bila diketahui, apakah ada memar atau benjolan di kepala bayi setelah persalinan? Bagaimana bayi menyusu dan berapa kali popoknya basah atau kotor? Bila bunda tidak tahu jawaban salah satu pertanyaan, katakan saja. Tidak tahu. Jawaban tidak tahu tidak sama dengan tidak ada. Tenaga kesehatan dapat memeriksa atau mencari tahu informasi tersebut. Faktor risiko bukan alasan untuk menunggu. Ada atau tidaknya faktor risiko. Segera cari pertolongan, bila bayi kuning dalam 24 jam pertama, kuning menyebar sampai ke kaki. Atau bayi tampak sangat lemas dan tidak mau menyusu. Daftar lengkapnya ada di artikel, tanda bahaya dan kapan mencari pertolongan. Penutup. Mengenali penyebab dan faktor risiko membantu bunda bertanya dan bercerita dengan lebih lengkap kepada tenaga kesehatan. Keputusan tentang pemeriksaan, pemantauan dan terapi tetap diambil oleh tenaga kesehatan berdasarkan kondisi bayi. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD. Terima kasih sudah menonton! Terima kasih.",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.18,
+   0.19,
+   0.19,
+   0.15,
+   0.16,
+   0.18,
+   0.19,
+   0.2,
+   0.2,
+   0.15,
+   0.15,
+   0.15,
+   0.19,
+   0.2,
+   0.15,
+   0.17,
+   0.17,
+   0.18,
+   0.15,
+   0.16,
+   0.18,
+   0.16,
+   0.19,
+   0.18,
+   0.2,
+   0.19,
+   0.17,
+   0.03,
+   0.2,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.41,
+   0.4,
+   0.4,
+   0.36,
+   0.4,
+   0.35,
+   0.43,
+   0.43,
+   0.41,
+   0.36,
+   0.45,
+   0.38,
+   0.36,
+   0.4,
+   0.38,
+   0.41,
+   0.36,
+   0.45,
+   0.39,
+   0.45,
+   0.39,
+   0.44,
+   0.4,
+   0.39,
+   0.39,
+   0.41,
+   0.42,
+   0.41,
+   0.36,
+   0.4,
+   0.38,
+   0.4,
+   0.35,
+   0.45,
+   0.44,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.72,
+   0.62,
+   0.72,
+   0.66,
+   0.6,
+   0.67,
+   0.63,
+   0.67,
+   0.69,
+   0.61,
+   0.75,
+   0.69,
+   0.6,
+   0.69,
+   0.68,
+   0.7,
+   0.69
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [
+   "pemantauan,"
+  ],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 59,
+   "onset_err_ms_max": 180,
+   "first_word_vs_sound_ms": 10,
+   "last_word_vs_sound_ms": -302,
+   "fa_vs_whisper_start_ms_median": 55,
+   "low_score_words": [
+    {
+     "i": 9,
+     "text": "sebab.",
+     "start_ms": 3180,
+     "end_ms": 3440,
+     "score": 0.34
+    },
+    {
+     "i": 44,
+     "text": "untuk",
+     "start_ms": 19246,
+     "end_ms": 19426,
+     "score": 0.386
+    },
+    {
+     "i": 49,
+     "text": "Faktor",
+     "start_ms": 21426,
+     "end_ms": 21706,
+     "score": 0.464
+    },
+    {
+     "i": 56,
+     "text": "faktor",
+     "start_ms": 24544,
+     "end_ms": 24784,
+     "score": 0.153
+    },
+    {
+     "i": 66,
+     "text": "faktor",
+     "start_ms": 28295,
+     "end_ms": 28575,
+     "score": 0.426
+    },
+    {
+     "i": 121,
+     "text": "kurang.",
+     "start_ms": 51300,
+     "end_ms": 51580,
+     "score": 0.266
+    },
+    {
+     "i": 128,
+     "text": "milk",
+     "start_ms": 54615,
+     "end_ms": 54755,
+     "score": 0.036
+    },
+    {
+     "i": 129,
+     "text": "jaundice),",
+     "start_ms": 54895,
+     "end_ms": 55375,
+     "score": 0.139
+    },
+    {
+     "i": 177,
+     "text": "bayi",
+     "start_ms": 75671,
+     "end_ms": 75831,
+     "score": 0.274
+    },
+    {
+     "i": 190,
+     "text": "artikel",
+     "start_ms": 80679,
+     "end_ms": 81059,
+     "score": 0.443
+    },
+    {
+     "i": 196,
+     "text": "Faktor",
+     "start_ms": 83876,
+     "end_ms": 84156,
+     "score": 0.266
+    },
+    {
+     "i": 201,
+     "text": "American",
+     "start_ms": 86334,
+     "end_ms": 86774,
+     "score": 0.326
+    },
+    {
+     "i": 202,
+     "text": "Academy",
+     "start_ms": 86854,
+     "end_ms": 87234,
+     "score": 0.032
+    },
+    {
+     "i": 204,
+     "text": "Pediatrics",
+     "start_ms": 87494,
+     "end_ms": 88054,
+     "score": 0.271
+    },
+    {
+     "i": 205,
+     "text": "(AAP)",
+     "start_ms": 88074,
+     "end_ms": 88614,
+     "score": 0.001
+    },
+    {
+     "i": 221,
+     "text": "faktor",
+     "start_ms": 95434,
+     "end_ms": 95754,
+     "score": 0.449
+    },
+    {
+     "i": 250,
+     "text": "defisiensi",
+     "start_ms": 107619,
+     "end_ms": 108219,
+     "score": 0.343
+    },
+    {
+     "i": 271,
+     "text": "asupan",
+     "start_ms": 117350,
+     "end_ms": 117690,
+     "score": 0.301
+    },
+    {
+     "i": 298,
+     "text": "skor",
+     "start_ms": 128736,
+     "end_ms": 128936,
+     "score": 0.215
+    },
+    {
+     "i": 316,
+     "text": "risiko",
+     "start_ms": 135949,
+     "end_ms": 136229,
+     "score": 0.257
+    },
+    {
+     "i": 343,
+     "text": "(nomogram)",
+     "start_ms": 147307,
+     "end_ms": 147487,
+     "score": 0.0
+    },
+    {
+     "i": 344,
+     "text": "terpisah",
+     "start_ms": 147507,
+     "end_ms": 147847,
+     "score": 0.006
+    },
+    {
+     "i": 388,
+     "text": "bayi",
+     "start_ms": 167082,
+     "end_ms": 167262,
+     "score": 0.316
+    },
+    {
+     "i": 398,
+     "text": "faktor",
+     "start_ms": 171354,
+     "end_ms": 171634,
+     "score": 0.418
+    },
+    {
+     "i": 417,
+     "text": "DAT.",
+     "start_ms": 178874,
+     "end_ms": 179214,
+     "score": 0.144
+    },
+    {
+     "i": 424,
+     "text": "rhesus",
+     "start_ms": 182274,
+     "end_ms": 182534,
+     "score": 0.05
+    },
+    {
+     "i": 473,
+     "text": "serta",
+     "start_ms": 204251,
+     "end_ms": 204471,
+     "score": 0.179
+    },
+    {
+     "i": 490,
+     "text": "rhesus",
+     "start_ms": 210966,
+     "end_ms": 211246,
+     "score": 0.207
+    },
+    {
+     "i": 501,
+     "text": "bayi",
+     "start_ms": 215658,
+     "end_ms": 215838,
+     "score": 0.3
+    },
+    {
+     "i": 552,
+     "text": "faktor",
+     "start_ms": 239113,
+     "end_ms": 239393,
+     "score": 0.322
+    },
+    {
+     "i": 558,
+     "text": "bayi",
+     "start_ms": 241945,
+     "end_ms": 242125,
+     "score": 0.441
+    },
+    {
+     "i": 564,
+     "text": "kuning",
+     "start_ms": 244566,
+     "end_ms": 244806,
+     "score": 0.399
+    },
+    {
+     "i": 593,
+     "text": "faktor",
+     "start_ms": 256898,
+     "end_ms": 257178,
+     "score": 0.292
+    },
+    {
+     "i": 619,
+     "text": "bayi.",
+     "start_ms": 268648,
+     "end_ms": 268828,
+     "score": 0.401
+    },
+    {
+     "i": 662,
+     "text": "IGD.",
+     "start_ms": 288118,
+     "end_ms": 288418,
+     "score": 0.323
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.91,
+   "sim_sample_B": 0.889,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-B04",
+    "paragraf": 1,
+    "kata": 40,
+    "durasi_bicara_s": 16.63,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.3,
+    "f0_median_hz": 218.6,
+    "f0_sd_semitone": 3.08,
+    "sim_sampelC": 0.872,
+    "sim_sampelB": 0.848
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 2,
+    "kata": 37,
+    "durasi_bicara_s": 15.31,
+    "kata_per_menit_tanpa_jeda_paragraf": 145.0,
+    "f0_median_hz": 237.0,
+    "f0_sd_semitone": 3.26,
+    "sim_sampelC": 0.876,
+    "sim_sampelB": 0.854
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 3,
+    "kata": 45,
+    "durasi_bicara_s": 18.08,
+    "kata_per_menit_tanpa_jeda_paragraf": 149.3,
+    "f0_median_hz": 234.3,
+    "f0_sd_semitone": 3.69,
+    "sim_sampelC": 0.885,
+    "sim_sampelB": 0.872
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 4,
+    "kata": 38,
+    "durasi_bicara_s": 16.35,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.5,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.44,
+    "sim_sampelC": 0.89,
+    "sim_sampelB": 0.88
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 5,
+    "kata": 36,
+    "durasi_bicara_s": 13.74,
+    "kata_per_menit_tanpa_jeda_paragraf": 157.2,
+    "f0_median_hz": 218.6,
+    "f0_sd_semitone": 3.28,
+    "sim_sampelC": 0.878,
+    "sim_sampelB": 0.857
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 6,
+    "kata": 51,
+    "durasi_bicara_s": 21.39,
+    "kata_per_menit_tanpa_jeda_paragraf": 143.1,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.35,
+    "sim_sampelC": 0.873,
+    "sim_sampelB": 0.849
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 7,
+    "kata": 27,
+    "durasi_bicara_s": 12.18,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.0,
+    "f0_median_hz": 237.0,
+    "f0_sd_semitone": 3.48,
+    "sim_sampelC": 0.883,
+    "sim_sampelB": 0.871
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 8,
+    "kata": 29,
+    "durasi_bicara_s": 11.44,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.1,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.62,
+    "sim_sampelC": 0.905,
+    "sim_sampelB": 0.885
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 9,
+    "kata": 45,
+    "durasi_bicara_s": 17.78,
+    "kata_per_menit_tanpa_jeda_paragraf": 151.9,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.34,
+    "sim_sampelC": 0.887,
+    "sim_sampelB": 0.867
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 10,
+    "kata": 20,
+    "durasi_bicara_s": 9.0,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.3,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.8,
+    "sim_sampelC": 0.872,
+    "sim_sampelB": 0.851
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 11,
+    "kata": 50,
+    "durasi_bicara_s": 19.73,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.0,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.17,
+    "sim_sampelC": 0.88,
+    "sim_sampelB": 0.857
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 12,
+    "kata": 29,
+    "durasi_bicara_s": 12.03,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.6,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 2.96,
+    "sim_sampelC": 0.875,
+    "sim_sampelB": 0.854
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 13,
+    "kata": 47,
+    "durasi_bicara_s": 19.66,
+    "kata_per_menit_tanpa_jeda_paragraf": 143.5,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.36,
+    "sim_sampelC": 0.886,
+    "sim_sampelB": 0.867
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 14,
+    "kata": 20,
+    "durasi_bicara_s": 7.8,
+    "kata_per_menit_tanpa_jeda_paragraf": 153.9,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 2.81,
+    "sim_sampelC": 0.843,
+    "sim_sampelB": 0.822
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 15,
+    "kata": 29,
+    "durasi_bicara_s": 12.77,
+    "kata_per_menit_tanpa_jeda_paragraf": 136.3,
+    "f0_median_hz": 237.0,
+    "f0_sd_semitone": 3.74,
+    "sim_sampelC": 0.871,
+    "sim_sampelB": 0.852
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 16,
+    "kata": 46,
+    "durasi_bicara_s": 18.59,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.5,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.46,
+    "sim_sampelC": 0.887,
+    "sim_sampelB": 0.859
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 17,
+    "kata": 31,
+    "durasi_bicara_s": 13.98,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.0,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.24,
+    "sim_sampelC": 0.877,
+    "sim_sampelB": 0.859
+   },
+   {
+    "audio": "ART-B04",
+    "paragraf": 18,
+    "kata": 43,
+    "durasi_bicara_s": 18.68,
+    "kata_per_menit_tanpa_jeda_paragraf": 138.1,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.1,
+    "sim_sampelC": 0.89,
+    "sim_sampelB": 0.873
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T20:57:12+00:00",
+ "gen_seconds": 901.5,
+ "chunk_history": [
+  {
+   "chunk": 4,
+   "replaced_at": "20261222191058",
+   "old_spoken_text": "Kuning yang berkaitan dengan ASI (breast milk jaundice), yang biasanya muncul pada minggu kedua atau setelahnya dan dapat berlangsung beberapa minggu. Pemecahan sel darah merah yang berlebihan (hemolisis) dan infeksi, yang memerlukan pemeriksaan dan penanganan oleh tenaga kesehatan.",
+   "old_file": "replaced/20261222191058_ART-B04.BUMILIY-VOICE-ARTICLE-C.chunk04.wav",
+   "reason": "QA paragraf: bentuk lisan diperbaiki ('Kuning yang berkaitan dengan ASI (breast milk jaundice), yang biasanya muncul pada minggu kedua atau setelahnya dan dapat berlangsung beberapa minggu. Pemecahan sel darah merah yang berlebihan (hemolisis) dan infeksi, yang memerlukan pemeriksaan dan penanganan oleh tenaga kesehatan.' -> leksikon baru); dibuat ulang jalur tunggal seed 42"
+  }
+ ]
+}

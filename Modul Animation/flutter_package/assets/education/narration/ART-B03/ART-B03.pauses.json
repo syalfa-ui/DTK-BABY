@@ -1,0 +1,674 @@
+[
+ {
+  "after": "terjadi,",
+  "kind": "comma",
+  "pause_before_s": 0.33,
+  "target_s": 0.185,
+  "pause_after_s": 0.185
+ },
+ {
+  "after": "ringan.",
+  "kind": "sentence",
+  "pause_before_s": 0.51,
+  "target_s": 0.367,
+  "pause_after_s": 0.367
+ },
+ {
+  "after": "Namun,",
+  "kind": "comma",
+  "pause_before_s": 0.24,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "ditunggu,",
+  "kind": "comma",
+  "pause_before_s": 0.31,
+  "target_s": 0.173,
+  "pause_after_s": 0.173
+ },
+ {
+  "after": "saja.",
+  "kind": "sentence",
+  "pause_before_s": 0.69,
+  "target_s": 0.425,
+  "pause_after_s": 0.425
+ },
+ {
+  "after": "kuningnya.",
+  "kind": "sentence",
+  "pause_before_s": 0.44,
+  "target_s": 0.383,
+  "pause_after_s": 0.383
+ },
+ {
+  "after": "kesehatan.",
+  "kind": "paragraph",
+  "pause_before_s": 0.48,
+  "target_s": 0.713,
+  "pause_after_s": 0.713
+ },
+ {
+  "after": "dokter,",
+  "kind": "comma",
+  "pause_before_s": 0.43,
+  "target_s": 0.197,
+  "pause_after_s": 0.197
+ },
+ {
+  "after": "diperiksa,",
+  "kind": "comma",
+  "pause_before_s": 0.74,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "lama,",
+  "kind": "comma",
+  "pause_before_s": 0.41,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "diperlukan.",
+  "kind": "paragraph",
+  "pause_before_s": 0.5,
+  "target_s": 0.65,
+  "pause_after_s": 0.65
+ },
+ {
+  "after": "dengar.",
+  "kind": "sentence",
+  "pause_before_s": 0.58,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ },
+ {
+  "after": "kelompok.",
+  "kind": "sentence",
+  "pause_before_s": 0.98,
+  "target_s": 0.392,
+  "pause_after_s": 0.392
+ },
+ {
+  "after": "sementara,",
+  "kind": "comma",
+  "pause_before_s": 0.33,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "lahir.",
+  "kind": "sentence",
+  "pause_before_s": 0.47,
+  "target_s": 0.392,
+  "pause_after_s": 0.392
+ },
+ {
+  "after": "khusus.",
+  "kind": "paragraph",
+  "pause_before_s": 0.56,
+  "target_s": 0.713,
+  "pause_after_s": 0.713
+ },
+ {
+  "after": "pemeriksaan,",
+  "kind": "comma",
+  "pause_before_s": 0.38,
+  "target_s": 0.179,
+  "pause_after_s": 0.179
+ },
+ {
+  "after": "saja.",
+  "kind": "sentence",
+  "pause_before_s": 0.56,
+  "target_s": 0.367,
+  "pause_after_s": 0.367
+ },
+ {
+  "after": "Jadi,",
+  "kind": "comma",
+  "pause_before_s": 0.31,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "tersebut,",
+  "kind": "comma",
+  "pause_before_s": 0.29,
+  "target_s": 0.173,
+  "pause_after_s": 0.173
+ },
+ {
+  "after": "berikutnya.",
+  "kind": "paragraph",
+  "pause_before_s": 0.5,
+  "target_s": 0.7,
+  "pause_after_s": 0.7
+ },
+ {
+  "after": "diperiksa.",
+  "kind": "sentence",
+  "pause_before_s": 0.71,
+  "target_s": 0.367,
+  "pause_after_s": 0.367
+ },
+ {
+  "after": "secepatnya,",
+  "kind": "comma",
+  "pause_before_s": 0.4,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "berikutnya:",
+  "kind": "comma",
+  "pause_before_s": 0.42,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "lahir.",
+  "kind": "sentence",
+  "pause_before_s": 0.4,
+  "target_s": 0.408,
+  "pause_after_s": 0.408
+ },
+ {
+  "after": "kaki.",
+  "kind": "sentence",
+  "pause_before_s": 0.54,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ },
+ {
+  "after": "pun.",
+  "kind": "sentence",
+  "pause_before_s": 0.41,
+  "target_s": 0.417,
+  "pause_after_s": 0.417
+ },
+ {
+  "after": "menyusu,",
+  "kind": "comma",
+  "pause_before_s": 0.35,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "lemah,",
+  "kind": "comma",
+  "pause_before_s": 0.35,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "lemas.",
+  "kind": "paragraph",
+  "pause_before_s": 0.58,
+  "target_s": 0.612,
+  "pause_after_s": 0.612
+ },
+ {
+  "after": "kesehatan.",
+  "kind": "sentence",
+  "pause_before_s": 0.48,
+  "target_s": 0.425,
+  "pause_after_s": 0.425
+ },
+ {
+  "after": "segera.",
+  "kind": "sentence",
+  "pause_before_s": 0.57,
+  "target_s": 0.45,
+  "pause_after_s": 0.45
+ },
+ {
+  "after": "dinilai,",
+  "kind": "comma",
+  "pause_before_s": 0.4,
+  "target_s": 0.22,
+  "pause_after_s": 0.22
+ },
+ {
+  "after": "Pertolongan\".",
+  "kind": "paragraph",
+  "pause_before_s": 0.47,
+  "target_s": 0.713,
+  "pause_after_s": 0.713
+ },
+ {
+  "after": "menunggu.",
+  "kind": "sentence",
+  "pause_before_s": 0.38,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "atas,",
+  "kind": "comma",
+  "pause_before_s": 0.4,
+  "target_s": 0.179,
+  "pause_after_s": 0.179
+ },
+ {
+  "after": "kesehatan.",
+  "kind": "sentence",
+  "pause_before_s": 0.64,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ },
+ {
+  "after": "foto,",
+  "kind": "comma",
+  "pause_before_s": 0.3,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "skrining,",
+  "kind": "comma",
+  "pause_before_s": 0.31,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "aplikasi.",
+  "kind": "sentence",
+  "pause_before_s": 0.87,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "Pertolongan\".",
+  "kind": "paragraph",
+  "pause_before_s": 0.45,
+  "target_s": 0.738,
+  "pause_after_s": 0.738
+ },
+ {
+  "after": "baik.",
+  "kind": "sentence",
+  "pause_before_s": 0.59,
+  "target_s": 0.392,
+  "pause_after_s": 0.392
+ },
+ {
+  "after": "berbahaya,",
+  "kind": "comma",
+  "pause_before_s": 0.32,
+  "target_s": 0.173,
+  "pause_after_s": 0.173
+ },
+ {
+  "after": "lama.",
+  "kind": "sentence",
+  "pause_before_s": 1.13,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "bulan,",
+  "kind": "comma",
+  "pause_before_s": 0.29,
+  "target_s": 0.22,
+  "pause_after_s": 0.22
+ },
+ {
+  "after": "prematur,",
+  "kind": "comma",
+  "pause_before_s": 0.23,
+  "target_s": 0.179,
+  "pause_after_s": 0.179
+ },
+ {
+  "after": "diperiksa.",
+  "kind": "paragraph",
+  "pause_before_s": 0.47,
+  "target_s": 0.637,
+  "pause_after_s": 0.637
+ },
+ {
+  "after": "bayi.",
+  "kind": "paragraph",
+  "pause_before_s": 0.47,
+  "target_s": 0.675,
+  "pause_after_s": 0.675
+ },
+ {
+  "after": "berikut,",
+  "kind": "comma",
+  "pause_before_s": 0.4,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "kesehatan:",
+  "kind": "comma",
+  "pause_before_s": 0.69,
+  "target_s": 0.173,
+  "pause_after_s": 0.173
+ },
+ {
+  "after": "pucat,",
+  "kind": "comma",
+  "pause_before_s": 0.35,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "putih,",
+  "kind": "comma",
+  "pause_before_s": 0.27,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "abu-abu,",
+  "kind": "comma",
+  "pause_before_s": 0.22,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "dempul.",
+  "kind": "sentence",
+  "pause_before_s": 0.81,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "gelap,",
+  "kind": "comma",
+  "pause_before_s": 0.39,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "teh,",
+  "kind": "comma",
+  "pause_before_s": 0.29,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "popok.",
+  "kind": "paragraph",
+  "pause_before_s": 0.47,
+  "target_s": 0.625,
+  "pause_after_s": 0.625
+ },
+ {
+  "after": "KIA,",
+  "kind": "comma",
+  "pause_before_s": 0.49,
+  "target_s": 0.208,
+  "pause_after_s": 0.208
+ },
+ {
+  "after": "konsultasi.",
+  "kind": "paragraph",
+  "pause_before_s": 0.48,
+  "target_s": 0.612,
+  "pause_after_s": 0.612
+ },
+ {
+  "after": "diperlukan.",
+  "kind": "sentence",
+  "pause_before_s": 0.48,
+  "target_s": 0.367,
+  "pause_after_s": 0.367
+ },
+ {
+  "after": "mata,",
+  "kind": "comma",
+  "pause_before_s": 0.39,
+  "target_s": 0.179,
+  "pause_after_s": 0.179
+ },
+ {
+  "after": "gelap.",
+  "kind": "sentence",
+  "pause_before_s": 0.37,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ },
+ {
+  "after": "itu,",
+  "kind": "comma",
+  "pause_before_s": 0.3,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "mata.",
+  "kind": "sentence",
+  "pause_before_s": 0.7,
+  "target_s": 0.4,
+  "pause_after_s": 0.4
+ },
+ {
+  "after": "bilirubin.",
+  "kind": "paragraph",
+  "pause_before_s": 0.54,
+  "target_s": 0.738,
+  "pause_after_s": 0.738
+ },
+ {
+  "after": "Sebaliknya,",
+  "kind": "comma",
+  "pause_before_s": 0.33,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "kuning,",
+  "kind": "comma",
+  "pause_before_s": 0.29,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "aman.",
+  "kind": "sentence",
+  "pause_before_s": 0.8,
+  "target_s": 0.383,
+  "pause_after_s": 0.383
+ },
+ {
+  "after": "terlihat,",
+  "kind": "comma",
+  "pause_before_s": 0.42,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "bayi.",
+  "kind": "sentence",
+  "pause_before_s": 0.84,
+  "target_s": 0.4,
+  "pause_after_s": 0.4
+ },
+ {
+  "after": "itu,",
+  "kind": "comma",
+  "pause_before_s": 0.32,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "lain,",
+  "kind": "comma",
+  "pause_before_s": 0.3,
+  "target_s": 0.203,
+  "pause_after_s": 0.203
+ },
+ {
+  "after": "lemas.",
+  "kind": "paragraph",
+  "pause_before_s": 0.59,
+  "target_s": 0.675,
+  "pause_after_s": 0.675
+ },
+ {
+  "after": "diperlukan,",
+  "kind": "comma",
+  "pause_before_s": 0.25,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "(TSB).",
+  "kind": "sentence",
+  "pause_before_s": 0.43,
+  "target_s": 0.433,
+  "pause_after_s": 0.433
+ },
+ {
+  "after": "TSB\".",
+  "kind": "sentence",
+  "pause_before_s": 0.64,
+  "target_s": 0.408,
+  "pause_after_s": 0.408
+ },
+ {
+  "after": "penting,",
+  "kind": "comma",
+  "pause_before_s": 0.27,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "diperiksa,",
+  "kind": "comma",
+  "pause_before_s": 0.37,
+  "target_s": 0.185,
+  "pause_after_s": 0.185
+ },
+ {
+  "after": "pemeriksaan.",
+  "kind": "paragraph",
+  "pause_before_s": 0.49,
+  "target_s": 0.6,
+  "pause_after_s": 0.6
+ },
+ {
+  "after": "Bunda.",
+  "kind": "sentence",
+  "pause_before_s": 0.33,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "tidak.",
+  "kind": "paragraph",
+  "pause_before_s": 0.42,
+  "target_s": 0.688,
+  "pause_after_s": 0.688
+ },
+ {
+  "after": "hal:",
+  "kind": "comma",
+  "pause_before_s": 0.47,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "pertama,",
+  "kind": "comma",
+  "pause_before_s": 0.44,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "kaki,",
+  "kind": "comma",
+  "pause_before_s": 0.41,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "diperiksa;",
+  "kind": "comma",
+  "pause_before_s": 0.45,
+  "target_s": 0.191,
+  "pause_after_s": 0.191
+ },
+ {
+  "after": "lama,",
+  "kind": "comma",
+  "pause_before_s": 0.23,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "pucat,",
+  "kind": "comma",
+  "pause_before_s": 0.35,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "kesehatan;",
+  "kind": "comma",
+  "pause_before_s": 0.44,
+  "target_s": 0.179,
+  "pause_after_s": 0.179
+ },
+ {
+  "after": "bilirubin,",
+  "kind": "comma",
+  "pause_before_s": 0.2,
+  "target_s": 0.179,
+  "pause_after_s": 0.179
+ },
+ {
+  "after": "aman.",
+  "kind": "paragraph",
+  "pause_before_s": 0.42,
+  "target_s": 0.675,
+  "pause_after_s": 0.675
+ },
+ {
+  "after": "ragu,",
+  "kind": "comma",
+  "pause_before_s": 0.19,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "dokter.",
+  "kind": "sentence",
+  "pause_before_s": 0.3,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "diagnosis.",
+  "kind": "sentence",
+  "pause_before_s": 0.79,
+  "target_s": 0.433,
+  "pause_after_s": 0.433
+ },
+ {
+  "after": "bahaya,",
+  "kind": "comma",
+  "pause_before_s": 0.29,
+  "target_s": 0.197,
+  "pause_after_s": 0.197
+ },
+ {
+  "after": "terdekat.",
+  "kind": "sentence",
+  "pause_before_s": 0.74,
+  "target_s": 0.4,
+  "pause_after_s": 0.4
+ },
+ {
+  "after": "darurat,",
+  "kind": "comma",
+  "pause_before_s": 0.2,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ }
+]

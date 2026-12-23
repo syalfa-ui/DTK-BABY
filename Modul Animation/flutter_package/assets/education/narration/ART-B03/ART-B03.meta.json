@@ -1,0 +1,681 @@
+{
+ "id": "ART-B03",
+ "type": "article",
+ "title": "Kuning yang Wajar, yang Perlu Diperiksa, dan yang Berkepanjangan",
+ "module": "Bilirubin",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-B03.script.txt",
+  "spoken": "ART-B03.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-B03/ART-B03.json",
+   "sha256": "298480fb39457b9906f3386db20770fa6daa617369fa734bab5c97afab7e2ed2",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-B03.mp3",
+   "bytes": 6859053,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "06a190f04139112840cc31d8e4b1b49327d8c0a3677ac4f563d6563bf2282312"
+  },
+  "wav": {
+   "file": "ART-B03.wav",
+   "bytes": 27430796,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "beae5758ea6de6231fb6cf84eca9e604c6aa50dbdf3ed467c6c2fb3c0b55f2e5",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-B03.words.json",
+  "pauses": "ART-B03.pauses.json",
+  "paragraphs": "ART-B03.paragraphs.json"
+ },
+ "duration_s": 285.74,
+ "words": 662,
+ "words_per_minute": 139.0,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 52,
+   "start_ms": 140,
+   "end_ms": 21163
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 53,
+   "last_word": 80,
+   "start_ms": 21976,
+   "end_ms": 32657
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 81,
+   "last_word": 120,
+   "start_ms": 33447,
+   "end_ms": 50413
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 121,
+   "last_word": 152,
+   "start_ms": 51146,
+   "end_ms": 65335
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 153,
+   "last_word": 204,
+   "start_ms": 66095,
+   "end_ms": 88612
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 205,
+   "last_word": 258,
+   "start_ms": 89264,
+   "end_ms": 108829
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 259,
+   "last_word": 296,
+   "start_ms": 109692,
+   "end_ms": 125452
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 297,
+   "last_word": 344,
+   "start_ms": 126280,
+   "end_ms": 144562
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 345,
+   "last_word": 353,
+   "start_ms": 145329,
+   "end_ms": 148969
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 354,
+   "last_word": 389,
+   "start_ms": 149794,
+   "end_ms": 165152
+  },
+  {
+   "index": 11,
+   "label": "Paragraf 11",
+   "first_word": 390,
+   "last_word": 406,
+   "start_ms": 165867,
+   "end_ms": 172545
+  },
+  {
+   "index": 12,
+   "label": "Paragraf 12",
+   "first_word": 407,
+   "last_word": 450,
+   "start_ms": 173297,
+   "end_ms": 191888
+  },
+  {
+   "index": 13,
+   "label": "Paragraf 13",
+   "first_word": 451,
+   "last_word": 501,
+   "start_ms": 192746,
+   "end_ms": 213141
+  },
+  {
+   "index": 14,
+   "label": "Paragraf 14",
+   "first_word": 502,
+   "last_word": 542,
+   "start_ms": 213906,
+   "end_ms": 234038
+  },
+  {
+   "index": 15,
+   "label": "Paragraf 15",
+   "first_word": 543,
+   "last_word": 555,
+   "start_ms": 234768,
+   "end_ms": 239868
+  },
+  {
+   "index": 16,
+   "label": "Paragraf 16",
+   "first_word": 556,
+   "last_word": 612,
+   "start_ms": 240636,
+   "end_ms": 262412
+  },
+  {
+   "index": 17,
+   "label": "Paragraf 17",
+   "first_word": 613,
+   "last_word": 661,
+   "start_ms": 263267,
+   "end_ms": 285317
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.019,
+  "whisper_transcript": "Warna kuning pada bayi baru lahir cukup sering terjadi, dan sebagian besar bersifat ringan. Namun, ada keadaan tertentu yang tidak boleh ditunggu, dan ada pula kuning yang perlu diperiksa walaupun bayi tampak baik -baik saja. Bunda tidak perlu menentukan sendiri jenis kuningnya. Yang penting adalah mengenali tanda -tanda kapan bayi perlu dibawa ke tenaga kesehatan. Artikel ini membahas dua istilah yang mungkin Bunda dengar dari dokter. Keadaan yang perlu segera diperiksa. Kuning yang berlangsung terlalu lama, dan alasan mengapa pemeriksaan klinis tetap diperlukan. Dua istilah yang mungkin Bunda dengar. Tenaga kesehatan sering membedakan kuning menjadi dua kelompok. Kuning fisiologis biasanya ringan dan sementara, sebagai bagian dari penyesuaian tubuh bayi setelah lahir. Kuning patologis adalah kuning yang memerlukan pencarian penyebab dan mungkin penanganan khusus. Penggolongan ini dilakukan oleh tenaga kesehatan berdasarkan pemeriksaan, bukan berdasarkan penampilan bayi saja. Jadi, bila Bunda mendengar salah satu istilah tersebut, Bunda dapat bertanya apa artinya bagi bayi dan apa langkah berikutnya. Keadaan yang perlu segera diperiksa. Beberapa keadaan memerlukan pemeriksaan secepatnya, tanpa menunggu jadwal kontrol berikutnya. Bayi sudah tampak kuning dalam 24 jam pertama. Setelah lahir, warna kuning menyebar sampai ke kaki. Telapak tangan atau telapak kaki tampak kuning pada usia berapapun. Bayi tidak mau menyusu, isapannya lemah, atau tampak sangat lemas. Kuning yang muncul pada hari pertama perlu dinilai segera oleh tenaga kesehatan. Kuning yang menyebar sampai ke kaki dinilai sebagai kuning yang berat dan memerlukan penanganan segera. Telapak tangan atau telapak kaki yang tampak kuning juga termasuk tanda yang perlu segera dinilai. Sama seperti yang dijelaskan dalam artikel Tanda Bahaya dan Kapan Mencari Pertolongan. Jangan menunggu Bila Bunda melihat salah satu keadaan di atas, segera bawa bayi ke fasilitas kesehatan. Jangan menunggu hasil foto, screening, atau notifikasi aplikasi. Daftar Tanda Bahaya yang lengkap ada di artikel Tanda Bahaya dan Kapan Mencari Pertolongan. Kuning yang perlu diperiksa walaupun bayi tampak baik. Ada pula kuning yang tidak tampak berbahaya, tetapi berlangsung terlalu lama. Pedoman Nais menyebut kuning yang masih terlihat lebih dari 14 hari pada bayi cukup bulan, atau lebih dari 21 hari pada bayi prematur, sebagai kuning berkepanjangan yang perlu diperiksa. Pemeriksaan ini termasuk menanyakan warna fesis dan urin bayi. Perhatikan juga dua hal berikut, karena keduanya perlu disampaikan kepada tenaga kesehatan. Fesis atau tinja bayi tampak pucat, misalnya putih, abu -abu, atau seperti dempul. Urine bayi berwarna gelap, misalnya seperti teh, atau meninggalkan noda pada popok. Bunda dapat mencatat warna fesis dan urin di aplikasi atau di buku KIA, lalu menunjukkannya saat konsultasi. Mengapa pemeriksaan klinis tetap diperlukan? Warna kuning tidak selalu mudah dinilai dengan mata, misalnya pada kulit yang lebih gelap. Karena itu, kadar bilirubin tidak boleh ditebak hanya dari pengamatan mata. PNPK Kementerian Kesehatan juga menyebut bahwa penilaian visual tidak andal untuk menentukan kadar bilirubin. Sebaliknya, bila bunda tidak melihat warna kuning, itu juga belum berarti bayi pasti aman. Warna kuning dapat sulit terlihat, dan kadar bilirubin tidak dapat ditebak dari penampilan bayi. Karena itu, tetap ikuti jadwal pemeriksaan dari tenaga kesehatan dan perhatikan tanda bahaya lain. Misalnya bayi tidak mau menyusu atau tampak sangat lemas. Bila diperlukan, tenaga kesehatan akan memeriksa kadar bilirubin melalui kulit TSIB. Atau melalui darah TSB. Kedua pemeriksaan ini dijelaskan di artikel pemeriksaan TCB dan TSB. Pengamatan bunda tetap penting, tetapi gunanya adalah membantu memutuskan kapan bayi perlu diperiksa, bukan menggantikan pemeriksaan. Ringkasan untuk bunda Bunda tidak perlu memutuskan apakah kuning bayi wajar atau tidak. Cukup ingat tiga hal. Kuning dalam 24 jam pertama. Kuning yang menyebar sampai ke kaki. Atau telapak tangan dan kaki yang kuning perlu segera diperiksa. Kuning yang berlangsung terlalu lama. Feses pucat atau yurin gelap perlu disampaikan kepada tenaga kesehatan. Dan pengamatan mata tidak dapat menentukan kadar bilirubin. Sehingga tidak tampak kuning pun bukan jaminan bayi aman. Bila ragu, hubungi bidan atau dokter. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD.",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.19,
+   0.15,
+   0.17,
+   0.19,
+   0.16,
+   0.17,
+   0.17,
+   0.18,
+   0.15,
+   0.17,
+   0.16,
+   0.16,
+   0.15,
+   0.15,
+   0.22,
+   0.18,
+   0.15,
+   0.15,
+   0.17,
+   0.22,
+   0.18,
+   0.17,
+   0.18,
+   0.17,
+   0.15,
+   0.15,
+   0.16,
+   0.16,
+   0.2,
+   0.17,
+   0.17,
+   0.15,
+   0.18,
+   0.16,
+   0.18,
+   0.2,
+   0.17,
+   0.18,
+   0.19,
+   0.18,
+   0.19,
+   0.19,
+   0.2,
+   0.18,
+   0.17,
+   0.19,
+   0.19,
+   0.17,
+   0.2,
+   0.18
+  ],
+  "pause_sentence_s": [
+   0.37,
+   0.42,
+   0.39,
+   0.37,
+   0.39,
+   0.39,
+   0.37,
+   0.37,
+   0.41,
+   0.38,
+   0.42,
+   0.42,
+   0.45,
+   0.35,
+   0.37,
+   0.35,
+   0.39,
+   0.36,
+   0.35,
+   0.37,
+   0.38,
+   0.4,
+   0.38,
+   0.4,
+   0.44,
+   0.41,
+   0.35,
+   0.36,
+   0.44,
+   0.41
+  ],
+  "pause_paragraph_s": [
+   0.72,
+   0.65,
+   0.72,
+   0.7,
+   0.61,
+   0.72,
+   0.74,
+   0.64,
+   0.68,
+   0.63,
+   0.61,
+   0.74,
+   0.67,
+   0.6,
+   0.69,
+   0.68
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 69,
+   "onset_err_ms_max": 180,
+   "first_word_vs_sound_ms": 60,
+   "last_word_vs_sound_ms": -313,
+   "fa_vs_whisper_start_ms_median": 54,
+   "low_score_words": [
+    {
+     "i": 24,
+     "text": "pula",
+     "start_ms": 9365,
+     "end_ms": 9525,
+     "score": 0.49
+    },
+    {
+     "i": 136,
+     "text": "Bunda",
+     "start_ms": 59172,
+     "end_ms": 59412,
+     "score": 0.44
+    },
+    {
+     "i": 184,
+     "text": "Telapak",
+     "start_ms": 80839,
+     "end_ms": 81159,
+     "score": 0.218
+    },
+    {
+     "i": 232,
+     "text": "Telapak",
+     "start_ms": 99249,
+     "end_ms": 99589,
+     "score": 0.388
+    },
+    {
+     "i": 306,
+     "text": "pula",
+     "start_ms": 129662,
+     "end_ms": 129822,
+     "score": 0.186
+    },
+    {
+     "i": 350,
+     "text": "feses",
+     "start_ms": 147569,
+     "end_ms": 147949,
+     "score": 0.271
+    },
+    {
+     "i": 366,
+     "text": "Feses",
+     "start_ms": 155067,
+     "end_ms": 155379,
+     "score": 0.392
+    },
+    {
+     "i": 371,
+     "text": "pucat,",
+     "start_ms": 156679,
+     "end_ms": 156999,
+     "score": 0.234
+    },
+    {
+     "i": 379,
+     "text": "bayi",
+     "start_ms": 160906,
+     "end_ms": 161066,
+     "score": 0.281
+    },
+    {
+     "i": 437,
+     "text": "PNPK",
+     "start_ms": 185628,
+     "end_ms": 186108,
+     "score": 0.367
+    },
+    {
+     "i": 475,
+     "text": "ditebak",
+     "start_ms": 202228,
+     "end_ms": 202588,
+     "score": 0.334
+    },
+    {
+     "i": 478,
+     "text": "bayi.",
+     "start_ms": 203488,
+     "end_ms": 203668,
+     "score": 0.316
+    },
+    {
+     "i": 512,
+     "text": "(TcB)",
+     "start_ms": 218486,
+     "end_ms": 218826,
+     "score": 0.056
+    },
+    {
+     "i": 516,
+     "text": "(TSB).",
+     "start_ms": 221006,
+     "end_ms": 221386,
+     "score": 0.175
+    },
+    {
+     "i": 522,
+     "text": "artikel",
+     "start_ms": 223989,
+     "end_ms": 224369,
+     "score": 0.272
+    },
+    {
+     "i": 526,
+     "text": "TSB\".",
+     "start_ms": 225649,
+     "end_ms": 226009,
+     "score": 0.296
+    },
+    {
+     "i": 586,
+     "text": "feses",
+     "start_ms": 251808,
+     "end_ms": 252094,
+     "score": 0.102
+    },
+    {
+     "i": 587,
+     "text": "pucat,",
+     "start_ms": 252194,
+     "end_ms": 252494,
+     "score": 0.212
+    },
+    {
+     "i": 590,
+     "text": "gelap",
+     "start_ms": 253334,
+     "end_ms": 253514,
+     "score": 0.122
+    },
+    {
+     "i": 611,
+     "text": "bayi",
+     "start_ms": 261892,
+     "end_ms": 262032,
+     "score": 0.111
+    },
+    {
+     "i": 654,
+     "text": "bayi",
+     "start_ms": 282415,
+     "end_ms": 282555,
+     "score": 0.177
+    },
+    {
+     "i": 661,
+     "text": "IGD.",
+     "start_ms": 284997,
+     "end_ms": 285317,
+     "score": 0.204
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.903,
+   "sim_sample_B": 0.881,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-B03",
+    "paragraf": 1,
+    "kata": 53,
+    "durasi_bicara_s": 21.02,
+    "kata_per_menit_tanpa_jeda_paragraf": 151.3,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.22,
+    "sim_sampelC": 0.867,
+    "sim_sampelB": 0.846
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 2,
+    "kata": 28,
+    "durasi_bicara_s": 10.68,
+    "kata_per_menit_tanpa_jeda_paragraf": 157.3,
+    "f0_median_hz": 238.4,
+    "f0_sd_semitone": 3.28,
+    "sim_sampelC": 0.878,
+    "sim_sampelB": 0.858
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 3,
+    "kata": 40,
+    "durasi_bicara_s": 16.97,
+    "kata_per_menit_tanpa_jeda_paragraf": 141.5,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.24,
+    "sim_sampelC": 0.866,
+    "sim_sampelB": 0.847
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 4,
+    "kata": 32,
+    "durasi_bicara_s": 14.19,
+    "kata_per_menit_tanpa_jeda_paragraf": 135.3,
+    "f0_median_hz": 222.5,
+    "f0_sd_semitone": 3.23,
+    "sim_sampelC": 0.889,
+    "sim_sampelB": 0.873
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 5,
+    "kata": 52,
+    "durasi_bicara_s": 22.52,
+    "kata_per_menit_tanpa_jeda_paragraf": 138.6,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.65,
+    "sim_sampelC": 0.895,
+    "sim_sampelB": 0.866
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 6,
+    "kata": 54,
+    "durasi_bicara_s": 19.56,
+    "kata_per_menit_tanpa_jeda_paragraf": 165.6,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.13,
+    "sim_sampelC": 0.88,
+    "sim_sampelB": 0.861
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 7,
+    "kata": 38,
+    "durasi_bicara_s": 15.76,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.7,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.45,
+    "sim_sampelC": 0.89,
+    "sim_sampelB": 0.867
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 8,
+    "kata": 48,
+    "durasi_bicara_s": 18.28,
+    "kata_per_menit_tanpa_jeda_paragraf": 157.5,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.58,
+    "sim_sampelC": 0.871,
+    "sim_sampelB": 0.842
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 9,
+    "kata": 9,
+    "durasi_bicara_s": 3.64,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.4,
+    "f0_median_hz": 249.7,
+    "f0_sd_semitone": 3.15,
+    "sim_sampelC": 0.819,
+    "sim_sampelB": 0.822
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 10,
+    "kata": 36,
+    "durasi_bicara_s": 15.36,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.6,
+    "f0_median_hz": 237.0,
+    "f0_sd_semitone": 3.31,
+    "sim_sampelC": 0.862,
+    "sim_sampelB": 0.835
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 11,
+    "kata": 17,
+    "durasi_bicara_s": 6.68,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.7,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 2.89,
+    "sim_sampelC": 0.862,
+    "sim_sampelB": 0.854
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 12,
+    "kata": 44,
+    "durasi_bicara_s": 18.59,
+    "kata_per_menit_tanpa_jeda_paragraf": 142.0,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.37,
+    "sim_sampelC": 0.872,
+    "sim_sampelB": 0.854
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 13,
+    "kata": 51,
+    "durasi_bicara_s": 20.39,
+    "kata_per_menit_tanpa_jeda_paragraf": 150.0,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.47,
+    "sim_sampelC": 0.877,
+    "sim_sampelB": 0.85
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 14,
+    "kata": 41,
+    "durasi_bicara_s": 20.13,
+    "kata_per_menit_tanpa_jeda_paragraf": 122.2,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.99,
+    "sim_sampelC": 0.888,
+    "sim_sampelB": 0.874
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 15,
+    "kata": 13,
+    "durasi_bicara_s": 5.1,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.9,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 2.65,
+    "sim_sampelC": 0.856,
+    "sim_sampelB": 0.832
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 16,
+    "kata": 57,
+    "durasi_bicara_s": 21.78,
+    "kata_per_menit_tanpa_jeda_paragraf": 157.1,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.81,
+    "sim_sampelC": 0.879,
+    "sim_sampelB": 0.858
+   },
+   {
+    "audio": "ART-B03",
+    "paragraf": 17,
+    "kata": 49,
+    "durasi_bicara_s": 22.05,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.3,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.23,
+    "sim_sampelC": 0.874,
+    "sim_sampelB": 0.855
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T20:51:37+00:00",
+ "gen_seconds": 888.5,
+ "chunk_history": [
+  {
+   "chunk": 9,
+   "replaced_at": "20261222190652",
+   "old_spoken_text": "Pemeriksaan ini termasuk menanyakan warna feses dan urine bayi.",
+   "old_file": "replaced/20261222190652_ART-B03.BUMILIY-VOICE-ARTICLE-C.chunk09.wav",
+   "reason": "QA paragraf: bentuk lisan diperbaiki ('Pemeriksaan ini termasuk menanyakan warna feses dan urine bayi.' -> leksikon baru); dibuat ulang jalur tunggal seed 42"
+  },
+  {
+   "chunk": 11,
+   "replaced_at": "20261222190819",
+   "old_spoken_text": "Bunda dapat mencatat warna feses dan urine di aplikasi atau di Buku ka-i-a, lalu menunjukkannya saat konsultasi.",
+   "old_file": "replaced/20261222190819_ART-B03.BUMILIY-VOICE-ARTICLE-C.chunk11.wav",
+   "reason": "QA paragraf: bentuk lisan diperbaiki ('Bunda dapat mencatat warna feses dan urine di aplikasi atau di Buku ka-i-a, lalu menunjukkannya saat konsultasi.' -> leksikon baru); dibuat ulang jalur tunggal seed 42"
+  }
+ ]
+}

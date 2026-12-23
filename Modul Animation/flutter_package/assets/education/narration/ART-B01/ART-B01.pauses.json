@@ -1,0 +1,506 @@
+[
+ {
+  "after": "kekuningan,",
+  "kind": "comma",
+  "pause_before_s": 0.26,
+  "target_s": 0.185,
+  "pause_after_s": 0.185
+ },
+ {
+  "after": "bilirubin.",
+  "kind": "sentence",
+  "pause_before_s": 0.72,
+  "target_s": 0.383,
+  "pause_after_s": 0.383
+ },
+ {
+  "after": "tubuh,",
+  "kind": "comma",
+  "pause_before_s": 0.38,
+  "target_s": 0.173,
+  "pause_after_s": 0.173
+ },
+ {
+  "after": "dewasa,",
+  "kind": "comma",
+  "pause_before_s": 0.28,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "dibuang.",
+  "kind": "sentence",
+  "pause_before_s": 0.69,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ },
+ {
+  "after": "tubuh.",
+  "kind": "paragraph",
+  "pause_before_s": 0.48,
+  "target_s": 0.738,
+  "pause_after_s": 0.738
+ },
+ {
+  "after": "tubuh.",
+  "kind": "sentence",
+  "pause_before_s": 0.91,
+  "target_s": 0.433,
+  "pause_after_s": 0.433
+ },
+ {
+  "after": "sendiri,",
+  "kind": "comma",
+  "pause_before_s": 0.35,
+  "target_s": 0.191,
+  "pause_after_s": 0.191
+ },
+ {
+  "after": "kuning.",
+  "kind": "paragraph",
+  "pause_before_s": 0.43,
+  "target_s": 0.725,
+  "pause_after_s": 0.725
+ },
+ {
+  "after": "apa?",
+  "kind": "sentence",
+  "pause_before_s": 0.55,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "heme.",
+  "kind": "sentence",
+  "pause_before_s": 0.86,
+  "target_s": 0.417,
+  "pause_after_s": 0.417
+ },
+ {
+  "after": "hemoglobin,",
+  "kind": "comma",
+  "pause_before_s": 0.32,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "oksigen.",
+  "kind": "sentence",
+  "pause_before_s": 0.64,
+  "target_s": 0.408,
+  "pause_after_s": 0.408
+ },
+ {
+  "after": "selamanya.",
+  "kind": "sentence",
+  "pause_before_s": 0.58,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ },
+ {
+  "after": "dipecah,",
+  "kind": "comma",
+  "pause_before_s": 0.45,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "bilirubin.",
+  "kind": "paragraph",
+  "pause_before_s": 0.5,
+  "target_s": 0.637,
+  "pause_after_s": 0.637
+ },
+ {
+  "after": "Jadi,",
+  "kind": "comma",
+  "pause_before_s": 0.28,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "bayi.",
+  "kind": "sentence",
+  "pause_before_s": 0.48,
+  "target_s": 0.433,
+  "pause_after_s": 0.433
+ },
+ {
+  "after": "merah.",
+  "kind": "sentence",
+  "pause_before_s": 0.56,
+  "target_s": 0.417,
+  "pause_after_s": 0.417
+ },
+ {
+  "after": "membuangnya.",
+  "kind": "paragraph",
+  "pause_before_s": 0.48,
+  "target_s": 0.75,
+  "pause_after_s": 0.75
+ },
+ {
+  "after": "hati.",
+  "kind": "sentence",
+  "pause_before_s": 0.45,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "terbentuk,",
+  "kind": "comma",
+  "pause_before_s": 0.2,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "hati.",
+  "kind": "sentence",
+  "pause_before_s": 0.59,
+  "target_s": 0.383,
+  "pause_after_s": 0.383
+ },
+ {
+  "after": "hati,",
+  "kind": "comma",
+  "pause_before_s": 0.32,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "tahap:",
+  "kind": "comma",
+  "pause_before_s": 0.45,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "darah,",
+  "kind": "comma",
+  "pause_before_s": 0.21,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "hati,",
+  "kind": "comma",
+  "pause_before_s": 0.38,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "glukuronat.",
+  "kind": "sentence",
+  "pause_before_s": 0.8,
+  "target_s": 0.408,
+  "pause_after_s": 0.408
+ },
+ {
+  "after": "konjugasi.",
+  "kind": "paragraph",
+  "pause_before_s": 0.48,
+  "target_s": 0.625,
+  "pause_after_s": 0.625
+ },
+ {
+  "after": "istilahnya.",
+  "kind": "sentence",
+  "pause_before_s": 0.46,
+  "target_s": 0.367,
+  "pause_after_s": 0.367
+ },
+ {
+  "after": "dipahami,",
+  "kind": "comma",
+  "pause_before_s": 0.33,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "tubuh.",
+  "kind": "sentence",
+  "pause_before_s": 0.51,
+  "target_s": 0.417,
+  "pause_after_s": 0.417
+ },
+ {
+  "after": "hati,",
+  "kind": "comma",
+  "pause_before_s": 0.37,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "UGT1A1.",
+  "kind": "sentence",
+  "pause_before_s": 0.51,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "kuning.",
+  "kind": "paragraph",
+  "pause_before_s": 0.46,
+  "target_s": 0.75,
+  "pause_after_s": 0.75
+ },
+ {
+  "after": "tubuh.",
+  "kind": "sentence",
+  "pause_before_s": 0.89,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "empedu,",
+  "kind": "comma",
+  "pause_before_s": 0.35,
+  "target_s": 0.185,
+  "pause_after_s": 0.185
+ },
+ {
+  "after": "hati.",
+  "kind": "sentence",
+  "pause_before_s": 0.43,
+  "target_s": 0.367,
+  "pause_after_s": 0.367
+ },
+ {
+  "after": "empedu,",
+  "kind": "comma",
+  "pause_before_s": 0.34,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "feses.",
+  "kind": "paragraph",
+  "pause_before_s": 0.56,
+  "target_s": 0.688,
+  "pause_after_s": 0.688
+ },
+ {
+  "after": "seimbang.",
+  "kind": "sentence",
+  "pause_before_s": 0.47,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "biasa,",
+  "kind": "comma",
+  "pause_before_s": 0.46,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "seimbang,",
+  "kind": "comma",
+  "pause_before_s": 0.33,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "terlihat.",
+  "kind": "sentence",
+  "pause_before_s": 0.77,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "banyak,",
+  "kind": "comma",
+  "pause_before_s": 0.33,
+  "target_s": 0.185,
+  "pause_after_s": 0.185
+ },
+ {
+  "after": "terhambat,",
+  "kind": "comma",
+  "pause_before_s": 0.3,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "lambat.",
+  "kind": "sentence",
+  "pause_before_s": 0.61,
+  "target_s": 0.392,
+  "pause_after_s": 0.392
+ },
+ {
+  "after": "darah,",
+  "kind": "comma",
+  "pause_before_s": 0.25,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "kuning.",
+  "kind": "paragraph",
+  "pause_before_s": 0.46,
+  "target_s": 0.662,
+  "pause_after_s": 0.662
+ },
+ {
+  "after": "lahir,",
+  "kind": "comma",
+  "pause_before_s": 0.26,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "bergeser.",
+  "kind": "sentence",
+  "pause_before_s": 0.84,
+  "target_s": 0.392,
+  "pause_after_s": 0.392
+ },
+ {
+  "after": "banyak,",
+  "kind": "comma",
+  "pause_before_s": 0.32,
+  "target_s": 0.191,
+  "pause_after_s": 0.191
+ },
+ {
+  "after": "sepenuhnya.",
+  "kind": "sentence",
+  "pause_before_s": 0.55,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ },
+ {
+  "after": "kehidupan.",
+  "kind": "sentence",
+  "pause_before_s": 0.7,
+  "target_s": 0.417,
+  "pause_after_s": 0.417
+ },
+ {
+  "after": "Kuning\".",
+  "kind": "paragraph",
+  "pause_before_s": 0.41,
+  "target_s": 0.7,
+  "pause_after_s": 0.7
+ },
+ {
+  "after": "Memahami,",
+  "kind": "comma",
+  "pause_before_s": 0.33,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "sendiri.",
+  "kind": "sentence",
+  "pause_before_s": 0.48,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "kadarnya.",
+  "kind": "sentence",
+  "pause_before_s": 0.89,
+  "target_s": 0.392,
+  "pause_after_s": 0.392
+ },
+ {
+  "after": "bayi.",
+  "kind": "sentence",
+  "pause_before_s": 0.63,
+  "target_s": 0.45,
+  "pause_after_s": 0.45
+ },
+ {
+  "after": "kuning,",
+  "kind": "comma",
+  "pause_before_s": 0.4,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "sesuai.",
+  "kind": "paragraph",
+  "pause_before_s": 0.52,
+  "target_s": 0.713,
+  "pause_after_s": 0.713
+ },
+ {
+  "after": "berikutnya.",
+  "kind": "sentence",
+  "pause_before_s": 0.59,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "bilirubin,",
+  "kind": "comma",
+  "pause_before_s": 0.42,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "kuning,",
+  "kind": "comma",
+  "pause_before_s": 0.47,
+  "target_s": 0.208,
+  "pause_after_s": 0.208
+ },
+ {
+  "after": "diperiksa,",
+  "kind": "comma",
+  "pause_before_s": 0.46,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "benar.",
+  "kind": "sentence",
+  "pause_before_s": 0.77,
+  "target_s": 0.383,
+  "pause_after_s": 0.383
+ },
+ {
+  "after": "Bilirubin:",
+  "kind": "comma",
+  "pause_before_s": 0.36,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "animasi.",
+  "kind": "paragraph",
+  "pause_before_s": 0.46,
+  "target_s": 0.75,
+  "pause_after_s": 0.75
+ },
+ {
+  "after": "diagnosis.",
+  "kind": "sentence",
+  "pause_before_s": 0.86,
+  "target_s": 0.433,
+  "pause_after_s": 0.433
+ },
+ {
+  "after": "bahaya,",
+  "kind": "comma",
+  "pause_before_s": 0.32,
+  "target_s": 0.197,
+  "pause_after_s": 0.197
+ },
+ {
+  "after": "terdekat.",
+  "kind": "sentence",
+  "pause_before_s": 0.95,
+  "target_s": 0.4,
+  "pause_after_s": 0.4
+ },
+ {
+  "after": "darurat,",
+  "kind": "comma",
+  "pause_before_s": 0.29,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ }
+]

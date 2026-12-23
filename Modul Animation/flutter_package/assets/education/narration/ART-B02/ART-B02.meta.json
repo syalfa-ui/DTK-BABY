@@ -1,0 +1,633 @@
+{
+ "id": "ART-B02",
+ "type": "article",
+ "title": "Mengapa Bayi Baru Lahir Bisa Kuning",
+ "module": "Bilirubin",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-B02.script.txt",
+  "spoken": "ART-B02.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-B02/ART-B02.json",
+   "sha256": "15f45dc74d3e85304630a15a22b05b67523b7bf5d938deddd8e3a84c7de84137",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-B02.mp3",
+   "bytes": 5772717,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "f87fc3d87a6c5a365d53010991bc4d2ce507daa96ddcc4b5333d16c4c167657f"
+  },
+  "wav": {
+   "file": "ART-B02.wav",
+   "bytes": 23084876,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "00efa699d4cd8d7a48bf5cbcce3f2a8e104da539f57baf58a3f9370cacae7368",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-B02.words.json",
+  "pauses": "ART-B02.pauses.json",
+  "paragraphs": "ART-B02.paragraphs.json"
+ },
+ "duration_s": 240.47,
+ "words": 556,
+ "words_per_minute": 138.7,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 52,
+   "start_ms": 180,
+   "end_ms": 21160
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 53,
+   "last_word": 79,
+   "start_ms": 22020,
+   "end_ms": 32420
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 80,
+   "last_word": 121,
+   "start_ms": 33240,
+   "end_ms": 49560
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 122,
+   "last_word": 141,
+   "start_ms": 50360,
+   "end_ms": 59280
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 142,
+   "last_word": 165,
+   "start_ms": 60000,
+   "end_ms": 70920
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 166,
+   "last_word": 211,
+   "start_ms": 71700,
+   "end_ms": 92080
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 212,
+   "last_word": 225,
+   "start_ms": 92860,
+   "end_ms": 97820
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 226,
+   "last_word": 254,
+   "start_ms": 98500,
+   "end_ms": 109120
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 255,
+   "last_word": 300,
+   "start_ms": 109940,
+   "end_ms": 128320
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 301,
+   "last_word": 319,
+   "start_ms": 128960,
+   "end_ms": 135980
+  },
+  {
+   "index": 11,
+   "label": "Paragraf 11",
+   "first_word": 320,
+   "last_word": 363,
+   "start_ms": 136680,
+   "end_ms": 154940
+  },
+  {
+   "index": 12,
+   "label": "Paragraf 12",
+   "first_word": 364,
+   "last_word": 404,
+   "start_ms": 155740,
+   "end_ms": 171980
+  },
+  {
+   "index": 13,
+   "label": "Paragraf 13",
+   "first_word": 405,
+   "last_word": 454,
+   "start_ms": 172680,
+   "end_ms": 195120
+  },
+  {
+   "index": 14,
+   "label": "Paragraf 14",
+   "first_word": 455,
+   "last_word": 494,
+   "start_ms": 195940,
+   "end_ms": 212660
+  },
+  {
+   "index": 15,
+   "label": "Paragraf 15",
+   "first_word": 495,
+   "last_word": 512,
+   "start_ms": 213580,
+   "end_ms": 220660
+  },
+  {
+   "index": 16,
+   "label": "Paragraf 16",
+   "first_word": 513,
+   "last_word": 555,
+   "start_ms": 221560,
+   "end_ms": 240100
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.011,
+  "whisper_transcript": "Bila kulit atau bagian putih mata bayi tampak kekuningan pada hari -hari pertama, bunda tidak sendirian. Kondisi ini, yang disebut ikterus neonatal, sering terjadi pada minggu pertama kehidupan. Penyebab utamanya adalah tubuh bayi yang baru lahir sedang menyesuaikan diri. Sel darah merahnya lebih banyak dipecah, sementara hatinya belum sepenuhnya siap mengolah hasil pemecahan itu. Walaupun sering dan sebagian besar ringan, warna kuning tetap perlu dinilai oleh tenaga kesehatan. Hanya pemeriksaan yang dapat membedakan kuning yang wajar dari kuning yang memerlukan penanganan. Apa itu ikterus neonatal? Ikterus neonatal adalah keadaan ketika kulit, bagian putih mata, dan selaput lendir bayi tampak kuning. Karena kadar bilirubin di dalam darah meningkat. Bilirubin sendiri adalah zat kuning jingga yang terbentuk ketika tubuh memecah hem dari sel darah merah. Bila bunda ingin mengenal perjalanan bilirubin lebih dalam, artikel apa itu bilirubin dan bagaimana tubuh mengolahnya. Membahasnya langkah demi langkah. Kata ikterus mungkin terdengar asing, tetapi artinya sederhana, kuning. Tenaga kesehatan memakai istilah ini untuk menggambarkan warna yang terlihat, bukan untuk menyebut penyakit tertentu. Seberapa sering terjadi? Kuning pada bayi baru lahir termasuk hal yang umum. Sekitar 60 persen bayi cukup bulan dan sekitar 80 persen bayi prematur, tampak kuning pada minggu pertama kehidupannya. Angka ini menunjukkan bahwa kuning bukan sesuatu yang langka. Meski begitu, sering terjadi tidak sama dengan boleh diabaikan. Mengapa bayi baru lahir lebih mudah kuning? Ada dua alasan utama yang saling berkaitan. Pertama, pemecahan sel darah merah pada bayi baru lahir lebih banyak. Semakin banyak sel darah merah yang dipecah, semakin banyak pula bilirubin yang terbentuk dan harus diolah oleh hati. Kedua, enzim hati yang mengolah bilirubin, salah satunya bernama UGT1A1, belum matang pada bayi baru lahir. Akibatnya, pengolahan bilirubin belum seefisien pada anak yang lebih besar atau orang dewasa. Ketika bilirubin yang terbentuk lebih banyak daripada yang dapat diolah, bilirubin menumpuk dan warna kuning mulai terlihat. Kedua hal ini merupakan bagian dari penyesuaian tubuh bayi setelah lahir, sehingga kuning pada minggu pertama cukup sering terlihat. Sebagian besar ringan, tetapi tetap perlu dinilai. Sebagian besar kuning pada bayi baru lahir bersifat fisiologis, artinya bagian dari penyesuaian tubuh yang wajar. Namun, sebagian kecil bayi mengalami kuning karena sebab lain yang memerlukan pemeriksaan lebih lanjut, dan keduanya harus dibedakan oleh tenaga kesehatan. Bunda tidak dapat membedakannya hanya dengan melihat. Kadar bilirubin tidak dapat ditebak dari warna kulit atau mata bayi. Karena itu, bila bunda melihat bayi tampak kuning, sampaikan kepada bidan atau dokter. Mereka akan menilai bayi dan, bila perlu, melakukan pemeriksaan bilirubin. Kuning dalam 24 jam pertama perlu segera diperiksa. Kuning yang sudah terlihat dalam 24 jam pertama. Setelah lahir tidak termasuk kuning yang bisa ditunggu. Segera bawa bayi ke fasilitas kesehatan untuk diperiksa. Jangan menunggu hasil foto atau aplikasi. Tanda bahaya lain dijelaskan dalam artikel. Tanda bahaya dan kapan mencari pertolongan. Langkah berikutnya. Setelah memahami mengapa bayi baru lahir mudah. Kuning. Langkah berikutnya adalah mengenali kapan warna kuning perlu diperiksa. Bunda dapat membaca artikel kuning yang wajar, yang perlu diperiksa, dan yang berkepanjangan serta mengenali kuning pada kulit dan mata bayi. Video perjalanan Billy Rubin, dari sel darah merah hingga keluar dari tubuh, merangkum isi artikel ini dalam bentuk animasi. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD.",
+  "pause_comma_s": [
+   0.2,
+   0.15,
+   0.15,
+   0.2,
+   0.18,
+   0.16,
+   0.18,
+   0.2,
+   0.18,
+   0.17,
+   0.15,
+   0.19,
+   0.15,
+   0.16,
+   0.18,
+   0.15,
+   0.18,
+   0.17,
+   0.16,
+   0.19,
+   0.2,
+   0.17,
+   0.18,
+   0.13,
+   0.21,
+   0.14,
+   0.19,
+   0.16,
+   0.14,
+   0.19,
+   0.16,
+   0.16,
+   0.16,
+   0.22,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.35,
+   0.37,
+   0.4,
+   0.35,
+   0.43,
+   0.34,
+   0.35,
+   0.4,
+   0.46,
+   0.4,
+   0.38,
+   0.4,
+   0.38,
+   0.42,
+   0.34,
+   0.41,
+   0.37,
+   0.44,
+   0.39,
+   0.39,
+   0.45,
+   0.4,
+   0.4,
+   0.35,
+   0.4,
+   0.42,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.68,
+   0.72,
+   0.75,
+   0.72,
+   0.62,
+   0.65,
+   0.65,
+   0.7,
+   0.65,
+   0.67,
+   0.66,
+   0.61,
+   0.71,
+   0.7,
+   0.77
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 50,
+   "onset_err_ms_max": 280,
+   "first_word_vs_sound_ms": 90,
+   "last_word_vs_sound_ms": -260,
+   "fa_vs_whisper_start_ms_median": 40,
+   "low_score_words": [
+    {
+     "i": 19,
+     "text": "ikterus",
+     "start_ms": 7760,
+     "end_ms": 8060,
+     "score": 0.15
+    },
+    {
+     "i": 20,
+     "text": "neonatal,",
+     "start_ms": 8140,
+     "end_ms": 8680,
+     "score": 0.145
+    },
+    {
+     "i": 82,
+     "text": "ikterus",
+     "start_ms": 33780,
+     "end_ms": 34160,
+     "score": 0.098
+    },
+    {
+     "i": 84,
+     "text": "Ikterus",
+     "start_ms": 35240,
+     "end_ms": 35600,
+     "score": 0.254
+    },
+    {
+     "i": 93,
+     "text": "(sklera),",
+     "start_ms": 39000,
+     "end_ms": 39240,
+     "score": 0.0
+    },
+    {
+     "i": 95,
+     "text": "selaput",
+     "start_ms": 39460,
+     "end_ms": 39820,
+     "score": 0.476
+    },
+    {
+     "i": 97,
+     "text": "bayi",
+     "start_ms": 40240,
+     "end_ms": 40400,
+     "score": 0.473
+    },
+    {
+     "i": 117,
+     "text": "heme",
+     "start_ms": 48280,
+     "end_ms": 48420,
+     "score": 0.025
+    },
+    {
+     "i": 119,
+     "text": "sel",
+     "start_ms": 48760,
+     "end_ms": 48960,
+     "score": 0.232
+    },
+    {
+     "i": 246,
+     "text": "pula",
+     "start_ms": 105920,
+     "end_ms": 106100,
+     "score": 0.2
+    },
+    {
+     "i": 275,
+     "text": "seefisien",
+     "start_ms": 119100,
+     "end_ms": 119620,
+     "score": 0.227
+    },
+    {
+     "i": 334,
+     "text": "bersifat",
+     "start_ms": 142080,
+     "end_ms": 142460,
+     "score": 0.489
+    },
+    {
+     "i": 335,
+     "text": "fisiologis,",
+     "start_ms": 142520,
+     "end_ms": 143160,
+     "score": 0.358
+    },
+    {
+     "i": 375,
+     "text": "ditebak",
+     "start_ms": 160060,
+     "end_ms": 160400,
+     "score": 0.314
+    },
+    {
+     "i": 387,
+     "text": "bayi",
+     "start_ms": 164580,
+     "end_ms": 164740,
+     "score": 0.176
+    },
+    {
+     "i": 398,
+     "text": "bayi",
+     "start_ms": 168940,
+     "end_ms": 169100,
+     "score": 0.196
+    },
+    {
+     "i": 431,
+     "text": "bayi",
+     "start_ms": 183880,
+     "end_ms": 184060,
+     "score": 0.48
+    },
+    {
+     "i": 437,
+     "text": "Jangan",
+     "start_ms": 186920,
+     "end_ms": 187200,
+     "score": 0.42
+    },
+    {
+     "i": 455,
+     "text": "Langkah",
+     "start_ms": 195940,
+     "end_ms": 196220,
+     "score": 0.459
+    },
+    {
+     "i": 480,
+     "text": "Wajar,",
+     "start_ms": 207120,
+     "end_ms": 207440,
+     "score": 0.417
+    },
+    {
+     "i": 494,
+     "text": "Bayi\".",
+     "start_ms": 212480,
+     "end_ms": 212660,
+     "score": 0.383
+    },
+    {
+     "i": 495,
+     "text": "Video",
+     "start_ms": 213580,
+     "end_ms": 213880,
+     "score": 0.169
+    },
+    {
+     "i": 499,
+     "text": "Sel",
+     "start_ms": 215780,
+     "end_ms": 215940,
+     "score": 0.152
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.905,
+   "sim_sample_B": 0.883,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-B02",
+    "paragraf": 1,
+    "kata": 53,
+    "durasi_bicara_s": 20.98,
+    "kata_per_menit_tanpa_jeda_paragraf": 151.6,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.37,
+    "sim_sampelC": 0.887,
+    "sim_sampelB": 0.864
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 2,
+    "kata": 27,
+    "durasi_bicara_s": 10.4,
+    "kata_per_menit_tanpa_jeda_paragraf": 155.8,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.5,
+    "sim_sampelC": 0.87,
+    "sim_sampelB": 0.85
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 3,
+    "kata": 42,
+    "durasi_bicara_s": 16.32,
+    "kata_per_menit_tanpa_jeda_paragraf": 154.4,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.13,
+    "sim_sampelC": 0.878,
+    "sim_sampelB": 0.86
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 4,
+    "kata": 20,
+    "durasi_bicara_s": 8.92,
+    "kata_per_menit_tanpa_jeda_paragraf": 134.5,
+    "f0_median_hz": 234.3,
+    "f0_sd_semitone": 3.61,
+    "sim_sampelC": 0.826,
+    "sim_sampelB": 0.807
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 5,
+    "kata": 24,
+    "durasi_bicara_s": 10.92,
+    "kata_per_menit_tanpa_jeda_paragraf": 131.9,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.37,
+    "sim_sampelC": 0.865,
+    "sim_sampelB": 0.852
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 6,
+    "kata": 46,
+    "durasi_bicara_s": 20.38,
+    "kata_per_menit_tanpa_jeda_paragraf": 135.4,
+    "f0_median_hz": 222.5,
+    "f0_sd_semitone": 3.43,
+    "sim_sampelC": 0.881,
+    "sim_sampelB": 0.865
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 7,
+    "kata": 14,
+    "durasi_bicara_s": 4.96,
+    "kata_per_menit_tanpa_jeda_paragraf": 169.4,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 2.76,
+    "sim_sampelC": 0.813,
+    "sim_sampelB": 0.784
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 8,
+    "kata": 29,
+    "durasi_bicara_s": 10.62,
+    "kata_per_menit_tanpa_jeda_paragraf": 163.8,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 2.96,
+    "sim_sampelC": 0.846,
+    "sim_sampelB": 0.826
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 9,
+    "kata": 46,
+    "durasi_bicara_s": 18.38,
+    "kata_per_menit_tanpa_jeda_paragraf": 150.2,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 3.56,
+    "sim_sampelC": 0.862,
+    "sim_sampelB": 0.839
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 10,
+    "kata": 19,
+    "durasi_bicara_s": 7.02,
+    "kata_per_menit_tanpa_jeda_paragraf": 162.4,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.02,
+    "sim_sampelC": 0.862,
+    "sim_sampelB": 0.839
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 11,
+    "kata": 44,
+    "durasi_bicara_s": 18.26,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.6,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.31,
+    "sim_sampelC": 0.894,
+    "sim_sampelB": 0.873
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 12,
+    "kata": 41,
+    "durasi_bicara_s": 16.24,
+    "kata_per_menit_tanpa_jeda_paragraf": 151.5,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.5,
+    "sim_sampelC": 0.871,
+    "sim_sampelB": 0.842
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 13,
+    "kata": 50,
+    "durasi_bicara_s": 22.44,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.7,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.51,
+    "sim_sampelC": 0.896,
+    "sim_sampelB": 0.869
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 14,
+    "kata": 40,
+    "durasi_bicara_s": 16.72,
+    "kata_per_menit_tanpa_jeda_paragraf": 143.5,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 3.0,
+    "sim_sampelC": 0.863,
+    "sim_sampelB": 0.837
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 15,
+    "kata": 18,
+    "durasi_bicara_s": 7.08,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.5,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.3,
+    "sim_sampelC": 0.856,
+    "sim_sampelB": 0.838
+   },
+   {
+    "audio": "ART-B02",
+    "paragraf": 16,
+    "kata": 43,
+    "durasi_bicara_s": 18.54,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.2,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.1,
+    "sim_sampelC": 0.889,
+    "sim_sampelB": 0.871
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T18:26:13+00:00",
+ "gen_seconds": 761.3,
+ "chunk_history": []
+}

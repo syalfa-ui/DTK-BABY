@@ -1,0 +1,511 @@
+{
+ "id": "ART-B01",
+ "type": "article",
+ "title": "Apa Itu Bilirubin dan Bagaimana Tubuh Mengolahnya",
+ "module": "Bilirubin",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-B01.script.txt",
+  "spoken": "ART-B01.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-B01/ART-B01.json",
+   "sha256": "e33d3478a014213d54149f9eb010e74d637256797db3c51095a17078c58d36bf",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-B01.mp3",
+   "bytes": 5412141,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "88596f7dc965e5e52a5ece00025ea5194f9da5d46f0191e0618f2958995e9958"
+  },
+  "wav": {
+   "file": "ART-B01.wav",
+   "bytes": 21642860,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "2561dab4c6e13726c96b088c757432ce302f14e970a142b169378702c608d825",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-B01.words.json",
+  "pauses": "ART-B01.pauses.json",
+  "paragraphs": "ART-B01.paragraphs.json"
+ },
+ "duration_s": 225.45,
+ "words": 528,
+ "words_per_minute": 140.5,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 47,
+   "start_ms": 100,
+   "end_ms": 17800
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 48,
+   "last_word": 83,
+   "start_ms": 18580,
+   "end_ms": 32940
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 84,
+   "last_word": 128,
+   "start_ms": 33800,
+   "end_ms": 52620
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 129,
+   "last_word": 170,
+   "start_ms": 53500,
+   "end_ms": 70100
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 171,
+   "last_word": 214,
+   "start_ms": 70940,
+   "end_ms": 90280
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 215,
+   "last_word": 258,
+   "start_ms": 91120,
+   "end_ms": 109600
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 259,
+   "last_word": 287,
+   "start_ms": 110420,
+   "end_ms": 121620
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 288,
+   "last_word": 340,
+   "start_ms": 122440,
+   "end_ms": 144980
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 341,
+   "last_word": 390,
+   "start_ms": 145720,
+   "end_ms": 166100
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 391,
+   "last_word": 436,
+   "start_ms": 166940,
+   "end_ms": 185500
+  },
+  {
+   "index": 11,
+   "label": "Paragraf 11",
+   "first_word": 437,
+   "last_word": 484,
+   "start_ms": 186300,
+   "end_ms": 205680
+  },
+  {
+   "index": 12,
+   "label": "Paragraf 12",
+   "first_word": 485,
+   "last_word": 527,
+   "start_ms": 206580,
+   "end_ms": 225640
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.011,
+  "whisper_transcript": "Ketika kulit atau bagian putih mata bayi tampak kekuningan, warna itu berasal dari zat bernama bilirubin. Bilirubin terbentuk setiap hari di dalam tubuh, pada bayi maupun orang dewasa, lalu diolah oleh hati dan dibuang. Warna kuning baru terlihat bila bilirubin menumpuk lebih cepat daripada yang dapat diolah tubuh. Artikel ini mengajak bunda mengikuti perjalanan bilirubin dari awal sampai keluar dari tubuh. Pemahaman dasar ini tidak dipakai untuk menilai kondisi bayi sendiri, tetapi membantu bunda mengikuti penjelasan tenaga kesehatan dan artikel lain tentang bayi kuning. Bilirubin itu apa? Bilirubin adalah zat berwarna kuning jingga yang terbentuk ketika tubuh memecah hem. Heme adalah bagian dari hemoglobin, protein di dalam sel darah merah yang ikut membawa oksigen. Sel darah merah tidak bertahan selamanya. Ketika sel -sel ini dipecah, hem di dalamnya diubah menjadi bilirubin. Jadi, bilirubin bukan zat asing dan bukan tanda bahwa sesuatu emasuk ke tubuh bayi. Ia adalah hasil sampingan yang wajar dari pergantian sel darah merah. Yang menentukan apakah kulit tampak kuning adalah keseimbangan antara jumlah bilirubin yang terbentuk dan kemampuan tubuh membuangnya. Perjalanan bilirubin menuju hati Setelah terbentuk, bilirubin dibawa oleh aliran darah menuju hati. Di hati, bilirubin melewati beberapa tahap, diambil dari aliran darah, disimpan sementara di dalam sel hati, lalu diolah dengan cara digabungkan dengan zat bernama asam glukuronat. Proses penggabungan ini disebut konjugasi. Bunda tidak perlu menghafal istilahnya. Yang penting dipahami, konjugasi mengubah bilirubin menjadi bentuk yang lebih mudah dikeluarkan dari tubuh. Proses ini melibatkan enzim hati, salah satunya bernama UGT1A1. Enzim inilah yang nanti dibahas lagi dalam artikel tentang mengapa bayi baru lahir lebih mudah kuning. Keluar dari tubuh Bilirubin yang sudah diolah hati dialirkan ke dalam empedu, cairan yang dibuat oleh hati. Bersama empedu, bilirubin menuju usus dan akhirnya keluar dari tubuh bersama fesis. Bila prosesnya tidak seimbang Dalam keadaan biasa, bilirubin terbentuk dan dibuang secara seimbang, sehingga warnanya tidak terlihat. Keseimbangan ini dapat terganggu bila bilirubin terbentuk lebih banyak, bila pengambilannya oleh hati terhambat, atau bila pengolahannya di hati berjalan lebih lambat. Bilirubin kemudian menumpuk di dalam darah dan kulit serta bagian putih mata tampak kuning. Pada bayi baru lahir, beberapa hal membuat keseimbangan ini lebih mudah bergeser. Pemecahan sel darah merah pada bayi baru lahir lebih banyak, sementara enzim hatinya belum bekerja sepenuhnya. Itulah sebabnya warna kuning cukup sering terlihat pada minggu pertama kehidupan. Penjelasan lengkapnya ada di artikel. Mengapa bayi baru lahir bisa kuning? Memahami, bukan menilai sendiri. Mengetahui asal bilirubin tidak sama dengan mengetahui kadarnya. Warna kuning pada kulit tidak dapat dipakai untuk menebak berapa banyak bilirubin di dalam darah bayi. Bila bunda melihat bayi tampak kuning, sampaikan kepada bidan atau dokter agar dapat dinilai dengan pemeriksaan yang sesuai. Langkah berikutnya. Setelah mengenal perjalanan bilirubin, bunda dapat melanjutkan ke artikel tentang mengapa bayi baru lahir lebih mudah kuning, kapan kuning perlu diperiksa, dan cara mengamati warna kuning dengan benar. Video perjalanan bilirubin, dari sel darah merah hingga keluar dari tubuh, merangkum isi artikel ini dalam bentuk animasi. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD. Terima kasih.",
+  "pause_comma_s": [
+   0.18,
+   0.17,
+   0.16,
+   0.19,
+   0.16,
+   0.15,
+   0.15,
+   0.15,
+   0.15,
+   0.16,
+   0.15,
+   0.17,
+   0.15,
+   0.16,
+   0.19,
+   0.15,
+   0.16,
+   0.16,
+   0.18,
+   0.16,
+   0.17,
+   0.16,
+   0.18,
+   0.14,
+   0.16,
+   0.16,
+   0.23,
+   0.15,
+   0.15,
+   0.21,
+   0.18
+  ],
+  "pause_sentence_s": [
+   0.39,
+   0.36,
+   0.43,
+   0.36,
+   0.42,
+   0.41,
+   0.37,
+   0.44,
+   0.41,
+   0.36,
+   0.37,
+   0.41,
+   0.36,
+   0.42,
+   0.36,
+   0.34,
+   0.37,
+   0.37,
+   0.35,
+   0.39,
+   0.39,
+   0.37,
+   0.45,
+   0.35,
+   0.41,
+   0.45,
+   0.34,
+   0.37,
+   0.42,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.74,
+   0.72,
+   0.64,
+   0.75,
+   0.63,
+   0.75,
+   0.68,
+   0.66,
+   0.7,
+   0.71,
+   0.76
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 40,
+   "onset_err_ms_max": 150,
+   "first_word_vs_sound_ms": 10,
+   "last_word_vs_sound_ms": 300,
+   "fa_vs_whisper_start_ms_median": 40,
+   "low_score_words": [
+    {
+     "i": 7,
+     "text": "tampak",
+     "start_ms": 2280,
+     "end_ms": 2540,
+     "score": 0.392
+    },
+    {
+     "i": 29,
+     "text": "diolah",
+     "start_ms": 11060,
+     "end_ms": 11380,
+     "score": 0.456
+    },
+    {
+     "i": 33,
+     "text": "dibuang.",
+     "start_ms": 12180,
+     "end_ms": 12540,
+     "score": 0.376
+    },
+    {
+     "i": 48,
+     "text": "Artikel",
+     "start_ms": 18580,
+     "end_ms": 18980,
+     "score": 0.278
+    },
+    {
+     "i": 79,
+     "text": "artikel",
+     "start_ms": 31380,
+     "end_ms": 31720,
+     "score": 0.234
+    },
+    {
+     "i": 97,
+     "text": "heme.",
+     "start_ms": 39540,
+     "end_ms": 39740,
+     "score": 0.002
+    },
+    {
+     "i": 114,
+     "text": "darah",
+     "start_ms": 46280,
+     "end_ms": 46500,
+     "score": 0.407
+    },
+    {
+     "i": 123,
+     "text": "heme",
+     "start_ms": 50420,
+     "end_ms": 50600,
+     "score": 0.03
+    },
+    {
+     "i": 151,
+     "text": "sel",
+     "start_ms": 62020,
+     "end_ms": 62200,
+     "score": 0.1
+    },
+    {
+     "i": 157,
+     "text": "kulit",
+     "start_ms": 64500,
+     "end_ms": 64680,
+     "score": 0.406
+    },
+    {
+     "i": 265,
+     "text": "diolah",
+     "start_ms": 112760,
+     "end_ms": 113060,
+     "score": 0.314
+    },
+    {
+     "i": 287,
+     "text": "feses.",
+     "start_ms": 121260,
+     "end_ms": 121620,
+     "score": 0.303
+    },
+    {
+     "i": 354,
+     "text": "sel",
+     "start_ms": 151260,
+     "end_ms": 151400,
+     "score": 0.421
+    },
+    {
+     "i": 384,
+     "text": "artikel",
+     "start_ms": 163180,
+     "end_ms": 163620,
+     "score": 0.272
+    },
+    {
+     "i": 420,
+     "text": "Bunda",
+     "start_ms": 179240,
+     "end_ms": 179480,
+     "score": 0.373
+    },
+    {
+     "i": 467,
+     "text": "Video",
+     "start_ms": 198840,
+     "end_ms": 199200,
+     "score": 0.342
+    },
+    {
+     "i": 527,
+     "text": "IGD.",
+     "start_ms": 224800,
+     "end_ms": 225640,
+     "score": 0.029
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.9,
+   "sim_sample_B": 0.878,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-B01",
+    "paragraf": 1,
+    "kata": 48,
+    "durasi_bicara_s": 17.7,
+    "kata_per_menit_tanpa_jeda_paragraf": 162.7,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 3.45,
+    "sim_sampelC": 0.868,
+    "sim_sampelB": 0.839
+   },
+   {
+    "audio": "ART-B01",
+    "paragraf": 2,
+    "kata": 36,
+    "durasi_bicara_s": 14.36,
+    "kata_per_menit_tanpa_jeda_paragraf": 150.4,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 2.95,
+    "sim_sampelC": 0.878,
+    "sim_sampelB": 0.854
+   },
+   {
+    "audio": "ART-B01",
+    "paragraf": 3,
+    "kata": 45,
+    "durasi_bicara_s": 18.82,
+    "kata_per_menit_tanpa_jeda_paragraf": 143.5,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.47,
+    "sim_sampelC": 0.881,
+    "sim_sampelB": 0.862
+   },
+   {
+    "audio": "ART-B01",
+    "paragraf": 4,
+    "kata": 42,
+    "durasi_bicara_s": 16.6,
+    "kata_per_menit_tanpa_jeda_paragraf": 151.8,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.16,
+    "sim_sampelC": 0.864,
+    "sim_sampelB": 0.844
+   },
+   {
+    "audio": "ART-B01",
+    "paragraf": 5,
+    "kata": 44,
+    "durasi_bicara_s": 19.34,
+    "kata_per_menit_tanpa_jeda_paragraf": 136.5,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.16,
+    "sim_sampelC": 0.874,
+    "sim_sampelB": 0.85
+   },
+   {
+    "audio": "ART-B01",
+    "paragraf": 6,
+    "kata": 44,
+    "durasi_bicara_s": 18.48,
+    "kata_per_menit_tanpa_jeda_paragraf": 142.9,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.29,
+    "sim_sampelC": 0.869,
+    "sim_sampelB": 0.845
+   },
+   {
+    "audio": "ART-B01",
+    "paragraf": 7,
+    "kata": 29,
+    "durasi_bicara_s": 11.2,
+    "kata_per_menit_tanpa_jeda_paragraf": 155.4,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.46,
+    "sim_sampelC": 0.861,
+    "sim_sampelB": 0.83
+   },
+   {
+    "audio": "ART-B01",
+    "paragraf": 8,
+    "kata": 53,
+    "durasi_bicara_s": 22.54,
+    "kata_per_menit_tanpa_jeda_paragraf": 141.1,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.65,
+    "sim_sampelC": 0.848,
+    "sim_sampelB": 0.831
+   },
+   {
+    "audio": "ART-B01",
+    "paragraf": 9,
+    "kata": 50,
+    "durasi_bicara_s": 20.38,
+    "kata_per_menit_tanpa_jeda_paragraf": 147.2,
+    "f0_median_hz": 242.6,
+    "f0_sd_semitone": 3.46,
+    "sim_sampelC": 0.885,
+    "sim_sampelB": 0.865
+   },
+   {
+    "audio": "ART-B01",
+    "paragraf": 10,
+    "kata": 46,
+    "durasi_bicara_s": 18.56,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.7,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.35,
+    "sim_sampelC": 0.892,
+    "sim_sampelB": 0.877
+   },
+   {
+    "audio": "ART-B01",
+    "paragraf": 11,
+    "kata": 48,
+    "durasi_bicara_s": 19.38,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.6,
+    "f0_median_hz": 219.9,
+    "f0_sd_semitone": 3.31,
+    "sim_sampelC": 0.881,
+    "sim_sampelB": 0.854
+   },
+   {
+    "audio": "ART-B01",
+    "paragraf": 12,
+    "kata": 43,
+    "durasi_bicara_s": 19.06,
+    "kata_per_menit_tanpa_jeda_paragraf": 135.4,
+    "f0_median_hz": 222.5,
+    "f0_sd_semitone": 3.25,
+    "sim_sampelC": 0.886,
+    "sim_sampelB": 0.868
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T17:07:09+00:00",
+ "gen_seconds": 797.6,
+ "chunk_history": [],
+ "timestamps_clamped_to_audio_end": 1
+}
