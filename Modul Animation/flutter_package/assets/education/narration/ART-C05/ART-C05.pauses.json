@@ -1,0 +1,576 @@
+[
+ {
+  "after": "penyesuaian.",
+  "kind": "sentence",
+  "pause_before_s": 0.54,
+  "target_s": 0.4,
+  "pause_after_s": 0.4
+ },
+ {
+  "after": "sesuai,",
+  "kind": "comma",
+  "pause_before_s": 0.38,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "tepat,",
+  "kind": "comma",
+  "pause_before_s": 0.29,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "tim,",
+  "kind": "comma",
+  "pause_before_s": 0.17,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "bayi.",
+  "kind": "paragraph",
+  "pause_before_s": 0.49,
+  "target_s": 0.688,
+  "pause_after_s": 0.688
+ },
+ {
+  "after": "khusus,",
+  "kind": "comma",
+  "pause_before_s": 0.43,
+  "target_s": 0.173,
+  "pause_after_s": 0.173
+ },
+ {
+  "after": "minum,",
+  "kind": "comma",
+  "pause_before_s": 0.33,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "minum,",
+  "kind": "comma",
+  "pause_before_s": 0.48,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "berhenti,",
+  "kind": "comma",
+  "pause_before_s": 0.42,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "bayi.",
+  "kind": "sentence",
+  "pause_before_s": 0.67,
+  "target_s": 0.383,
+  "pause_after_s": 0.383
+ },
+ {
+  "after": "merawatnya.",
+  "kind": "paragraph",
+  "pause_before_s": 0.48,
+  "target_s": 0.738,
+  "pause_after_s": 0.738
+ },
+ {
+  "after": "khusus.",
+  "kind": "sentence",
+  "pause_before_s": 0.49,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "khusus.",
+  "kind": "sentence",
+  "pause_before_s": 0.64,
+  "target_s": 0.392,
+  "pause_after_s": 0.392
+ },
+ {
+  "after": "umum,",
+  "kind": "comma",
+  "pause_before_s": 0.22,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "jenis:",
+  "kind": "comma",
+  "pause_before_s": 0.47,
+  "target_s": 0.15,
+  "pause_after_s": 0.17
+ },
+ {
+  "after": "pengasuh,",
+  "kind": "comma",
+  "pause_before_s": 0.32,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "susu.",
+  "kind": "sentence",
+  "pause_before_s": 0.77,
+  "target_s": 0.417,
+  "pause_after_s": 0.417
+ },
+ {
+  "after": "bayi,",
+  "kind": "comma",
+  "pause_before_s": 0.36,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "arah,",
+  "kind": "comma",
+  "pause_before_s": 0.4,
+  "target_s": 0.179,
+  "pause_after_s": 0.179
+ },
+ {
+  "after": "mulutnya.",
+  "kind": "paragraph",
+  "pause_before_s": 0.47,
+  "target_s": 0.65,
+  "pause_after_s": 0.65
+ },
+ {
+  "after": "utama.",
+  "kind": "sentence",
+  "pause_before_s": 0.55,
+  "target_s": 0.425,
+  "pause_after_s": 0.425
+ },
+ {
+  "after": "Namun,",
+  "kind": "comma",
+  "pause_before_s": 0.28,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "dimodifikasi.",
+  "kind": "sentence",
+  "pause_before_s": 0.66,
+  "target_s": 0.392,
+  "pause_after_s": 0.392
+ },
+ {
+  "after": "Artinya,",
+  "kind": "comma",
+  "pause_before_s": 0.31,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "bayi.",
+  "kind": "sentence",
+  "pause_before_s": 0.82,
+  "target_s": 0.417,
+  "pause_after_s": 0.417
+ },
+ {
+  "after": "bayi.",
+  "kind": "paragraph",
+  "pause_before_s": 0.46,
+  "target_s": 0.675,
+  "pause_after_s": 0.675
+ },
+ {
+  "after": "sendiri.",
+  "kind": "sentence",
+  "pause_before_s": 0.34,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "kesehatan.",
+  "kind": "sentence",
+  "pause_before_s": 0.81,
+  "target_s": 0.417,
+  "pause_after_s": 0.417
+ },
+ {
+  "after": "bayi.",
+  "kind": "paragraph",
+  "pause_before_s": 0.48,
+  "target_s": 0.688,
+  "pause_after_s": 0.688
+ },
+ {
+  "after": "minum.",
+  "kind": "sentence",
+  "pause_before_s": 0.37,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "tegak,",
+  "kind": "comma",
+  "pause_before_s": 0.34,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "penuh.",
+  "kind": "sentence",
+  "pause_before_s": 0.53,
+  "target_s": 0.383,
+  "pause_after_s": 0.383
+ },
+ {
+  "after": "baik,",
+  "kind": "comma",
+  "pause_before_s": 0.32,
+  "target_s": 0.173,
+  "pause_after_s": 0.173
+ },
+ {
+  "after": "datar.",
+  "kind": "paragraph",
+  "pause_before_s": 0.49,
+  "target_s": 0.662,
+  "pause_after_s": 0.662
+ },
+ {
+  "after": "minum.",
+  "kind": "sentence",
+  "pause_before_s": 0.44,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "kurang.",
+  "kind": "sentence",
+  "pause_before_s": 0.41,
+  "target_s": 0.383,
+  "pause_after_s": 0.383
+ },
+ {
+  "after": "minum,",
+  "kind": "comma",
+  "pause_before_s": 0.43,
+  "target_s": 0.191,
+  "pause_after_s": 0.191
+ },
+ {
+  "after": "tim.",
+  "kind": "sentence",
+  "pause_before_s": 0.39,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "dipakai.",
+  "kind": "paragraph",
+  "pause_before_s": 0.49,
+  "target_s": 0.688,
+  "pause_after_s": 0.688
+ },
+ {
+  "after": "berhenti.",
+  "kind": "sentence",
+  "pause_before_s": 0.45,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "bayi:",
+  "kind": "comma",
+  "pause_before_s": 0.99,
+  "target_s": 0.197,
+  "pause_after_s": 0.197
+ },
+ {
+  "after": "batuk.",
+  "kind": "sentence",
+  "pause_before_s": 0.66,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "cepat.",
+  "kind": "sentence",
+  "pause_before_s": 0.47,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "minum.",
+  "kind": "sentence",
+  "pause_before_s": 0.52,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "isap,",
+  "kind": "comma",
+  "pause_before_s": 0.42,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "telan,",
+  "kind": "comma",
+  "pause_before_s": 0.09,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "napas.",
+  "kind": "paragraph",
+  "pause_before_s": 0.57,
+  "target_s": 0.6,
+  "pause_after_s": 0.6
+ },
+ {
+  "after": "muncul.",
+  "kind": "sentence",
+  "pause_before_s": 0.37,
+  "target_s": 0.383,
+  "pause_after_s": 0.383
+ },
+ {
+  "after": "bernapas.",
+  "kind": "sentence",
+  "pause_before_s": 0.58,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ },
+ {
+  "after": "bernapas,",
+  "kind": "comma",
+  "pause_before_s": 0.55,
+  "target_s": 0.173,
+  "pause_after_s": 0.173
+ },
+ {
+  "after": "darurat.",
+  "kind": "paragraph",
+  "pause_before_s": 0.48,
+  "target_s": 0.662,
+  "pause_after_s": 0.662
+ },
+ {
+  "after": "pertumbuhan.",
+  "kind": "sentence",
+  "pause_before_s": 0.04,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "badan,",
+  "kind": "comma",
+  "pause_before_s": 0.3,
+  "target_s": 0.185,
+  "pause_after_s": 0.185
+ },
+ {
+  "after": "badan,",
+  "kind": "comma",
+  "pause_before_s": 0.12,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "berat-per-panjang.",
+  "kind": "sentence",
+  "pause_before_s": 0.68,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "umum,",
+  "kind": "comma",
+  "pause_before_s": 0.25,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "minggu.",
+  "kind": "sentence",
+  "pause_before_s": 0.57,
+  "target_s": 0.45,
+  "pause_after_s": 0.45
+ },
+ {
+  "after": "tim,",
+  "kind": "comma",
+  "pause_before_s": 0.39,
+  "target_s": 0.185,
+  "pause_after_s": 0.185
+ },
+ {
+  "after": "lain.",
+  "kind": "paragraph",
+  "pause_before_s": 0.43,
+  "target_s": 0.65,
+  "pause_after_s": 0.65
+ },
+ {
+  "after": "mencatat:",
+  "kind": "comma",
+  "pause_before_s": 0.37,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "minum.",
+  "kind": "sentence",
+  "pause_before_s": 0.56,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ },
+ {
+  "after": "diminum,",
+  "kind": "comma",
+  "pause_before_s": 0.37,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "lain.",
+  "kind": "sentence",
+  "pause_before_s": 0.25,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ },
+ {
+  "after": "kotor.",
+  "kind": "sentence",
+  "pause_before_s": 0.51,
+  "target_s": 0.367,
+  "pause_after_s": 0.367
+ },
+ {
+  "after": "khawatir,",
+  "kind": "comma",
+  "pause_before_s": 0.26,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "tersedak.",
+  "kind": "paragraph",
+  "pause_before_s": 0.48,
+  "target_s": 0.612,
+  "pause_after_s": 0.612
+ },
+ {
+  "after": "KIA,",
+  "kind": "comma",
+  "pause_before_s": 0.32,
+  "target_s": 0.191,
+  "pause_after_s": 0.191
+ },
+ {
+  "after": "kontrol.",
+  "kind": "sentence",
+  "pause_before_s": 0.7,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "bayi.",
+  "kind": "paragraph",
+  "pause_before_s": 0.43,
+  "target_s": 0.688,
+  "pause_after_s": 0.688
+ },
+ {
+  "after": "tim.",
+  "kind": "sentence",
+  "pause_before_s": 0.56,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "bila:",
+  "kind": "comma",
+  "pause_before_s": 0.47,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "bertambah.",
+  "kind": "sentence",
+  "pause_before_s": 0.51,
+  "target_s": 0.367,
+  "pause_after_s": 0.367
+ },
+ {
+  "after": "lama.",
+  "kind": "sentence",
+  "pause_before_s": 0.67,
+  "target_s": 0.367,
+  "pause_after_s": 0.367
+ },
+ {
+  "after": "minum.",
+  "kind": "sentence",
+  "pause_before_s": 0.47,
+  "target_s": 0.383,
+  "pause_after_s": 0.383
+ },
+ {
+  "after": "sesuai.",
+  "kind": "paragraph",
+  "pause_before_s": 0.47,
+  "target_s": 0.7,
+  "pause_after_s": 0.7
+ },
+ {
+  "after": "alat,",
+  "kind": "comma",
+  "pause_before_s": 0.29,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "posisi,",
+  "kind": "comma",
+  "pause_before_s": 0.25,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "bayi.",
+  "kind": "paragraph",
+  "pause_before_s": 0.44,
+  "target_s": 0.65,
+  "pause_after_s": 0.65
+ },
+ {
+  "after": "diagnosis.",
+  "kind": "sentence",
+  "pause_before_s": 0.84,
+  "target_s": 0.433,
+  "pause_after_s": 0.433
+ },
+ {
+  "after": "bahaya,",
+  "kind": "comma",
+  "pause_before_s": 0.38,
+  "target_s": 0.197,
+  "pause_after_s": 0.197
+ },
+ {
+  "after": "terdekat.",
+  "kind": "sentence",
+  "pause_before_s": 0.97,
+  "target_s": 0.4,
+  "pause_after_s": 0.4
+ },
+ {
+  "after": "darurat,",
+  "kind": "comma",
+  "pause_before_s": 0.39,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ }
+]
