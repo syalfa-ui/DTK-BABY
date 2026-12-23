@@ -1,0 +1,230 @@
+{
+ "id": "VTOP-B05",
+ "type": "video",
+ "title": "Mengenali Tanda Bahaya pada Bayi Kuning",
+ "module": "Bilirubin",
+ "batch": "batch01",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-B05.script.txt",
+  "spoken": "VTOP-B05.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-B05.mp3",
+   "bytes": 892269,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "86259ee89246e304371a5bb840d443485f81661d6b3064692200bb1cedfa221c"
+  },
+  "wav": {
+   "file": "VTOP-B05.wav",
+   "bytes": 3563756,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "b45dbda003a878f2e2904cfe8de810b37f8ae5b4e053fd45237c5a3d3183c434",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-B05.words.json",
+  "pauses": "VTOP-B05.pauses.json",
+  "paragraphs": "VTOP-B05.paragraphs.json"
+ },
+ "duration_s": 37.12,
+ "words": 82,
+ "words_per_minute": 132.5,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Kenali perubahan kondisi (00:00–00:36)",
+   "first_word": 0,
+   "last_word": 18,
+   "start_ms": 860,
+   "end_ms": 7060
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Tanda neurologis dan kondisi umum (00:36–01:12)",
+   "first_word": 19,
+   "last_word": 40,
+   "start_ms": 7900,
+   "end_ms": 17060
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Kuning dalam 24 jam pertama (01:12–01:48)",
+   "first_word": 41,
+   "last_word": 53,
+   "start_ms": 17860,
+   "end_ms": 23280
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Jangan menunggu aplikasi (01:48–02:24)",
+   "first_word": 54,
+   "last_word": 68,
+   "start_ms": 24080,
+   "end_ms": 30720
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Bersiap mencari pertolongan (02:24–03:00)",
+   "first_word": 69,
+   "last_word": 81,
+   "start_ms": 31480,
+   "end_ms": 37020
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.012,
+  "whisper_transcript": "Ada tanda pada bayi kuning yang tidak boleh diabaikan, terutama bila bayi tampak sangat lemas atau tidak mau menyusu. Tanda seperti tubuh sangat lemas, tangis tidak biasa, tubuh kaku atau melengkung, gangguan napas, demam, suhu rendah, atau kejang memerlukan pertolongan segera. Jika bayi tampak kuning sebelum berusia 24 jam, segera cari evaluasi tenaga kesehatan. Jangan menunggu hasil foto atau screening aplikasi ketika ada tanda bahaya. Aplikasi bukan pengganti pemeriksaan. Bawa buku KIA dan informasi waktu lahir, pemeriksaan, pola menyusu, serta catatan popok.",
+  "pause_comma_s": [
+   0.18,
+   0.16,
+   0.16,
+   0.15,
+   0.16,
+   0.15,
+   0.15,
+   0.17,
+   0.17,
+   0.15,
+   0.16
+  ],
+  "pause_sentence_s": [
+   0.42
+  ],
+  "pause_paragraph_s": [
+   0.7,
+   0.62,
+   0.63,
+   0.61
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 40,
+   "onset_err_ms_max": 100,
+   "first_word_vs_sound_ms": 20,
+   "last_word_vs_sound_ms": -10,
+   "fa_vs_whisper_start_ms_median": 70,
+   "low_score_words": [
+    {
+     "i": 3,
+     "text": "bayi",
+     "start_ms": 1780,
+     "end_ms": 1940,
+     "score": 0.287
+    },
+    {
+     "i": 11,
+     "text": "bayi",
+     "start_ms": 4680,
+     "end_ms": 4840,
+     "score": 0.192
+    },
+    {
+     "i": 42,
+     "text": "bayi",
+     "start_ms": 18180,
+     "end_ms": 18320,
+     "score": 0.174
+    },
+    {
+     "i": 81,
+     "text": "popok.",
+     "start_ms": 36740,
+     "end_ms": 37020,
+     "score": 0.186
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.89,
+   "sim_sample_B": 0.889,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-B05",
+    "paragraf": 1,
+    "kata": 19,
+    "durasi_bicara_s": 6.2,
+    "kata_per_menit_tanpa_jeda_paragraf": 183.9,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.96,
+    "sim_sampelC": 0.819,
+    "sim_sampelB": 0.821
+   },
+   {
+    "audio": "VTOP-B05",
+    "paragraf": 2,
+    "kata": 22,
+    "durasi_bicara_s": 9.16,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.1,
+    "f0_median_hz": 242.6,
+    "f0_sd_semitone": 3.95,
+    "sim_sampelC": 0.843,
+    "sim_sampelB": 0.841
+   },
+   {
+    "audio": "VTOP-B05",
+    "paragraf": 3,
+    "kata": 13,
+    "durasi_bicara_s": 5.42,
+    "kata_per_menit_tanpa_jeda_paragraf": 143.9,
+    "f0_median_hz": 238.4,
+    "f0_sd_semitone": 3.44,
+    "sim_sampelC": 0.851,
+    "sim_sampelB": 0.848
+   },
+   {
+    "audio": "VTOP-B05",
+    "paragraf": 4,
+    "kata": 15,
+    "durasi_bicara_s": 6.64,
+    "kata_per_menit_tanpa_jeda_paragraf": 135.5,
+    "f0_median_hz": 235.7,
+    "f0_sd_semitone": 3.8,
+    "sim_sampelC": 0.827,
+    "sim_sampelB": 0.831
+   },
+   {
+    "audio": "VTOP-B05",
+    "paragraf": 5,
+    "kata": 13,
+    "durasi_bicara_s": 5.54,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.8,
+    "f0_median_hz": 247.5,
+    "f0_sd_semitone": 3.84,
+    "sim_sampelC": 0.866,
+    "sim_sampelB": 0.865
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T06:52:39+00:00",
+ "gen_seconds": 548.4,
+ "chunk_history": []
+}

@@ -1,0 +1,207 @@
+{
+ "id": "VTOP-B01",
+ "type": "video",
+ "title": "Perjalanan Bilirubin: Dari Sel Darah Merah hingga Keluar dari Tubuh",
+ "module": "Bilirubin",
+ "batch": "batch01",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-B01.script.txt",
+  "spoken": "VTOP-B01.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-B01.mp3",
+   "bytes": 740781,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "fe7e158ec77be6ec6dc2ab75056510dddbfcbf7899ee1250472c31dd37716030"
+  },
+  "wav": {
+   "file": "VTOP-B01.wav",
+   "bytes": 2958092,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "47c307c0598454dff267ee24d487c4a269ea4bbc476b6491a202cf3b8b3e25d7",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-B01.words.json",
+  "pauses": "VTOP-B01.pauses.json",
+  "paragraphs": "VTOP-B01.paragraphs.json"
+ },
+ "duration_s": 30.81,
+ "words": 68,
+ "words_per_minute": 132.4,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Pembuka: dari sel darah merah (00:00–00:42)",
+   "first_word": 0,
+   "last_word": 13,
+   "start_ms": 840,
+   "end_ms": 5800
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Menuju hati (00:42–01:24)",
+   "first_word": 14,
+   "last_word": 21,
+   "start_ms": 6620,
+   "end_ms": 9620
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Proses pengolahan (01:24–02:06)",
+   "first_word": 22,
+   "last_word": 33,
+   "start_ms": 10340,
+   "end_ms": 15600
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Keluar melalui empedu dan usus (02:06–02:48)",
+   "first_word": 34,
+   "last_word": 46,
+   "start_ms": 16400,
+   "end_ms": 21240
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Ketika terjadi penumpukan (02:48–03:30)",
+   "first_word": 47,
+   "last_word": 67,
+   "start_ms": 22140,
+   "end_ms": 30600
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.014,
+  "whisper_transcript": "Bilirubin adalah zat kuning jingga yang terbentuk ketika komponen heme dari sel darah merah dipecah. Bilirubin dibawa oleh darah menuju hati untuk diproses. Hati mengolah bilirubin melalui proses yang disebut konjugasi, sehingga lebih mudah dikeluarkan. Bilirubin yang telah diproses dialirkan bersama empedu ke usus dan dikeluarkan bersama fesis. Jika bilirubin terbentuk lebih banyak daripada yang dapat diolah dan dikeluarkan, kadarnya dapat meningkat. Warna kulit saja tidak dapat menentukan kadarnya.",
+  "pause_comma_s": [
+   0.18,
+   0.19
+  ],
+  "pause_sentence_s": [
+   0.35
+  ],
+  "pause_paragraph_s": [
+   0.74,
+   0.66,
+   0.62,
+   0.72
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 60,
+   "onset_err_ms_max": 100,
+   "first_word_vs_sound_ms": 80,
+   "last_word_vs_sound_ms": -120,
+   "fa_vs_whisper_start_ms_median": 70,
+   "low_score_words": [
+    {
+     "i": 8,
+     "text": "heme",
+     "start_ms": 4100,
+     "end_ms": 4300,
+     "score": 0.021
+    },
+    {
+     "i": 14,
+     "text": "Bilirubin",
+     "start_ms": 6620,
+     "end_ms": 7080,
+     "score": 0.377
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.902,
+   "sim_sample_B": 0.897,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-B01",
+    "paragraf": 1,
+    "kata": 14,
+    "durasi_bicara_s": 4.96,
+    "kata_per_menit_tanpa_jeda_paragraf": 169.4,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 2.97,
+    "sim_sampelC": 0.83,
+    "sim_sampelB": 0.823
+   },
+   {
+    "audio": "VTOP-B01",
+    "paragraf": 2,
+    "kata": 8,
+    "durasi_bicara_s": 3.0,
+    "kata_per_menit_tanpa_jeda_paragraf": 160.0,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.36,
+    "sim_sampelC": 0.808,
+    "sim_sampelB": 0.806
+   },
+   {
+    "audio": "VTOP-B01",
+    "paragraf": 3,
+    "kata": 12,
+    "durasi_bicara_s": 5.26,
+    "kata_per_menit_tanpa_jeda_paragraf": 136.9,
+    "f0_median_hz": 222.5,
+    "f0_sd_semitone": 3.8,
+    "sim_sampelC": 0.832,
+    "sim_sampelB": 0.834
+   },
+   {
+    "audio": "VTOP-B01",
+    "paragraf": 4,
+    "kata": 13,
+    "durasi_bicara_s": 4.84,
+    "kata_per_menit_tanpa_jeda_paragraf": 161.2,
+    "f0_median_hz": 219.9,
+    "f0_sd_semitone": 3.51,
+    "sim_sampelC": 0.86,
+    "sim_sampelB": 0.858
+   },
+   {
+    "audio": "VTOP-B01",
+    "paragraf": 5,
+    "kata": 21,
+    "durasi_bicara_s": 8.46,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.9,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 3.72,
+    "sim_sampelC": 0.869,
+    "sim_sampelB": 0.856
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T06:48:01+00:00",
+ "gen_seconds": 452.9,
+ "chunk_history": []
+}

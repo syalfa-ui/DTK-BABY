@@ -1,0 +1,79 @@
+[
+ {
+  "after": "pulang,",
+  "kind": "comma",
+  "pause_before_s": 0.3,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "asupan,",
+  "kind": "comma",
+  "pause_before_s": 0.37,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "umum,",
+  "kind": "comma",
+  "pause_before_s": 0.27,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "bayi.",
+  "kind": "paragraph",
+  "pause_before_s": 1.13,
+  "target_s": 0.625,
+  "pause_after_s": 0.625
+ },
+ {
+  "after": "kontrol.",
+  "kind": "paragraph",
+  "pause_before_s": 0.94,
+  "target_s": 0.662,
+  "pause_after_s": 0.662
+ },
+ {
+  "after": "bilirubin.",
+  "kind": "sentence",
+  "pause_before_s": 0.69,
+  "target_s": 0.417,
+  "pause_after_s": 0.417
+ },
+ {
+  "after": "medis.",
+  "kind": "paragraph",
+  "pause_before_s": 1.22,
+  "target_s": 0.637,
+  "pause_after_s": 0.637
+ },
+ {
+  "after": "menyusu,",
+  "kind": "comma",
+  "pause_before_s": 0.31,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "lemas,",
+  "kind": "comma",
+  "pause_before_s": 0.23,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "bahaya,",
+  "kind": "comma",
+  "pause_before_s": 0.22,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "pertolongan.",
+  "kind": "paragraph",
+  "pause_before_s": 1.17,
+  "target_s": 0.6,
+  "pause_after_s": 0.6
+ }
+]

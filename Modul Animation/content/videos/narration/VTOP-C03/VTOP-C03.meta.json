@@ -1,0 +1,249 @@
+{
+ "id": "VTOP-C03",
+ "type": "video",
+ "title": "Mengapa Menyusu Dapat Lebih Menantang?",
+ "module": "Cleft",
+ "batch": "batch03",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-C03.script.txt",
+  "spoken": "VTOP-C03.spoken.txt",
+  "source": {
+   "document": "Storyboard perbaikan PIC 22 Des 2026 (keputusan 5A/5B) di atas DTK_BABY Education Package v1.3",
+   "file": "content/videos/storyboard_fixes_20261222.json",
+   "sha256": "f22443d0a6dc6221322b518074e74a5d66273ae3fe023011a4269c2af8df7e50",
+   "field": "<VTOP>[].voiceover_seed (narasi per shot)",
+   "upstream": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   }
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-C03.mp3",
+   "bytes": 987885,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "a7ae667456e6f80156e5f986e81277a559de2f5b343b5a29f3469ea4e7fe7281"
+  },
+  "wav": {
+   "file": "VTOP-C03.wav",
+   "bytes": 3944780,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "b363d32b44251d96f1b728e479e5a0877d84cee967a00aeba939e06067c484ab",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-C03.words.json",
+  "pauses": "VTOP-C03.pauses.json",
+  "paragraphs": "VTOP-C03.paragraphs.json"
+ },
+ "duration_s": 41.09,
+ "words": 90,
+ "words_per_minute": 131.4,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Menyusu bukan soal kesalahan",
+   "first_word": 0,
+   "last_word": 14,
+   "start_ms": 820,
+   "end_ms": 6820
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Mengapa minum bisa sulit",
+   "first_word": 15,
+   "last_word": 32,
+   "start_ms": 7560,
+   "end_ms": 15060
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Cara minum khusus",
+   "first_word": 33,
+   "last_word": 48,
+   "start_ms": 15840,
+   "end_ms": 22680
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — ASI perah dan alat bantu",
+   "first_word": 49,
+   "last_word": 70,
+   "start_ms": 23460,
+   "end_ms": 32240
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Minta bantuan tim sejak awal",
+   "first_word": 71,
+   "last_word": 89,
+   "start_ms": 32900,
+   "end_ms": 40940
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.065,
+  "whisper_transcript": "Bayi dengan celah dapat mengalami kesulitan saat menyusu. Hal ini bukan karena bunda melakukan kesalahan. Celah bibir terutama memengaruhi pelekatan. Celah langit -langit menyulitkan bayi mengisap dan meningkatkan risiko susu masuk ke saluran napas. Pada celah langit -langit, menyusu langsung secara eksklusif sangat menantang, sehingga bayi biasanya memerlukan cara minum khusus. Bila menyusu langsung belum cukup, asiprah dapat diberikan dengan cangkir, sendok, botol, atau alat suntik tanpa jarum. Sesuai arahan tenaga kesehatan. Hubungi tim sejak hari -hari pertama. Bila bayi tersedak, sulit bernapas, atau tampak membiru, hentikan minum dan segera cari pertolongan. Terima kasih telah menonton!",
+  "pause_comma_s": [
+   0.15,
+   0.16,
+   0.16,
+   0.16,
+   0.15,
+   0.15,
+   0.17,
+   0.15,
+   0.15,
+   0.15
+  ],
+  "pause_sentence_s": [
+   0.39,
+   0.36,
+   0.37
+  ],
+  "pause_paragraph_s": [
+   0.65,
+   0.72,
+   0.65,
+   0.61
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 35,
+   "onset_err_ms_max": 80,
+   "first_word_vs_sound_ms": 60,
+   "last_word_vs_sound_ms": -120,
+   "fa_vs_whisper_start_ms_median": 90,
+   "low_score_words": [
+    {
+     "i": 15,
+     "text": "Celah",
+     "start_ms": 7560,
+     "end_ms": 7760,
+     "score": 0.267
+    },
+    {
+     "i": 48,
+     "text": "khusus.",
+     "start_ms": 22320,
+     "end_ms": 22680,
+     "score": 0.236
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.882,
+   "sim_sample_B": 0.882,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-C03",
+    "paragraf": 1,
+    "kata": 15,
+    "durasi_bicara_s": 6.0,
+    "kata_per_menit_tanpa_jeda_paragraf": 150.0,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 2.9,
+    "sim_sampelC": 0.832,
+    "sim_sampelB": 0.837
+   },
+   {
+    "audio": "VTOP-C03",
+    "paragraf": 2,
+    "kata": 18,
+    "durasi_bicara_s": 7.5,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.0,
+    "f0_median_hz": 241.2,
+    "f0_sd_semitone": 3.53,
+    "sim_sampelC": 0.828,
+    "sim_sampelB": 0.826
+   },
+   {
+    "audio": "VTOP-C03",
+    "paragraf": 3,
+    "kata": 16,
+    "durasi_bicara_s": 6.84,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.4,
+    "f0_median_hz": 246.8,
+    "f0_sd_semitone": 3.68,
+    "sim_sampelC": 0.84,
+    "sim_sampelB": 0.839
+   },
+   {
+    "audio": "VTOP-C03",
+    "paragraf": 4,
+    "kata": 22,
+    "durasi_bicara_s": 8.78,
+    "kata_per_menit_tanpa_jeda_paragraf": 150.3,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.71,
+    "sim_sampelC": 0.868,
+    "sim_sampelB": 0.867
+   },
+   {
+    "audio": "VTOP-C03",
+    "paragraf": 5,
+    "kata": 19,
+    "durasi_bicara_s": 8.04,
+    "kata_per_menit_tanpa_jeda_paragraf": 141.8,
+    "f0_median_hz": 251.1,
+    "f0_sd_semitone": 4.57,
+    "sim_sampelC": 0.855,
+    "sim_sampelB": 0.852
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T09:52:56+00:00",
+ "gen_seconds": 578.3,
+ "chunk_history": [
+  {
+   "chunk": 1,
+   "created_at": "20261222",
+   "reason": "PIC 22 Des 2026 (keputusan 5A): naskah baru VTOP-C03 tentang kesulitan menyusu (ART-C04, ART-X03); profil B v6 terkunci"
+  },
+  {
+   "chunk": 2,
+   "created_at": "20261222",
+   "reason": "PIC 22 Des 2026 (keputusan 5A): naskah baru VTOP-C03 tentang kesulitan menyusu (ART-C04, ART-X03); profil B v6 terkunci"
+  },
+  {
+   "chunk": 3,
+   "created_at": "20261222",
+   "reason": "PIC 22 Des 2026 (keputusan 5A): naskah baru VTOP-C03 tentang kesulitan menyusu (ART-C04, ART-X03); profil B v6 terkunci"
+  },
+  {
+   "chunk": 4,
+   "created_at": "20261222",
+   "reason": "PIC 22 Des 2026 (keputusan 5A): naskah baru VTOP-C03 tentang kesulitan menyusu (ART-C04, ART-X03); profil B v6 terkunci"
+  },
+  {
+   "chunk": 5,
+   "created_at": "20261222",
+   "reason": "PIC 22 Des 2026 (keputusan 5A): naskah baru VTOP-C03 tentang kesulitan menyusu (ART-C04, ART-X03); profil B v6 terkunci"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+[
+ {
+  "after": "skrining,",
+  "kind": "comma",
+  "pause_before_s": 0.45,
+  "target_s": 0.173,
+  "pause_after_s": 0.173
+ },
+ {
+  "after": "klinis.",
+  "kind": "paragraph",
+  "pause_before_s": 1.25,
+  "target_s": 0.662,
+  "pause_after_s": 0.662
+ },
+ {
+  "after": "foto.",
+  "kind": "sentence",
+  "pause_before_s": 0.72,
+  "target_s": 0.383,
+  "pause_after_s": 0.383
+ },
+ {
+  "after": "penelitian,",
+  "kind": "comma",
+  "pause_before_s": 0.21,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "dibandingkan.",
+  "kind": "paragraph",
+  "pause_before_s": 0.94,
+  "target_s": 0.65,
+  "pause_after_s": 0.65
+ },
+ {
+  "after": "dianalisis.",
+  "kind": "paragraph",
+  "pause_before_s": 1.24,
+  "target_s": 0.7,
+  "pause_after_s": 0.7
+ },
+ {
+  "after": "penelitian.",
+  "kind": "sentence",
+  "pause_before_s": 0.71,
+  "target_s": 0.4,
+  "pause_after_s": 0.4
+ },
+ {
+  "after": "ini.",
+  "kind": "paragraph",
+  "pause_before_s": 1.16,
+  "target_s": 0.7,
+  "pause_after_s": 0.7
+ },
+ {
+  "after": "pertolongan.",
+  "kind": "sentence",
+  "pause_before_s": 0.8,
+  "target_s": 0.408,
+  "pause_after_s": 0.408
+ }
+]

@@ -1,0 +1,262 @@
+{
+ "id": "VTOP-C02",
+ "type": "video",
+ "title": "Penyebab dan Faktor Risiko Celah Bibir dan Langit-Langit",
+ "module": "Cleft",
+ "batch": "batch03",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-C02.script.txt",
+  "spoken": "VTOP-C02.spoken.txt",
+  "source": {
+   "document": "Storyboard perbaikan PIC 22 Des 2026 (keputusan 5A/5B) di atas DTK_BABY Education Package v1.3",
+   "file": "content/videos/storyboard_fixes_20261222.json",
+   "sha256": "f22443d0a6dc6221322b518074e74a5d66273ae3fe023011a4269c2af8df7e50",
+   "field": "<VTOP>[].voiceover_seed (narasi per shot)",
+   "upstream": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   }
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-C02.mp3",
+   "bytes": 790893,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "6564241ca28abdbf08ba35c1fe739f7b75779bcca746c597569408f5861f9268"
+  },
+  "wav": {
+   "file": "VTOP-C02.wav",
+   "bytes": 3158636,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "0999bcf51ae4fb2bb7cb191367e861423ae8c2ea10dfba9051c9c46666cb1cc5",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-C02.words.json",
+  "pauses": "VTOP-C02.pauses.json",
+  "paragraphs": "VTOP-C02.paragraphs.json"
+ },
+ "duration_s": 32.9,
+ "words": 74,
+ "words_per_minute": 134.9,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Penyebabnya kompleks",
+   "first_word": 0,
+   "last_word": 13,
+   "start_ms": 560,
+   "end_ms": 5980
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Perkembangan wajah janin",
+   "first_word": 14,
+   "last_word": 30,
+   "start_ms": 6760,
+   "end_ms": 14080
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Faktor yang berkaitan",
+   "first_word": 31,
+   "last_word": 52,
+   "start_ms": 14740,
+   "end_ms": 22740
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Tidak menyalahkan keluarga",
+   "first_word": 53,
+   "last_word": 62,
+   "start_ms": 23520,
+   "end_ms": 27520
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Pesan penutup",
+   "first_word": 63,
+   "last_word": 73,
+   "start_ms": 28300,
+   "end_ms": 32760
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.0,
+  "whisper_transcript": "Celah bibir dan langit -langit terbentuk selama perkembangan janin dan biasanya berkaitan dengan banyak faktor. Struktur wajah berkembang dan menyatu pada masa awal kehamilan. Gangguan proses ini dapat berkontribusi pada terbentuknya celah. Faktor genetik dan beberapa faktor lingkungan dapat berkaitan dengan risiko. Penyebab pada satu bayi sering tidak dapat ditentukan hanya dari satu faktor. Informasi faktor risiko bukan dasar untuk menyalahkan ibu atau keluarga. Fokus keluarga adalah memahami kondisi bayi dan mendapatkan perawatan yang sesuai.",
+  "pause_comma_s": [
+   0.19
+  ],
+  "pause_sentence_s": [
+   0.39
+  ],
+  "pause_paragraph_s": [
+   0.74,
+   0.66,
+   0.7,
+   0.69
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 20,
+   "onset_err_ms_max": 60,
+   "first_word_vs_sound_ms": 10,
+   "last_word_vs_sound_ms": -30,
+   "fa_vs_whisper_start_ms_median": 80,
+   "low_score_words": [
+    {
+     "i": 54,
+     "text": "faktor",
+     "start_ms": 24180,
+     "end_ms": 24460,
+     "score": 0.33
+    },
+    {
+     "i": 63,
+     "text": "Fokus",
+     "start_ms": 28300,
+     "end_ms": 28600,
+     "score": 0.277
+    },
+    {
+     "i": 68,
+     "text": "bayi",
+     "start_ms": 30460,
+     "end_ms": 30640,
+     "score": 0.113
+    },
+    {
+     "i": 73,
+     "text": "sesuai.",
+     "start_ms": 32340,
+     "end_ms": 32760,
+     "score": 0.118
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.885,
+   "sim_sample_B": 0.884,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-C02",
+    "paragraf": 1,
+    "kata": 14,
+    "durasi_bicara_s": 5.42,
+    "kata_per_menit_tanpa_jeda_paragraf": 155.0,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 3.05,
+    "sim_sampelC": 0.829,
+    "sim_sampelB": 0.826
+   },
+   {
+    "audio": "VTOP-C02",
+    "paragraf": 2,
+    "kata": 17,
+    "durasi_bicara_s": 7.32,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.3,
+    "f0_median_hz": 214.9,
+    "f0_sd_semitone": 3.78,
+    "sim_sampelC": 0.836,
+    "sim_sampelB": 0.844
+   },
+   {
+    "audio": "VTOP-C02",
+    "paragraf": 3,
+    "kata": 22,
+    "durasi_bicara_s": 8.0,
+    "kata_per_menit_tanpa_jeda_paragraf": 165.0,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.43,
+    "sim_sampelC": 0.837,
+    "sim_sampelB": 0.83
+   },
+   {
+    "audio": "VTOP-C02",
+    "paragraf": 4,
+    "kata": 10,
+    "durasi_bicara_s": 4.0,
+    "kata_per_menit_tanpa_jeda_paragraf": 150.0,
+    "f0_median_hz": 249.0,
+    "f0_sd_semitone": 3.06,
+    "sim_sampelC": 0.795,
+    "sim_sampelB": 0.795
+   },
+   {
+    "audio": "VTOP-C02",
+    "paragraf": 5,
+    "kata": 11,
+    "durasi_bicara_s": 4.46,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.0,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.44,
+    "sim_sampelC": 0.863,
+    "sim_sampelB": 0.863
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T09:51:27+00:00",
+ "gen_seconds": 514.6,
+ "chunk_history": [
+  {
+   "chunk": 1,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C03",
+   "from_chunk": 1,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  },
+  {
+   "chunk": 2,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C03",
+   "from_chunk": 2,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  },
+  {
+   "chunk": 3,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C03",
+   "from_chunk": 3,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  },
+  {
+   "chunk": 4,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C03",
+   "from_chunk": 4,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  },
+  {
+   "chunk": 5,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C03",
+   "from_chunk": 5,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "id": "VTOP-B06",
+ "type": "video",
+ "title": "Bagaimana TcB dan TSB Memeriksa Bilirubin?",
+ "module": "Bilirubin",
+ "batch": "batch01",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-B06.script.txt",
+  "spoken": "VTOP-B06.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-B06.mp3",
+   "bytes": 775917,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "e26b5cc70283ca89098c5f3e442680c6a81b8dc7a40abaa1023f82fbd5229e01"
+  },
+  "wav": {
+   "file": "VTOP-B06.wav",
+   "bytes": 3097196,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "8221a257b7b5e7b7cf42020935fd44f1c6acc293634ce9ab62ef9500a7e3061a",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-B06.words.json",
+  "pauses": "VTOP-B06.pauses.json",
+  "paragraphs": "VTOP-B06.paragraphs.json"
+ },
+ "duration_s": 32.26,
+ "words": 65,
+ "words_per_minute": 120.9,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Pertanyaan tentang pemeriksaan (00:00–00:42)",
+   "first_word": 0,
+   "last_word": 17,
+   "start_ms": 840,
+   "end_ms": 8580
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — TcB melalui kulit (00:42–01:24)",
+   "first_word": 18,
+   "last_word": 26,
+   "start_ms": 9380,
+   "end_ms": 13480
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — TSB melalui darah (01:24–02:06)",
+   "first_word": 27,
+   "last_word": 38,
+   "start_ms": 14220,
+   "end_ms": 19140
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Mengapa hasil dapat ditindaklanjuti (02:06–02:48)",
+   "first_word": 39,
+   "last_word": 52,
+   "start_ms": 19920,
+   "end_ms": 26460
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Pesan penutup (02:48–03:30)",
+   "first_word": 53,
+   "last_word": 64,
+   "start_ms": 27140,
+   "end_ms": 32060
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.082,
+  "whisper_transcript": "Ada pemeriksaan yang membantu tenaga kesehatan menilai kadar bilirubin. Dua istilah yang sering dijumpai adalah TCB dan TSB. TCB memperkirakan kadar bilirubin melalui kulit menggunakan alat khusus. TSB mengukur bilirubin dari sampel darah dan digunakan saat pemeriksaan serum diperlukan. Pemilihan pemeriksaan dan tindak lanjut mempertimbangkan usia bayi, hasil, faktor risiko, dan penilaian klinis. Bunda dapat meminta tenaga kesehatan menjelaskan tujuan pemeriksaan dan apa langkah berikutnya.",
+  "pause_comma_s": [
+   0.19,
+   0.15,
+   0.15
+  ],
+  "pause_sentence_s": [
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.67,
+   0.67,
+   0.71,
+   0.6
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 10,
+   "onset_err_ms_max": 90,
+   "first_word_vs_sound_ms": 30,
+   "last_word_vs_sound_ms": -100,
+   "fa_vs_whisper_start_ms_median": 80,
+   "low_score_words": [
+    {
+     "i": 15,
+     "text": "TcB",
+     "start_ms": 7500,
+     "end_ms": 7840,
+     "score": 0.291
+    },
+    {
+     "i": 17,
+     "text": "TSB.",
+     "start_ms": 8220,
+     "end_ms": 8580,
+     "score": 0.232
+    },
+    {
+     "i": 26,
+     "text": "khusus.",
+     "start_ms": 13120,
+     "end_ms": 13480,
+     "score": 0.39
+    },
+    {
+     "i": 28,
+     "text": "mengukur",
+     "start_ms": 14720,
+     "end_ms": 15100,
+     "score": 0.356
+    },
+    {
+     "i": 46,
+     "text": "bayi,",
+     "start_ms": 23280,
+     "end_ms": 23440,
+     "score": 0.212
+    },
+    {
+     "i": 48,
+     "text": "faktor",
+     "start_ms": 24380,
+     "end_ms": 24660,
+     "score": 0.149
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.902,
+   "sim_sample_B": 0.901,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-B06",
+    "paragraf": 1,
+    "kata": 18,
+    "durasi_bicara_s": 7.74,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.5,
+    "f0_median_hz": 234.3,
+    "f0_sd_semitone": 3.53,
+    "sim_sampelC": 0.856,
+    "sim_sampelB": 0.856
+   },
+   {
+    "audio": "VTOP-B06",
+    "paragraf": 2,
+    "kata": 9,
+    "durasi_bicara_s": 4.1,
+    "kata_per_menit_tanpa_jeda_paragraf": 131.7,
+    "f0_median_hz": 222.5,
+    "f0_sd_semitone": 3.08,
+    "sim_sampelC": 0.806,
+    "sim_sampelB": 0.797
+   },
+   {
+    "audio": "VTOP-B06",
+    "paragraf": 3,
+    "kata": 12,
+    "durasi_bicara_s": 4.92,
+    "kata_per_menit_tanpa_jeda_paragraf": 146.3,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.03,
+    "sim_sampelC": 0.829,
+    "sim_sampelB": 0.832
+   },
+   {
+    "audio": "VTOP-B06",
+    "paragraf": 4,
+    "kata": 14,
+    "durasi_bicara_s": 6.54,
+    "kata_per_menit_tanpa_jeda_paragraf": 128.4,
+    "f0_median_hz": 252.6,
+    "f0_sd_semitone": 3.65,
+    "sim_sampelC": 0.843,
+    "sim_sampelB": 0.85
+   },
+   {
+    "audio": "VTOP-B06",
+    "paragraf": 5,
+    "kata": 12,
+    "durasi_bicara_s": 4.92,
+    "kata_per_menit_tanpa_jeda_paragraf": 146.3,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 2.17,
+    "sim_sampelC": 0.859,
+    "sim_sampelB": 0.859
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T07:22:26+00:00",
+ "gen_seconds": 524.0,
+ "chunk_history": [
+  {
+   "chunk": 2,
+   "replaced_at": "20261222071909",
+   "old_spoken_text": "te-ce-be memperkirakan kadar bilirubin melalui kulit menggunakan alat khusus.",
+   "old_file": "replaced/20261222071909_VTOP-B06.BUMILIY-VOICE-VIDEO-B.chunk02.wav",
+   "reason": "acronym at paragraph start: about 1 s of non-words before it (Whisper: 'Magra Peita'); spoken form now capitalised"
+  },
+  {
+   "chunk": 3,
+   "replaced_at": "20261222071909",
+   "old_spoken_text": "te-es-be mengukur bilirubin dari sampel darah dan digunakan saat pemeriksaan serum diperlukan.",
+   "old_file": "replaced/20261222071909_VTOP-B06.BUMILIY-VOICE-VIDEO-B.chunk03.wav",
+   "reason": "acronym at paragraph start: non-words before it (Whisper: 'Marhat'); spoken form now capitalised"
+  }
+ ]
+}

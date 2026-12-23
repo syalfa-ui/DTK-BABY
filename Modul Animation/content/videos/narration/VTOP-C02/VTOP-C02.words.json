@@ -1,0 +1,526 @@
+{
+ "profile_id": "BUMILIY-VOICE-VIDEO-B",
+ "audio": "VTOP-C02.mp3",
+ "sample_rate": 48000,
+ "aligner": "CTC forced alignment, indonesian-nlp/wav2vec2-large-xlsr-indonesian (20 ms frames)",
+ "words": [
+  {
+   "i": 0,
+   "text": "Celah",
+   "start_ms": 560,
+   "end_ms": 760,
+   "score": 0.716
+  },
+  {
+   "i": 1,
+   "text": "bibir",
+   "start_ms": 840,
+   "end_ms": 1120,
+   "score": 0.999
+  },
+  {
+   "i": 2,
+   "text": "dan",
+   "start_ms": 1220,
+   "end_ms": 1320,
+   "score": 0.949
+  },
+  {
+   "i": 3,
+   "text": "langit-langit",
+   "start_ms": 1400,
+   "end_ms": 1900,
+   "score": 0.936
+  },
+  {
+   "i": 4,
+   "text": "terbentuk",
+   "start_ms": 1960,
+   "end_ms": 2360,
+   "score": 0.995
+  },
+  {
+   "i": 5,
+   "text": "selama",
+   "start_ms": 2420,
+   "end_ms": 2700,
+   "score": 0.981
+  },
+  {
+   "i": 6,
+   "text": "perkembangan",
+   "start_ms": 2760,
+   "end_ms": 3220,
+   "score": 0.988
+  },
+  {
+   "i": 7,
+   "text": "janin",
+   "start_ms": 3320,
+   "end_ms": 3580,
+   "score": 0.765
+  },
+  {
+   "i": 8,
+   "text": "dan",
+   "start_ms": 3660,
+   "end_ms": 3780,
+   "score": 0.999
+  },
+  {
+   "i": 9,
+   "text": "biasanya",
+   "start_ms": 3860,
+   "end_ms": 4320,
+   "score": 0.946
+  },
+  {
+   "i": 10,
+   "text": "berkaitan",
+   "start_ms": 4400,
+   "end_ms": 4860,
+   "score": 0.997
+  },
+  {
+   "i": 11,
+   "text": "dengan",
+   "start_ms": 4940,
+   "end_ms": 5140,
+   "score": 0.974
+  },
+  {
+   "i": 12,
+   "text": "banyak",
+   "start_ms": 5240,
+   "end_ms": 5520,
+   "score": 0.999
+  },
+  {
+   "i": 13,
+   "text": "faktor.",
+   "start_ms": 5600,
+   "end_ms": 5980,
+   "score": 0.958
+  },
+  {
+   "i": 14,
+   "text": "Struktur",
+   "start_ms": 6760,
+   "end_ms": 7200,
+   "score": 0.98
+  },
+  {
+   "i": 15,
+   "text": "wajah",
+   "start_ms": 7260,
+   "end_ms": 7520,
+   "score": 0.564
+  },
+  {
+   "i": 16,
+   "text": "berkembang",
+   "start_ms": 7580,
+   "end_ms": 8040,
+   "score": 0.961
+  },
+  {
+   "i": 17,
+   "text": "dan",
+   "start_ms": 8120,
+   "end_ms": 8220,
+   "score": 0.91
+  },
+  {
+   "i": 18,
+   "text": "menyatu",
+   "start_ms": 8280,
+   "end_ms": 8620,
+   "score": 0.944
+  },
+  {
+   "i": 19,
+   "text": "pada",
+   "start_ms": 8760,
+   "end_ms": 8940,
+   "score": 1.0
+  },
+  {
+   "i": 20,
+   "text": "masa",
+   "start_ms": 9020,
+   "end_ms": 9240,
+   "score": 0.983
+  },
+  {
+   "i": 21,
+   "text": "awal",
+   "start_ms": 9320,
+   "end_ms": 9540,
+   "score": 0.939
+  },
+  {
+   "i": 22,
+   "text": "kehamilan.",
+   "start_ms": 9600,
+   "end_ms": 10080,
+   "score": 0.947
+  },
+  {
+   "i": 23,
+   "text": "Gangguan",
+   "start_ms": 10620,
+   "end_ms": 11020,
+   "score": 0.977
+  },
+  {
+   "i": 24,
+   "text": "proses",
+   "start_ms": 11080,
+   "end_ms": 11380,
+   "score": 0.953
+  },
+  {
+   "i": 25,
+   "text": "ini",
+   "start_ms": 11460,
+   "end_ms": 11600,
+   "score": 0.999
+  },
+  {
+   "i": 26,
+   "text": "dapat",
+   "start_ms": 11740,
+   "end_ms": 11960,
+   "score": 1.0
+  },
+  {
+   "i": 27,
+   "text": "berkontribusi",
+   "start_ms": 12040,
+   "end_ms": 12760,
+   "score": 0.998
+  },
+  {
+   "i": 28,
+   "text": "pada",
+   "start_ms": 12900,
+   "end_ms": 13080,
+   "score": 1.0
+  },
+  {
+   "i": 29,
+   "text": "terbentuknya",
+   "start_ms": 13160,
+   "end_ms": 13740,
+   "score": 0.986
+  },
+  {
+   "i": 30,
+   "text": "celah.",
+   "start_ms": 13840,
+   "end_ms": 14080,
+   "score": 0.733
+  },
+  {
+   "i": 31,
+   "text": "Faktor",
+   "start_ms": 14740,
+   "end_ms": 15060,
+   "score": 0.918
+  },
+  {
+   "i": 32,
+   "text": "genetik",
+   "start_ms": 15140,
+   "end_ms": 15580,
+   "score": 0.952
+  },
+  {
+   "i": 33,
+   "text": "dan",
+   "start_ms": 15680,
+   "end_ms": 15800,
+   "score": 1.0
+  },
+  {
+   "i": 34,
+   "text": "beberapa",
+   "start_ms": 15860,
+   "end_ms": 16260,
+   "score": 0.998
+  },
+  {
+   "i": 35,
+   "text": "faktor",
+   "start_ms": 16340,
+   "end_ms": 16600,
+   "score": 0.989
+  },
+  {
+   "i": 36,
+   "text": "lingkungan",
+   "start_ms": 16640,
+   "end_ms": 17060,
+   "score": 0.761
+  },
+  {
+   "i": 37,
+   "text": "dapat",
+   "start_ms": 17160,
+   "end_ms": 17380,
+   "score": 0.999
+  },
+  {
+   "i": 38,
+   "text": "berkaitan",
+   "start_ms": 17440,
+   "end_ms": 17940,
+   "score": 0.989
+  },
+  {
+   "i": 39,
+   "text": "dengan",
+   "start_ms": 18020,
+   "end_ms": 18200,
+   "score": 0.994
+  },
+  {
+   "i": 40,
+   "text": "risiko;",
+   "start_ms": 18260,
+   "end_ms": 18580,
+   "score": 0.916
+  },
+  {
+   "i": 41,
+   "text": "penyebab",
+   "start_ms": 18920,
+   "end_ms": 19280,
+   "score": 0.934
+  },
+  {
+   "i": 42,
+   "text": "pada",
+   "start_ms": 19360,
+   "end_ms": 19520,
+   "score": 0.995
+  },
+  {
+   "i": 43,
+   "text": "satu",
+   "start_ms": 19600,
+   "end_ms": 19800,
+   "score": 0.949
+  },
+  {
+   "i": 44,
+   "text": "bayi",
+   "start_ms": 19900,
+   "end_ms": 20060,
+   "score": 0.983
+  },
+  {
+   "i": 45,
+   "text": "sering",
+   "start_ms": 20180,
+   "end_ms": 20360,
+   "score": 1.0
+  },
+  {
+   "i": 46,
+   "text": "tidak",
+   "start_ms": 20440,
+   "end_ms": 20600,
+   "score": 0.961
+  },
+  {
+   "i": 47,
+   "text": "dapat",
+   "start_ms": 20660,
+   "end_ms": 20900,
+   "score": 0.993
+  },
+  {
+   "i": 48,
+   "text": "ditentukan",
+   "start_ms": 20960,
+   "end_ms": 21460,
+   "score": 0.996
+  },
+  {
+   "i": 49,
+   "text": "hanya",
+   "start_ms": 21560,
+   "end_ms": 21780,
+   "score": 1.0
+  },
+  {
+   "i": 50,
+   "text": "dari",
+   "start_ms": 21860,
+   "end_ms": 22020,
+   "score": 0.997
+  },
+  {
+   "i": 51,
+   "text": "satu",
+   "start_ms": 22100,
+   "end_ms": 22280,
+   "score": 1.0
+  },
+  {
+   "i": 52,
+   "text": "faktor.",
+   "start_ms": 22380,
+   "end_ms": 22740,
+   "score": 1.0
+  },
+  {
+   "i": 53,
+   "text": "Informasi",
+   "start_ms": 23520,
+   "end_ms": 24080,
+   "score": 0.936
+  },
+  {
+   "i": 54,
+   "text": "faktor",
+   "start_ms": 24180,
+   "end_ms": 24460,
+   "score": 0.33
+  },
+  {
+   "i": 55,
+   "text": "risiko",
+   "start_ms": 24480,
+   "end_ms": 24840,
+   "score": 0.998
+  },
+  {
+   "i": 56,
+   "text": "bukan",
+   "start_ms": 24980,
+   "end_ms": 25220,
+   "score": 0.983
+  },
+  {
+   "i": 57,
+   "text": "dasar",
+   "start_ms": 25280,
+   "end_ms": 25560,
+   "score": 0.999
+  },
+  {
+   "i": 58,
+   "text": "untuk",
+   "start_ms": 25660,
+   "end_ms": 25860,
+   "score": 0.876
+  },
+  {
+   "i": 59,
+   "text": "menyalahkan",
+   "start_ms": 25900,
+   "end_ms": 26420,
+   "score": 0.984
+  },
+  {
+   "i": 60,
+   "text": "ibu",
+   "start_ms": 26520,
+   "end_ms": 26700,
+   "score": 0.999
+  },
+  {
+   "i": 61,
+   "text": "atau",
+   "start_ms": 26820,
+   "end_ms": 27040,
+   "score": 0.942
+  },
+  {
+   "i": 62,
+   "text": "keluarga.",
+   "start_ms": 27100,
+   "end_ms": 27520,
+   "score": 0.998
+  },
+  {
+   "i": 63,
+   "text": "Fokus",
+   "start_ms": 28300,
+   "end_ms": 28600,
+   "score": 0.277
+  },
+  {
+   "i": 64,
+   "text": "keluarga",
+   "start_ms": 28680,
+   "end_ms": 29060,
+   "score": 0.957
+  },
+  {
+   "i": 65,
+   "text": "adalah",
+   "start_ms": 29160,
+   "end_ms": 29440,
+   "score": 1.0
+  },
+  {
+   "i": 66,
+   "text": "memahami",
+   "start_ms": 29500,
+   "end_ms": 29920,
+   "score": 0.936
+  },
+  {
+   "i": 67,
+   "text": "kondisi",
+   "start_ms": 30020,
+   "end_ms": 30360,
+   "score": 1.0
+  },
+  {
+   "i": 68,
+   "text": "bayi",
+   "start_ms": 30460,
+   "end_ms": 30640,
+   "score": 0.113
+  },
+  {
+   "i": 69,
+   "text": "dan",
+   "start_ms": 30820,
+   "end_ms": 30940,
+   "score": 0.988
+  },
+  {
+   "i": 70,
+   "text": "mendapatkan",
+   "start_ms": 30980,
+   "end_ms": 31560,
+   "score": 0.971
+  },
+  {
+   "i": 71,
+   "text": "perawatan",
+   "start_ms": 31640,
+   "end_ms": 32100,
+   "score": 0.999
+  },
+  {
+   "i": 72,
+   "text": "yang",
+   "start_ms": 32180,
+   "end_ms": 32300,
+   "score": 0.976
+  },
+  {
+   "i": 73,
+   "text": "sesuai.",
+   "start_ms": 32340,
+   "end_ms": 32760,
+   "score": 0.118
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+[
+ {
+  "after": "indikasi.",
+  "kind": "paragraph",
+  "pause_before_s": 0.94,
+  "target_s": 0.738,
+  "pause_after_s": 0.738
+ },
+ {
+  "after": "tubuh.",
+  "kind": "paragraph",
+  "pause_before_s": 0.98,
+  "target_s": 0.725,
+  "pause_after_s": 0.725
+ },
+ {
+  "after": "fototerapi,",
+  "kind": "comma",
+  "pause_before_s": 0.23,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "kesehatan.",
+  "kind": "paragraph",
+  "pause_before_s": 1.17,
+  "target_s": 0.675,
+  "pause_after_s": 0.675
+ },
+ {
+  "after": "terapi,",
+  "kind": "comma",
+  "pause_before_s": 0.49,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "pemantauan,",
+  "kind": "comma",
+  "pause_before_s": 0.21,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "bayi.",
+  "kind": "paragraph",
+  "pause_before_s": 1.14,
+  "target_s": 0.637,
+  "pause_after_s": 0.637
+ },
+ {
+  "after": "medis.",
+  "kind": "sentence",
+  "pause_before_s": 0.79,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ }
+]

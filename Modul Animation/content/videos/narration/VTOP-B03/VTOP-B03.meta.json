@@ -1,0 +1,246 @@
+{
+ "id": "VTOP-B03",
+ "type": "video",
+ "title": "Penyebab dan Faktor Risiko Bayi Kuning",
+ "module": "Bilirubin",
+ "batch": "batch01",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-B03.script.txt",
+  "spoken": "VTOP-B03.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-B03.mp3",
+   "bytes": 820269,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "54281b7f1dd074fa938021e93abd38fff9d430fce96b3384f64fb9d6921abf47"
+  },
+  "wav": {
+   "file": "VTOP-B03.wav",
+   "bytes": 3275468,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "04ef7c711ffa734f782d04971ab313d24da24fba264d1ce60ae913978613f57b",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-B03.words.json",
+  "pauses": "VTOP-B03.pauses.json",
+  "paragraphs": "VTOP-B03.paragraphs.json"
+ },
+ "duration_s": 34.12,
+ "words": 71,
+ "words_per_minute": 124.9,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Pembuka: tidak semua bayi sama (00:00–00:42)",
+   "first_word": 0,
+   "last_word": 15,
+   "start_ms": 780,
+   "end_ms": 7560
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Usia gestasi dan kondisi lahir (00:42–01:24)",
+   "first_word": 16,
+   "last_word": 28,
+   "start_ms": 8280,
+   "end_ms": 13620
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Faktor darah dan kondisi medis (01:24–02:06)",
+   "first_word": 29,
+   "last_word": 46,
+   "start_ms": 14420,
+   "end_ms": 22120
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Riwayat dan pengamatan (02:06–02:48)",
+   "first_word": 47,
+   "last_word": 59,
+   "start_ms": 22940,
+   "end_ms": 28240
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Pesan utama (02:48–03:30)",
+   "first_word": 60,
+   "last_word": 70,
+   "start_ms": 28920,
+   "end_ms": 33880
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.014,
+  "whisper_transcript": "Penyebab dan faktor risiko bayi kuning dapat berbeda. Karena itu, setiap bayi perlu dinilai berdasarkan kondisinya. Kelahiran prematur merupakan salah satu faktor yang dapat meningkatkan perhatian terhadap risiko ikterus. Perbedaan golongan darah ibu dan bayi serta kondisi medis tertentu dapat berperan. Riwayat perlu disampaikan kepada tenaga kesehatan. Jatat informasi yang diketahui. Jika ada hal yang tidak diketahui, sampaikan apa adanya. Faktor risiko bukan diagnosis, penilaian dan pemeriksaan ditentukan sesuai kondisi bayi.",
+  "pause_comma_s": [
+   0.15,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.39,
+   0.43,
+   0.36,
+   0.36
+  ],
+  "pause_paragraph_s": [
+   0.64,
+   0.72,
+   0.63,
+   0.6
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 40,
+   "onset_err_ms_max": 90,
+   "first_word_vs_sound_ms": 0,
+   "last_word_vs_sound_ms": -140,
+   "fa_vs_whisper_start_ms_median": 80,
+   "low_score_words": [
+    {
+     "i": 4,
+     "text": "bayi",
+     "start_ms": 2340,
+     "end_ms": 2480,
+     "score": 0.325
+    },
+    {
+     "i": 28,
+     "text": "ikterus.",
+     "start_ms": 13260,
+     "end_ms": 13620,
+     "score": 0.19
+    },
+    {
+     "i": 41,
+     "text": "Riwayat",
+     "start_ms": 19400,
+     "end_ms": 19820,
+     "score": 0.471
+    },
+    {
+     "i": 47,
+     "text": "Catat",
+     "start_ms": 22940,
+     "end_ms": 23260,
+     "score": 0.352
+    },
+    {
+     "i": 60,
+     "text": "Faktor",
+     "start_ms": 28920,
+     "end_ms": 29180,
+     "score": 0.253
+    },
+    {
+     "i": 70,
+     "text": "bayi.",
+     "start_ms": 33700,
+     "end_ms": 33880,
+     "score": 0.176
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.906,
+   "sim_sample_B": 0.908,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-B03",
+    "paragraf": 1,
+    "kata": 16,
+    "durasi_bicara_s": 6.78,
+    "kata_per_menit_tanpa_jeda_paragraf": 141.6,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.38,
+    "sim_sampelC": 0.854,
+    "sim_sampelB": 0.853
+   },
+   {
+    "audio": "VTOP-B03",
+    "paragraf": 2,
+    "kata": 13,
+    "durasi_bicara_s": 5.34,
+    "kata_per_menit_tanpa_jeda_paragraf": 146.1,
+    "f0_median_hz": 248.3,
+    "f0_sd_semitone": 3.2,
+    "sim_sampelC": 0.856,
+    "sim_sampelB": 0.85
+   },
+   {
+    "audio": "VTOP-B03",
+    "paragraf": 3,
+    "kata": 18,
+    "durasi_bicara_s": 7.7,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.3,
+    "f0_median_hz": 245.4,
+    "f0_sd_semitone": 3.66,
+    "sim_sampelC": 0.856,
+    "sim_sampelB": 0.858
+   },
+   {
+    "audio": "VTOP-B03",
+    "paragraf": 4,
+    "kata": 13,
+    "durasi_bicara_s": 5.3,
+    "kata_per_menit_tanpa_jeda_paragraf": 147.2,
+    "f0_median_hz": 244.0,
+    "f0_sd_semitone": 3.82,
+    "sim_sampelC": 0.859,
+    "sim_sampelB": 0.86
+   },
+   {
+    "audio": "VTOP-B03",
+    "paragraf": 5,
+    "kata": 11,
+    "durasi_bicara_s": 4.96,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.1,
+    "f0_median_hz": 252.6,
+    "f0_sd_semitone": 3.46,
+    "sim_sampelC": 0.809,
+    "sim_sampelB": 0.82
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T07:20:16+00:00",
+ "gen_seconds": 507.4,
+ "chunk_history": [
+  {
+   "chunk": 4,
+   "replaced_at": "20261222071909",
+   "old_spoken_text": "Catat informasi yang diketahui. Jika ada hal yang tidak diketahui, sampaikan apa adanya.",
+   "old_file": "replaced/20261222071909_VTOP-B03.BUMILIY-VOICE-VIDEO-B.chunk04.wav",
+   "reason": "'Catat' read with k (Whisper: 'Katat'); spoken form now lower case"
+  }
+ ]
+}

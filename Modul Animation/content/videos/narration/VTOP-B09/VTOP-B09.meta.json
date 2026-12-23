@@ -1,0 +1,215 @@
+{
+ "id": "VTOP-B09",
+ "type": "video",
+ "title": "Mengenal Fototerapi",
+ "module": "Bilirubin",
+ "batch": "batch01",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-B09.script.txt",
+  "spoken": "VTOP-B09.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-B09.mp3",
+   "bytes": 731565,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "82526628229a1b2f4638242943abe97fba27e6949fca5c6385b4060216263cf0"
+  },
+  "wav": {
+   "file": "VTOP-B09.wav",
+   "bytes": 2920076,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "6c7129516e5445c38193b75f1edc2438707add4ddf0afe28454db905aad7cc3b",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-B09.words.json",
+  "pauses": "VTOP-B09.pauses.json",
+  "paragraphs": "VTOP-B09.paragraphs.json"
+ },
+ "duration_s": 30.42,
+ "words": 61,
+ "words_per_minute": 120.3,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Mengenal cahaya terapi (00:00–00:42)",
+   "first_word": 0,
+   "last_word": 13,
+   "start_ms": 760,
+   "end_ms": 6340
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Bagaimana cahaya bekerja (00:42–01:24)",
+   "first_word": 14,
+   "last_word": 26,
+   "start_ms": 7200,
+   "end_ms": 12260
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Perawatan dipantau (01:24–02:06)",
+   "first_word": 27,
+   "last_word": 37,
+   "start_ms": 13060,
+   "end_ms": 18060
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Peran orang tua (02:06–02:48)",
+   "first_word": 38,
+   "last_word": 50,
+   "start_ms": 18880,
+   "end_ms": 24240
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Bukan sinar matahari (02:48–03:30)",
+   "first_word": 51,
+   "last_word": 60,
+   "start_ms": 25060,
+   "end_ms": 30220
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.033,
+  "whisper_transcript": "Fototerapi adalah salah satu penanganan medis untuk menurunkan bilirubin pada bayi yang memenuhi indikasi. Cahaya pada fototerapi membantu mengubah bilirubin menjadi bentuk yang lebih mudah dikeluarkan tubuh. Selama fototerapi, kondisi bayi dan respons perawatan dipantau oleh tenaga kesehatan. Bunda dapat bertanya tentang tujuan terapi, pemantauan, dan cara tetap mendukung kebutuhan bayi. Menjemur bayi bukan pengganti fototerapi medis. Ikuti rekomendasi tenaga kesehatan. Terima kasih.",
+  "pause_comma_s": [
+   0.16,
+   0.18,
+   0.16
+  ],
+  "pause_sentence_s": [
+   0.36
+  ],
+  "pause_paragraph_s": [
+   0.74,
+   0.72,
+   0.68,
+   0.64
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 20,
+   "onset_err_ms_max": 90,
+   "first_word_vs_sound_ms": 0,
+   "last_word_vs_sound_ms": -100,
+   "fa_vs_whisper_start_ms_median": 90,
+   "low_score_words": [
+    {
+     "i": 50,
+     "text": "bayi.",
+     "start_ms": 24060,
+     "end_ms": 24240,
+     "score": 0.218
+    },
+    {
+     "i": 51,
+     "text": "Menjemur",
+     "start_ms": 25060,
+     "end_ms": 25500,
+     "score": 0.277
+    },
+    {
+     "i": 60,
+     "text": "kesehatan.",
+     "start_ms": 29660,
+     "end_ms": 30220,
+     "score": 0.416
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.878,
+   "sim_sample_B": 0.872,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-B09",
+    "paragraf": 1,
+    "kata": 14,
+    "durasi_bicara_s": 5.58,
+    "kata_per_menit_tanpa_jeda_paragraf": 150.5,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 2.99,
+    "sim_sampelC": 0.813,
+    "sim_sampelB": 0.812
+   },
+   {
+    "audio": "VTOP-B09",
+    "paragraf": 2,
+    "kata": 13,
+    "durasi_bicara_s": 5.06,
+    "kata_per_menit_tanpa_jeda_paragraf": 154.2,
+    "f0_median_hz": 222.5,
+    "f0_sd_semitone": 2.98,
+    "sim_sampelC": 0.846,
+    "sim_sampelB": 0.837
+   },
+   {
+    "audio": "VTOP-B09",
+    "paragraf": 3,
+    "kata": 11,
+    "durasi_bicara_s": 5.0,
+    "kata_per_menit_tanpa_jeda_paragraf": 132.0,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 2.88,
+    "sim_sampelC": 0.825,
+    "sim_sampelB": 0.823
+   },
+   {
+    "audio": "VTOP-B09",
+    "paragraf": 4,
+    "kata": 13,
+    "durasi_bicara_s": 5.36,
+    "kata_per_menit_tanpa_jeda_paragraf": 145.5,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.33,
+    "sim_sampelC": 0.777,
+    "sim_sampelB": 0.765
+   },
+   {
+    "audio": "VTOP-B09",
+    "paragraf": 5,
+    "kata": 10,
+    "durasi_bicara_s": 5.16,
+    "kata_per_menit_tanpa_jeda_paragraf": 116.3,
+    "f0_median_hz": 237.0,
+    "f0_sd_semitone": 3.77,
+    "sim_sampelC": 0.76,
+    "sim_sampelB": 0.755
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T06:57:07+00:00",
+ "gen_seconds": 517.6,
+ "chunk_history": []
+}

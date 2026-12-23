@@ -1,0 +1,213 @@
+{
+ "id": "VTOP-B08",
+ "type": "video",
+ "title": "Memahami Rapor dan Menyiapkan Kontrol",
+ "module": "Bilirubin",
+ "batch": "batch01",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-B08.script.txt",
+  "spoken": "VTOP-B08.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-B08.mp3",
+   "bytes": 832941,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "b01b4dc60f224941a19934187aa96d98c3863e426acff3851bfbf1ba63ba3f8e"
+  },
+  "wav": {
+   "file": "VTOP-B08.wav",
+   "bytes": 3326828,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "5070d9a8a3a46bdee55f5df5ef874a6004722781aceaf69066e99037cbfae864",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-B08.words.json",
+  "pauses": "VTOP-B08.pauses.json",
+  "paragraphs": "VTOP-B08.paragraphs.json"
+ },
+ "duration_s": 34.65,
+ "words": 71,
+ "words_per_minute": 122.9,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Menerima rapor (00:00–00:42)",
+   "first_word": 0,
+   "last_word": 11,
+   "start_ms": 800,
+   "end_ms": 6720
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Bagian-bagian rapor (00:42–01:24)",
+   "first_word": 12,
+   "last_word": 24,
+   "start_ms": 7440,
+   "end_ms": 13080
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Jangan menafsirkan sendiri (01:24–02:06)",
+   "first_word": 25,
+   "last_word": 40,
+   "start_ms": 13720,
+   "end_ms": 20020
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Menyiapkan kontrol (02:06–02:48)",
+   "first_word": 41,
+   "last_word": 53,
+   "start_ms": 20880,
+   "end_ms": 26380
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Tindak lanjut (02:48–03:30)",
+   "first_word": 54,
+   "last_word": 70,
+   "start_ms": 27120,
+   "end_ms": 34440
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.0,
+  "whisper_transcript": "Rapor membantu menyimpan informasi pemeriksaan, tetapi perlu dibaca bersama penjelasan tenaga kesehatan. Perhatikan tanggal, usia bayi saat pemeriksaan, metode yang digunakan, dan catatan tindak lanjut. Makna hasil tidak ditentukan dari satu angka saja. Tenaga kesehatan menilainya sesuai usia dan kondisi bayi. Siapkan buku KIA, hasil pemeriksaan, catatan bayi, dan pertanyaan yang ingin Bunda sampaikan. Ikuti jadwal kontrol dan arahan yang diberikan. Hubungi fasilitas bila kondisi bayi berubah atau muncul tanda bahaya.",
+  "pause_comma_s": [
+   0.16,
+   0.15,
+   0.16,
+   0.15,
+   0.15,
+   0.15,
+   0.15
+  ],
+  "pause_sentence_s": [
+   0.39,
+   0.38
+  ],
+  "pause_paragraph_s": [
+   0.66,
+   0.61,
+   0.66,
+   0.64
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 25,
+   "onset_err_ms_max": 100,
+   "first_word_vs_sound_ms": 70,
+   "last_word_vs_sound_ms": -110,
+   "fa_vs_whisper_start_ms_median": 80,
+   "low_score_words": [
+    {
+     "i": 31,
+     "text": "angka",
+     "start_ms": 15860,
+     "end_ms": 16060,
+     "score": 0.295
+    },
+    {
+     "i": 40,
+     "text": "bayi.",
+     "start_ms": 19820,
+     "end_ms": 20020,
+     "score": 0.289
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.907,
+   "sim_sample_B": 0.908,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-B08",
+    "paragraf": 1,
+    "kata": 12,
+    "durasi_bicara_s": 5.92,
+    "kata_per_menit_tanpa_jeda_paragraf": 121.6,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.97,
+    "sim_sampelC": 0.873,
+    "sim_sampelB": 0.873
+   },
+   {
+    "audio": "VTOP-B08",
+    "paragraf": 2,
+    "kata": 13,
+    "durasi_bicara_s": 5.64,
+    "kata_per_menit_tanpa_jeda_paragraf": 138.3,
+    "f0_median_hz": 257.0,
+    "f0_sd_semitone": 3.38,
+    "sim_sampelC": 0.881,
+    "sim_sampelB": 0.88
+   },
+   {
+    "audio": "VTOP-B08",
+    "paragraf": 3,
+    "kata": 16,
+    "durasi_bicara_s": 6.3,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.4,
+    "f0_median_hz": 238.4,
+    "f0_sd_semitone": 3.75,
+    "sim_sampelC": 0.887,
+    "sim_sampelB": 0.889
+   },
+   {
+    "audio": "VTOP-B08",
+    "paragraf": 4,
+    "kata": 13,
+    "durasi_bicara_s": 5.5,
+    "kata_per_menit_tanpa_jeda_paragraf": 141.8,
+    "f0_median_hz": 255.5,
+    "f0_sd_semitone": 3.86,
+    "sim_sampelC": 0.82,
+    "sim_sampelB": 0.831
+   },
+   {
+    "audio": "VTOP-B08",
+    "paragraf": 5,
+    "kata": 17,
+    "durasi_bicara_s": 7.32,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.3,
+    "f0_median_hz": 239.8,
+    "f0_sd_semitone": 3.92,
+    "sim_sampelC": 0.821,
+    "sim_sampelB": 0.821
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T06:56:04+00:00",
+ "gen_seconds": 558.2,
+ "chunk_history": []
+}

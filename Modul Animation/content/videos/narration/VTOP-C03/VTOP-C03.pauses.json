@@ -1,0 +1,121 @@
+[
+ {
+  "after": "menyusu.",
+  "kind": "sentence",
+  "pause_before_s": 0.65,
+  "target_s": 0.392,
+  "pause_after_s": 0.392
+ },
+ {
+  "after": "kesalahan.",
+  "kind": "paragraph",
+  "pause_before_s": 0.94,
+  "target_s": 0.65,
+  "pause_after_s": 0.65
+ },
+ {
+  "after": "pelekatan.",
+  "kind": "sentence",
+  "pause_before_s": 0.77,
+  "target_s": 0.367,
+  "pause_after_s": 0.367
+ },
+ {
+  "after": "napas.",
+  "kind": "paragraph",
+  "pause_before_s": 1.27,
+  "target_s": 0.725,
+  "pause_after_s": 0.725
+ },
+ {
+  "after": "langit-langit,",
+  "kind": "comma",
+  "pause_before_s": 0.3,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "menantang,",
+  "kind": "comma",
+  "pause_before_s": 0.4,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "khusus.",
+  "kind": "paragraph",
+  "pause_before_s": 1.22,
+  "target_s": 0.65,
+  "pause_after_s": 0.65
+ },
+ {
+  "after": "cukup,",
+  "kind": "comma",
+  "pause_before_s": 0.21,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "cangkir,",
+  "kind": "comma",
+  "pause_before_s": 0.31,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "sendok,",
+  "kind": "comma",
+  "pause_before_s": 0.26,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "botol,",
+  "kind": "comma",
+  "pause_before_s": 0.32,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "jarum,",
+  "kind": "comma",
+  "pause_before_s": 0.26,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "kesehatan.",
+  "kind": "paragraph",
+  "pause_before_s": 1.15,
+  "target_s": 0.612,
+  "pause_after_s": 0.612
+ },
+ {
+  "after": "pertama.",
+  "kind": "sentence",
+  "pause_before_s": 0.89,
+  "target_s": 0.367,
+  "pause_after_s": 0.367
+ },
+ {
+  "after": "tersedak,",
+  "kind": "comma",
+  "pause_before_s": 0.19,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "bernapas,",
+  "kind": "comma",
+  "pause_before_s": 0.29,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "membiru,",
+  "kind": "comma",
+  "pause_before_s": 0.78,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ }
+]

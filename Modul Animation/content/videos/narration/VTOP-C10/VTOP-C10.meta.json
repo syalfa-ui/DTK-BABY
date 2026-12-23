@@ -1,0 +1,206 @@
+{
+ "id": "VTOP-C10",
+ "type": "video",
+ "title": "Perawatan Jangka Panjang dan Dukungan Keluarga",
+ "module": "Cleft",
+ "batch": "batch02",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-C10.script.txt",
+  "spoken": "VTOP-C10.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-C10.mp3",
+   "bytes": 716013,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "30fb380fdec04509dab568c44eedc33009e8e6f87bb318fbfcb5852495bdefa4"
+  },
+  "wav": {
+   "file": "VTOP-C10.wav",
+   "bytes": 2859308,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "0a3ad0871ce86531eacbcdbc5e23916cb0100504b085af01939466af5f8bc214",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-C10.words.json",
+  "pauses": "VTOP-C10.pauses.json",
+  "paragraphs": "VTOP-C10.paragraphs.json"
+ },
+ "duration_s": 29.78,
+ "words": 64,
+ "words_per_minute": 128.9,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Perjalanan tumbuh kembang (00:00–00:42)",
+   "first_word": 0,
+   "last_word": 13,
+   "start_ms": 760,
+   "end_ms": 6080
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Pendengaran dan telinga (00:42–01:24)",
+   "first_word": 14,
+   "last_word": 26,
+   "start_ms": 6780,
+   "end_ms": 11860
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Bicara dan komunikasi (01:24–02:06)",
+   "first_word": 27,
+   "last_word": 37,
+   "start_ms": 12560,
+   "end_ms": 17020
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Gigi dan kesehatan mulut (02:06–02:48)",
+   "first_word": 38,
+   "last_word": 48,
+   "start_ms": 17700,
+   "end_ms": 21960
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Dukungan keluarga dan kontrol (02:48–03:30)",
+   "first_word": 49,
+   "last_word": 63,
+   "start_ms": 22820,
+   "end_ms": 29600
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.0,
+  "whisper_transcript": "Perawatan celah tidak selalu selesai dalam satu tahap, kebutuhan anak dapat berubah seiring pertumbuhan. Pemantauan pendengaran dan telinga merupakan bagian dari perhatian jangka panjang pada sebagian anak. Perkembangan bicara dan komunikasi perlu dipantau dan didukung sesuai kebutuhan anak. Perawatan gigi dan kesehatan mulut menjadi bagian dari pemantauan tumbuh kembang. Simpan catatan dan ikuti rencana tim multidisiplin. Dukungan keluarga juga bagian penting dari perjalanan perawatan.",
+  "pause_comma_s": [
+   0.18
+  ],
+  "pause_sentence_s": [
+   0.39
+  ],
+  "pause_paragraph_s": [
+   0.63,
+   0.72,
+   0.7,
+   0.7
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 10,
+   "onset_err_ms_max": 110,
+   "first_word_vs_sound_ms": -10,
+   "last_word_vs_sound_ms": -90,
+   "fa_vs_whisper_start_ms_median": 90,
+   "low_score_words": [
+    {
+     "i": 48,
+     "text": "kembang.",
+     "start_ms": 21640,
+     "end_ms": 21960,
+     "score": 0.267
+    },
+    {
+     "i": 54,
+     "text": "tim",
+     "start_ms": 24780,
+     "end_ms": 24880,
+     "score": 0.453
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.898,
+   "sim_sample_B": 0.892,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-C10",
+    "paragraf": 1,
+    "kata": 14,
+    "durasi_bicara_s": 5.32,
+    "kata_per_menit_tanpa_jeda_paragraf": 157.9,
+    "f0_median_hz": 267.6,
+    "f0_sd_semitone": 3.81,
+    "sim_sampelC": 0.835,
+    "sim_sampelB": 0.831
+   },
+   {
+    "audio": "VTOP-C10",
+    "paragraf": 2,
+    "kata": 13,
+    "durasi_bicara_s": 5.08,
+    "kata_per_menit_tanpa_jeda_paragraf": 153.5,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 3.55,
+    "sim_sampelC": 0.849,
+    "sim_sampelB": 0.846
+   },
+   {
+    "audio": "VTOP-C10",
+    "paragraf": 3,
+    "kata": 11,
+    "durasi_bicara_s": 4.46,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.0,
+    "f0_median_hz": 212.4,
+    "f0_sd_semitone": 3.64,
+    "sim_sampelC": 0.807,
+    "sim_sampelB": 0.802
+   },
+   {
+    "audio": "VTOP-C10",
+    "paragraf": 4,
+    "kata": 11,
+    "durasi_bicara_s": 4.26,
+    "kata_per_menit_tanpa_jeda_paragraf": 154.9,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.55,
+    "sim_sampelC": 0.847,
+    "sim_sampelB": 0.841
+   },
+   {
+    "audio": "VTOP-C10",
+    "paragraf": 5,
+    "kata": 15,
+    "durasi_bicara_s": 6.78,
+    "kata_per_menit_tanpa_jeda_paragraf": 132.7,
+    "f0_median_hz": 218.6,
+    "f0_sd_semitone": 3.88,
+    "sim_sampelC": 0.839,
+    "sim_sampelB": 0.826
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T08:53:15+00:00",
+ "gen_seconds": 533.2,
+ "chunk_history": []
+}

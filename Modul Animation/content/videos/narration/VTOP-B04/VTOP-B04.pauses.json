@@ -1,0 +1,72 @@
+[
+ {
+  "after": "lahir.",
+  "kind": "sentence",
+  "pause_before_s": 0.47,
+  "target_s": 0.392,
+  "pause_after_s": 0.392
+ },
+ {
+  "after": "kesehatan.",
+  "kind": "paragraph",
+  "pause_before_s": 1.17,
+  "target_s": 0.7,
+  "pause_after_s": 0.7
+ },
+ {
+  "after": "baik,",
+  "kind": "comma",
+  "pause_before_s": 0.45,
+  "target_s": 0.191,
+  "pause_after_s": 0.191
+ },
+ {
+  "after": "berulang.",
+  "kind": "paragraph",
+  "pause_before_s": 1.16,
+  "target_s": 0.637,
+  "pause_after_s": 0.637
+ },
+ {
+  "after": "konsultasi.",
+  "kind": "paragraph",
+  "pause_before_s": 1.15,
+  "target_s": 0.688,
+  "pause_after_s": 0.688
+ },
+ {
+  "after": "tertentu,",
+  "kind": "comma",
+  "pause_before_s": 0.27,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "kesehatan.",
+  "kind": "paragraph",
+  "pause_before_s": 1.19,
+  "target_s": 0.738,
+  "pause_after_s": 0.738
+ },
+ {
+  "after": "menyusu,",
+  "kind": "comma",
+  "pause_before_s": 0.29,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "kurang,",
+  "kind": "comma",
+  "pause_before_s": 0.36,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "khawatir,",
+  "kind": "comma",
+  "pause_before_s": 0.26,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ }
+]

@@ -1,0 +1,233 @@
+{
+ "id": "VTOP-B10",
+ "type": "video",
+ "title": "Merawat Bayi di Rumah: Pemantauan dan Mitos",
+ "module": "Bilirubin",
+ "batch": "batch01",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-B10.script.txt",
+  "spoken": "VTOP-B10.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-B10.mp3",
+   "bytes": 752301,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "4669151e9d1e2203852b68503f8dea1ed54e414f1e216167374aa799992d2b46"
+  },
+  "wav": {
+   "file": "VTOP-B10.wav",
+   "bytes": 3003884,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "b53dc6ada298cfbb227aa0a781c49daa1bf7b0f9c44274b3e2eda5cd1fc4ab0f",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-B10.words.json",
+  "pauses": "VTOP-B10.pauses.json",
+  "paragraphs": "VTOP-B10.paragraphs.json"
+ },
+ "duration_s": 31.29,
+ "words": 65,
+ "words_per_minute": 124.6,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Rutinitas di rumah (00:00–00:42)",
+   "first_word": 0,
+   "last_word": 14,
+   "start_ms": 760,
+   "end_ms": 6640
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Catat perubahan (00:42–01:24)",
+   "first_word": 15,
+   "last_word": 22,
+   "start_ms": 7460,
+   "end_ms": 11200
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Mitos dan fakta (01:24–02:06)",
+   "first_word": 23,
+   "last_word": 39,
+   "start_ms": 11980,
+   "end_ms": 19600
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Mengenali kapan perlu bantuan (02:06–02:48)",
+   "first_word": 40,
+   "last_word": 53,
+   "start_ms": 20380,
+   "end_ms": 26100
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Penutup (02:48–03:30)",
+   "first_word": 54,
+   "last_word": 64,
+   "start_ms": 26760,
+   "end_ms": 31120
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.015,
+  "whisper_transcript": "Setelah pulang, orang tua tetap perlu memperhatikan asupan, kondisi umum, dan jadwal tindak lanjut bayi. Jatatan sederhana membantu bunda menyampaikan perubahan saat kontrol. Jangan menjemur bayi atau memberi air putih atau air gula untuk menurunkan bilirubin. Ikuti panduan menyusu dan arahan medis. Bila bayi sulit menyusu, tampak sangat lemas, atau menunjukkan tanda bahaya, segera cari pertolongan. Perawatan di rumah berjalan bersama pemantauan dan tindak lanjut tenaga kesehatan.",
+  "pause_comma_s": [
+   0.15,
+   0.16,
+   0.15,
+   0.15,
+   0.14,
+   0.15
+  ],
+  "pause_sentence_s": [
+   0.42
+  ],
+  "pause_paragraph_s": [
+   0.63,
+   0.65,
+   0.64,
+   0.6
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 40,
+   "onset_err_ms_max": 90,
+   "first_word_vs_sound_ms": 40,
+   "last_word_vs_sound_ms": -90,
+   "fa_vs_whisper_start_ms_median": 70,
+   "low_score_words": [
+    {
+     "i": 14,
+     "text": "bayi.",
+     "start_ms": 6460,
+     "end_ms": 6640,
+     "score": 0.077
+    },
+    {
+     "i": 15,
+     "text": "Catatan",
+     "start_ms": 7460,
+     "end_ms": 7880,
+     "score": 0.32
+    },
+    {
+     "i": 25,
+     "text": "bayi",
+     "start_ms": 12800,
+     "end_ms": 12980,
+     "score": 0.475
+    },
+    {
+     "i": 64,
+     "text": "kesehatan.",
+     "start_ms": 30540,
+     "end_ms": 31120,
+     "score": 0.441
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.902,
+   "sim_sample_B": 0.899,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-B10",
+    "paragraf": 1,
+    "kata": 15,
+    "durasi_bicara_s": 5.88,
+    "kata_per_menit_tanpa_jeda_paragraf": 153.1,
+    "f0_median_hz": 244.0,
+    "f0_sd_semitone": 3.78,
+    "sim_sampelC": 0.853,
+    "sim_sampelB": 0.842
+   },
+   {
+    "audio": "VTOP-B10",
+    "paragraf": 2,
+    "kata": 8,
+    "durasi_bicara_s": 3.74,
+    "kata_per_menit_tanpa_jeda_paragraf": 128.3,
+    "f0_median_hz": 234.3,
+    "f0_sd_semitone": 3.85,
+    "sim_sampelC": 0.772,
+    "sim_sampelB": 0.783
+   },
+   {
+    "audio": "VTOP-B10",
+    "paragraf": 3,
+    "kata": 17,
+    "durasi_bicara_s": 7.62,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.9,
+    "f0_median_hz": 218.6,
+    "f0_sd_semitone": 3.8,
+    "sim_sampelC": 0.793,
+    "sim_sampelB": 0.789
+   },
+   {
+    "audio": "VTOP-B10",
+    "paragraf": 4,
+    "kata": 14,
+    "durasi_bicara_s": 5.72,
+    "kata_per_menit_tanpa_jeda_paragraf": 146.9,
+    "f0_median_hz": 246.1,
+    "f0_sd_semitone": 4.36,
+    "sim_sampelC": 0.884,
+    "sim_sampelB": 0.88
+   },
+   {
+    "audio": "VTOP-B10",
+    "paragraf": 5,
+    "kata": 11,
+    "durasi_bicara_s": 4.36,
+    "kata_per_menit_tanpa_jeda_paragraf": 151.4,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.28,
+    "sim_sampelC": 0.848,
+    "sim_sampelB": 0.846
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T07:23:27+00:00",
+ "gen_seconds": 540.2,
+ "chunk_history": [
+  {
+   "chunk": 2,
+   "replaced_at": "20261222071909",
+   "old_spoken_text": "Catatan sederhana membantu Bunda menyampaikan perubahan saat kontrol.",
+   "old_file": "replaced/20261222071909_VTOP-B10.BUMILIY-VOICE-VIDEO-B.chunk02.wav",
+   "reason": "'Catatan' read with k (Whisper: 'Katatan'); spoken form now lower case"
+  }
+ ]
+}

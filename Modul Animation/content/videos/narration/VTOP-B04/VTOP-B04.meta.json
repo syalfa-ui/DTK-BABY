@@ -1,0 +1,239 @@
+{
+ "id": "VTOP-B04",
+ "type": "video",
+ "title": "Menyusu, Asupan, dan Popok Bayi",
+ "module": "Bilirubin",
+ "batch": "batch01",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-B04.script.txt",
+  "spoken": "VTOP-B04.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-B04.mp3",
+   "bytes": 832365,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "db8959d2d0d9c226efeaeb0a245904fbb126134896a3f92495df15243071a639"
+  },
+  "wav": {
+   "file": "VTOP-B04.wav",
+   "bytes": 3322796,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "bf1f2878410d644e5896141d982de64278d0dcbe504b3161bce166964a3a2e07",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-B04.words.json",
+  "pauses": "VTOP-B04.pauses.json",
+  "paragraphs": "VTOP-B04.paragraphs.json"
+ },
+ "duration_s": 34.61,
+ "words": 76,
+ "words_per_minute": 131.7,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Momen menyusu (00:00–00:42)",
+   "first_word": 0,
+   "last_word": 18,
+   "start_ms": 860,
+   "end_ms": 8340
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Mengamati proses minum (00:42–01:24)",
+   "first_word": 19,
+   "last_word": 34,
+   "start_ms": 9100,
+   "end_ms": 14780
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Catatan popok (01:24–02:06)",
+   "first_word": 35,
+   "last_word": 44,
+   "start_ms": 15540,
+   "end_ms": 19800
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — ASI perah sebagai opsi (02:06–02:48)",
+   "first_word": 45,
+   "last_word": 61,
+   "start_ms": 20660,
+   "end_ms": 27360
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Diskusi dengan tim (02:48–03:30)",
+   "first_word": 62,
+   "last_word": 75,
+   "start_ms": 28240,
+   "end_ms": 34380
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.026,
+  "whisper_transcript": "Asupan yang cukup penting untuk bayi baru lahir. Mengamati pola menyusu dapat membantu orang tua berdiskusi dengan tenaga kesehatan. Perhatikan apakah bayi tampak dapat menyusu atau minum dengan baik, dan apakah ada kesulitan yang berulang. Jatatan popok dan pola menyusu memberikan informasi tambahan saat konsultasi. Dalam kondisi tertentu, AISI perah dapat menjadi bagian dari rencana pemberian minum yang disepakati dengan tenaga kesehatan. Jika bayi sulit menyusu, asupan tampak kurang, atau bunda khawatir, mintalah pendampingan tenaga kesehatan.",
+  "pause_comma_s": [
+   0.19,
+   0.14,
+   0.16,
+   0.15,
+   0.15
+  ],
+  "pause_sentence_s": [
+   0.39
+  ],
+  "pause_paragraph_s": [
+   0.69,
+   0.63,
+   0.69,
+   0.73
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 35,
+   "onset_err_ms_max": 100,
+   "first_word_vs_sound_ms": 30,
+   "last_word_vs_sound_ms": -140,
+   "fa_vs_whisper_start_ms_median": 80,
+   "low_score_words": [
+    {
+     "i": 0,
+     "text": "Asupan",
+     "start_ms": 860,
+     "end_ms": 1280,
+     "score": 0.469
+    },
+    {
+     "i": 34,
+     "text": "berulang.",
+     "start_ms": 14380,
+     "end_ms": 14780,
+     "score": 0.352
+    },
+    {
+     "i": 35,
+     "text": "Catatan",
+     "start_ms": 15540,
+     "end_ms": 15980,
+     "score": 0.332
+    },
+    {
+     "i": 63,
+     "text": "bayi",
+     "start_ms": 28540,
+     "end_ms": 28700,
+     "score": 0.383
+    },
+    {
+     "i": 66,
+     "text": "asupan",
+     "start_ms": 29720,
+     "end_ms": 30080,
+     "score": 0.203
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.896,
+   "sim_sample_B": 0.893,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-B04",
+    "paragraf": 1,
+    "kata": 19,
+    "durasi_bicara_s": 7.48,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.4,
+    "f0_median_hz": 241.2,
+    "f0_sd_semitone": 3.49,
+    "sim_sampelC": 0.862,
+    "sim_sampelB": 0.862
+   },
+   {
+    "audio": "VTOP-B04",
+    "paragraf": 2,
+    "kata": 16,
+    "durasi_bicara_s": 5.68,
+    "kata_per_menit_tanpa_jeda_paragraf": 169.0,
+    "f0_median_hz": 235.7,
+    "f0_sd_semitone": 2.95,
+    "sim_sampelC": 0.82,
+    "sim_sampelB": 0.813
+   },
+   {
+    "audio": "VTOP-B04",
+    "paragraf": 3,
+    "kata": 10,
+    "durasi_bicara_s": 4.26,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.8,
+    "f0_median_hz": 246.8,
+    "f0_sd_semitone": 3.3,
+    "sim_sampelC": 0.849,
+    "sim_sampelB": 0.857
+   },
+   {
+    "audio": "VTOP-B04",
+    "paragraf": 4,
+    "kata": 17,
+    "durasi_bicara_s": 6.7,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.2,
+    "f0_median_hz": 214.9,
+    "f0_sd_semitone": 3.31,
+    "sim_sampelC": 0.862,
+    "sim_sampelB": 0.862
+   },
+   {
+    "audio": "VTOP-B04",
+    "paragraf": 5,
+    "kata": 14,
+    "durasi_bicara_s": 6.14,
+    "kata_per_menit_tanpa_jeda_paragraf": 136.8,
+    "f0_median_hz": 241.2,
+    "f0_sd_semitone": 3.33,
+    "sim_sampelC": 0.839,
+    "sim_sampelB": 0.834
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T07:21:22+00:00",
+ "gen_seconds": 526.5,
+ "chunk_history": [
+  {
+   "chunk": 3,
+   "replaced_at": "20261222071909",
+   "old_spoken_text": "Catatan popok dan pola menyusu memberikan informasi tambahan saat konsultasi.",
+   "old_file": "replaced/20261222071909_VTOP-B04.BUMILIY-VOICE-VIDEO-B.chunk03.wav",
+   "reason": "'Catatan' read with k (Whisper: 'Katatan'); spoken form now lower case"
+  }
+ ]
+}

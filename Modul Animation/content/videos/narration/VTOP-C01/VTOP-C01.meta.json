@@ -1,0 +1,410 @@
+{
+ "id": "VTOP-C01",
+ "type": "video",
+ "title": "Mengenal Bibir Sumbing dan Jenis-Jenis Celah",
+ "module": "Cleft",
+ "batch": "batch03",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-C01.script.txt",
+  "spoken": "VTOP-C01.spoken.txt",
+  "source": {
+   "document": "Storyboard perbaikan PIC 22 Des 2026 (keputusan 5A/5B) di atas DTK_BABY Education Package v1.3",
+   "file": "content/videos/storyboard_fixes_20261222.json",
+   "sha256": "f22443d0a6dc6221322b518074e74a5d66273ae3fe023011a4269c2af8df7e50",
+   "field": "<VTOP>[].voiceover_seed (narasi per shot)",
+   "upstream": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   }
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-C01.mp3",
+   "bytes": 1379565,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "b8e0aa017d0df2050183ec5e99818557ce88cf241d4366991d82ff5b00297b1f"
+  },
+  "wav": {
+   "file": "VTOP-C01.wav",
+   "bytes": 5512268,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "6457bc28089b36ca0e5e1b8b5042ad5382a8c1426f4603ab8a1e5eb8ecaf6477",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-C01.words.json",
+  "pauses": "VTOP-C01.pauses.json",
+  "paragraphs": "VTOP-C01.paragraphs.json"
+ },
+ "duration_s": 57.42,
+ "words": 120,
+ "words_per_minute": 125.4,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Pembuka anatomi wajah",
+   "first_word": 0,
+   "last_word": 18,
+   "start_ms": 580,
+   "end_ms": 8040
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Memahami struktur",
+   "first_word": 19,
+   "last_word": 25,
+   "start_ms": 8920,
+   "end_ms": 12140
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Bentuk dan lokasi celah",
+   "first_word": 26,
+   "last_word": 34,
+   "start_ms": 12840,
+   "end_ms": 16140
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Celah unilateral dan bilateral",
+   "first_word": 35,
+   "last_word": 45,
+   "start_ms": 16980,
+   "end_ms": 21960
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Celah langit-langit",
+   "first_word": 46,
+   "last_word": 59,
+   "start_ms": 22720,
+   "end_ms": 27340
+  },
+  {
+   "index": 6,
+   "label": "Shot 6 — Kombinasi celah",
+   "first_word": 60,
+   "last_word": 68,
+   "start_ms": 28180,
+   "end_ms": 31900
+  },
+  {
+   "index": 7,
+   "label": "Shot 7 — Penilaian tim",
+   "first_word": 69,
+   "last_word": 80,
+   "start_ms": 32620,
+   "end_ms": 38160
+  },
+  {
+   "index": 8,
+   "label": "Shot 8 — Dampak yang mungkin",
+   "first_word": 81,
+   "last_word": 95,
+   "start_ms": 38840,
+   "end_ms": 45840
+  },
+  {
+   "index": 9,
+   "label": "Shot 9 — Tim multidisiplin",
+   "first_word": 96,
+   "last_word": 107,
+   "start_ms": 46460,
+   "end_ms": 51720
+  },
+  {
+   "index": 10,
+   "label": "Shot 10 — Pesan optimis dan realistis",
+   "first_word": 108,
+   "last_word": 119,
+   "start_ms": 52440,
+   "end_ms": 57620
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.0,
+  "whisper_transcript": "Celah bibir dan celah langit -langit adalah kondisi bawaan ketika struktur bibir atau langit -langit tidak menyatu sepenuhnya selama perkembangan janin. Celah dapat melibatkan bibir, langit -langit, atau keduanya. Celah bibir dan langit -langit memiliki beberapa bentuk dan lokasi. Celah unilateral melibatkan satu sisi bibir, sedangkan bilateral melibatkan kedua sisi. Celah langit -langit berada pada bagian atap rongga mulut dan tidak selalu terlihat dari luar. Sebagian anak memiliki celah bibir dan langit -langit secara bersamaan. Klasifikasi kondisi bayi ditentukan melalui pemeriksaan tenaga kesehatan, bukan dari gambar umum. Kondisi ini dapat memengaruhi proses minum, pendengaran, bicara, dan kesehatan gigi, bergantung pada jenis celah. Perawatan biasanya melibatkan lebih dari satu profesi dan berlangsung mengikuti kebutuhan anak. Informasi yang tepat membantu keluarga memahami pilihan perawatan dan berdiskusi dengan tim.",
+  "pause_comma_s": [
+   0.16,
+   0.15,
+   0.17,
+   0.19,
+   0.16,
+   0.15,
+   0.15,
+   0.17
+  ],
+  "pause_sentence_s": [],
+  "pause_paragraph_s": [
+   0.75,
+   0.6,
+   0.68,
+   0.62,
+   0.73,
+   0.68,
+   0.62,
+   0.61,
+   0.72
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 40,
+   "onset_err_ms_max": 70,
+   "first_word_vs_sound_ms": 30,
+   "last_word_vs_sound_ms": 300,
+   "fa_vs_whisper_start_ms_median": 80,
+   "low_score_words": [
+    {
+     "i": 0,
+     "text": "Celah",
+     "start_ms": 580,
+     "end_ms": 780,
+     "score": 0.465
+    },
+    {
+     "i": 36,
+     "text": "unilateral",
+     "start_ms": 17240,
+     "end_ms": 17800,
+     "score": 0.253
+    },
+    {
+     "i": 51,
+     "text": "atap",
+     "start_ms": 24600,
+     "end_ms": 24820,
+     "score": 0.184
+    },
+    {
+     "i": 71,
+     "text": "bayi",
+     "start_ms": 33880,
+     "end_ms": 34020,
+     "score": 0.178
+    },
+    {
+     "i": 75,
+     "text": "tenaga",
+     "start_ms": 35760,
+     "end_ms": 36060,
+     "score": 0.4
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.894,
+   "sim_sample_B": 0.892,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-C01",
+    "paragraf": 1,
+    "kata": 19,
+    "durasi_bicara_s": 7.46,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.8,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.29,
+    "sim_sampelC": 0.826,
+    "sim_sampelB": 0.818
+   },
+   {
+    "audio": "VTOP-C01",
+    "paragraf": 2,
+    "kata": 7,
+    "durasi_bicara_s": 3.22,
+    "kata_per_menit_tanpa_jeda_paragraf": 130.4,
+    "f0_median_hz": 257.0,
+    "f0_sd_semitone": 3.19,
+    "sim_sampelC": 0.798,
+    "sim_sampelB": 0.799
+   },
+   {
+    "audio": "VTOP-C01",
+    "paragraf": 3,
+    "kata": 9,
+    "durasi_bicara_s": 3.3,
+    "kata_per_menit_tanpa_jeda_paragraf": 163.6,
+    "f0_median_hz": 219.9,
+    "f0_sd_semitone": 2.95,
+    "sim_sampelC": 0.777,
+    "sim_sampelB": 0.776
+   },
+   {
+    "audio": "VTOP-C01",
+    "paragraf": 4,
+    "kata": 11,
+    "durasi_bicara_s": 4.98,
+    "kata_per_menit_tanpa_jeda_paragraf": 132.5,
+    "f0_median_hz": 238.4,
+    "f0_sd_semitone": 3.15,
+    "sim_sampelC": 0.824,
+    "sim_sampelB": 0.825
+   },
+   {
+    "audio": "VTOP-C01",
+    "paragraf": 5,
+    "kata": 14,
+    "durasi_bicara_s": 4.62,
+    "kata_per_menit_tanpa_jeda_paragraf": 181.8,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.3,
+    "sim_sampelC": 0.805,
+    "sim_sampelB": 0.793
+   },
+   {
+    "audio": "VTOP-C01",
+    "paragraf": 6,
+    "kata": 9,
+    "durasi_bicara_s": 3.72,
+    "kata_per_menit_tanpa_jeda_paragraf": 145.2,
+    "f0_median_hz": 239.8,
+    "f0_sd_semitone": 3.59,
+    "sim_sampelC": 0.804,
+    "sim_sampelB": 0.805
+   },
+   {
+    "audio": "VTOP-C01",
+    "paragraf": 7,
+    "kata": 12,
+    "durasi_bicara_s": 5.54,
+    "kata_per_menit_tanpa_jeda_paragraf": 130.0,
+    "f0_median_hz": 234.3,
+    "f0_sd_semitone": 4.06,
+    "sim_sampelC": 0.802,
+    "sim_sampelB": 0.797
+   },
+   {
+    "audio": "VTOP-C01",
+    "paragraf": 8,
+    "kata": 15,
+    "durasi_bicara_s": 7.0,
+    "kata_per_menit_tanpa_jeda_paragraf": 128.6,
+    "f0_median_hz": 239.8,
+    "f0_sd_semitone": 3.73,
+    "sim_sampelC": 0.868,
+    "sim_sampelB": 0.869
+   },
+   {
+    "audio": "VTOP-C01",
+    "paragraf": 9,
+    "kata": 12,
+    "durasi_bicara_s": 5.26,
+    "kata_per_menit_tanpa_jeda_paragraf": 136.9,
+    "f0_median_hz": 234.3,
+    "f0_sd_semitone": 3.23,
+    "sim_sampelC": 0.846,
+    "sim_sampelB": 0.848
+   },
+   {
+    "audio": "VTOP-C01",
+    "paragraf": 10,
+    "kata": 12,
+    "durasi_bicara_s": 5.18,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.0,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 3.91,
+    "sim_sampelC": 0.823,
+    "sim_sampelB": 0.838
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T09:50:27+00:00",
+ "gen_seconds": 896.5,
+ "chunk_history": [
+  {
+   "chunk": 1,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C01",
+   "from_chunk": 1,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  },
+  {
+   "chunk": 2,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C01",
+   "from_chunk": 2,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  },
+  {
+   "chunk": 3,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C02",
+   "from_chunk": 1,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  },
+  {
+   "chunk": 4,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C02",
+   "from_chunk": 2,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  },
+  {
+   "chunk": 5,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C02",
+   "from_chunk": 3,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  },
+  {
+   "chunk": 6,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C02",
+   "from_chunk": 4,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  },
+  {
+   "chunk": 7,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C02",
+   "from_chunk": 5,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  },
+  {
+   "chunk": 8,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C01",
+   "from_chunk": 3,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  },
+  {
+   "chunk": 9,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C01",
+   "from_chunk": 4,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  },
+  {
+   "chunk": 10,
+   "relinked_at": "20261222",
+   "from_item": "VTOP-C01",
+   "from_chunk": 5,
+   "reason": "PIC 22 Des 2026 (keputusan 5A): isi storyboard VTOP-C02/C03 tertukar di sumber; potongan audio yang sudah disetujui dipindahkan tanpa sintesis ulang"
+  }
+ ],
+ "timestamps_clamped_to_audio_end": 2
+}

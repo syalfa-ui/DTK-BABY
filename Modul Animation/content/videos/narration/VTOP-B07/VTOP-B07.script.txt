@@ -1,0 +1,9 @@
+Teknologi smartphone sedang diteliti untuk membantu skrining, tetapi foto tidak dapat menggantikan pemeriksaan bilirubin klinis.
+
+Pencahayaan ruangan dapat memengaruhi tampilan warna foto. Dalam alur penelitian, citra dengan dan tanpa flash dapat dibandingkan.
+
+Sistem pengolahan citra berupaya mengurangi pengaruh pencahayaan sebelum karakteristik warna dianalisis.
+
+Perbandingan individual dari waktu ke waktu adalah pendekatan penelitian. Ini bukan pengukuran kadar bilirubin yang telah tervalidasi untuk aplikasi ini.
+
+Jangan menggunakan foto untuk memutuskan bayi aman atau menunda pertolongan. Ikuti pemeriksaan dan arahan tenaga kesehatan.

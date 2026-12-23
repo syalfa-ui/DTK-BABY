@@ -1,0 +1,202 @@
+{
+ "id": "VTOP-B07",
+ "type": "video",
+ "title": "Skrining Kamera Smartphone: Dua Foto, Satu Batas Penting",
+ "module": "Bilirubin",
+ "batch": "batch01",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-B07.script.txt",
+  "spoken": "VTOP-B07.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-B07.mp3",
+   "bytes": 948717,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "3ffe5cf2d4da354ce9321b9fed032ac1a322a7127389218911c21bfd249167bd"
+  },
+  "wav": {
+   "file": "VTOP-B07.wav",
+   "bytes": 3789740,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "a6b85f59c17e4836a95bc0477574ac7c237274cfcbecc8bde5bfec3484497b80",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-B07.words.json",
+  "pauses": "VTOP-B07.pauses.json",
+  "paragraphs": "VTOP-B07.paragraphs.json"
+ },
+ "duration_s": 39.48,
+ "words": 79,
+ "words_per_minute": 120.1,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Kamera smartphone bukan alat diagnosis (00:00–00:42)",
+   "first_word": 0,
+   "last_word": 14,
+   "start_ms": 940,
+   "end_ms": 7760
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Dua kondisi pencahayaan (00:42–01:24)",
+   "first_word": 15,
+   "last_word": 31,
+   "start_ms": 8460,
+   "end_ms": 15940
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Pengolahan citra (01:24–02:06)",
+   "first_word": 32,
+   "last_word": 42,
+   "start_ms": 16740,
+   "end_ms": 22080
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Baseline individual (02:06–02:48)",
+   "first_word": 43,
+   "last_word": 62,
+   "start_ms": 22800,
+   "end_ms": 31300
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Pesan batasan (02:48–03:30)",
+   "first_word": 63,
+   "last_word": 78,
+   "start_ms": 32240,
+   "end_ms": 39300
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.013,
+  "whisper_transcript": "Teknologi smartphone sedang diteliti untuk membantu screening, tetapi foto tidak dapat menggantikan pemeriksaan bilirubin klinis. Pencahayaan ruangan dapat memengaruhi tampilan warna foto. Dalam alur penelitian, citra dengan dan tanpa flash dapat dibandingkan. Sistem pengolahan citra berupaya mengurangi pengaruh pencahayaan sebelum karakteristik warna dianalisis. Perbandingan individual dari waktu ke waktu adalah pendekatan penelitian. Ini bukan pengukuran kadar bilirubin yang telah tervalidasi untuk aplikasi ini. Jangan menggunakan foto untuk memutuskan bayi aman atau menunda pertolongan. Ikuti pemeriksaan dan arahan tenaga kesehatan.",
+  "pause_comma_s": [
+   0.17,
+   0.15
+  ],
+  "pause_sentence_s": [
+   0.38,
+   0.4,
+   0.41
+  ],
+  "pause_paragraph_s": [
+   0.66,
+   0.66,
+   0.68,
+   0.69
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 20,
+   "onset_err_ms_max": 100,
+   "first_word_vs_sound_ms": -10,
+   "last_word_vs_sound_ms": -110,
+   "fa_vs_whisper_start_ms_median": 80,
+   "low_score_words": [
+    {
+     "i": 29,
+     "text": "flash",
+     "start_ms": 14720,
+     "end_ms": 14920,
+     "score": 0.144
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.897,
+   "sim_sample_B": 0.896,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-B07",
+    "paragraf": 1,
+    "kata": 15,
+    "durasi_bicara_s": 6.82,
+    "kata_per_menit_tanpa_jeda_paragraf": 132.0,
+    "f0_median_hz": 238.4,
+    "f0_sd_semitone": 3.6,
+    "sim_sampelC": 0.846,
+    "sim_sampelB": 0.851
+   },
+   {
+    "audio": "VTOP-B07",
+    "paragraf": 2,
+    "kata": 17,
+    "durasi_bicara_s": 7.48,
+    "kata_per_menit_tanpa_jeda_paragraf": 136.4,
+    "f0_median_hz": 242.6,
+    "f0_sd_semitone": 3.86,
+    "sim_sampelC": 0.851,
+    "sim_sampelB": 0.845
+   },
+   {
+    "audio": "VTOP-B07",
+    "paragraf": 3,
+    "kata": 11,
+    "durasi_bicara_s": 5.34,
+    "kata_per_menit_tanpa_jeda_paragraf": 123.6,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.3,
+    "sim_sampelC": 0.842,
+    "sim_sampelB": 0.837
+   },
+   {
+    "audio": "VTOP-B07",
+    "paragraf": 4,
+    "kata": 20,
+    "durasi_bicara_s": 8.5,
+    "kata_per_menit_tanpa_jeda_paragraf": 141.2,
+    "f0_median_hz": 217.4,
+    "f0_sd_semitone": 3.28,
+    "sim_sampelC": 0.826,
+    "sim_sampelB": 0.819
+   },
+   {
+    "audio": "VTOP-B07",
+    "paragraf": 5,
+    "kata": 16,
+    "durasi_bicara_s": 7.06,
+    "kata_per_menit_tanpa_jeda_paragraf": 136.0,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.86,
+    "sim_sampelC": 0.836,
+    "sim_sampelB": 0.837
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T06:54:54+00:00",
+ "gen_seconds": 602.3,
+ "chunk_history": []
+}

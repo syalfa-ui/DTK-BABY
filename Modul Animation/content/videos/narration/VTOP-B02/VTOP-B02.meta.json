@@ -1,0 +1,225 @@
+{
+ "id": "VTOP-B02",
+ "type": "video",
+ "title": "Kapan Bayi Kuning Perlu Diperiksa?",
+ "module": "Bilirubin",
+ "batch": "batch01",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-B02.script.txt",
+  "spoken": "VTOP-B02.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-B02.mp3",
+   "bytes": 867501,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "33da79a1ecf7b76b7a7a2722deea17a5b2dcb932ba2a862ea08ac9d4979a3a5f"
+  },
+  "wav": {
+   "file": "VTOP-B02.wav",
+   "bytes": 3464972,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "d6127dfd48f06fee4080609531f9c6378ce7a7cfbc6350d390f4d9afe2f1b2c9",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-B02.words.json",
+  "pauses": "VTOP-B02.pauses.json",
+  "paragraphs": "VTOP-B02.paragraphs.json"
+ },
+ "duration_s": 36.09,
+ "words": 81,
+ "words_per_minute": 134.7,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Bayi baru lahir (00:00–00:42)",
+   "first_word": 0,
+   "last_word": 16,
+   "start_ms": 800,
+   "end_ms": 7420
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Mengapa warna kuning terlihat (00:42–01:24)",
+   "first_word": 17,
+   "last_word": 35,
+   "start_ms": 8240,
+   "end_ms": 15580
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Kuning yang perlu dinilai (01:24–02:06)",
+   "first_word": 36,
+   "last_word": 48,
+   "start_ms": 16380,
+   "end_ms": 21360
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Perbedaan pola dan evaluasi (02:06–02:48)",
+   "first_word": 49,
+   "last_word": 61,
+   "start_ms": 22220,
+   "end_ms": 27780
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Pesan utama (02:48–03:30)",
+   "first_word": 62,
+   "last_word": 80,
+   "start_ms": 28580,
+   "end_ms": 36000
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.0,
+  "whisper_transcript": "Pada masa awal kehidupan, sebagian bayi mengalami perubahan warna kulit dan mata yang dikenal sebagai ikterus neonatal. Bilirubin yang meningkat dapat membuat kulit dan bagian putih mata tampak kekuningan. Tampilan warna tidak menunjukkan kadar secara pasti. Kuning yang terlihat dalam 24 jam pertama perlu segera dinilai oleh tenaga kesehatan. Waktu munculnya kuning, usia bayi, faktor risiko, dan hasil pemeriksaan perlu dinilai bersama. Jika bunda melihat bayi tampak kuning, sampaikan kepada tenaga kesehatan. Jangan menilai kadar hanya dari foto atau warna kulit.",
+  "pause_comma_s": [
+   0.16,
+   0.15,
+   0.15,
+   0.16,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.43,
+   0.36
+  ],
+  "pause_paragraph_s": [
+   0.73,
+   0.65,
+   0.72,
+   0.63
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 55,
+   "onset_err_ms_max": 100,
+   "first_word_vs_sound_ms": -10,
+   "last_word_vs_sound_ms": -10,
+   "fa_vs_whisper_start_ms_median": 80,
+   "low_score_words": [
+    {
+     "i": 15,
+     "text": "ikterus",
+     "start_ms": 6520,
+     "end_ms": 6840,
+     "score": 0.334
+    },
+    {
+     "i": 16,
+     "text": "neonatal.",
+     "start_ms": 6900,
+     "end_ms": 7420,
+     "score": 0.208
+    },
+    {
+     "i": 53,
+     "text": "bayi,",
+     "start_ms": 24000,
+     "end_ms": 24180,
+     "score": 0.35
+    },
+    {
+     "i": 54,
+     "text": "faktor",
+     "start_ms": 24460,
+     "end_ms": 24760,
+     "score": 0.228
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.898,
+   "sim_sample_B": 0.892,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-B02",
+    "paragraf": 1,
+    "kata": 17,
+    "durasi_bicara_s": 6.62,
+    "kata_per_menit_tanpa_jeda_paragraf": 154.1,
+    "f0_median_hz": 234.3,
+    "f0_sd_semitone": 3.52,
+    "sim_sampelC": 0.829,
+    "sim_sampelB": 0.831
+   },
+   {
+    "audio": "VTOP-B02",
+    "paragraf": 2,
+    "kata": 19,
+    "durasi_bicara_s": 7.34,
+    "kata_per_menit_tanpa_jeda_paragraf": 155.3,
+    "f0_median_hz": 234.3,
+    "f0_sd_semitone": 3.56,
+    "sim_sampelC": 0.866,
+    "sim_sampelB": 0.861
+   },
+   {
+    "audio": "VTOP-B02",
+    "paragraf": 3,
+    "kata": 13,
+    "durasi_bicara_s": 4.98,
+    "kata_per_menit_tanpa_jeda_paragraf": 156.6,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.2,
+    "sim_sampelC": 0.836,
+    "sim_sampelB": 0.831
+   },
+   {
+    "audio": "VTOP-B02",
+    "paragraf": 4,
+    "kata": 13,
+    "durasi_bicara_s": 5.56,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.3,
+    "f0_median_hz": 241.2,
+    "f0_sd_semitone": 4.0,
+    "sim_sampelC": 0.848,
+    "sim_sampelB": 0.839
+   },
+   {
+    "audio": "VTOP-B02",
+    "paragraf": 5,
+    "kata": 19,
+    "durasi_bicara_s": 7.42,
+    "kata_per_menit_tanpa_jeda_paragraf": 153.6,
+    "f0_median_hz": 235.7,
+    "f0_sd_semitone": 3.93,
+    "sim_sampelC": 0.859,
+    "sim_sampelB": 0.851
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T06:49:12+00:00",
+ "gen_seconds": 511.7,
+ "chunk_history": []
+}
