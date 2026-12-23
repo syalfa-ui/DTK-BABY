@@ -1,0 +1,164 @@
+{
+ "video_topic_id": "VTOP-B07",
+ "title": "Skrining Kamera Smartphone: Dua Foto, Satu Batas Penting",
+ "module": "Bilirubin",
+ "duration_ms": 43880,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-B07/VTOP-B07.mp4",
+ "poster_file": "assets/education/videos/VTOP-B07/VTOP-B07.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-B07/VTOP-B07.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-B07.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-B07",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Kamera smartphone bukan alat diagnosis",
+   "start_ms": 0,
+   "end_ms": 9560,
+   "narration_start_ms": 2340,
+   "narration_end_ms": 9160,
+   "narration": "Teknologi smartphone sedang diteliti untuk membantu skrining, tetapi foto tidak dapat menggantikan pemeriksaan bilirubin klinis.",
+   "onscreen_text": "Skrining kamera memiliki batas.",
+   "visual_direction": "Smartphone terlihat digunakan untuk mengambil foto dalam konteks penelitian/edukasi; layar memperlihatkan citra, bukan angka diagnosis.",
+   "camera": "Dolly-in ke kamera, lalu transisi ke citra pada layar.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Dua kondisi pencahayaan",
+   "start_ms": 9560,
+   "end_ms": 17839,
+   "narration_start_ms": 9860,
+   "narration_end_ms": 17340,
+   "narration": "Pencahayaan ruangan dapat memengaruhi tampilan warna foto. Dalam alur penelitian, citra dengan dan tanpa flash dapat dibandingkan.",
+   "onscreen_text": "Flash-off dan flash-on.",
+   "visual_direction": "Dua frame citra ditampilkan: flash-off dan flash-on, dengan lingkungan pencahayaan berbeda.",
+   "camera": "Split-screen bertransisi; kamera berpindah antara dua kondisi pencahayaan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Pengolahan citra",
+   "start_ms": 17839,
+   "end_ms": 23900,
+   "narration_start_ms": 18139,
+   "narration_end_ms": 23479,
+   "narration": "Sistem pengolahan citra berupaya mengurangi pengaruh pencahayaan sebelum karakteristik warna dianalisis.",
+   "onscreen_text": "Citra diproses; bukan diagnosis otomatis.",
+   "visual_direction": "Visual abstrak menunjukkan koreksi pencahayaan dan ekstraksi karakteristik warna, tidak mengeluarkan kadar bilirubin palsu.",
+   "camera": "Camera orbit mengitari layer citra dan grafik warna yang bergerak.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Baseline individual",
+   "start_ms": 23900,
+   "end_ms": 33340,
+   "narration_start_ms": 24200,
+   "narration_end_ms": 32700,
+   "narration": "Perbandingan individual dari waktu ke waktu adalah pendekatan penelitian. Ini bukan pengukuran kadar bilirubin yang telah tervalidasi untuk aplikasi ini.",
+   "onscreen_text": "Baseline adalah pembanding, bukan kadar.",
+   "visual_direction": "Dua catatan pengukuran ilustratif dengan tanggal berbeda dibandingkan sebagai perubahan karakteristik warna, tanpa menampilkan angka klinis.",
+   "camera": "Tracking sepanjang timeline; transisi dua citra ke visual perbandingan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Pesan batasan",
+   "start_ms": 33340,
+   "end_ms": 43879,
+   "narration_start_ms": 33640,
+   "narration_end_ms": 40699,
+   "narration": "Jangan menggunakan foto untuk memutuskan bayi aman atau menunda pertolongan. Ikuti pemeriksaan dan arahan tenaga kesehatan.",
+   "onscreen_text": "Foto tidak menggantikan pemeriksaan klinis.",
+   "visual_direction": "Orang tua melihat hasil pemeriksaan klinis bersama tenaga kesehatan.",
+   "camera": "Pull-back dari layar smartphone ke konsultasi.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-B07-Q1",
+   "video_topic_id": "VTOP-B07",
+   "after_shot": 2,
+   "question": "Apakah foto smartphone otomatis menjadi diagnosis bilirubin?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ya"
+    },
+    {
+     "id": "b",
+     "text": "Tidak"
+    },
+    {
+     "id": "c",
+     "text": "Jika flash aktif"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Foto smartphone tidak otomatis menjadi diagnosis atau pengukuran klinis.",
+   "feedback_incorrect": "Belum tepat. Skrining citra memiliki batas dan tidak menggantikan pemeriksaan klinis.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S22",
+    "S23",
+    "S27",
+    "S29"
+   ],
+   "timestamp_ms": 17690
+  },
+  {
+   "quiz_id": "VTOP-B07-Q2",
+   "video_topic_id": "VTOP-B07",
+   "after_shot": 4,
+   "question": "Apa arti baseline warna?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kadar bilirubin"
+    },
+    {
+     "id": "b",
+     "text": "Pembanding karakteristik warna dari sesi sebelumnya"
+    },
+    {
+     "id": "c",
+     "text": "Diagnosis bayi"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Baseline warna adalah pembanding, bukan kadar bilirubin.",
+   "feedback_incorrect": "Belum tepat. Baseline tidak boleh ditafsirkan sebagai hasil pemeriksaan bilirubin.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S22",
+    "S23",
+    "S27",
+    "S29"
+   ],
+   "timestamp_ms": 33050
+  }
+ ],
+ "cues": 11,
+ "narration_package": "content/videos/narration/VTOP-B07/"
+}

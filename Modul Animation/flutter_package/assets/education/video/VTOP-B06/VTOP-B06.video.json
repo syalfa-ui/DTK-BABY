@@ -1,0 +1,162 @@
+{
+ "video_topic_id": "VTOP-B06",
+ "title": "Bagaimana TcB dan TSB Memeriksa Bilirubin?",
+ "module": "Bilirubin",
+ "duration_ms": 36660,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-B06/VTOP-B06.mp4",
+ "poster_file": "assets/education/videos/VTOP-B06/VTOP-B06.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-B06/VTOP-B06.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-B06.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-B06",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Pertanyaan tentang pemeriksaan",
+   "start_ms": 0,
+   "end_ms": 10480,
+   "narration_start_ms": 2239,
+   "narration_end_ms": 9980,
+   "narration": "Ada pemeriksaan yang membantu tenaga kesehatan menilai kadar bilirubin. Dua istilah yang sering dijumpai adalah TcB dan TSB.",
+   "onscreen_text": "Mengenal TcB dan TSB.",
+   "visual_direction": "Orang tua mendengar istilah TcB dan TSB saat konsultasi.",
+   "camera": "Medium shot percakapan; kamera berpindah fokus dari orang tua ke petugas.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "TcB melalui kulit",
+   "start_ms": 10480,
+   "end_ms": 15320,
+   "narration_start_ms": 10780,
+   "narration_end_ms": 14880,
+   "narration": "TcB memperkirakan kadar bilirubin melalui kulit menggunakan alat khusus.",
+   "onscreen_text": "TcB: perkiraan melalui kulit.",
+   "visual_direction": "Alat bilirubin transkutan ditunjukkan secara generik di dekat kulit bayi, dilakukan oleh petugas; tidak menampilkan prosedur detail yang salah.",
+   "camera": "Macro shot alat dan titik kontak, tilt ke pembacaan alat tanpa angka spesifik.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "TSB melalui darah",
+   "start_ms": 15320,
+   "end_ms": 21020,
+   "narration_start_ms": 15620,
+   "narration_end_ms": 20540,
+   "narration": "TSB mengukur bilirubin dari sampel darah dan digunakan saat pemeriksaan serum diperlukan.",
+   "onscreen_text": "TSB: pemeriksaan sampel darah.",
+   "visual_direction": "Ilustrasi tabung sampel darah dan laboratorium, tanpa adegan jarum dekat atau detail invasif.",
+   "camera": "Tracking dari petugas ke sampel lalu ke alat laboratorium.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Mengapa hasil dapat ditindaklanjuti",
+   "start_ms": 21020,
+   "end_ms": 28240,
+   "narration_start_ms": 21320,
+   "narration_end_ms": 27860,
+   "narration": "Pemilihan pemeriksaan dan tindak lanjut mempertimbangkan usia bayi, hasil, faktor risiko, dan penilaian klinis.",
+   "onscreen_text": "Hasil dinilai bersama kondisi bayi.",
+   "visual_direction": "Petugas meninjau hasil bersama usia bayi dan kondisi klinis pada layar konsultasi tanpa menampilkan ambang spesifik yang tidak dipetakan.",
+   "camera": "Over-the-shoulder pada hasil yang disamarkan, rack focus ke keluarga.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Pesan penutup",
+   "start_ms": 28240,
+   "end_ms": 36660,
+   "narration_start_ms": 28540,
+   "narration_end_ms": 33460,
+   "narration": "Bunda dapat meminta tenaga kesehatan menjelaskan tujuan pemeriksaan dan apa langkah berikutnya.",
+   "onscreen_text": "Tanyakan arti hasil kepada tenaga kesehatan.",
+   "visual_direction": "Orang tua mengajukan pertanyaan dan mendapat penjelasan sederhana dari petugas.",
+   "camera": "Slow pull-back dari konsultasi.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-B06-Q1",
+   "video_topic_id": "VTOP-B06",
+   "after_shot": 2,
+   "question": "TcB dilakukan dengan cara apa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Melalui kulit dengan alat khusus"
+    },
+    {
+     "id": "b",
+     "text": "Dari sampel darah"
+    },
+    {
+     "id": "c",
+     "text": "Dari foto selfie"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_correct": "Tepat sekali! TcB memperkirakan bilirubin melalui kulit dengan alat khusus.",
+   "feedback_incorrect": "Belum tepat. Sampel darah digunakan pada TSB.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S02",
+    "S04"
+   ],
+   "timestamp_ms": 15220
+  },
+  {
+   "quiz_id": "VTOP-B06-Q2",
+   "video_topic_id": "VTOP-B06",
+   "after_shot": 4,
+   "question": "TSB merujuk pada pemeriksaan apa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Warna pakaian"
+    },
+    {
+     "id": "b",
+     "text": "Bilirubin dari sampel darah"
+    },
+    {
+     "id": "c",
+     "text": "Berat badan"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! TSB merupakan pemeriksaan bilirubin dari sampel darah.",
+   "feedback_incorrect": "Belum tepat. TSB menggunakan sampel darah.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S02",
+    "S04"
+   ],
+   "timestamp_ms": 28139
+  }
+ ],
+ "cues": 9,
+ "narration_package": "content/videos/narration/VTOP-B06/"
+}

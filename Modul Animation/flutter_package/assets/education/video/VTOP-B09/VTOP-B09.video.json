@@ -1,0 +1,162 @@
+{
+ "video_topic_id": "VTOP-B09",
+ "title": "Mengenal Fototerapi",
+ "module": "Bilirubin",
+ "duration_ms": 34820,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-B09/VTOP-B09.mp4",
+ "poster_file": "assets/education/videos/VTOP-B09/VTOP-B09.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-B09/VTOP-B09.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-B09.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-B09",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Mengenal cahaya terapi",
+   "start_ms": 0,
+   "end_ms": 8299,
+   "narration_start_ms": 2160,
+   "narration_end_ms": 7740,
+   "narration": "Fototerapi adalah salah satu penanganan medis untuk menurunkan bilirubin pada bayi yang memenuhi indikasi.",
+   "onscreen_text": "Mengenal fototerapi.",
+   "visual_direction": "Ruang perawatan neonatal dengan alat fototerapi yang terlihat dari jarak aman; petugas mengawasi bayi.",
+   "camera": "Wide shot dengan gerakan kamera perlahan mengitari ruang.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Bagaimana cahaya bekerja",
+   "start_ms": 8299,
+   "end_ms": 14160,
+   "narration_start_ms": 8600,
+   "narration_end_ms": 13660,
+   "narration": "Cahaya pada fototerapi membantu mengubah bilirubin menjadi bentuk yang lebih mudah dikeluarkan tubuh.",
+   "onscreen_text": "Cahaya membantu perubahan bilirubin.",
+   "visual_direction": "Animasi 3D molekul bilirubin menyerap cahaya dan berubah menjadi bentuk yang lebih mudah dikeluarkan, secara konseptual.",
+   "camera": "Macro orbit mengitari molekul dan perubahan bentuk simbolik.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Perawatan dipantau",
+   "start_ms": 14160,
+   "end_ms": 19979,
+   "narration_start_ms": 14460,
+   "narration_end_ms": 19459,
+   "narration": "Selama fototerapi, kondisi bayi dan respons perawatan dipantau oleh tenaga kesehatan.",
+   "onscreen_text": "Fototerapi perlu pemantauan.",
+   "visual_direction": "Petugas memeriksa kondisi bayi dan alat; perlindungan mata bila digunakan sesuai protokol.",
+   "camera": "Tracking shot petugas melakukan observasi dari jarak wajar; tidak memberi tutorial pemasangan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Peran orang tua",
+   "start_ms": 19979,
+   "end_ms": 26159,
+   "narration_start_ms": 20279,
+   "narration_end_ms": 25639,
+   "narration": "Bunda dapat bertanya tentang tujuan terapi, pemantauan, dan cara tetap mendukung kebutuhan bayi.",
+   "onscreen_text": "Bunda dapat bertanya dan mendampingi.",
+   "visual_direction": "Orang tua berdiskusi dengan petugas tentang menyusu, kontak, dan pertanyaan selama perawatan sesuai aturan fasilitas.",
+   "camera": "Two-shot keluarga dan petugas; rack focus pada penjelasan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Bukan sinar matahari",
+   "start_ms": 26159,
+   "end_ms": 34820,
+   "narration_start_ms": 26459,
+   "narration_end_ms": 31619,
+   "narration": "Menjemur bayi bukan pengganti fototerapi medis. Ikuti rekomendasi tenaga kesehatan.",
+   "onscreen_text": "Jangan mengganti terapi dengan menjemur.",
+   "visual_direction": "Kontras visual antara alat terapi medis terkontrol dan matahari di luar jendela; matahari diberi tanda bukan pengganti terapi.",
+   "camera": "Camera pan dari jendela ke alat fototerapi; hindari kesan terapi alternatif.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-B09-Q1",
+   "video_topic_id": "VTOP-B09",
+   "after_shot": 2,
+   "question": "Siapa yang menentukan kebutuhan fototerapi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Orang tua dari warna kulit"
+    },
+    {
+     "id": "b",
+     "text": "Tenaga kesehatan berdasarkan penilaian klinis"
+    },
+    {
+     "id": "c",
+     "text": "Aplikasi dari satu foto"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Fototerapi diputuskan berdasarkan kadar bilirubin dan konteks klinis.",
+   "feedback_incorrect": "Belum tepat. Jangan menentukan terapi dari warna kulit atau foto saja.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S02",
+    "S04"
+   ],
+   "timestamp_ms": 14010
+  },
+  {
+   "quiz_id": "VTOP-B09-Q2",
+   "video_topic_id": "VTOP-B09",
+   "after_shot": 4,
+   "question": "Apakah menjemur bayi menggantikan fototerapi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ya"
+    },
+    {
+     "id": "b",
+     "text": "Tidak"
+    },
+    {
+     "id": "c",
+     "text": "Jika cuaca cerah"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Menjemur bayi bukan pengganti terapi yang direkomendasikan.",
+   "feedback_incorrect": "Belum tepat. Ikuti rencana penanganan dari tenaga kesehatan.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S02",
+    "S04"
+   ],
+   "timestamp_ms": 25990
+  }
+ ],
+ "cues": 10,
+ "narration_package": "content/videos/narration/VTOP-B09/"
+}

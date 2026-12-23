@@ -1,0 +1,164 @@
+{
+ "video_topic_id": "VTOP-B10",
+ "title": "Merawat Bayi di Rumah: Pemantauan dan Mitos",
+ "module": "Bilirubin",
+ "duration_ms": 35690,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-B10/VTOP-B10.mp4",
+ "poster_file": "assets/education/videos/VTOP-B10/VTOP-B10.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-B10/VTOP-B10.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-B10.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-B10",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Rutinitas di rumah",
+   "start_ms": 0,
+   "end_ms": 8559,
+   "narration_start_ms": 2160,
+   "narration_end_ms": 8039,
+   "narration": "Setelah pulang, orang tua tetap perlu memperhatikan asupan, kondisi umum, dan jadwal tindak lanjut bayi.",
+   "onscreen_text": "Merawat dan memantau di rumah.",
+   "visual_direction": "Keluarga melakukan rutinitas perawatan bayi: menyusui, mengganti popok, dan menggendong.",
+   "camera": "Montage cinematic lembut, kamera handheld stabil mengikuti rutinitas.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Catat perubahan",
+   "start_ms": 8559,
+   "end_ms": 13080,
+   "narration_start_ms": 8860,
+   "narration_end_ms": 12600,
+   "narration": "Catatan sederhana membantu Bunda menyampaikan perubahan saat kontrol.",
+   "onscreen_text": "Catat hal yang penting.",
+   "visual_direction": "Buku KIA atau catatan ponsel digunakan untuk mencatat pola menyusu, popok, dan jadwal.",
+   "camera": "Top-down camera move di atas jurnal, close-up tulisan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Mitos dan fakta",
+   "start_ms": 13080,
+   "end_ms": 21479,
+   "narration_start_ms": 13380,
+   "narration_end_ms": 21000,
+   "narration": "Jangan menjemur bayi atau memberi air putih/air gula untuk menurunkan bilirubin. Ikuti panduan menyusu dan arahan medis.",
+   "onscreen_text": "Menjemur dan air putih bukan terapi.",
+   "visual_direction": "Visual dua adegan: sinar matahari langsung dan pemberian air putih diberi tanda silang; kemudian tenaga kesehatan memberi edukasi.",
+   "camera": "Cut dari simbol larangan ke konsultasi, motion graphics yang jelas.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Mengenali kapan perlu bantuan",
+   "start_ms": 21479,
+   "end_ms": 27860,
+   "narration_start_ms": 21779,
+   "narration_end_ms": 27500,
+   "narration": "Bila bayi sulit menyusu, tampak sangat lemas, atau menunjukkan tanda bahaya, segera cari pertolongan.",
+   "onscreen_text": "Jangan menunda bila ada tanda bahaya.",
+   "visual_direction": "Orang tua mengamati bayi dan menghubungi layanan kesehatan ketika ada perubahan atau tanda bahaya.",
+   "camera": "Push-in ke telepon yang sedang digunakan untuk menghubungi petugas, tanpa nomor fiktif.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Penutup",
+   "start_ms": 27860,
+   "end_ms": 35690,
+   "narration_start_ms": 28160,
+   "narration_end_ms": 32520,
+   "narration": "Perawatan di rumah berjalan bersama pemantauan dan tindak lanjut tenaga kesehatan.",
+   "onscreen_text": "Perawatan rumah tetap perlu tindak lanjut.",
+   "visual_direction": "Keluarga membawa Buku KIA saat kontrol dan berbicara dengan petugas.",
+   "camera": "Pull-back menuju suasana ruang konsultasi hangat.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-B10-Q1",
+   "video_topic_id": "VTOP-B10",
+   "after_shot": 2,
+   "question": "Apa yang sebaiknya dicatat di rumah?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pola menyusu, popok, dan perubahan kondisi"
+    },
+    {
+     "id": "b",
+     "text": "Warna baju"
+    },
+    {
+     "id": "c",
+     "text": "Jumlah selfie"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_correct": "Tepat sekali! Catatan membantu komunikasi saat kontrol.",
+   "feedback_incorrect": "Belum tepat. Catat hal yang berkaitan dengan kondisi bayi dan asupan.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S02",
+    "S04",
+    "S05"
+   ],
+   "timestamp_ms": 12950
+  },
+  {
+   "quiz_id": "VTOP-B10-Q2",
+   "video_topic_id": "VTOP-B10",
+   "after_shot": 4,
+   "question": "Apakah air putih atau air gula diberikan untuk menurunkan bilirubin?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ya"
+    },
+    {
+     "id": "b",
+     "text": "Tidak"
+    },
+    {
+     "id": "c",
+     "text": "Hanya malam hari"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Air putih atau air gula bukan cara menurunkan bilirubin.",
+   "feedback_incorrect": "Belum tepat. Jangan gunakan air putih/air gula sebagai terapi.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S02",
+    "S04",
+    "S05"
+   ],
+   "timestamp_ms": 27759
+  }
+ ],
+ "cues": 9,
+ "narration_package": "content/videos/narration/VTOP-B10/"
+}
