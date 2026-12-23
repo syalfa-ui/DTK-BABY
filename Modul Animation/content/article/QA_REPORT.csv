@@ -1,0 +1,25 @@
+article_id,title,words,read_minutes,public_sentences,sentences_with_source,sources_cited,sources_flagged_S06_S14,sources_outside_blueprint_list,reviewer_notes,review_questions,figures,issues
+ART-B01,Apa Itu Bilirubin dan Bagaimana Tubuh Mengolahnya,465,3,34,12,S07;S08;S09;S31,,,1,5,FIG-BIL-001,OK
+ART-B07,Tanda Bahaya dan Kapan Mencari Pertolongan,595,3,35,17,S01;S04;S06,S06,,1,8,"FIG-BIL-002, FIG-BIL-005",OK
+ART-B02,Mengapa Bayi Baru Lahir Bisa Kuning,482,3,35,15,S04;S07;S08;S09,,S08,1,5,FIG-BIL-001,OK
+ART-B03,"Kuning yang Wajar, yang Perlu Diperiksa, dan yang Berkepanjangan",590,3,41,20,S01;S04;S06;S07,S06,,2,7,FIG-BIL-002,OK
+ART-B04,Penyebab dan Faktor Risiko Bayi Kuning,587,3,48,20,S01;S02;S04;S05;S07,,S01;S04,2,6,FIG-BIL-001,OK
+ART-B05,"Menyusu, Asupan, dan Popok Bayi",539,3,42,18,S01;S02;S04;S05,,S04,2,5,FIG-BIL-001,OK
+ART-B06,Mengenali Kuning pada Kulit dan Mata Bayi,475,3,41,24,S01;S04;S06,S06,,2,6,FIG-BIL-005,OK
+ART-B08,Pemeriksaan TcB dan TSB,514,3,41,14,S01;S02;S04,,,2,6,FIG-BIL-003,OK
+ART-B09,Skrining dengan Kamera Smartphone: Apa yang Bisa dan Tidak Bisa,612,4,47,17,S01;S04;S22;S23;S27;S29,,S01;S04,3,7,FIG-BIL-004,OK
+ART-B10,"Panduan Persiapan, Pengambilan Gambar, dan Arti Status",641,4,52,9,S01;S04;S22;S23;S24;S27;S29,,S01;S04;S24,3,7,FIG-BIL-004,OK
+ART-B12,Membaca Rapor Bilirubin Bayi,423,3,38,5,S01;S02;S29,,,2,6,,OK
+ART-B13,Jadwal Kontrol dan Arahan Tenaga Kesehatan,397,2,35,5,S01;S02;S04;S06,S06,S06,3,6,,OK
+ART-B14,Memahami Fototerapi,438,3,38,12,S01;S02;S04;S05,,S05,2,7,FIG-BIL-006,OK
+ART-B15,Merawat dan Memantau Bayi di Rumah (termasuk Mitos dan Fakta),545,3,43,19,S01;S02;S04;S05;S06,S06,S06,2,6,FIG-BIL-001,OK
+ART-C01,Mengenal Bibir Sumbing dan Celah Langit-Langit,509,3,39,16,S10;S11;S15,,,2,6,"FIG-CLP-001, FIG-CLP-002",OK
+ART-C02,Jenis-Jenis Celah Bibir dan Langit-Langit,367,2,33,16,S10;S11,,,3,6,"FIG-CLP-001, FIG-CLP-002",OK
+ART-C03,Penyebab dan Faktor Risiko Celah Bibir dan Langit-Langit,363,2,29,11,S10;S11;S15,,S10;S11,1,5,FIG-CLP-001,OK
+ART-C04,Mengapa Minum Bisa Sulit dan Pilihan Pemberian ASI,447,3,39,21,S05;S10;S11;S12;S13,,S05,1,6,FIG-CLP-004,OK
+ART-C05,"Botol Khusus, Posisi Minum, dan Memantau Pertumbuhan",437,3,44,19,S10;S11;S12;S13,,,4,7,FIG-CLP-004,OK
+ART-C10,Evaluasi Awal dan Persiapan Operasi,409,3,36,10,S10;S11,,,2,5,FIG-CLP-005,OK
+ART-C11,Operasi Bibir dan Operasi Langit-Langit,379,2,32,8,S10;S12,,,3,6,FIG-CLP-005,OK
+ART-C13,"Pemantauan Jangka Panjang: Tumbuh Kembang, Telinga, Bicara, dan Gigi",365,2,27,8,S10;S11,,,2,5,FIG-CLP-005,OK
+ART-C14,Dukungan untuk Orang Tua dan Persiapan Kontrol,459,3,39,4,S11,,,2,6,FIG-CLP-005,OK
+ART-X03,Memerah dan Memberikan ASI Perah,421,3,33,14,S05;S10;S11;S12;S13,,S10;S11,1,5,FIG-CLP-004,OK
