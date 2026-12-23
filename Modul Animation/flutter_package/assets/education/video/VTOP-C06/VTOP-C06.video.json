@@ -1,0 +1,164 @@
+{
+ "video_topic_id": "VTOP-C06",
+ "title": "Memahami Perawatan Nasal Stent sesuai Jenis Alat",
+ "module": "Cleft",
+ "duration_ms": 33340,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-C06/VTOP-C06.mp4",
+ "poster_file": "assets/education/videos/VTOP-C06/VTOP-C06.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-C06/VTOP-C06.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-C06.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-C06",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Perawatan tergantung jenis alat",
+   "start_ms": 0,
+   "end_ms": 9080,
+   "narration_start_ms": 2160,
+   "narration_end_ms": 8540,
+   "narration": "Perawatan harian tidak dapat disamaratakan karena jenis alat dan instruksi fasilitas dapat berbeda.",
+   "onscreen_text": "Perawatan mengikuti jenis alat.",
+   "visual_direction": "Berbagai tipe perangkat ditampilkan sebagai ilustrasi di meja klinis, dengan label bahwa protokol berbeda.",
+   "camera": "Camera glide melewati perangkat, bukan menampilkan tangan melakukan prosedur.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Instruksi dari fasilitas",
+   "start_ms": 9080,
+   "end_ms": 14459,
+   "narration_start_ms": 9380,
+   "narration_end_ms": 13980,
+   "narration": "Orang tua perlu mendapat demonstrasi dan instruksi tertulis dari tim yang memasang atau memantau alat.",
+   "onscreen_text": "Minta demonstrasi dan instruksi tertulis.",
+   "visual_direction": "Tenaga kesehatan memberikan lembar instruksi khusus kepada orang tua.",
+   "camera": "Over-the-shoulder pada dokumen generik tanpa langkah spesifik.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Jangan meniru panduan umum",
+   "start_ms": 14459,
+   "end_ms": 20119,
+   "narration_start_ms": 14760,
+   "narration_end_ms": 19540,
+   "narration": "Jangan mengubah cara perawatan hanya berdasarkan video umum atau pengalaman keluarga lain.",
+   "onscreen_text": "Jangan menebak cara perawatan.",
+   "visual_direction": "Ponsel dengan video generik disisihkan; fokus beralih ke petugas yang mengenal alat bayi.",
+   "camera": "Rack focus dari layar ponsel ke petugas; kamera dolly-in.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Bila instruksi belum jelas",
+   "start_ms": 20119,
+   "end_ms": 25779,
+   "narration_start_ms": 20419,
+   "narration_end_ms": 25259,
+   "narration": "Jika ada bagian yang belum jelas, tanyakan sebelum mencoba melakukan perawatan sendiri.",
+   "onscreen_text": "Tanyakan bila belum jelas.",
+   "visual_direction": "Orang tua menandai bagian instruksi yang belum dimengerti dan bertanya ke klinik.",
+   "camera": "Close-up pertanyaan, lalu cut ke percakapan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Penutup",
+   "start_ms": 25779,
+   "end_ms": 33340,
+   "narration_start_ms": 26080,
+   "narration_end_ms": 30119,
+   "narration": "Gunakan panduan khusus dari tim yang mengetahui jenis alat dan kondisi bayi.",
+   "onscreen_text": "Ikuti panduan tim perawatan.",
+   "visual_direction": "Tim dan keluarga meninjau kembali kontak klinik dan jadwal kontrol.",
+   "camera": "Wide shot konsultasi dengan gentle pull-back.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-C06-Q1",
+   "video_topic_id": "VTOP-C06",
+   "after_shot": 2,
+   "question": "Apakah cara perawatan semua nasal stent sama?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ya"
+    },
+    {
+     "id": "b",
+     "text": "Tidak"
+    },
+    {
+     "id": "c",
+     "text": "Hanya beda warna"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Perawatan bergantung pada jenis alat dan protokol fasilitas.",
+   "feedback_incorrect": "Belum tepat. Jangan menggunakan satu prosedur untuk semua alat.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S18",
+    "S20",
+    "S21"
+   ],
+   "timestamp_ms": 14330
+  },
+  {
+   "quiz_id": "VTOP-C06-Q2",
+   "video_topic_id": "VTOP-C06",
+   "after_shot": 4,
+   "question": "Jika instruksi belum jelas, apa yang tepat dilakukan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mengubah cara sendiri"
+    },
+    {
+     "id": "b",
+     "text": "Menghubungi tim"
+    },
+    {
+     "id": "c",
+     "text": "Mengabaikan alat"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Hubungi tim sebelum mencoba cara baru.",
+   "feedback_incorrect": "Belum tepat. Jangan memodifikasi atau mencoba prosedur yang belum diajarkan.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S18",
+    "S20",
+    "S21"
+   ],
+   "timestamp_ms": 25610
+  }
+ ],
+ "cues": 10,
+ "narration_package": "content/videos/narration/VTOP-C06/"
+}
