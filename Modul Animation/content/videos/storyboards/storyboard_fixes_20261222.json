@@ -1,0 +1,285 @@
+{
+ "VTOP-C01": [
+  {
+   "internal_shot": 1,
+   "purpose": "Pembuka anatomi wajah",
+   "source_key_point": "Celah bibir dan celah langit-langit adalah kondisi bawaan ketika struktur bibir atau langit-langit tidak menyatu sepenuhnya selama perkembangan janin.",
+   "visual_direction": "Model 3D wajah bayi tampak depan, kemudian lapisan anatomi bibir dan langit-langit divisualisasikan dengan lembut.",
+   "camera_and_motion": "Wide-to-close orbit di sekitar model wajah; lighting lembut dan bersih.",
+   "voiceover_seed": "Celah bibir dan celah langit-langit adalah kondisi bawaan ketika struktur bibir atau langit-langit tidak menyatu sepenuhnya selama perkembangan janin.",
+   "onscreen_text": "Mengenal celah bibir dan langit-langit.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 2,
+   "purpose": "Memahami struktur",
+   "source_key_point": "Celah dapat melibatkan bibir, langit-langit, atau keduanya.",
+   "visual_direction": "Model membandingkan struktur wajah dan rongga mulut yang utuh dengan ilustrasi celah, secara anatomi non-grafis.",
+   "camera_and_motion": "Camera split comparison lalu dolly ke bagian bibir dan langit-langit.",
+   "voiceover_seed": "Celah dapat melibatkan bibir, langit-langit, atau keduanya.",
+   "onscreen_text": "Celah dapat mengenai bibir, langit-langit, atau keduanya.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 3,
+   "purpose": "Bentuk dan lokasi celah",
+   "source_key_point": "Celah bibir dan langit-langit memiliki beberapa bentuk dan lokasi.",
+   "visual_direction": "Model 3D wajah menampilkan beberapa variasi celah secara terpisah dalam model medis netral.",
+   "camera_and_motion": "Camera orbit ringan di atas susunan model anatomi.",
+   "voiceover_seed": "Celah bibir dan langit-langit memiliki beberapa bentuk dan lokasi.",
+   "onscreen_text": "Jenis celah dapat berbeda.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 4,
+   "purpose": "Celah unilateral dan bilateral",
+   "source_key_point": "Celah unilateral melibatkan satu sisi bibir, sedangkan bilateral melibatkan kedua sisi.",
+   "visual_direction": "Dua model memperlihatkan celah pada satu sisi dan dua sisi bibir.",
+   "camera_and_motion": "Split-screen berubah dengan camera dolly ke masing-masing sisi.",
+   "voiceover_seed": "Celah unilateral melibatkan satu sisi bibir, sedangkan bilateral melibatkan kedua sisi.",
+   "onscreen_text": "Unilateral: satu sisi. Bilateral: dua sisi.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 5,
+   "purpose": "Celah langit-langit",
+   "source_key_point": "Celah langit-langit berada pada bagian atap rongga mulut dan tidak selalu terlihat dari luar.",
+   "visual_direction": "Model rongga mulut berputar perlahan untuk memperlihatkan celah di langit-langit.",
+   "camera_and_motion": "Camera tilt dari tampak depan ke tampak dalam rongga mulut.",
+   "voiceover_seed": "Celah langit-langit berada pada bagian atap rongga mulut dan tidak selalu terlihat dari luar.",
+   "onscreen_text": "Celah langit-langit dapat tidak tampak dari luar.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 6,
+   "purpose": "Kombinasi celah",
+   "source_key_point": "Sebagian anak memiliki celah bibir dan langit-langit secara bersamaan.",
+   "visual_direction": "Model memperlihatkan celah bibir bersama celah langit-langit.",
+   "camera_and_motion": "Transition morph antara model bibir dan langit-langit; gunakan anatomi akurat.",
+   "voiceover_seed": "Sebagian anak memiliki celah bibir dan langit-langit secara bersamaan.",
+   "onscreen_text": "Celah dapat terjadi bersamaan.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 7,
+   "purpose": "Penilaian tim",
+   "source_key_point": "Klasifikasi kondisi bayi ditentukan melalui pemeriksaan tenaga kesehatan, bukan dari gambar umum.",
+   "visual_direction": "Petugas meninjau anatomi dan menjelaskan kondisi spesifik kepada keluarga.",
+   "camera_and_motion": "Over-the-shoulder ke model anatomi dan diskusi.",
+   "voiceover_seed": "Klasifikasi kondisi bayi ditentukan melalui pemeriksaan tenaga kesehatan, bukan dari gambar umum.",
+   "onscreen_text": "Pastikan jenis celah melalui pemeriksaan.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 8,
+   "purpose": "Dampak yang mungkin",
+   "source_key_point": "Kondisi ini dapat memengaruhi proses minum, pendengaran, bicara, dan kesehatan gigi, bergantung pada jenis celah.",
+   "visual_direction": "Animasi jalur minum dan rongga mulut menunjukkan mengapa sebagian bayi dapat mengalami kesulitan minum; tidak semua bayi sama.",
+   "camera_and_motion": "Camera path mengikuti aliran minum simbolik, lalu cut ke bayi menyusu dengan pendampingan.",
+   "voiceover_seed": "Kondisi ini dapat memengaruhi proses minum, pendengaran, bicara, dan kesehatan gigi, bergantung pada jenis celah.",
+   "onscreen_text": "Dampak berbeda pada setiap bayi.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 9,
+   "purpose": "Tim multidisiplin",
+   "source_key_point": "Perawatan biasanya melibatkan lebih dari satu profesi dan berlangsung mengikuti kebutuhan anak.",
+   "visual_direction": "Dokter anak, bedah plastik, dokter gigi, THT, dan tenaga terkait ditampilkan bekerja sebagai tim.",
+   "camera_and_motion": "Orbit kamera di meja diskusi tim, cut ke konsultasi keluarga.",
+   "voiceover_seed": "Perawatan biasanya melibatkan lebih dari satu profesi dan berlangsung mengikuti kebutuhan anak.",
+   "onscreen_text": "Perawatan melibatkan tim.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 10,
+   "purpose": "Pesan optimis dan realistis",
+   "source_key_point": "Informasi yang tepat membantu keluarga memahami pilihan perawatan dan berdiskusi dengan tim.",
+   "visual_direction": "Orang tua menerima penjelasan dan rencana dari tim, bayi berada dalam pelukan.",
+   "camera_and_motion": "Slow pull-back dengan komposisi hangat, tanpa menyiratkan hasil yang sama untuk semua.",
+   "voiceover_seed": "Informasi yang tepat membantu keluarga memahami pilihan perawatan dan berdiskusi dengan tim.",
+   "onscreen_text": "Keluarga tidak harus menjalani ini sendiri.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  }
+ ],
+ "VTOP-C02": [
+  {
+   "internal_shot": 1,
+   "purpose": "Penyebabnya kompleks",
+   "source_key_point": "Celah bibir dan langit-langit terbentuk selama perkembangan janin dan biasanya berkaitan dengan banyak faktor.",
+   "visual_direction": "Orang tua memegang bayi dengan tenang; narasi menegaskan bahwa celah berkaitan dengan banyak faktor dan bukan kesalahan orang tua.",
+   "camera_and_motion": "Medium two-shot, soft dolly-in.",
+   "voiceover_seed": "Celah bibir dan langit-langit terbentuk selama perkembangan janin dan biasanya berkaitan dengan banyak faktor.",
+   "onscreen_text": "Penyebabnya kompleks, bukan kesalahan orang tua.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 2,
+   "purpose": "Perkembangan wajah janin",
+   "source_key_point": "Struktur wajah berkembang dan menyatu pada masa awal kehamilan. Gangguan proses ini dapat berkontribusi pada terbentuknya celah.",
+   "visual_direction": "Animasi perkembangan wajah 3D yang edukatif memperlihatkan bagian-bagian wajah tumbuh dan menyatu.",
+   "camera_and_motion": "Macro cinematic time-lapse dari struktur wajah embrio yang disederhanakan secara ilmiah.",
+   "voiceover_seed": "Struktur wajah berkembang dan menyatu pada masa awal kehamilan. Gangguan proses ini dapat berkontribusi pada terbentuknya celah.",
+   "onscreen_text": "Terbentuk pada masa awal kehamilan.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 3,
+   "purpose": "Faktor yang berkaitan",
+   "source_key_point": "Faktor genetik dan beberapa faktor lingkungan dapat berkaitan dengan risiko; penyebab pada satu bayi sering tidak dapat ditentukan hanya dari satu faktor.",
+   "visual_direction": "Visual ikon medis non-emoji untuk faktor genetik dan lingkungan, tanpa menunjuk satu penyebab pasti pada seorang bayi.",
+   "camera_and_motion": "Camera glide melintasi node faktor; hindari visual menyalahkan ibu.",
+   "voiceover_seed": "Faktor genetik dan beberapa faktor lingkungan dapat berkaitan dengan risiko; penyebab pada satu bayi sering tidak dapat ditentukan hanya dari satu faktor.",
+   "onscreen_text": "Genetik dan lingkungan dapat berperan.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 4,
+   "purpose": "Tidak menyalahkan keluarga",
+   "source_key_point": "Informasi faktor risiko bukan dasar untuk menyalahkan ibu atau keluarga.",
+   "visual_direction": "Orang tua berbincang dengan tenaga kesehatan dan mendapat dukungan.",
+   "camera_and_motion": "Close-up ekspresi, rack focus dari orang tua ke petugas.",
+   "voiceover_seed": "Informasi faktor risiko bukan dasar untuk menyalahkan ibu atau keluarga.",
+   "onscreen_text": "Tidak perlu menyalahkan diri.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 5,
+   "purpose": "Pesan penutup",
+   "source_key_point": "Fokus keluarga adalah memahami kondisi bayi dan mendapatkan perawatan yang sesuai.",
+   "visual_direction": "Tim menjelaskan tindak lanjut dan dukungan yang tersedia.",
+   "camera_and_motion": "Pull-back dari keluarga dan petugas.",
+   "voiceover_seed": "Fokus keluarga adalah memahami kondisi bayi dan mendapatkan perawatan yang sesuai.",
+   "onscreen_text": "Fokus pada dukungan dan perawatan.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  }
+ ],
+ "VTOP-C03": [
+  {
+   "internal_shot": 1,
+   "purpose": "Menyusu bukan soal kesalahan",
+   "source_key_point": "Bayi dengan celah dapat mengalami kesulitan saat menyusu. Hal ini bukan karena Bunda melakukan kesalahan.",
+   "voiceover_seed": "Bayi dengan celah dapat mengalami kesulitan saat menyusu. Hal ini bukan karena Bunda melakukan kesalahan.",
+   "visual_direction": "Bunda menggendong bayi dengan celah dalam suasana tenang; ekspresi lembut, bayi dibungkus selimut.",
+   "camera_and_motion": "Medium two-shot, soft dolly-in.",
+   "onscreen_text": "Kesulitan menyusu bukan kesalahan Bunda.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 2,
+   "purpose": "Mengapa minum bisa sulit",
+   "source_key_point": "Celah bibir terutama memengaruhi pelekatan. Celah langit-langit menyulitkan bayi mengisap dan meningkatkan risiko susu masuk ke saluran napas.",
+   "voiceover_seed": "Celah bibir terutama memengaruhi pelekatan. Celah langit-langit menyulitkan bayi mengisap dan meningkatkan risiko susu masuk ke saluran napas.",
+   "visual_direction": "Model 3D rongga mulut yang disederhanakan: bibir memengaruhi pelekatan; celah langit-langit memengaruhi isapan dan arah aliran susu, tanpa detail grafis.",
+   "camera_and_motion": "Macro orbit masuk ke model rongga mulut, label muncul bertahap.",
+   "onscreen_text": "Bibir: pelekatan. Langit-langit: isapan.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 3,
+   "purpose": "Cara minum khusus",
+   "source_key_point": "Pada celah langit-langit, menyusu langsung secara eksklusif sangat menantang, sehingga bayi biasanya memerlukan cara minum khusus.",
+   "voiceover_seed": "Pada celah langit-langit, menyusu langsung secara eksklusif sangat menantang, sehingga bayi biasanya memerlukan cara minum khusus.",
+   "visual_direction": "Pilihan sistem minum generik (botol yang dapat ditekan, dot dengan katup) tampil tanpa merek dan tanpa demonstrasi teknis.",
+   "camera_and_motion": "Camera glide melintasi pilihan alat.",
+   "onscreen_text": "Cara minum khusus sering diperlukan.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 4,
+   "purpose": "ASI perah dan alat bantu",
+   "source_key_point": "Bila menyusu langsung belum cukup, ASI perah dapat diberikan dengan cangkir, sendok, botol, atau alat suntik tanpa jarum, sesuai arahan tenaga kesehatan.",
+   "voiceover_seed": "Bila menyusu langsung belum cukup, ASI perah dapat diberikan dengan cangkir, sendok, botol, atau alat suntik tanpa jarum, sesuai arahan tenaga kesehatan.",
+   "visual_direction": "ASI perah dalam wadah bersih, lalu cangkir, sendok, botol, dan alat suntik tanpa jarum ditata berdampingan; tenaga kesehatan menjelaskan.",
+   "camera_and_motion": "Tracking pada susunan alat, rack focus ke tenaga kesehatan.",
+   "onscreen_text": "ASI perah: cangkir, sendok, botol, atau spuit.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 5,
+   "purpose": "Minta bantuan tim sejak awal",
+   "source_key_point": "Hubungi tim sejak hari-hari pertama. Bila bayi tersedak, sulit bernapas, atau tampak membiru, hentikan minum dan segera cari pertolongan.",
+   "voiceover_seed": "Hubungi tim sejak hari-hari pertama. Bila bayi tersedak, sulit bernapas, atau tampak membiru, hentikan minum dan segera cari pertolongan.",
+   "visual_direction": "Keluarga berkonsultasi dengan tim; ikon tanda berhenti (tersedak, sulit bernapas, membiru) tampil jelas tanpa dramatisasi.",
+   "camera_and_motion": "Pull-back dari keluarga ke ruang konsultasi.",
+   "onscreen_text": "Minta bantuan tim sejak hari-hari pertama.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  }
+ ],
+ "VTOP-C08": [
+  {
+   "internal_shot": 1,
+   "purpose": "Pertemuan evaluasi",
+   "source_key_point": "Evaluasi awal membantu tim memahami kondisi bayi, kebutuhan keluarga, dan rencana perawatan.",
+   "visual_direction": "Keluarga hadir di ruang konsultasi dengan tim multidisiplin.",
+   "camera_and_motion": "Wide establishing shot, pan perlahan antarprofesi.",
+   "voiceover_seed": "Evaluasi awal membantu tim memahami kondisi bayi, kebutuhan keluarga, dan rencana perawatan.",
+   "onscreen_text": "Evaluasi disusun untuk setiap anak.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 2,
+   "purpose": "Pemeriksaan dan kesiapan",
+   "source_key_point": "Tim dapat mempertimbangkan kesehatan umum, pertumbuhan, nutrisi, dan kondisi celah saat merencanakan tindakan.",
+   "visual_direction": "Visual dokumen pertumbuhan, pemeriksaan kesehatan, dan catatan minum sebagai elemen diskusi.",
+   "camera_and_motion": "Camera glide melintasi catatan dan model anatomi.",
+   "voiceover_seed": "Tim dapat mempertimbangkan kesehatan umum, pertumbuhan, nutrisi, dan kondisi celah saat merencanakan tindakan.",
+   "onscreen_text": "Kesiapan dinilai secara menyeluruh.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 3,
+   "purpose": "Operasi perbaikan bibir dan langit-langit",
+   "source_key_point": "Dua operasi yang sering dibahas adalah operasi perbaikan bibir dan operasi perbaikan langit-langit.",
+   "visual_direction": "Animasi model anatomi menunjukkan lokasi perbaikan bibir dan langit-langit dengan garis ilustratif, tanpa detail bedah.",
+   "camera_and_motion": "Model 3D berputar; kamera close-up pada dua lokasi anatomi.",
+   "voiceover_seed": "Dua operasi yang sering dibahas adalah operasi perbaikan bibir dan operasi perbaikan langit-langit.",
+   "onscreen_text": "Operasi perbaikan bibir (cheiloplasty) dan operasi perbaikan langit-langit (palatoplasty).",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 4,
+   "purpose": "Rencana individual",
+   "source_key_point": "Waktu, urutan, dan kebutuhan tindakan ditentukan oleh tim berdasarkan kondisi anak.",
+   "visual_direction": "Kalender tanpa tanggal spesifik memperlihatkan rencana yang disesuaikan setiap anak.",
+   "camera_and_motion": "Camera tilt ke kalender kosong dan kembali ke tim.",
+   "voiceover_seed": "Waktu, urutan, dan kebutuhan tindakan ditentukan oleh tim berdasarkan kondisi anak.",
+   "onscreen_text": "Rencana tidak sama untuk semua anak.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  },
+  {
+   "internal_shot": 5,
+   "purpose": "Persiapan bertanya",
+   "source_key_point": "Bunda berhak memahami tujuan tindakan dan meminta penjelasan mengenai persiapan serta perawatan setelahnya.",
+   "visual_direction": "Orang tua mencatat pertanyaan tentang tujuan tindakan, persiapan, risiko, dan tindak lanjut.",
+   "camera_and_motion": "Close-up notes then two-shot dengan dokter.",
+   "voiceover_seed": "Bunda berhak memahami tujuan tindakan dan meminta penjelasan mengenai persiapan serta perawatan setelahnya.",
+   "onscreen_text": "Siapkan pertanyaan sebelum tindakan.",
+   "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+   "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+  }
+ ]
+}
