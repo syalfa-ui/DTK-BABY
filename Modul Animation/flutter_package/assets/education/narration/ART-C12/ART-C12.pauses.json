@@ -1,0 +1,346 @@
+[
+ {
+  "after": "operasi?",
+  "kind": "sentence",
+  "pause_before_s": 0.4,
+  "target_s": 0.4,
+  "pause_after_s": 0.4
+ },
+ {
+  "after": "operasi,",
+  "kind": "comma",
+  "pause_before_s": 0.46,
+  "target_s": 0.179,
+  "pause_after_s": 0.179
+ },
+ {
+  "after": "bayi,",
+  "kind": "comma",
+  "pause_before_s": 0.01,
+  "target_s": null,
+  "pause_after_s": 0.01,
+  "note": "no silence, kept"
+ },
+ {
+  "after": "merawatnya.",
+  "kind": "sentence",
+  "pause_before_s": 0.71,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ },
+ {
+  "after": "bayi.",
+  "kind": "paragraph",
+  "pause_before_s": 0.47,
+  "target_s": 0.738,
+  "pause_after_s": 0.738
+ },
+ {
+  "after": "operasi,",
+  "kind": "comma",
+  "pause_before_s": 0.39,
+  "target_s": 0.208,
+  "pause_after_s": 0.208
+ },
+ {
+  "after": "dokter,",
+  "kind": "comma",
+  "pause_before_s": 0.36,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "tim.",
+  "kind": "paragraph",
+  "pause_before_s": 0.49,
+  "target_s": 0.675,
+  "pause_after_s": 0.675
+ },
+ {
+  "after": "Bunda.",
+  "kind": "sentence",
+  "pause_before_s": 0.39,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "bayi.",
+  "kind": "sentence",
+  "pause_before_s": 0.66,
+  "target_s": 0.442,
+  "pause_after_s": 0.442
+ },
+ {
+  "after": "jelas,",
+  "kind": "comma",
+  "pause_before_s": 0.26,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "pulang.",
+  "kind": "sentence",
+  "pause_before_s": 0.49,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "tim,",
+  "kind": "comma",
+  "pause_before_s": 0.41,
+  "target_s": 0.185,
+  "pause_after_s": 0.185
+ },
+ {
+  "after": "tim.",
+  "kind": "paragraph",
+  "pause_before_s": 0.48,
+  "target_s": 0.6,
+  "pause_after_s": 0.6
+ },
+ {
+  "after": "operasi.",
+  "kind": "sentence",
+  "pause_before_s": 0.22,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "Medicine,",
+  "kind": "comma",
+  "pause_before_s": 0.35,
+  "target_s": 0.179,
+  "pause_after_s": 0.179
+ },
+ {
+  "after": "bibir.",
+  "kind": "sentence",
+  "pause_before_s": 0.72,
+  "target_s": 0.383,
+  "pause_after_s": 0.383
+ },
+ {
+  "after": "langit-langit,",
+  "kind": "comma",
+  "pause_before_s": 0.27,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "komplikasi.",
+  "kind": "sentence",
+  "pause_before_s": 0.43,
+  "target_s": 0.417,
+  "pause_after_s": 0.417
+ },
+ {
+  "after": "tim.",
+  "kind": "paragraph",
+  "pause_before_s": 0.47,
+  "target_s": 0.7,
+  "pause_after_s": 0.7
+ },
+ {
+  "after": "dokter.",
+  "kind": "sentence",
+  "pause_before_s": 0.32,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "operasi,",
+  "kind": "comma",
+  "pause_before_s": 0.39,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "komplikasi.",
+  "kind": "sentence",
+  "pause_before_s": 0.37,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "dehisensi,",
+  "kind": "comma",
+  "pause_before_s": 0.46,
+  "target_s": 0.173,
+  "pause_after_s": 0.173
+ },
+ {
+  "after": "fistula,",
+  "kind": "comma",
+  "pause_before_s": 0.29,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "infeksi,",
+  "kind": "comma",
+  "pause_before_s": 0.06,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "jaringan.",
+  "kind": "sentence",
+  "pause_before_s": 0.43,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "bayi,",
+  "kind": "comma",
+  "pause_before_s": 0.47,
+  "target_s": 0.197,
+  "pause_after_s": 0.197
+ },
+ {
+  "after": "diberikan.",
+  "kind": "paragraph",
+  "pause_before_s": 0.51,
+  "target_s": 0.637,
+  "pause_after_s": 0.637
+ },
+ {
+  "after": "sakit.",
+  "kind": "sentence",
+  "pause_before_s": 0.49,
+  "target_s": 0.358,
+  "pause_after_s": 0.358
+ },
+ {
+  "after": "lemas,",
+  "kind": "comma",
+  "pause_before_s": 0.31,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ },
+ {
+  "after": "bernapas,",
+  "kind": "comma",
+  "pause_before_s": 0.34,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "darurat,",
+  "kind": "comma",
+  "pause_before_s": 0.34,
+  "target_s": 0.156,
+  "pause_after_s": 0.156
+ },
+ {
+  "after": "IGD.",
+  "kind": "paragraph",
+  "pause_before_s": 0.48,
+  "target_s": 0.625,
+  "pause_after_s": 0.625
+ },
+ {
+  "after": "hidung.",
+  "kind": "sentence",
+  "pause_before_s": 0.47,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "hidung,",
+  "kind": "comma",
+  "pause_before_s": 0.28,
+  "target_s": 0.179,
+  "pause_after_s": 0.179
+ },
+ {
+  "after": "tim.",
+  "kind": "sentence",
+  "pause_before_s": 0.31,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ },
+ {
+  "after": "stent.",
+  "kind": "paragraph",
+  "pause_before_s": 0.49,
+  "target_s": 0.675,
+  "pause_after_s": 0.675
+ },
+ {
+  "after": "rumah.",
+  "kind": "sentence",
+  "pause_before_s": 0.38,
+  "target_s": 0.35,
+  "pause_after_s": 0.35
+ },
+ {
+  "after": "ini,",
+  "kind": "comma",
+  "pause_before_s": 0.34,
+  "target_s": 0.203,
+  "pause_after_s": 0.203
+ },
+ {
+  "after": "fasilitas.",
+  "kind": "sentence",
+  "pause_before_s": 0.93,
+  "target_s": 0.375,
+  "pause_after_s": 0.375
+ },
+ {
+  "after": "luka,",
+  "kind": "comma",
+  "pause_before_s": 0.37,
+  "target_s": 0.167,
+  "pause_after_s": 0.167
+ },
+ {
+  "after": "tidur,",
+  "kind": "comma",
+  "pause_before_s": 0.29,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "minum,",
+  "kind": "comma",
+  "pause_before_s": 0.18,
+  "target_s": 0.15,
+  "pause_after_s": 0.15
+ },
+ {
+  "after": "kontrol.",
+  "kind": "paragraph",
+  "pause_before_s": 0.48,
+  "target_s": 0.6,
+  "pause_after_s": 0.6
+ },
+ {
+  "after": "diagnosis.",
+  "kind": "sentence",
+  "pause_before_s": 0.81,
+  "target_s": 0.433,
+  "pause_after_s": 0.433
+ },
+ {
+  "after": "bahaya,",
+  "kind": "comma",
+  "pause_before_s": 0.43,
+  "target_s": 0.197,
+  "pause_after_s": 0.197
+ },
+ {
+  "after": "terdekat.",
+  "kind": "sentence",
+  "pause_before_s": 1.02,
+  "target_s": 0.4,
+  "pause_after_s": 0.4
+ },
+ {
+  "after": "darurat,",
+  "kind": "comma",
+  "pause_before_s": 0.41,
+  "target_s": 0.162,
+  "pause_after_s": 0.162
+ }
+]

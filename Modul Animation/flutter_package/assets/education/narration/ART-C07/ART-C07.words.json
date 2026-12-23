@@ -1,0 +1,2654 @@
+{
+ "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+ "audio": "ART-C07.mp3",
+ "sample_rate": 48000,
+ "aligner": "CTC forced alignment, indonesian-nlp/wav2vec2-large-xlsr-indonesian (20 ms frames); timestamps carried through the pause edits (checked against re-alignment: median 8 ms, p95 25 ms)",
+ "words": [
+  {
+   "i": 0,
+   "text": "Bunda",
+   "start_ms": 140,
+   "end_ms": 380,
+   "score": 0.964
+  },
+  {
+   "i": 1,
+   "text": "mungkin",
+   "start_ms": 520,
+   "end_ms": 760,
+   "score": 0.991
+  },
+  {
+   "i": 2,
+   "text": "mendengar",
+   "start_ms": 820,
+   "end_ms": 1160,
+   "score": 0.962
+  },
+  {
+   "i": 3,
+   "text": "tim",
+   "start_ms": 1240,
+   "end_ms": 1340,
+   "score": 0.999
+  },
+  {
+   "i": 4,
+   "text": "celah",
+   "start_ms": 1420,
+   "end_ms": 1620,
+   "score": 0.991
+  },
+  {
+   "i": 5,
+   "text": "membicarakan",
+   "start_ms": 1680,
+   "end_ms": 2280,
+   "score": 0.968
+  },
+  {
+   "i": 6,
+   "text": "alat",
+   "start_ms": 2380,
+   "end_ms": 2580,
+   "score": 1.0
+  },
+  {
+   "i": 7,
+   "text": "dengan",
+   "start_ms": 2640,
+   "end_ms": 2840,
+   "score": 0.976
+  },
+  {
+   "i": 8,
+   "text": "nama",
+   "start_ms": 2900,
+   "end_ms": 3100,
+   "score": 0.999
+  },
+  {
+   "i": 9,
+   "text": "seperti",
+   "start_ms": 3180,
+   "end_ms": 3460,
+   "score": 0.965
+  },
+  {
+   "i": 10,
+   "text": "NAM,",
+   "start_ms": 3580,
+   "end_ms": 4020,
+   "score": 0.675
+  },
+  {
+   "i": 11,
+   "text": "nasal",
+   "start_ms": 4367,
+   "end_ms": 4687,
+   "score": 0.503
+  },
+  {
+   "i": 12,
+   "text": "stent,",
+   "start_ms": 4747,
+   "end_ms": 5047,
+   "score": 0.164
+  },
+  {
+   "i": 13,
+   "text": "atau",
+   "start_ms": 5297,
+   "end_ms": 5557,
+   "score": 0.88
+  },
+  {
+   "i": 14,
+   "text": "retainer.",
+   "start_ms": 5617,
+   "end_ms": 6057,
+   "score": 0.835
+  },
+  {
+   "i": 15,
+   "text": "Singkatnya,",
+   "start_ms": 6447,
+   "end_ms": 6967,
+   "score": 0.938
+  },
+  {
+   "i": 16,
+   "text": "alat-alat",
+   "start_ms": 7277,
+   "end_ms": 7737,
+   "score": 0.969
+  },
+  {
+   "i": 17,
+   "text": "ini",
+   "start_ms": 7817,
+   "end_ms": 7937,
+   "score": 0.924
+  },
+  {
+   "i": 18,
+   "text": "membantu",
+   "start_ms": 8037,
+   "end_ms": 8437,
+   "score": 0.954
+  },
+  {
+   "i": 19,
+   "text": "membentuk",
+   "start_ms": 8497,
+   "end_ms": 8917,
+   "score": 0.999
+  },
+  {
+   "i": 20,
+   "text": "atau",
+   "start_ms": 8997,
+   "end_ms": 9197,
+   "score": 0.985
+  },
+  {
+   "i": 21,
+   "text": "mempertahankan",
+   "start_ms": 9237,
+   "end_ms": 9897,
+   "score": 0.964
+  },
+  {
+   "i": 22,
+   "text": "bentuk",
+   "start_ms": 9997,
+   "end_ms": 10217,
+   "score": 1.0
+  },
+  {
+   "i": 23,
+   "text": "bibir",
+   "start_ms": 10277,
+   "end_ms": 10577,
+   "score": 0.975
+  },
+  {
+   "i": 24,
+   "text": "dan",
+   "start_ms": 10657,
+   "end_ms": 10757,
+   "score": 0.88
+  },
+  {
+   "i": 25,
+   "text": "hidung",
+   "start_ms": 10817,
+   "end_ms": 11057,
+   "score": 0.639
+  },
+  {
+   "i": 26,
+   "text": "pada",
+   "start_ms": 11137,
+   "end_ms": 11317,
+   "score": 1.0
+  },
+  {
+   "i": 27,
+   "text": "sebagian",
+   "start_ms": 11397,
+   "end_ms": 11797,
+   "score": 1.0
+  },
+  {
+   "i": 28,
+   "text": "bayi",
+   "start_ms": 11897,
+   "end_ms": 12077,
+   "score": 0.975
+  },
+  {
+   "i": 29,
+   "text": "dengan",
+   "start_ms": 12237,
+   "end_ms": 12437,
+   "score": 0.967
+  },
+  {
+   "i": 30,
+   "text": "celah,",
+   "start_ms": 12517,
+   "end_ms": 12757,
+   "score": 0.993
+  },
+  {
+   "i": 31,
+   "text": "sebelum",
+   "start_ms": 13007,
+   "end_ms": 13327,
+   "score": 0.989
+  },
+  {
+   "i": 32,
+   "text": "atau",
+   "start_ms": 13407,
+   "end_ms": 13627,
+   "score": 0.98
+  },
+  {
+   "i": 33,
+   "text": "sesudah",
+   "start_ms": 13687,
+   "end_ms": 14067,
+   "score": 0.943
+  },
+  {
+   "i": 34,
+   "text": "operasi.",
+   "start_ms": 14107,
+   "end_ms": 14527,
+   "score": 0.542
+  },
+  {
+   "i": 35,
+   "text": "Tidak",
+   "start_ms": 14935,
+   "end_ms": 15195,
+   "score": 0.903
+  },
+  {
+   "i": 36,
+   "text": "semua",
+   "start_ms": 15255,
+   "end_ms": 15495,
+   "score": 1.0
+  },
+  {
+   "i": 37,
+   "text": "bayi",
+   "start_ms": 15595,
+   "end_ms": 15755,
+   "score": 0.997
+  },
+  {
+   "i": 38,
+   "text": "memerlukannya,",
+   "start_ms": 15855,
+   "end_ms": 16515,
+   "score": 0.963
+  },
+  {
+   "i": 39,
+   "text": "dan",
+   "start_ms": 16831,
+   "end_ms": 16971,
+   "score": 0.999
+  },
+  {
+   "i": 40,
+   "text": "tim",
+   "start_ms": 17051,
+   "end_ms": 17191,
+   "score": 0.982
+  },
+  {
+   "i": 41,
+   "text": "yang",
+   "start_ms": 17251,
+   "end_ms": 17351,
+   "score": 0.974
+  },
+  {
+   "i": 42,
+   "text": "merawat",
+   "start_ms": 17391,
+   "end_ms": 17691,
+   "score": 0.933
+  },
+  {
+   "i": 43,
+   "text": "bayi",
+   "start_ms": 17771,
+   "end_ms": 17951,
+   "score": 0.996
+  },
+  {
+   "i": 44,
+   "text": "yang",
+   "start_ms": 18051,
+   "end_ms": 18151,
+   "score": 0.944
+  },
+  {
+   "i": 45,
+   "text": "menentukan",
+   "start_ms": 18191,
+   "end_ms": 18691,
+   "score": 0.919
+  },
+  {
+   "i": 46,
+   "text": "apakah",
+   "start_ms": 18791,
+   "end_ms": 19131,
+   "score": 0.997
+  },
+  {
+   "i": 47,
+   "text": "alat",
+   "start_ms": 19211,
+   "end_ms": 19411,
+   "score": 0.98
+  },
+  {
+   "i": 48,
+   "text": "dipakai.",
+   "start_ms": 19511,
+   "end_ms": 19931,
+   "score": 0.97
+  },
+  {
+   "i": 49,
+   "text": "Artikel",
+   "start_ms": 20669,
+   "end_ms": 21089,
+   "score": 0.955
+  },
+  {
+   "i": 50,
+   "text": "ini",
+   "start_ms": 21169,
+   "end_ms": 21329,
+   "score": 0.996
+  },
+  {
+   "i": 51,
+   "text": "memperkenalkan",
+   "start_ms": 21429,
+   "end_ms": 22089,
+   "score": 0.992
+  },
+  {
+   "i": 52,
+   "text": "kelompok",
+   "start_ms": 22169,
+   "end_ms": 22509,
+   "score": 0.944
+  },
+  {
+   "i": 53,
+   "text": "alat",
+   "start_ms": 22589,
+   "end_ms": 22829,
+   "score": 1.0
+  },
+  {
+   "i": 54,
+   "text": "yang",
+   "start_ms": 22909,
+   "end_ms": 23009,
+   "score": 1.0
+  },
+  {
+   "i": 55,
+   "text": "mungkin",
+   "start_ms": 23069,
+   "end_ms": 23329,
+   "score": 0.997
+  },
+  {
+   "i": 56,
+   "text": "dibahas,",
+   "start_ms": 23409,
+   "end_ms": 23849,
+   "score": 0.999
+  },
+  {
+   "i": 57,
+   "text": "tujuan",
+   "start_ms": 24028,
+   "end_ms": 24388,
+   "score": 0.998
+  },
+  {
+   "i": 58,
+   "text": "pemakaiannya",
+   "start_ms": 24448,
+   "end_ms": 25068,
+   "score": 0.97
+  },
+  {
+   "i": 59,
+   "text": "secara",
+   "start_ms": 25168,
+   "end_ms": 25468,
+   "score": 0.988
+  },
+  {
+   "i": 60,
+   "text": "umum,",
+   "start_ms": 25528,
+   "end_ms": 25788,
+   "score": 0.978
+  },
+  {
+   "i": 61,
+   "text": "dan",
+   "start_ms": 26044,
+   "end_ms": 26184,
+   "score": 1.0
+  },
+  {
+   "i": 62,
+   "text": "apa",
+   "start_ms": 26264,
+   "end_ms": 26444,
+   "score": 0.995
+  },
+  {
+   "i": 63,
+   "text": "yang",
+   "start_ms": 26524,
+   "end_ms": 26624,
+   "score": 0.954
+  },
+  {
+   "i": 64,
+   "text": "sudah",
+   "start_ms": 26664,
+   "end_ms": 26884,
+   "score": 0.984
+  },
+  {
+   "i": 65,
+   "text": "diketahui",
+   "start_ms": 26924,
+   "end_ms": 27404,
+   "score": 0.948
+  },
+  {
+   "i": 66,
+   "text": "dari",
+   "start_ms": 27504,
+   "end_ms": 27664,
+   "score": 0.999
+  },
+  {
+   "i": 67,
+   "text": "penelitian.",
+   "start_ms": 27744,
+   "end_ms": 28264,
+   "score": 0.985
+  },
+  {
+   "i": 68,
+   "text": "Artikel",
+   "start_ms": 28727,
+   "end_ms": 29127,
+   "score": 0.676
+  },
+  {
+   "i": 69,
+   "text": "ini",
+   "start_ms": 29207,
+   "end_ms": 29347,
+   "score": 0.998
+  },
+  {
+   "i": 70,
+   "text": "bukan",
+   "start_ms": 29447,
+   "end_ms": 29687,
+   "score": 0.993
+  },
+  {
+   "i": 71,
+   "text": "panduan",
+   "start_ms": 29767,
+   "end_ms": 30107,
+   "score": 1.0
+  },
+  {
+   "i": 72,
+   "text": "memilih",
+   "start_ms": 30167,
+   "end_ms": 30507,
+   "score": 0.929
+  },
+  {
+   "i": 73,
+   "text": "atau",
+   "start_ms": 30587,
+   "end_ms": 30807,
+   "score": 0.97
+  },
+  {
+   "i": 74,
+   "text": "memakai",
+   "start_ms": 30847,
+   "end_ms": 31187,
+   "score": 0.996
+  },
+  {
+   "i": 75,
+   "text": "alat.",
+   "start_ms": 31267,
+   "end_ms": 31507,
+   "score": 0.977
+  },
+  {
+   "i": 76,
+   "text": "Cara",
+   "start_ms": 31929,
+   "end_ms": 32089,
+   "score": 0.998
+  },
+  {
+   "i": 77,
+   "text": "pemakaian",
+   "start_ms": 32189,
+   "end_ms": 32649,
+   "score": 0.974
+  },
+  {
+   "i": 78,
+   "text": "selalu",
+   "start_ms": 32709,
+   "end_ms": 32969,
+   "score": 1.0
+  },
+  {
+   "i": 79,
+   "text": "diajarkan",
+   "start_ms": 33049,
+   "end_ms": 33589,
+   "score": 0.983
+  },
+  {
+   "i": 80,
+   "text": "langsung",
+   "start_ms": 33689,
+   "end_ms": 33989,
+   "score": 0.991
+  },
+  {
+   "i": 81,
+   "text": "oleh",
+   "start_ms": 34069,
+   "end_ms": 34249,
+   "score": 0.997
+  },
+  {
+   "i": 82,
+   "text": "tim.",
+   "start_ms": 34329,
+   "end_ms": 34469,
+   "score": 0.865
+  },
+  {
+   "i": 83,
+   "text": "Tiga",
+   "start_ms": 35209,
+   "end_ms": 35429,
+   "score": 0.974
+  },
+  {
+   "i": 84,
+   "text": "kelompok",
+   "start_ms": 35569,
+   "end_ms": 35949,
+   "score": 0.959
+  },
+  {
+   "i": 85,
+   "text": "alat.",
+   "start_ms": 36009,
+   "end_ms": 36269,
+   "score": 0.928
+  },
+  {
+   "i": 86,
+   "text": "Istilah",
+   "start_ms": 36619,
+   "end_ms": 37019,
+   "score": 0.924
+  },
+  {
+   "i": 87,
+   "text": "nasal",
+   "start_ms": 37119,
+   "end_ms": 37439,
+   "score": 0.998
+  },
+  {
+   "i": 88,
+   "text": "stent",
+   "start_ms": 37499,
+   "end_ms": 37699,
+   "score": 0.106
+  },
+  {
+   "i": 89,
+   "text": "dipakai",
+   "start_ms": 37739,
+   "end_ms": 38139,
+   "score": 1.0
+  },
+  {
+   "i": 90,
+   "text": "untuk",
+   "start_ms": 38199,
+   "end_ms": 38399,
+   "score": 0.992
+  },
+  {
+   "i": 91,
+   "text": "alat",
+   "start_ms": 38479,
+   "end_ms": 38699,
+   "score": 0.987
+  },
+  {
+   "i": 92,
+   "text": "yang",
+   "start_ms": 38779,
+   "end_ms": 38879,
+   "score": 0.999
+  },
+  {
+   "i": 93,
+   "text": "berbeda-beda,",
+   "start_ms": 38939,
+   "end_ms": 39579,
+   "score": 0.965
+  },
+  {
+   "i": 94,
+   "text": "sehingga",
+   "start_ms": 39878,
+   "end_ms": 40258,
+   "score": 0.974
+  },
+  {
+   "i": 95,
+   "text": "mudah",
+   "start_ms": 40358,
+   "end_ms": 40598,
+   "score": 0.998
+  },
+  {
+   "i": 96,
+   "text": "tertukar.",
+   "start_ms": 40658,
+   "end_ms": 41138,
+   "score": 0.676
+  },
+  {
+   "i": 97,
+   "text": "Secara",
+   "start_ms": 41538,
+   "end_ms": 41858,
+   "score": 0.998
+  },
+  {
+   "i": 98,
+   "text": "umum",
+   "start_ms": 41958,
+   "end_ms": 42198,
+   "score": 0.991
+  },
+  {
+   "i": 99,
+   "text": "ada",
+   "start_ms": 42278,
+   "end_ms": 42438,
+   "score": 0.961
+  },
+  {
+   "i": 100,
+   "text": "tiga",
+   "start_ms": 42518,
+   "end_ms": 42738,
+   "score": 0.897
+  },
+  {
+   "i": 101,
+   "text": "kelompok",
+   "start_ms": 42818,
+   "end_ms": 43218,
+   "score": 0.999
+  },
+  {
+   "i": 102,
+   "text": "yang",
+   "start_ms": 43298,
+   "end_ms": 43418,
+   "score": 0.904
+  },
+  {
+   "i": 103,
+   "text": "mungkin",
+   "start_ms": 43458,
+   "end_ms": 43738,
+   "score": 0.994
+  },
+  {
+   "i": 104,
+   "text": "dibicarakan",
+   "start_ms": 43798,
+   "end_ms": 44418,
+   "score": 0.969
+  },
+  {
+   "i": 105,
+   "text": "oleh",
+   "start_ms": 44518,
+   "end_ms": 44698,
+   "score": 1.0
+  },
+  {
+   "i": 106,
+   "text": "tim:",
+   "start_ms": 44778,
+   "end_ms": 44918,
+   "score": 1.0
+  },
+  {
+   "i": 107,
+   "text": "NAM,",
+   "start_ms": 45229,
+   "end_ms": 45729,
+   "score": 0.173
+  },
+  {
+   "i": 108,
+   "text": "yaitu",
+   "start_ms": 45989,
+   "end_ms": 46309,
+   "score": 0.085
+  },
+  {
+   "i": 109,
+   "text": "alat",
+   "start_ms": 46429,
+   "end_ms": 46649,
+   "score": 1.0
+  },
+  {
+   "i": 110,
+   "text": "yang",
+   "start_ms": 46709,
+   "end_ms": 46809,
+   "score": 0.999
+  },
+  {
+   "i": 111,
+   "text": "dipakai",
+   "start_ms": 46869,
+   "end_ms": 47269,
+   "score": 1.0
+  },
+  {
+   "i": 112,
+   "text": "sebelum",
+   "start_ms": 47349,
+   "end_ms": 47629,
+   "score": 0.996
+  },
+  {
+   "i": 113,
+   "text": "operasi.",
+   "start_ms": 47709,
+   "end_ms": 48129,
+   "score": 0.904
+  },
+  {
+   "i": 114,
+   "text": "Pada",
+   "start_ms": 48604,
+   "end_ms": 48804,
+   "score": 0.896
+  },
+  {
+   "i": 115,
+   "text": "NAM,",
+   "start_ms": 48904,
+   "end_ms": 49364,
+   "score": 0.096
+  },
+  {
+   "i": 116,
+   "text": "penyangga",
+   "start_ms": 49554,
+   "end_ms": 49914,
+   "score": 0.959
+  },
+  {
+   "i": 117,
+   "text": "hidung",
+   "start_ms": 49974,
+   "end_ms": 50234,
+   "score": 0.069
+  },
+  {
+   "i": 118,
+   "text": "menempel",
+   "start_ms": 50274,
+   "end_ms": 50674,
+   "score": 1.0
+  },
+  {
+   "i": 119,
+   "text": "pada",
+   "start_ms": 50754,
+   "end_ms": 50934,
+   "score": 0.99
+  },
+  {
+   "i": 120,
+   "text": "plat",
+   "start_ms": 51014,
+   "end_ms": 51194,
+   "score": 0.999
+  },
+  {
+   "i": 121,
+   "text": "di",
+   "start_ms": 51274,
+   "end_ms": 51334,
+   "score": 0.869
+  },
+  {
+   "i": 122,
+   "text": "mulut.",
+   "start_ms": 51394,
+   "end_ms": 51654,
+   "score": 1.0
+  },
+  {
+   "i": 123,
+   "text": "Retainer",
+   "start_ms": 52067,
+   "end_ms": 52527,
+   "score": 0.361
+  },
+  {
+   "i": 124,
+   "text": "atau",
+   "start_ms": 52627,
+   "end_ms": 52827,
+   "score": 0.955
+  },
+  {
+   "i": 125,
+   "text": "conformer",
+   "start_ms": 52887,
+   "end_ms": 53287,
+   "score": 0.379
+  },
+  {
+   "i": 126,
+   "text": "hidung,",
+   "start_ms": 53347,
+   "end_ms": 53687,
+   "score": 0.365
+  },
+  {
+   "i": 127,
+   "text": "yaitu",
+   "start_ms": 53963,
+   "end_ms": 54243,
+   "score": 0.913
+  },
+  {
+   "i": 128,
+   "text": "penyangga",
+   "start_ms": 54343,
+   "end_ms": 54703,
+   "score": 0.975
+  },
+  {
+   "i": 129,
+   "text": "lubang",
+   "start_ms": 54783,
+   "end_ms": 55023,
+   "score": 1.0
+  },
+  {
+   "i": 130,
+   "text": "hidung",
+   "start_ms": 55063,
+   "end_ms": 55363,
+   "score": 0.08
+  },
+  {
+   "i": 131,
+   "text": "yang",
+   "start_ms": 55443,
+   "end_ms": 55563,
+   "score": 0.97
+  },
+  {
+   "i": 132,
+   "text": "dapat",
+   "start_ms": 55623,
+   "end_ms": 55883,
+   "score": 0.92
+  },
+  {
+   "i": 133,
+   "text": "dipakai",
+   "start_ms": 55963,
+   "end_ms": 56363,
+   "score": 0.992
+  },
+  {
+   "i": 134,
+   "text": "setelah",
+   "start_ms": 56443,
+   "end_ms": 56723,
+   "score": 0.992
+  },
+  {
+   "i": 135,
+   "text": "operasi",
+   "start_ms": 56803,
+   "end_ms": 57203,
+   "score": 0.988
+  },
+  {
+   "i": 136,
+   "text": "bibir.",
+   "start_ms": 57283,
+   "end_ms": 57583,
+   "score": 0.962
+  },
+  {
+   "i": 137,
+   "text": "Alat",
+   "start_ms": 58301,
+   "end_ms": 58561,
+   "score": 0.997
+  },
+  {
+   "i": 138,
+   "text": "lain",
+   "start_ms": 58641,
+   "end_ms": 58821,
+   "score": 0.99
+  },
+  {
+   "i": 139,
+   "text": "sebelum",
+   "start_ms": 58901,
+   "end_ms": 59161,
+   "score": 0.991
+  },
+  {
+   "i": 140,
+   "text": "operasi,",
+   "start_ms": 59241,
+   "end_ms": 59681,
+   "score": 0.901
+  },
+  {
+   "i": 141,
+   "text": "misalnya",
+   "start_ms": 59967,
+   "end_ms": 60387,
+   "score": 0.988
+  },
+  {
+   "i": 142,
+   "text": "plat",
+   "start_ms": 60487,
+   "end_ms": 60687,
+   "score": 0.993
+  },
+  {
+   "i": 143,
+   "text": "Hotz",
+   "start_ms": 60767,
+   "end_ms": 60967,
+   "score": 0.215
+  },
+  {
+   "i": 144,
+   "text": "dan",
+   "start_ms": 61127,
+   "end_ms": 61247,
+   "score": 0.877
+  },
+  {
+   "i": 145,
+   "text": "plester",
+   "start_ms": 61307,
+   "end_ms": 61647,
+   "score": 0.854
+  },
+  {
+   "i": 146,
+   "text": "bibir",
+   "start_ms": 61747,
+   "end_ms": 62007,
+   "score": 0.222
+  },
+  {
+   "i": 147,
+   "text": "atau",
+   "start_ms": 62107,
+   "end_ms": 62287,
+   "score": 0.996
+  },
+  {
+   "i": 148,
+   "text": "taping,",
+   "start_ms": 62367,
+   "end_ms": 62727,
+   "score": 0.531
+  },
+  {
+   "i": 149,
+   "text": "yang",
+   "start_ms": 63006,
+   "end_ms": 63126,
+   "score": 0.878
+  },
+  {
+   "i": 150,
+   "text": "dibahas",
+   "start_ms": 63206,
+   "end_ms": 63606,
+   "score": 0.962
+  },
+  {
+   "i": 151,
+   "text": "dalam",
+   "start_ms": 63706,
+   "end_ms": 63926,
+   "score": 0.953
+  },
+  {
+   "i": 152,
+   "text": "pedoman",
+   "start_ms": 64006,
+   "end_ms": 64366,
+   "score": 0.988
+  },
+  {
+   "i": 153,
+   "text": "nasional.",
+   "start_ms": 64406,
+   "end_ms": 64926,
+   "score": 0.955
+  },
+  {
+   "i": 154,
+   "text": "Mengapa",
+   "start_ms": 65641,
+   "end_ms": 66001,
+   "score": 0.95
+  },
+  {
+   "i": 155,
+   "text": "alat",
+   "start_ms": 66121,
+   "end_ms": 66321,
+   "score": 0.993
+  },
+  {
+   "i": 156,
+   "text": "dipakai.",
+   "start_ms": 66381,
+   "end_ms": 66861,
+   "score": 0.94
+  },
+  {
+   "i": 157,
+   "text": "Pada",
+   "start_ms": 67241,
+   "end_ms": 67461,
+   "score": 0.929
+  },
+  {
+   "i": 158,
+   "text": "NAM,",
+   "start_ms": 67561,
+   "end_ms": 67981,
+   "score": 0.325
+  },
+  {
+   "i": 159,
+   "text": "jaringan",
+   "start_ms": 68321,
+   "end_ms": 68681,
+   "score": 0.617
+  },
+  {
+   "i": 160,
+   "text": "bibir,",
+   "start_ms": 68761,
+   "end_ms": 69081,
+   "score": 0.998
+  },
+  {
+   "i": 161,
+   "text": "gusi,",
+   "start_ms": 69311,
+   "end_ms": 69571,
+   "score": 0.837
+  },
+  {
+   "i": 162,
+   "text": "dan",
+   "start_ms": 69901,
+   "end_ms": 70041,
+   "score": 0.899
+  },
+  {
+   "i": 163,
+   "text": "hidung",
+   "start_ms": 70101,
+   "end_ms": 70341,
+   "score": 0.09
+  },
+  {
+   "i": 164,
+   "text": "dibentuk",
+   "start_ms": 70381,
+   "end_ms": 70741,
+   "score": 0.995
+  },
+  {
+   "i": 165,
+   "text": "secara",
+   "start_ms": 70821,
+   "end_ms": 71101,
+   "score": 1.0
+  },
+  {
+   "i": 166,
+   "text": "bertahap",
+   "start_ms": 71181,
+   "end_ms": 71601,
+   "score": 0.992
+  },
+  {
+   "i": 167,
+   "text": "sebelum",
+   "start_ms": 71661,
+   "end_ms": 71941,
+   "score": 0.999
+  },
+  {
+   "i": 168,
+   "text": "operasi.",
+   "start_ms": 72001,
+   "end_ms": 72401,
+   "score": 0.818
+  },
+  {
+   "i": 169,
+   "text": "Retainer",
+   "start_ms": 72924,
+   "end_ms": 73364,
+   "score": 0.878
+  },
+  {
+   "i": 170,
+   "text": "atau",
+   "start_ms": 73464,
+   "end_ms": 73644,
+   "score": 0.916
+  },
+  {
+   "i": 171,
+   "text": "conformer",
+   "start_ms": 73704,
+   "end_ms": 74164,
+   "score": 0.354
+  },
+  {
+   "i": 172,
+   "text": "setelah",
+   "start_ms": 74224,
+   "end_ms": 74524,
+   "score": 0.918
+  },
+  {
+   "i": 173,
+   "text": "operasi",
+   "start_ms": 74584,
+   "end_ms": 74944,
+   "score": 0.873
+  },
+  {
+   "i": 174,
+   "text": "membantu",
+   "start_ms": 75024,
+   "end_ms": 75384,
+   "score": 0.958
+  },
+  {
+   "i": 175,
+   "text": "mempertahankan",
+   "start_ms": 75464,
+   "end_ms": 76104,
+   "score": 0.979
+  },
+  {
+   "i": 176,
+   "text": "bentuk",
+   "start_ms": 76184,
+   "end_ms": 76444,
+   "score": 1.0
+  },
+  {
+   "i": 177,
+   "text": "lubang",
+   "start_ms": 76524,
+   "end_ms": 76764,
+   "score": 0.994
+  },
+  {
+   "i": 178,
+   "text": "hidung.",
+   "start_ms": 76804,
+   "end_ms": 77104,
+   "score": 0.404
+  },
+  {
+   "i": 179,
+   "text": "Tujuan",
+   "start_ms": 77542,
+   "end_ms": 77902,
+   "score": 0.926
+  },
+  {
+   "i": 180,
+   "text": "pemakaian",
+   "start_ms": 77982,
+   "end_ms": 78482,
+   "score": 0.939
+  },
+  {
+   "i": 181,
+   "text": "pada",
+   "start_ms": 78562,
+   "end_ms": 78742,
+   "score": 1.0
+  },
+  {
+   "i": 182,
+   "text": "setiap",
+   "start_ms": 78822,
+   "end_ms": 79102,
+   "score": 0.927
+  },
+  {
+   "i": 183,
+   "text": "bayi",
+   "start_ms": 79202,
+   "end_ms": 79382,
+   "score": 0.884
+  },
+  {
+   "i": 184,
+   "text": "dijelaskan",
+   "start_ms": 79462,
+   "end_ms": 79962,
+   "score": 0.971
+  },
+  {
+   "i": 185,
+   "text": "oleh",
+   "start_ms": 80042,
+   "end_ms": 80202,
+   "score": 0.993
+  },
+  {
+   "i": 186,
+   "text": "tim,",
+   "start_ms": 80282,
+   "end_ms": 80422,
+   "score": 1.0
+  },
+  {
+   "i": 187,
+   "text": "karena",
+   "start_ms": 80661,
+   "end_ms": 80881,
+   "score": 0.996
+  },
+  {
+   "i": 188,
+   "text": "kebutuhan",
+   "start_ms": 80961,
+   "end_ms": 81421,
+   "score": 0.997
+  },
+  {
+   "i": 189,
+   "text": "setiap",
+   "start_ms": 81521,
+   "end_ms": 81801,
+   "score": 0.999
+  },
+  {
+   "i": 190,
+   "text": "bayi",
+   "start_ms": 81901,
+   "end_ms": 82081,
+   "score": 0.989
+  },
+  {
+   "i": 191,
+   "text": "berbeda.",
+   "start_ms": 82181,
+   "end_ms": 82561,
+   "score": 0.999
+  },
+  {
+   "i": 192,
+   "text": "Bagian-bagian",
+   "start_ms": 83346,
+   "end_ms": 84226,
+   "score": 0.936
+  },
+  {
+   "i": 193,
+   "text": "alat",
+   "start_ms": 84306,
+   "end_ms": 84506,
+   "score": 0.9
+  },
+  {
+   "i": 194,
+   "text": "secara",
+   "start_ms": 84566,
+   "end_ms": 84886,
+   "score": 1.0
+  },
+  {
+   "i": 195,
+   "text": "umum.",
+   "start_ms": 84986,
+   "end_ms": 85246,
+   "score": 1.0
+  },
+  {
+   "i": 196,
+   "text": "Secara",
+   "start_ms": 85674,
+   "end_ms": 86014,
+   "score": 0.968
+  },
+  {
+   "i": 197,
+   "text": "umum,",
+   "start_ms": 86114,
+   "end_ms": 86414,
+   "score": 0.928
+  },
+  {
+   "i": 198,
+   "text": "alat",
+   "start_ms": 86644,
+   "end_ms": 86844,
+   "score": 0.995
+  },
+  {
+   "i": 199,
+   "text": "praoperasi",
+   "start_ms": 86924,
+   "end_ms": 87464,
+   "score": 0.959
+  },
+  {
+   "i": 200,
+   "text": "dapat",
+   "start_ms": 87564,
+   "end_ms": 87764,
+   "score": 0.979
+  },
+  {
+   "i": 201,
+   "text": "terdiri",
+   "start_ms": 87804,
+   "end_ms": 88144,
+   "score": 0.948
+  },
+  {
+   "i": 202,
+   "text": "atas",
+   "start_ms": 88244,
+   "end_ms": 88444,
+   "score": 0.949
+  },
+  {
+   "i": 203,
+   "text": "plat",
+   "start_ms": 88524,
+   "end_ms": 88724,
+   "score": 0.403
+  },
+  {
+   "i": 204,
+   "text": "yang",
+   "start_ms": 88804,
+   "end_ms": 88904,
+   "score": 1.0
+  },
+  {
+   "i": 205,
+   "text": "berada",
+   "start_ms": 88964,
+   "end_ms": 89244,
+   "score": 0.999
+  },
+  {
+   "i": 206,
+   "text": "di",
+   "start_ms": 89324,
+   "end_ms": 89384,
+   "score": 0.982
+  },
+  {
+   "i": 207,
+   "text": "mulut,",
+   "start_ms": 89464,
+   "end_ms": 89704,
+   "score": 1.0
+  },
+  {
+   "i": 208,
+   "text": "batang",
+   "start_ms": 89955,
+   "end_ms": 90215,
+   "score": 0.999
+  },
+  {
+   "i": 209,
+   "text": "penghubung,",
+   "start_ms": 90275,
+   "end_ms": 90735,
+   "score": 0.181
+  },
+  {
+   "i": 210,
+   "text": "dan",
+   "start_ms": 90955,
+   "end_ms": 91075,
+   "score": 0.967
+  },
+  {
+   "i": 211,
+   "text": "ujung",
+   "start_ms": 91155,
+   "end_ms": 91435,
+   "score": 0.94
+  },
+  {
+   "i": 212,
+   "text": "yang",
+   "start_ms": 91475,
+   "end_ms": 91595,
+   "score": 0.996
+  },
+  {
+   "i": 213,
+   "text": "menyangga",
+   "start_ms": 91635,
+   "end_ms": 91995,
+   "score": 0.995
+  },
+  {
+   "i": 214,
+   "text": "hidung.",
+   "start_ms": 92055,
+   "end_ms": 92375,
+   "score": 0.126
+  },
+  {
+   "i": 215,
+   "text": "Gambaran",
+   "start_ms": 92922,
+   "end_ms": 93342,
+   "score": 0.992
+  },
+  {
+   "i": 216,
+   "text": "ini",
+   "start_ms": 93422,
+   "end_ms": 93562,
+   "score": 0.999
+  },
+  {
+   "i": 217,
+   "text": "hanya",
+   "start_ms": 93662,
+   "end_ms": 93882,
+   "score": 0.999
+  },
+  {
+   "i": 218,
+   "text": "pengenalan.",
+   "start_ms": 93962,
+   "end_ms": 94442,
+   "score": 0.913
+  },
+  {
+   "i": 219,
+   "text": "Bunda",
+   "start_ms": 94920,
+   "end_ms": 95180,
+   "score": 0.932
+  },
+  {
+   "i": 220,
+   "text": "tidak",
+   "start_ms": 95320,
+   "end_ms": 95500,
+   "score": 0.948
+  },
+  {
+   "i": 221,
+   "text": "perlu",
+   "start_ms": 95560,
+   "end_ms": 95740,
+   "score": 1.0
+  },
+  {
+   "i": 222,
+   "text": "memasang,",
+   "start_ms": 95820,
+   "end_ms": 96280,
+   "score": 0.573
+  },
+  {
+   "i": 223,
+   "text": "menyesuaikan,",
+   "start_ms": 96566,
+   "end_ms": 97246,
+   "score": 0.976
+  },
+  {
+   "i": 224,
+   "text": "atau",
+   "start_ms": 97456,
+   "end_ms": 97676,
+   "score": 1.0
+  },
+  {
+   "i": 225,
+   "text": "mengubah",
+   "start_ms": 97736,
+   "end_ms": 98056,
+   "score": 0.829
+  },
+  {
+   "i": 226,
+   "text": "bagian",
+   "start_ms": 98136,
+   "end_ms": 98476,
+   "score": 0.948
+  },
+  {
+   "i": 227,
+   "text": "alat",
+   "start_ms": 98576,
+   "end_ms": 98756,
+   "score": 0.981
+  },
+  {
+   "i": 228,
+   "text": "sendiri.",
+   "start_ms": 98816,
+   "end_ms": 99156,
+   "score": 0.995
+  },
+  {
+   "i": 229,
+   "text": "Apa",
+   "start_ms": 99901,
+   "end_ms": 100101,
+   "score": 1.0
+  },
+  {
+   "i": 230,
+   "text": "kata",
+   "start_ms": 100201,
+   "end_ms": 100401,
+   "score": 1.0
+  },
+  {
+   "i": 231,
+   "text": "penelitian.",
+   "start_ms": 100501,
+   "end_ms": 101081,
+   "score": 0.888
+  },
+  {
+   "i": 232,
+   "text": "Tinjauan",
+   "start_ms": 101481,
+   "end_ms": 101921,
+   "score": 0.553
+  },
+  {
+   "i": 233,
+   "text": "sistematis",
+   "start_ms": 102021,
+   "end_ms": 102621,
+   "score": 0.975
+  },
+  {
+   "i": 234,
+   "text": "menunjukkan",
+   "start_ms": 102701,
+   "end_ms": 103241,
+   "score": 0.97
+  },
+  {
+   "i": 235,
+   "text": "NAM",
+   "start_ms": 103341,
+   "end_ms": 103761,
+   "score": 0.919
+  },
+  {
+   "i": 236,
+   "text": "efektif",
+   "start_ms": 103821,
+   "end_ms": 104261,
+   "score": 1.0
+  },
+  {
+   "i": 237,
+   "text": "dalam",
+   "start_ms": 104341,
+   "end_ms": 104561,
+   "score": 0.998
+  },
+  {
+   "i": 238,
+   "text": "jangka",
+   "start_ms": 104681,
+   "end_ms": 104901,
+   "score": 0.896
+  },
+  {
+   "i": 239,
+   "text": "pendek",
+   "start_ms": 105001,
+   "end_ms": 105321,
+   "score": 0.999
+  },
+  {
+   "i": 240,
+   "text": "sampai",
+   "start_ms": 105441,
+   "end_ms": 105761,
+   "score": 0.977
+  },
+  {
+   "i": 241,
+   "text": "menengah.",
+   "start_ms": 105821,
+   "end_ms": 106181,
+   "score": 0.973
+  },
+  {
+   "i": 242,
+   "text": "Namun,",
+   "start_ms": 106679,
+   "end_ms": 107019,
+   "score": 0.966
+  },
+  {
+   "i": 243,
+   "text": "banyak",
+   "start_ms": 107299,
+   "end_ms": 107579,
+   "score": 0.989
+  },
+  {
+   "i": 244,
+   "text": "penelitiannya",
+   "start_ms": 107659,
+   "end_ms": 108259,
+   "score": 0.989
+  },
+  {
+   "i": 245,
+   "text": "memiliki",
+   "start_ms": 108359,
+   "end_ms": 108779,
+   "score": 0.978
+  },
+  {
+   "i": 246,
+   "text": "risiko",
+   "start_ms": 108859,
+   "end_ms": 109199,
+   "score": 0.943
+  },
+  {
+   "i": 247,
+   "text": "bias",
+   "start_ms": 109319,
+   "end_ms": 109559,
+   "score": 0.996
+  },
+  {
+   "i": 248,
+   "text": "yang",
+   "start_ms": 109639,
+   "end_ms": 109759,
+   "score": 0.984
+  },
+  {
+   "i": 249,
+   "text": "tinggi.",
+   "start_ms": 109819,
+   "end_ms": 110099,
+   "score": 0.98
+  },
+  {
+   "i": 250,
+   "text": "Bukti",
+   "start_ms": 110652,
+   "end_ms": 110912,
+   "score": 0.995
+  },
+  {
+   "i": 251,
+   "text": "tentang",
+   "start_ms": 111032,
+   "end_ms": 111312,
+   "score": 1.0
+  },
+  {
+   "i": 252,
+   "text": "conformer",
+   "start_ms": 111372,
+   "end_ms": 111832,
+   "score": 0.343
+  },
+  {
+   "i": 253,
+   "text": "hidung",
+   "start_ms": 111892,
+   "end_ms": 112152,
+   "score": 0.077
+  },
+  {
+   "i": 254,
+   "text": "setelah",
+   "start_ms": 112232,
+   "end_ms": 112512,
+   "score": 1.0
+  },
+  {
+   "i": 255,
+   "text": "operasi",
+   "start_ms": 112572,
+   "end_ms": 112952,
+   "score": 0.668
+  },
+  {
+   "i": 256,
+   "text": "masih",
+   "start_ms": 113032,
+   "end_ms": 113272,
+   "score": 0.906
+  },
+  {
+   "i": 257,
+   "text": "terbatas.",
+   "start_ms": 113352,
+   "end_ms": 113812,
+   "score": 0.946
+  },
+  {
+   "i": 258,
+   "text": "Karena",
+   "start_ms": 114234,
+   "end_ms": 114474,
+   "score": 0.975
+  },
+  {
+   "i": 259,
+   "text": "itu,",
+   "start_ms": 114534,
+   "end_ms": 114714,
+   "score": 1.0
+  },
+  {
+   "i": 260,
+   "text": "keputusan",
+   "start_ms": 115024,
+   "end_ms": 115544,
+   "score": 0.982
+  },
+  {
+   "i": 261,
+   "text": "memakai",
+   "start_ms": 115604,
+   "end_ms": 115944,
+   "score": 0.995
+  },
+  {
+   "i": 262,
+   "text": "alat",
+   "start_ms": 116024,
+   "end_ms": 116204,
+   "score": 1.0
+  },
+  {
+   "i": 263,
+   "text": "dibahas",
+   "start_ms": 116264,
+   "end_ms": 116644,
+   "score": 0.999
+  },
+  {
+   "i": 264,
+   "text": "bersama",
+   "start_ms": 116744,
+   "end_ms": 117084,
+   "score": 1.0
+  },
+  {
+   "i": 265,
+   "text": "tim",
+   "start_ms": 117204,
+   "end_ms": 117324,
+   "score": 1.0
+  },
+  {
+   "i": 266,
+   "text": "berdasarkan",
+   "start_ms": 117404,
+   "end_ms": 118044,
+   "score": 0.999
+  },
+  {
+   "i": 267,
+   "text": "kondisi",
+   "start_ms": 118144,
+   "end_ms": 118524,
+   "score": 0.969
+  },
+  {
+   "i": 268,
+   "text": "bayi",
+   "start_ms": 118644,
+   "end_ms": 118824,
+   "score": 0.599
+  },
+  {
+   "i": 269,
+   "text": "dan",
+   "start_ms": 118944,
+   "end_ms": 119044,
+   "score": 1.0
+  },
+  {
+   "i": 270,
+   "text": "kemampuan",
+   "start_ms": 119124,
+   "end_ms": 119604,
+   "score": 0.998
+  },
+  {
+   "i": 271,
+   "text": "fasilitas.",
+   "start_ms": 119684,
+   "end_ms": 120284,
+   "score": 0.965
+  },
+  {
+   "i": 272,
+   "text": "Tidak",
+   "start_ms": 121047,
+   "end_ms": 121327,
+   "score": 0.999
+  },
+  {
+   "i": 273,
+   "text": "semua",
+   "start_ms": 121387,
+   "end_ms": 121627,
+   "score": 0.996
+  },
+  {
+   "i": 274,
+   "text": "bayi",
+   "start_ms": 121707,
+   "end_ms": 121907,
+   "score": 0.215
+  },
+  {
+   "i": 275,
+   "text": "memakai",
+   "start_ms": 122007,
+   "end_ms": 122367,
+   "score": 0.952
+  },
+  {
+   "i": 276,
+   "text": "alat.",
+   "start_ms": 122447,
+   "end_ms": 122687,
+   "score": 0.999
+  },
+  {
+   "i": 277,
+   "text": "Pemakaian",
+   "start_ms": 123034,
+   "end_ms": 123534,
+   "score": 0.994
+  },
+  {
+   "i": 278,
+   "text": "alat",
+   "start_ms": 123614,
+   "end_ms": 123794,
+   "score": 0.886
+  },
+  {
+   "i": 279,
+   "text": "ditentukan",
+   "start_ms": 123834,
+   "end_ms": 124354,
+   "score": 0.996
+  },
+  {
+   "i": 280,
+   "text": "oleh",
+   "start_ms": 124454,
+   "end_ms": 124614,
+   "score": 0.988
+  },
+  {
+   "i": 281,
+   "text": "tim",
+   "start_ms": 124694,
+   "end_ms": 124834,
+   "score": 1.0
+  },
+  {
+   "i": 282,
+   "text": "yang",
+   "start_ms": 124914,
+   "end_ms": 125014,
+   "score": 1.0
+  },
+  {
+   "i": 283,
+   "text": "merawat",
+   "start_ms": 125054,
+   "end_ms": 125354,
+   "score": 0.999
+  },
+  {
+   "i": 284,
+   "text": "bayi.",
+   "start_ms": 125454,
+   "end_ms": 125634,
+   "score": 0.982
+  },
+  {
+   "i": 285,
+   "text": "Bila",
+   "start_ms": 126176,
+   "end_ms": 126376,
+   "score": 0.917
+  },
+  {
+   "i": 286,
+   "text": "tim",
+   "start_ms": 126496,
+   "end_ms": 126616,
+   "score": 0.999
+  },
+  {
+   "i": 287,
+   "text": "tidak",
+   "start_ms": 126696,
+   "end_ms": 126876,
+   "score": 1.0
+  },
+  {
+   "i": 288,
+   "text": "menyarankan",
+   "start_ms": 126936,
+   "end_ms": 127416,
+   "score": 0.767
+  },
+  {
+   "i": 289,
+   "text": "alat,",
+   "start_ms": 127516,
+   "end_ms": 127756,
+   "score": 0.991
+  },
+  {
+   "i": 290,
+   "text": "itu",
+   "start_ms": 127938,
+   "end_ms": 128118,
+   "score": 0.984
+  },
+  {
+   "i": 291,
+   "text": "bukan",
+   "start_ms": 128218,
+   "end_ms": 128438,
+   "score": 0.99
+  },
+  {
+   "i": 292,
+   "text": "berarti",
+   "start_ms": 128518,
+   "end_ms": 128858,
+   "score": 1.0
+  },
+  {
+   "i": 293,
+   "text": "perawatan",
+   "start_ms": 128958,
+   "end_ms": 129378,
+   "score": 0.999
+  },
+  {
+   "i": 294,
+   "text": "bayi",
+   "start_ms": 129478,
+   "end_ms": 129658,
+   "score": 1.0
+  },
+  {
+   "i": 295,
+   "text": "kurang.",
+   "start_ms": 129798,
+   "end_ms": 130078,
+   "score": 0.874
+  },
+  {
+   "i": 296,
+   "text": "Bila",
+   "start_ms": 130573,
+   "end_ms": 130793,
+   "score": 0.998
+  },
+  {
+   "i": 297,
+   "text": "alat",
+   "start_ms": 130893,
+   "end_ms": 131073,
+   "score": 0.966
+  },
+  {
+   "i": 298,
+   "text": "disarankan,",
+   "start_ms": 131133,
+   "end_ms": 131733,
+   "score": 0.998
+  },
+  {
+   "i": 299,
+   "text": "Bunda",
+   "start_ms": 132033,
+   "end_ms": 132273,
+   "score": 0.999
+  },
+  {
+   "i": 300,
+   "text": "akan",
+   "start_ms": 132373,
+   "end_ms": 132573,
+   "score": 0.958
+  },
+  {
+   "i": 301,
+   "text": "diajari",
+   "start_ms": 132613,
+   "end_ms": 133033,
+   "score": 0.188
+  },
+  {
+   "i": 302,
+   "text": "cara",
+   "start_ms": 133133,
+   "end_ms": 133313,
+   "score": 0.889
+  },
+  {
+   "i": 303,
+   "text": "merawatnya",
+   "start_ms": 133353,
+   "end_ms": 133873,
+   "score": 0.996
+  },
+  {
+   "i": 304,
+   "text": "dan",
+   "start_ms": 134373,
+   "end_ms": 134493,
+   "score": 1.0
+  },
+  {
+   "i": 305,
+   "text": "jadwal",
+   "start_ms": 134573,
+   "end_ms": 134913,
+   "score": 0.35
+  },
+  {
+   "i": 306,
+   "text": "kontrolnya",
+   "start_ms": 134993,
+   "end_ms": 135433,
+   "score": 0.982
+  },
+  {
+   "i": 307,
+   "text": "secara",
+   "start_ms": 135513,
+   "end_ms": 135813,
+   "score": 1.0
+  },
+  {
+   "i": 308,
+   "text": "langsung.",
+   "start_ms": 135893,
+   "end_ms": 136233,
+   "score": 0.968
+  },
+  {
+   "i": 309,
+   "text": "Tanyakan",
+   "start_ms": 136971,
+   "end_ms": 137411,
+   "score": 0.999
+  },
+  {
+   "i": 310,
+   "text": "kepada",
+   "start_ms": 137491,
+   "end_ms": 137791,
+   "score": 0.995
+  },
+  {
+   "i": 311,
+   "text": "tim.",
+   "start_ms": 137891,
+   "end_ms": 138051,
+   "score": 0.413
+  },
+  {
+   "i": 312,
+   "text": "Bunda",
+   "start_ms": 138551,
+   "end_ms": 138791,
+   "score": 1.0
+  },
+  {
+   "i": 313,
+   "text": "dapat",
+   "start_ms": 138931,
+   "end_ms": 139151,
+   "score": 0.974
+  },
+  {
+   "i": 314,
+   "text": "menanyakan",
+   "start_ms": 139211,
+   "end_ms": 139691,
+   "score": 0.978
+  },
+  {
+   "i": 315,
+   "text": "alat",
+   "start_ms": 139771,
+   "end_ms": 139951,
+   "score": 1.0
+  },
+  {
+   "i": 316,
+   "text": "apa",
+   "start_ms": 140031,
+   "end_ms": 140191,
+   "score": 0.91
+  },
+  {
+   "i": 317,
+   "text": "yang",
+   "start_ms": 140271,
+   "end_ms": 140391,
+   "score": 0.977
+  },
+  {
+   "i": 318,
+   "text": "disarankan",
+   "start_ms": 140431,
+   "end_ms": 140951,
+   "score": 0.988
+  },
+  {
+   "i": 319,
+   "text": "untuk",
+   "start_ms": 141031,
+   "end_ms": 141231,
+   "score": 1.0
+  },
+  {
+   "i": 320,
+   "text": "bayi,",
+   "start_ms": 141311,
+   "end_ms": 141511,
+   "score": 0.944
+  },
+  {
+   "i": 321,
+   "text": "mengapa",
+   "start_ms": 141836,
+   "end_ms": 142116,
+   "score": 0.999
+  },
+  {
+   "i": 322,
+   "text": "alat",
+   "start_ms": 142216,
+   "end_ms": 142396,
+   "score": 0.998
+  },
+  {
+   "i": 323,
+   "text": "itu",
+   "start_ms": 142456,
+   "end_ms": 142596,
+   "score": 0.997
+  },
+  {
+   "i": 324,
+   "text": "dipilih,",
+   "start_ms": 142656,
+   "end_ms": 143076,
+   "score": 0.759
+  },
+  {
+   "i": 325,
+   "text": "berapa",
+   "start_ms": 143272,
+   "end_ms": 143552,
+   "score": 0.999
+  },
+  {
+   "i": 326,
+   "text": "lama",
+   "start_ms": 143612,
+   "end_ms": 143792,
+   "score": 0.946
+  },
+  {
+   "i": 327,
+   "text": "dipakai,",
+   "start_ms": 143852,
+   "end_ms": 144292,
+   "score": 0.993
+  },
+  {
+   "i": 328,
+   "text": "dan",
+   "start_ms": 144542,
+   "end_ms": 144662,
+   "score": 0.978
+  },
+  {
+   "i": 329,
+   "text": "siapa",
+   "start_ms": 144762,
+   "end_ms": 145022,
+   "score": 0.983
+  },
+  {
+   "i": 330,
+   "text": "yang",
+   "start_ms": 145082,
+   "end_ms": 145182,
+   "score": 1.0
+  },
+  {
+   "i": 331,
+   "text": "dihubungi",
+   "start_ms": 145222,
+   "end_ms": 145662,
+   "score": 0.943
+  },
+  {
+   "i": 332,
+   "text": "bila",
+   "start_ms": 145762,
+   "end_ms": 145922,
+   "score": 0.997
+  },
+  {
+   "i": 333,
+   "text": "ada",
+   "start_ms": 146002,
+   "end_ms": 146142,
+   "score": 0.985
+  },
+  {
+   "i": 334,
+   "text": "masalah.",
+   "start_ms": 146202,
+   "end_ms": 146642,
+   "score": 1.0
+  },
+  {
+   "i": 335,
+   "text": "Informasi",
+   "start_ms": 147342,
+   "end_ms": 147942,
+   "score": 0.993
+  },
+  {
+   "i": 336,
+   "text": "ini",
+   "start_ms": 148022,
+   "end_ms": 148182,
+   "score": 0.978
+  },
+  {
+   "i": 337,
+   "text": "bertujuan",
+   "start_ms": 148282,
+   "end_ms": 148762,
+   "score": 0.994
+  },
+  {
+   "i": 338,
+   "text": "membantu",
+   "start_ms": 148822,
+   "end_ms": 149222,
+   "score": 0.999
+  },
+  {
+   "i": 339,
+   "text": "Bunda",
+   "start_ms": 149402,
+   "end_ms": 149642,
+   "score": 0.978
+  },
+  {
+   "i": 340,
+   "text": "memahami",
+   "start_ms": 149742,
+   "end_ms": 150182,
+   "score": 0.999
+  },
+  {
+   "i": 341,
+   "text": "kesehatan",
+   "start_ms": 150262,
+   "end_ms": 150762,
+   "score": 0.994
+  },
+  {
+   "i": 342,
+   "text": "si",
+   "start_ms": 150822,
+   "end_ms": 150902,
+   "score": 0.999
+  },
+  {
+   "i": 343,
+   "text": "Kecil",
+   "start_ms": 150982,
+   "end_ms": 151322,
+   "score": 0.999
+  },
+  {
+   "i": 344,
+   "text": "dan",
+   "start_ms": 151422,
+   "end_ms": 151542,
+   "score": 0.989
+  },
+  {
+   "i": 345,
+   "text": "bukan",
+   "start_ms": 151642,
+   "end_ms": 151882,
+   "score": 0.998
+  },
+  {
+   "i": 346,
+   "text": "merupakan",
+   "start_ms": 151962,
+   "end_ms": 152422,
+   "score": 0.998
+  },
+  {
+   "i": 347,
+   "text": "diagnosis.",
+   "start_ms": 152502,
+   "end_ms": 153102,
+   "score": 0.997
+  },
+  {
+   "i": 348,
+   "text": "Jika",
+   "start_ms": 153635,
+   "end_ms": 153855,
+   "score": 1.0
+  },
+  {
+   "i": 349,
+   "text": "Bunda",
+   "start_ms": 153975,
+   "end_ms": 154215,
+   "score": 0.937
+  },
+  {
+   "i": 350,
+   "text": "khawatir",
+   "start_ms": 154275,
+   "end_ms": 154735,
+   "score": 0.968
+  },
+  {
+   "i": 351,
+   "text": "dengan",
+   "start_ms": 154815,
+   "end_ms": 155015,
+   "score": 0.996
+  },
+  {
+   "i": 352,
+   "text": "kondisi",
+   "start_ms": 155095,
+   "end_ms": 155455,
+   "score": 0.999
+  },
+  {
+   "i": 353,
+   "text": "si",
+   "start_ms": 155515,
+   "end_ms": 155575,
+   "score": 0.999
+  },
+  {
+   "i": 354,
+   "text": "Kecil",
+   "start_ms": 155655,
+   "end_ms": 155995,
+   "score": 0.984
+  },
+  {
+   "i": 355,
+   "text": "atau",
+   "start_ms": 156095,
+   "end_ms": 156295,
+   "score": 0.926
+  },
+  {
+   "i": 356,
+   "text": "menemukan",
+   "start_ms": 156335,
+   "end_ms": 156775,
+   "score": 0.991
+  },
+  {
+   "i": 357,
+   "text": "tanda",
+   "start_ms": 156855,
+   "end_ms": 157075,
+   "score": 0.944
+  },
+  {
+   "i": 358,
+   "text": "bahaya,",
+   "start_ms": 157135,
+   "end_ms": 157515,
+   "score": 0.998
+  },
+  {
+   "i": 359,
+   "text": "segera",
+   "start_ms": 157842,
+   "end_ms": 158102,
+   "score": 0.999
+  },
+  {
+   "i": 360,
+   "text": "hubungi",
+   "start_ms": 158162,
+   "end_ms": 158502,
+   "score": 0.993
+  },
+  {
+   "i": 361,
+   "text": "tenaga",
+   "start_ms": 158582,
+   "end_ms": 158882,
+   "score": 0.974
+  },
+  {
+   "i": 362,
+   "text": "kesehatan",
+   "start_ms": 158962,
+   "end_ms": 159482,
+   "score": 0.995
+  },
+  {
+   "i": 363,
+   "text": "atau",
+   "start_ms": 159562,
+   "end_ms": 159742,
+   "score": 0.995
+  },
+  {
+   "i": 364,
+   "text": "kunjungi",
+   "start_ms": 159822,
+   "end_ms": 160142,
+   "score": 0.964
+  },
+  {
+   "i": 365,
+   "text": "fasilitas",
+   "start_ms": 160242,
+   "end_ms": 160782,
+   "score": 0.999
+  },
+  {
+   "i": 366,
+   "text": "kesehatan",
+   "start_ms": 160862,
+   "end_ms": 161342,
+   "score": 0.965
+  },
+  {
+   "i": 367,
+   "text": "terdekat.",
+   "start_ms": 161422,
+   "end_ms": 161802,
+   "score": 0.993
+  },
+  {
+   "i": 368,
+   "text": "Jika",
+   "start_ms": 162282,
+   "end_ms": 162482,
+   "score": 0.932
+  },
+  {
+   "i": 369,
+   "text": "kondisi",
+   "start_ms": 162582,
+   "end_ms": 162962,
+   "score": 0.967
+  },
+  {
+   "i": 370,
+   "text": "bayi",
+   "start_ms": 163062,
+   "end_ms": 163202,
+   "score": 0.977
+  },
+  {
+   "i": 371,
+   "text": "tampak",
+   "start_ms": 163302,
+   "end_ms": 163582,
+   "score": 0.999
+  },
+  {
+   "i": 372,
+   "text": "darurat,",
+   "start_ms": 163642,
+   "end_ms": 164042,
+   "score": 0.951
+  },
+  {
+   "i": 373,
+   "text": "segera",
+   "start_ms": 164234,
+   "end_ms": 164494,
+   "score": 0.986
+  },
+  {
+   "i": 374,
+   "text": "cari",
+   "start_ms": 164614,
+   "end_ms": 164774,
+   "score": 0.999
+  },
+  {
+   "i": 375,
+   "text": "pertolongan",
+   "start_ms": 164854,
+   "end_ms": 165314,
+   "score": 0.977
+  },
+  {
+   "i": 376,
+   "text": "di",
+   "start_ms": 165374,
+   "end_ms": 165414,
+   "score": 1.0
+  },
+  {
+   "i": 377,
+   "text": "IGD.",
+   "start_ms": 165514,
+   "end_ms": 165774,
+   "score": 0.858
+  }
+ ]
+}

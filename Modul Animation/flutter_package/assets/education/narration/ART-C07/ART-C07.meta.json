@@ -1,0 +1,523 @@
+{
+ "id": "ART-C07",
+ "type": "article",
+ "title": "Mengenal Nasal Stent, NAM, dan Alat Praoperasi Lain",
+ "module": "Cleft",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW · PUBLICATION RESTRICTED_PROTOCOL_GATED (keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi)",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-C07.script.txt",
+  "spoken": "ART-C07.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-C07/ART-C07.json",
+   "sha256": "cee1600f8952e5b48c87081dd3780ac665e36da41ecc74d0442da2bbb2d3af10",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-C07.mp3",
+   "bytes": 3987693,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "dd6d5aedb6881c596aaedf00853c1dab95530edd00a13c50da1adedea1da88d8"
+  },
+  "wav": {
+   "file": "ART-C07.wav",
+   "bytes": 15944108,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "8cbf7157c1e4a9217b317c32b9e65d0d6c15cc80064a12520f38e1f8121ad8fa",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-C07.words.json",
+  "pauses": "ART-C07.pauses.json",
+  "paragraphs": "ART-C07.paragraphs.json"
+ },
+ "duration_s": 166.08,
+ "words": 378,
+ "words_per_minute": 136.6,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 48,
+   "start_ms": 140,
+   "end_ms": 19931
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 49,
+   "last_word": 82,
+   "start_ms": 20669,
+   "end_ms": 34469
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 83,
+   "last_word": 136,
+   "start_ms": 35209,
+   "end_ms": 57583
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 137,
+   "last_word": 153,
+   "start_ms": 58301,
+   "end_ms": 64926
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 154,
+   "last_word": 191,
+   "start_ms": 65641,
+   "end_ms": 82561
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 192,
+   "last_word": 228,
+   "start_ms": 83346,
+   "end_ms": 99156
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 229,
+   "last_word": 271,
+   "start_ms": 99901,
+   "end_ms": 120284
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 272,
+   "last_word": 308,
+   "start_ms": 121047,
+   "end_ms": 136233
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 309,
+   "last_word": 334,
+   "start_ms": 136971,
+   "end_ms": 146642
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 335,
+   "last_word": 377,
+   "start_ms": 147342,
+   "end_ms": 165774
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.033,
+  "whisper_transcript": "Bunda mungkin mendengar tim celah membicarakan alat dengan nama seperti NAM, Nussel Stand, atau Retainer. Singkatnya, alat -alat ini membantu membentuk atau mempertahankan bentuk bibir dan hidung pada sebagian bayi dengan celah, sebelum atau sesudah operasi. Tidak semua bayi memerlukannya, dan tim yang merawat bayi yang menentukan apakah alat dipakai. Artikel ini memperkenalkan kelompok alat yang mungkin dibahas, tujuan pemakaiannya secara umum, dan apa yang sudah diketahui dari penelitian. Artikel ini bukan panduan memilih atau memakai alat. Cara pemakaian selalu diajarkan langsung oleh tim. Tiga Kelompok Alat Istilah Nussel Stand dipakai untuk alat yang berbeda -beda, sehingga mudah tertukar. Secara umum ada tiga kelompok yang mungkin dibicarakan oleh tim. NAM, yaitu alat yang dipakai sebelum operasi. Pada NAM, penyangga hidung menempel pada plat di mulut. Retainer atau konformer hidung, yaitu penyangga lubang hidung yang dapat dipakai setelah operasi bibir. Alat lain sebelum operasi, misalnya plat hots dan plaster bibir atau tapping, yang dibahas dalam pedoman nasional. Mengapa alat dipakai? Pada NAM, jaringan bibir, gusi, dan hidung dibentuk secara bertahap sebelum operasi. Retainer atau konformer setelah operasi membantu mempertahankan bentuk lubang hidung. Tujuan pemakaian pada setiap bayi dijelaskan oleh tim, karena kebutuhan setiap bayi berbeda. Bagian -bagian alat secara umum. Secara umum, alat praoperasi dapat terdiri atas plat yang berada di mulut, batang penghubung, dan ujung yang menyangga hidung. Gambaran ini hanya pengenalan. Bunda tidak perlu memasang, menyesuaikan, atau mengubah bagian alat sendiri. Apa kata penelitian? Tinjauan sistematis menunjukkan NAM efektif dalam jangka pendek sampai menengah. Namun, banyak penelitiannya memiliki risiko bias yang tinggi. Bukti tentang konformer hidung setelah operasi masih terbatas. Karena itu, keputusan memakai alat dibahas bersama tim berdasarkan kondisi bayi dan kemampuan fasilitas. Tidak semua bayi memakai alat. Pemakaian alat ditentukan oleh tim yang merawat bayi. Bila tim tidak menyarankan alat, itu bukan berarti perawatan bayi kurang. Bila alat disarankan, Bunda akan diajari cara merawatnya. Dan jadwal kontrolnya secara langsung. Tanyakan kepada tim. Bunda dapat menanyakan alat apa yang disarankan untuk bayi. Mengapa alat itu dipilih? Berapa lama dipakai? Dan siapa yang dihubungi bila ada masalah? Informasi ini bertujuan membantu Bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika Bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD. Jika kondisi bayi,",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.2,
+   0.15,
+   0.15,
+   0.22,
+   0.16,
+   0.17,
+   0.16,
+   0.18,
+   0.19,
+   0.15,
+   0.15,
+   0.16,
+   0.15,
+   0.18,
+   0.15,
+   0.15,
+   0.15,
+   0.18,
+   0.15,
+   0.19,
+   0.15,
+   0.16,
+   0.15,
+   0.15,
+   0.15,
+   0.16,
+   0.15,
+   0.19,
+   0.15,
+   0.15,
+   0.2,
+   0.16
+  ],
+  "pause_sentence_s": [
+   0.35,
+   0.36,
+   0.38,
+   0.39,
+   0.35,
+   0.35,
+   0.37,
+   0.38,
+   0.35,
+   0.38,
+   0.41,
+   0.35,
+   0.37,
+   0.35,
+   0.35,
+   0.41,
+   0.38,
+   0.39,
+   0.37,
+   0.39,
+   0.37,
+   0.35,
+   0.43,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.69,
+   0.65,
+   0.69,
+   0.63,
+   0.62,
+   0.62,
+   0.72,
+   0.69,
+   0.65
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 30,
+   "onset_err_ms_max": 93,
+   "first_word_vs_sound_ms": 50,
+   "last_word_vs_sound_ms": -226,
+   "fa_vs_whisper_start_ms_median": 41,
+   "low_score_words": [
+    {
+     "i": 12,
+     "text": "stent,",
+     "start_ms": 4747,
+     "end_ms": 5047,
+     "score": 0.164
+    },
+    {
+     "i": 88,
+     "text": "stent",
+     "start_ms": 37499,
+     "end_ms": 37699,
+     "score": 0.106
+    },
+    {
+     "i": 107,
+     "text": "NAM,",
+     "start_ms": 45229,
+     "end_ms": 45729,
+     "score": 0.173
+    },
+    {
+     "i": 108,
+     "text": "yaitu",
+     "start_ms": 45989,
+     "end_ms": 46309,
+     "score": 0.085
+    },
+    {
+     "i": 115,
+     "text": "NAM,",
+     "start_ms": 48904,
+     "end_ms": 49364,
+     "score": 0.096
+    },
+    {
+     "i": 117,
+     "text": "hidung",
+     "start_ms": 49974,
+     "end_ms": 50234,
+     "score": 0.069
+    },
+    {
+     "i": 123,
+     "text": "Retainer",
+     "start_ms": 52067,
+     "end_ms": 52527,
+     "score": 0.361
+    },
+    {
+     "i": 125,
+     "text": "conformer",
+     "start_ms": 52887,
+     "end_ms": 53287,
+     "score": 0.379
+    },
+    {
+     "i": 126,
+     "text": "hidung,",
+     "start_ms": 53347,
+     "end_ms": 53687,
+     "score": 0.365
+    },
+    {
+     "i": 130,
+     "text": "hidung",
+     "start_ms": 55063,
+     "end_ms": 55363,
+     "score": 0.08
+    },
+    {
+     "i": 143,
+     "text": "Hotz",
+     "start_ms": 60767,
+     "end_ms": 60967,
+     "score": 0.215
+    },
+    {
+     "i": 146,
+     "text": "bibir",
+     "start_ms": 61747,
+     "end_ms": 62007,
+     "score": 0.222
+    },
+    {
+     "i": 158,
+     "text": "NAM,",
+     "start_ms": 67561,
+     "end_ms": 67981,
+     "score": 0.325
+    },
+    {
+     "i": 163,
+     "text": "hidung",
+     "start_ms": 70101,
+     "end_ms": 70341,
+     "score": 0.09
+    },
+    {
+     "i": 171,
+     "text": "conformer",
+     "start_ms": 73704,
+     "end_ms": 74164,
+     "score": 0.354
+    },
+    {
+     "i": 178,
+     "text": "hidung.",
+     "start_ms": 76804,
+     "end_ms": 77104,
+     "score": 0.404
+    },
+    {
+     "i": 203,
+     "text": "plat",
+     "start_ms": 88524,
+     "end_ms": 88724,
+     "score": 0.403
+    },
+    {
+     "i": 209,
+     "text": "penghubung,",
+     "start_ms": 90275,
+     "end_ms": 90735,
+     "score": 0.181
+    },
+    {
+     "i": 214,
+     "text": "hidung.",
+     "start_ms": 92055,
+     "end_ms": 92375,
+     "score": 0.126
+    },
+    {
+     "i": 252,
+     "text": "conformer",
+     "start_ms": 111372,
+     "end_ms": 111832,
+     "score": 0.343
+    },
+    {
+     "i": 253,
+     "text": "hidung",
+     "start_ms": 111892,
+     "end_ms": 112152,
+     "score": 0.077
+    },
+    {
+     "i": 274,
+     "text": "bayi",
+     "start_ms": 121707,
+     "end_ms": 121907,
+     "score": 0.215
+    },
+    {
+     "i": 301,
+     "text": "diajari",
+     "start_ms": 132613,
+     "end_ms": 133033,
+     "score": 0.188
+    },
+    {
+     "i": 305,
+     "text": "jadwal",
+     "start_ms": 134573,
+     "end_ms": 134913,
+     "score": 0.35
+    },
+    {
+     "i": 311,
+     "text": "tim.",
+     "start_ms": 137891,
+     "end_ms": 138051,
+     "score": 0.413
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.905,
+   "sim_sample_B": 0.887,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-C07",
+    "paragraf": 1,
+    "kata": 49,
+    "durasi_bicara_s": 19.79,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.6,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 3.4,
+    "sim_sampelC": 0.884,
+    "sim_sampelB": 0.869
+   },
+   {
+    "audio": "ART-C07",
+    "paragraf": 2,
+    "kata": 34,
+    "durasi_bicara_s": 13.8,
+    "kata_per_menit_tanpa_jeda_paragraf": 147.8,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.63,
+    "sim_sampelC": 0.871,
+    "sim_sampelB": 0.847
+   },
+   {
+    "audio": "ART-C07",
+    "paragraf": 3,
+    "kata": 54,
+    "durasi_bicara_s": 22.37,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.8,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.49,
+    "sim_sampelC": 0.87,
+    "sim_sampelB": 0.848
+   },
+   {
+    "audio": "ART-C07",
+    "paragraf": 4,
+    "kata": 17,
+    "durasi_bicara_s": 6.62,
+    "kata_per_menit_tanpa_jeda_paragraf": 154.0,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.56,
+    "sim_sampelC": 0.868,
+    "sim_sampelB": 0.86
+   },
+   {
+    "audio": "ART-C07",
+    "paragraf": 5,
+    "kata": 38,
+    "durasi_bicara_s": 16.92,
+    "kata_per_menit_tanpa_jeda_paragraf": 134.8,
+    "f0_median_hz": 225.7,
+    "f0_sd_semitone": 3.73,
+    "sim_sampelC": 0.879,
+    "sim_sampelB": 0.867
+   },
+   {
+    "audio": "ART-C07",
+    "paragraf": 6,
+    "kata": 37,
+    "durasi_bicara_s": 15.81,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.4,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.72,
+    "sim_sampelC": 0.877,
+    "sim_sampelB": 0.853
+   },
+   {
+    "audio": "ART-C07",
+    "paragraf": 7,
+    "kata": 43,
+    "durasi_bicara_s": 20.38,
+    "kata_per_menit_tanpa_jeda_paragraf": 126.6,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.31,
+    "sim_sampelC": 0.893,
+    "sim_sampelB": 0.884
+   },
+   {
+    "audio": "ART-C07",
+    "paragraf": 8,
+    "kata": 37,
+    "durasi_bicara_s": 15.19,
+    "kata_per_menit_tanpa_jeda_paragraf": 146.2,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.57,
+    "sim_sampelC": 0.884,
+    "sim_sampelB": 0.864
+   },
+   {
+    "audio": "ART-C07",
+    "paragraf": 9,
+    "kata": 26,
+    "durasi_bicara_s": 9.67,
+    "kata_per_menit_tanpa_jeda_paragraf": 161.3,
+    "f0_median_hz": 219.9,
+    "f0_sd_semitone": 3.6,
+    "sim_sampelC": 0.873,
+    "sim_sampelB": 0.852
+   },
+   {
+    "audio": "ART-C07",
+    "paragraf": 10,
+    "kata": 43,
+    "durasi_bicara_s": 18.43,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.0,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.18,
+    "sim_sampelC": 0.888,
+    "sim_sampelB": 0.872
+   }
+  ]
+ },
+ "produced_at": "2026-12-23T00:31:58+00:00",
+ "gen_seconds": 417.8,
+ "chunk_history": []
+}

@@ -1,0 +1,342 @@
+{
+ "id": "ART-C09",
+ "type": "article",
+ "title": "Tanda Iritasi, Luka, dan Masalah Alat",
+ "module": "Cleft",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW · PUBLICATION RESTRICTED_PROTOCOL_GATED (keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi)",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-C09.script.txt",
+  "spoken": "ART-C09.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-C09/ART-C09.json",
+   "sha256": "7263ddae7231d534dff601a4eb55e2eb43a1e9537e0b76bf893760476e372ae8",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-C09.mp3",
+   "bytes": 2667501,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "feb117c26171f342c076075b708d4f96e77266f795c20d23000511aeabd99ee9"
+  },
+  "wav": {
+   "file": "ART-C09.wav",
+   "bytes": 10663244,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "e1d5a70c57174fe734f7a19009d5325201d5a988e9737dc05cc12cce10169575",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-C09.words.json",
+  "pauses": "ART-C09.pauses.json",
+  "paragraphs": "ART-C09.paragraphs.json"
+ },
+ "duration_s": 111.08,
+ "words": 264,
+ "words_per_minute": 142.6,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 46,
+   "start_ms": 140,
+   "end_ms": 17292
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 47,
+   "last_word": 89,
+   "start_ms": 18075,
+   "end_ms": 35347
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 90,
+   "last_word": 127,
+   "start_ms": 36097,
+   "end_ms": 51437
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 128,
+   "last_word": 167,
+   "start_ms": 52217,
+   "end_ms": 68001
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 168,
+   "last_word": 191,
+   "start_ms": 68786,
+   "end_ms": 78220
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 192,
+   "last_word": 220,
+   "start_ms": 79055,
+   "end_ms": 91468
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 221,
+   "last_word": 263,
+   "start_ms": 92353,
+   "end_ms": 110785
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.026,
+  "whisper_transcript": "Bila bayi memakai alat seperti NAM atau retainer hidung, ada beberapa masalah yang perlu bunda kenali dan laporkan kepada tim. Yang paling sering adalah iritasi pada kulit atau jaringan, serta alat yang terlepas atau hilang. Tim yang menentukan seberapa mendesak setiap masalah dan apa yang harus dilakukan. Iritasi pada kulit dan jaringan Pada NAM, iritasi jaringan adalah masalah yang paling sering diperkirakan. Orang tua juga sering melaporkan masalah kulit karena plaster. Bila bunda melihat kemerahan, lecet, atau kulit yang tampak tidak biasa di sekitar alat atau plaster, sampaikan kepada tim. Masalah pada alat Alat dapat terlepas, misalnya terdorong oleh lidah bayi. Alat juga bisa hilang atau tidak dapat dipasang kembali. Jangan memaksa memasang alat yang sulit dipasang. Simpan alat yang terlepas dan hubungi tim untuk menanyakan langkah berikutnya. Kapan menghubungi tim? Hubungi tim bila bunda menemukan luka, perdarahan, atau alat yang hilang. Hubungi juga tim bila alat tidak dapat dipasang kembali. Seberapa cepat bayi perlu diperiksa ditentukan oleh tim. Jadi mintalah nomor kontak dan petunjuk tertulis sejak awal. Bila bayi tampak sakit. Bila bayi tampak sangat lemas, sulit bernapas, atau kondisinya tampak darurat, jangan menunggu jawaban tim. Segera cari pertolongan di IGD. Jangan lewatkan jadwal kontrol. Janji kontrol yang terlewat, termasuk masalah yang sering terjadi pada pemakaian NAM. Catat jadwal kontrol dan gunakan pengingat agar penyesuaian alat dapat dilakukan tepat waktu. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD. Jangan lupa untuk menunggu jawaban.",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.18,
+   0.19,
+   0.15,
+   0.15,
+   0.15,
+   0.2,
+   0.15,
+   0.16,
+   0.15,
+   0.18,
+   0.16,
+   0.15,
+   0.16,
+   0.2,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.42,
+   0.38,
+   0.37,
+   0.39,
+   0.4,
+   0.35,
+   0.37,
+   0.4,
+   0.38,
+   0.35,
+   0.36,
+   0.4,
+   0.36,
+   0.35,
+   0.35,
+   0.43,
+   0.44,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.71,
+   0.6,
+   0.7,
+   0.68,
+   0.62,
+   0.73
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 28,
+   "onset_err_ms_max": 85,
+   "first_word_vs_sound_ms": 50,
+   "last_word_vs_sound_ms": -185,
+   "fa_vs_whisper_start_ms_median": 54,
+   "low_score_words": [
+    {
+     "i": 1,
+     "text": "bayi",
+     "start_ms": 400,
+     "end_ms": 580,
+     "score": 0.405
+    },
+    {
+     "i": 7,
+     "text": "retainer",
+     "start_ms": 2500,
+     "end_ms": 2900,
+     "score": 0.367
+    },
+    {
+     "i": 8,
+     "text": "hidung,",
+     "start_ms": 2940,
+     "end_ms": 3240,
+     "score": 0.092
+    },
+    {
+     "i": 19,
+     "text": "tim.",
+     "start_ms": 7175,
+     "end_ms": 7315,
+     "score": 0.497
+    },
+    {
+     "i": 34,
+     "text": "hilang.",
+     "start_ms": 12557,
+     "end_ms": 12817,
+     "score": 0.223
+    },
+    {
+     "i": 35,
+     "text": "Tim",
+     "start_ms": 13232,
+     "end_ms": 13372,
+     "score": 0.266
+    },
+    {
+     "i": 53,
+     "text": "NAM,",
+     "start_ms": 20612,
+     "end_ms": 21072,
+     "score": 0.048
+    },
+    {
+     "i": 116,
+     "text": "dipasang.",
+     "start_ms": 46644,
+     "end_ms": 47104,
+     "score": 0.423
+    },
+    {
+     "i": 169,
+     "text": "bayi",
+     "start_ms": 69066,
+     "end_ms": 69226,
+     "score": 0.256
+    },
+    {
+     "i": 173,
+     "text": "bayi",
+     "start_ms": 70594,
+     "end_ms": 70754,
+     "score": 0.314
+    },
+    {
+     "i": 207,
+     "text": "NAM.",
+     "start_ms": 85533,
+     "end_ms": 85993,
+     "score": 0.065
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.903,
+   "sim_sample_B": 0.88,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-C09",
+    "paragraf": 1,
+    "kata": 47,
+    "durasi_bicara_s": 17.15,
+    "kata_per_menit_tanpa_jeda_paragraf": 164.4,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.62,
+    "sim_sampelC": 0.874,
+    "sim_sampelB": 0.854
+   },
+   {
+    "audio": "ART-C09",
+    "paragraf": 2,
+    "kata": 43,
+    "durasi_bicara_s": 17.27,
+    "kata_per_menit_tanpa_jeda_paragraf": 149.4,
+    "f0_median_hz": 222.5,
+    "f0_sd_semitone": 3.64,
+    "sim_sampelC": 0.87,
+    "sim_sampelB": 0.848
+   },
+   {
+    "audio": "ART-C09",
+    "paragraf": 3,
+    "kata": 38,
+    "durasi_bicara_s": 15.34,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.6,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.18,
+    "sim_sampelC": 0.858,
+    "sim_sampelB": 0.843
+   },
+   {
+    "audio": "ART-C09",
+    "paragraf": 4,
+    "kata": 40,
+    "durasi_bicara_s": 15.78,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.1,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.57,
+    "sim_sampelC": 0.872,
+    "sim_sampelB": 0.844
+   },
+   {
+    "audio": "ART-C09",
+    "paragraf": 5,
+    "kata": 24,
+    "durasi_bicara_s": 9.43,
+    "kata_per_menit_tanpa_jeda_paragraf": 152.6,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.49,
+    "sim_sampelC": 0.899,
+    "sim_sampelB": 0.87
+   },
+   {
+    "audio": "ART-C09",
+    "paragraf": 6,
+    "kata": 29,
+    "durasi_bicara_s": 12.41,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.2,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.07,
+    "sim_sampelC": 0.869,
+    "sim_sampelB": 0.847
+   },
+   {
+    "audio": "ART-C09",
+    "paragraf": 7,
+    "kata": 43,
+    "durasi_bicara_s": 18.43,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.0,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.28,
+    "sim_sampelC": 0.893,
+    "sim_sampelB": 0.876
+   }
+  ]
+ },
+ "produced_at": "2026-12-23T00:38:11+00:00",
+ "gen_seconds": 273.9,
+ "chunk_history": []
+}

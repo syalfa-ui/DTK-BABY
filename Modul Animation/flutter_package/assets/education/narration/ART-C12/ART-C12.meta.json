@@ -1,0 +1,434 @@
+{
+ "id": "ART-C12",
+ "type": "article",
+ "title": "Perawatan Setelah Operasi",
+ "module": "Cleft",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW · PUBLICATION RESTRICTED_PROTOCOL_GATED (keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi)",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-C12.script.txt",
+  "spoken": "ART-C12.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-C12/ART-C12.json",
+   "sha256": "264f1c686b6b3b95196022a56b3a0019180848d4cee0bfef33ea729056ec2239",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-C12.mp3",
+   "bytes": 3208941,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "db7635f0fd05c8aece15d3134d141951fd611ebed04e22e07fb0f18dec00bdc7"
+  },
+  "wav": {
+   "file": "ART-C12.wav",
+   "bytes": 12830444,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "af9a980d12436a3f419584f53188fdccec71994e9f5141d80230387ad8f6d6ed",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-C12.words.json",
+  "pauses": "ART-C12.pauses.json",
+  "paragraphs": "ART-C12.paragraphs.json"
+ },
+ "duration_s": 133.65,
+ "words": 308,
+ "words_per_minute": 138.3,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 38,
+   "start_ms": 120,
+   "end_ms": 15004
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 39,
+   "last_word": 65,
+   "start_ms": 15892,
+   "end_ms": 25512
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 66,
+   "last_word": 103,
+   "start_ms": 26297,
+   "end_ms": 41861
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 104,
+   "last_word": 146,
+   "start_ms": 42621,
+   "end_ms": 61510
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 147,
+   "last_word": 185,
+   "start_ms": 62420,
+   "end_ms": 79536
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 186,
+   "last_word": 205,
+   "start_ms": 80283,
+   "end_ms": 87809
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 206,
+   "last_word": 230,
+   "start_ms": 88634,
+   "end_ms": 99018
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 231,
+   "last_word": 264,
+   "start_ms": 99703,
+   "end_ms": 114328
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 265,
+   "last_word": 307,
+   "start_ms": 114988,
+   "end_ms": 133350
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.003,
+  "whisper_transcript": "Mengapa instruksi tim bedah menjadi acuan utama setelah operasi? Karena perawatan setelah operasi bergantung pada jenis operasi, kondisi bayi dan cara kerja tim yang merawatnya. Petunjuk tertulis yang bunda terima saat pulang adalah pegangan yang paling tepat untuk bayi. Artikel ini menjelaskan apa yang sudah diketahui dari sumber tentang minum setelah operasi, hal yang dipantau oleh dokter, dan mengapa perawatan di rumah selalu mengikuti petunjuk tim. Instruksi tim bunda, simpan instruksi tertulis dari tim bedah, dan bacalah bersama keluarga yang ikut merawat bayi. Bila ada bagian yang belum jelas, tanyakan sebelum pulang. Bila ada perbedaan antara artikel ini dan instruksi tim, ikuti instruksi tim. Minum setelah operasi, menurut protokol menyusui dari Academy of Breastfeeding Medicine. Menyusu dapat dilanjutkan segera setelah operasi bibir. Setelah operasi langit -langit, menyusu dapat dilanjutkan sekitar satu hari kemudian. Bila tidak ada komplikasi, waktu dan cara minum untuk bayi bunda tetap mengikuti arahan tim. Yang dipantau oleh dokter. Setelah operasi, dokter memantau kemungkinan komplikasi. Contohnya luka yang terbuka kembali atau dehisensi, fistula, infeksi dan nekrosis jaringan. Bila bunda melihat perubahan pada luka atau khawatir dengan kondisi bayi, hubungi tim sesuai petunjuk yang diberikan. Bila bayi tampak sakit. Bila bayi tampak sangat lemas, sulit bernapas, atau kondisinya tampak darurat, segera cari pertolongan di IGD. Retainer hidung. Bila setelah operasi bibir bayi memakai retainer hidung, ikuti cara perawatan yang diajarkan tim. Gambaran umumnya ada di artikel tentang perawatan nasal stand. Perawatan di rumah. Perawatan luka dan kegiatan sehari -hari setelah operasi tidak dirinci di artikel ini, karena harus mengikuti protokol bedah fasilitas. Mintalah petunjuk tertulis tentang perawatan luka, posisi tidur, alat minum, dan jadwal kontrol. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD.",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.18,
+   0.01,
+   0.21,
+   0.17,
+   0.17,
+   0.19,
+   0.18,
+   0.15,
+   0.15,
+   0.18,
+   0.15,
+   0.15,
+   0.2,
+   0.16,
+   0.15,
+   0.15,
+   0.18,
+   0.21,
+   0.17,
+   0.15,
+   0.15,
+   0.18,
+   0.16
+  ],
+  "pause_sentence_s": [
+   0.4,
+   0.38,
+   0.35,
+   0.45,
+   0.35,
+   0.35,
+   0.38,
+   0.42,
+   0.36,
+   0.36,
+   0.35,
+   0.36,
+   0.35,
+   0.38,
+   0.35,
+   0.38,
+   0.44,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.74,
+   0.68,
+   0.6,
+   0.7,
+   0.64,
+   0.62,
+   0.68,
+   0.6
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [
+   "bayi,"
+  ],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 30,
+   "onset_err_ms_max": 180,
+   "first_word_vs_sound_ms": 30,
+   "last_word_vs_sound_ms": -200,
+   "fa_vs_whisper_start_ms_median": 56,
+   "low_score_words": [
+    {
+     "i": 18,
+     "text": "bayi,",
+     "start_ms": 8019,
+     "end_ms": 8219,
+     "score": 0.45
+    },
+    {
+     "i": 25,
+     "text": "Petunjuk",
+     "start_ms": 10544,
+     "end_ms": 10944,
+     "score": 0.44
+    },
+    {
+     "i": 73,
+     "text": "tim",
+     "start_ms": 29537,
+     "end_ms": 29617,
+     "score": 0.079
+    },
+    {
+     "i": 91,
+     "text": "pulang.",
+     "start_ms": 36646,
+     "end_ms": 36926,
+     "score": 0.311
+    },
+    {
+     "i": 96,
+     "text": "artikel",
+     "start_ms": 38866,
+     "end_ms": 39226,
+     "score": 0.261
+    },
+    {
+     "i": 108,
+     "text": "protokol",
+     "start_ms": 44651,
+     "end_ms": 45111,
+     "score": 0.441
+    },
+    {
+     "i": 111,
+     "text": "Academy",
+     "start_ms": 45911,
+     "end_ms": 46311,
+     "score": 0.047
+    },
+    {
+     "i": 113,
+     "text": "Breastfeeding",
+     "start_ms": 46551,
+     "end_ms": 47071,
+     "score": 0.164
+    },
+    {
+     "i": 114,
+     "text": "Medicine,",
+     "start_ms": 47131,
+     "end_ms": 47591,
+     "score": 0.174
+    },
+    {
+     "i": 146,
+     "text": "tim.",
+     "start_ms": 61370,
+     "end_ms": 61510,
+     "score": 0.181
+    },
+    {
+     "i": 147,
+     "text": "Yang",
+     "start_ms": 62420,
+     "end_ms": 62560,
+     "score": 0.19
+    },
+    {
+     "i": 179,
+     "text": "bayi,",
+     "start_ms": 76989,
+     "end_ms": 77149,
+     "score": 0.498
+    },
+    {
+     "i": 191,
+     "text": "bayi",
+     "start_ms": 82111,
+     "end_ms": 82251,
+     "score": 0.33
+    },
+    {
+     "i": 207,
+     "text": "hidung.",
+     "start_ms": 89174,
+     "end_ms": 89514,
+     "score": 0.216
+    },
+    {
+     "i": 215,
+     "text": "hidung,",
+     "start_ms": 92594,
+     "end_ms": 92914,
+     "score": 0.212
+    },
+    {
+     "i": 230,
+     "text": "stent.",
+     "start_ms": 98738,
+     "end_ms": 99018,
+     "score": 0.155
+    },
+    {
+     "i": 300,
+     "text": "bayi",
+     "start_ms": 130658,
+     "end_ms": 130818,
+     "score": 0.442
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.909,
+   "sim_sample_B": 0.89,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-C12",
+    "paragraf": 1,
+    "kata": 39,
+    "durasi_bicara_s": 14.88,
+    "kata_per_menit_tanpa_jeda_paragraf": 157.2,
+    "f0_median_hz": 219.9,
+    "f0_sd_semitone": 3.17,
+    "sim_sampelC": 0.892,
+    "sim_sampelB": 0.871
+   },
+   {
+    "audio": "ART-C12",
+    "paragraf": 2,
+    "kata": 27,
+    "durasi_bicara_s": 9.62,
+    "kata_per_menit_tanpa_jeda_paragraf": 168.4,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.16,
+    "sim_sampelC": 0.87,
+    "sim_sampelB": 0.851
+   },
+   {
+    "audio": "ART-C12",
+    "paragraf": 3,
+    "kata": 38,
+    "durasi_bicara_s": 15.56,
+    "kata_per_menit_tanpa_jeda_paragraf": 146.5,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.73,
+    "sim_sampelC": 0.873,
+    "sim_sampelB": 0.848
+   },
+   {
+    "audio": "ART-C12",
+    "paragraf": 4,
+    "kata": 43,
+    "durasi_bicara_s": 18.89,
+    "kata_per_menit_tanpa_jeda_paragraf": 136.6,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.58,
+    "sim_sampelC": 0.896,
+    "sim_sampelB": 0.881
+   },
+   {
+    "audio": "ART-C12",
+    "paragraf": 5,
+    "kata": 39,
+    "durasi_bicara_s": 17.12,
+    "kata_per_menit_tanpa_jeda_paragraf": 136.7,
+    "f0_median_hz": 221.2,
+    "f0_sd_semitone": 3.71,
+    "sim_sampelC": 0.872,
+    "sim_sampelB": 0.86
+   },
+   {
+    "audio": "ART-C12",
+    "paragraf": 6,
+    "kata": 20,
+    "durasi_bicara_s": 7.53,
+    "kata_per_menit_tanpa_jeda_paragraf": 159.4,
+    "f0_median_hz": 238.4,
+    "f0_sd_semitone": 3.16,
+    "sim_sampelC": 0.849,
+    "sim_sampelB": 0.825
+   },
+   {
+    "audio": "ART-C12",
+    "paragraf": 7,
+    "kata": 25,
+    "durasi_bicara_s": 10.38,
+    "kata_per_menit_tanpa_jeda_paragraf": 144.5,
+    "f0_median_hz": 222.5,
+    "f0_sd_semitone": 3.57,
+    "sim_sampelC": 0.895,
+    "sim_sampelB": 0.877
+   },
+   {
+    "audio": "ART-C12",
+    "paragraf": 8,
+    "kata": 34,
+    "durasi_bicara_s": 14.62,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.5,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.43,
+    "sim_sampelC": 0.885,
+    "sim_sampelB": 0.862
+   },
+   {
+    "audio": "ART-C12",
+    "paragraf": 9,
+    "kata": 43,
+    "durasi_bicara_s": 18.36,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.5,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.27,
+    "sim_sampelC": 0.893,
+    "sim_sampelB": 0.876
+   }
+  ]
+ },
+ "produced_at": "2026-12-23T00:35:19+00:00",
+ "gen_seconds": 344.5,
+ "chunk_history": []
+}

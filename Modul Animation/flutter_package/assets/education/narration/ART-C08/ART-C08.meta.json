@@ -1,0 +1,371 @@
+{
+ "id": "ART-C08",
+ "type": "article",
+ "title": "Gambaran Pemasangan dan Perawatan Harian Nasal Stent",
+ "module": "Cleft",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW · PUBLICATION RESTRICTED_PROTOCOL_GATED (keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi)",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-C08.script.txt",
+  "spoken": "ART-C08.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-C08/ART-C08.json",
+   "sha256": "800b109e9a8a74755f987c6a15f562698125fe269f9e3ef95459ed3f1eaed1a2",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-C08.mp3",
+   "bytes": 2912301,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "0b56bd7dfad31548ffd5938373a29a851b732fd920ec96f44b7547c6e4b79df1"
+  },
+  "wav": {
+   "file": "ART-C08.wav",
+   "bytes": 11643980,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "61462b19c27818c9abfe83b2160af2caf695b16d37e385fad2a71b8cd36c4a3a",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-C08.words.json",
+  "pauses": "ART-C08.pauses.json",
+  "paragraphs": "ART-C08.paragraphs.json"
+ },
+ "duration_s": 121.29,
+ "words": 282,
+ "words_per_minute": 139.5,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 34,
+   "start_ms": 120,
+   "end_ms": 13743
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 35,
+   "last_word": 57,
+   "start_ms": 14553,
+   "end_ms": 23917
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 58,
+   "last_word": 97,
+   "start_ms": 24642,
+   "end_ms": 40820
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 98,
+   "last_word": 139,
+   "start_ms": 41590,
+   "end_ms": 59480
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 140,
+   "last_word": 178,
+   "start_ms": 60247,
+   "end_ms": 75969
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 179,
+   "last_word": 216,
+   "start_ms": 76649,
+   "end_ms": 92194
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 217,
+   "last_word": 238,
+   "start_ms": 92896,
+   "end_ms": 101959
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 239,
+   "last_word": 281,
+   "start_ms": 102649,
+   "end_ms": 121031
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.044,
+  "whisper_transcript": "Mengapa perawatan nasal stand harus mengikuti jenis alat dan petunjuk fasilitas? Karena alat yang disebut nasal stand bisa berbeda -beda, dan cara merawatnya pun berbeda. Petunjuk tertulis dari tim yang merawat bayi adalah acuan utama bunda. Artikel ini merangkum prinsip umum perawatan. Artikel ini tidak menggantikan latihan langsung bersama tim, dan video tentang topik ini juga bukan pengganti pelatihan. Kenali dulu jenis alatnya. Sebelum membahas perawatan, pastikan bunda tahu jenis alat yang dipakai bayi. Apakah alat itu NAM yang dipakai sebelum operasi, atau retainer hidung yang dipakai setelah operasi bibir? Tanyakan kepada tim bila belum jelas, karena perawatannya berbeda. Retainer setelah operasi. Sebagai gambaran, satu rumah sakit anak menjelaskan bahwa retainer dibersihkan dengan sabun lembut dan air hangat, lalu dibilas dan dikeringkan. Retainer juga tidak boleh dipaksa saat dipasang. Cara difasilitas bunda bisa berbeda. Ikuti petunjuk tertulis yang diberikan tim. NAM sebelum operasi. Pada NAM, penyesuaian alat dilakukan bertahap oleh klinisi saat kontrol. Orang tua yang bayinya memakai NAM juga melaporkan bahwa kulit di bawah plaster perlu diperhatikan. Tanyakan kepada tim cara menjaga kulit di sekitar plaster dan alat. Pemasangan hanya sesuai ajaran tim. Pemasangan dan pelepasan alat hanya dilakukan sesuai cara yang diajarkan langsung oleh tim. Jangan mengubah bentuk alat, memotong, atau menyesuaikannya sendiri. Bila alat terasa tidak pas atau sulit dipasang, hentikan dan hubungi tim. Siapkan sebelum pulang. Mintalah petunjuk tertulis tentang cara membersihkan alat, cara memasang, berapa lama dipakai, dan nomor yang dihubungi bila ada masalah. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD. Jangan lupa like, share, dan subscribe ya!",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.18,
+   0.18,
+   0.15,
+   0.18,
+   0.17,
+   0.15,
+   0.21,
+   0.15,
+   0.15,
+   0.15,
+   0.18,
+   0.17,
+   0.15,
+   0.15,
+   0.19,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.42,
+   0.37,
+   0.38,
+   0.36,
+   0.39,
+   0.39,
+   0.35,
+   0.35,
+   0.39,
+   0.37,
+   0.35,
+   0.39,
+   0.45,
+   0.36,
+   0.43,
+   0.35,
+   0.35,
+   0.43,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.7,
+   0.67,
+   0.6,
+   0.64,
+   0.7,
+   0.61,
+   0.65
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 22,
+   "onset_err_ms_max": 78,
+   "first_word_vs_sound_ms": 40,
+   "last_word_vs_sound_ms": -169,
+   "fa_vs_whisper_start_ms_median": 58,
+   "low_score_words": [
+    {
+     "i": 2,
+     "text": "nasal",
+     "start_ms": 1000,
+     "end_ms": 1280,
+     "score": 0.393
+    },
+    {
+     "i": 3,
+     "text": "stent",
+     "start_ms": 1320,
+     "end_ms": 1580,
+     "score": 0.273
+    },
+    {
+     "i": 16,
+     "text": "stent",
+     "start_ms": 6307,
+     "end_ms": 6587,
+     "score": 0.268
+    },
+    {
+     "i": 50,
+     "text": "video",
+     "start_ms": 21077,
+     "end_ms": 21357,
+     "score": 0.134
+    },
+    {
+     "i": 72,
+     "text": "bayi.",
+     "start_ms": 30420,
+     "end_ms": 30600,
+     "score": 0.486
+    },
+    {
+     "i": 76,
+     "text": "NAM",
+     "start_ms": 32102,
+     "end_ms": 32482,
+     "score": 0.321
+    },
+    {
+     "i": 82,
+     "text": "retainer",
+     "start_ms": 34541,
+     "end_ms": 34901,
+     "score": 0.463
+    },
+    {
+     "i": 83,
+     "text": "hidung",
+     "start_ms": 34961,
+     "end_ms": 35261,
+     "score": 0.213
+    },
+    {
+     "i": 109,
+     "text": "retainer",
+     "start_ms": 46630,
+     "end_ms": 47070,
+     "score": 0.489
+    },
+    {
+     "i": 144,
+     "text": "NAM,",
+     "start_ms": 62347,
+     "end_ms": 62827,
+     "score": 0.168
+    },
+    {
+     "i": 149,
+     "text": "oleh",
+     "start_ms": 64917,
+     "end_ms": 65097,
+     "score": 0.22
+    },
+    {
+     "i": 164,
+     "text": "bawah",
+     "start_ms": 70329,
+     "end_ms": 70529,
+     "score": 0.244
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.906,
+   "sim_sample_B": 0.887,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-C08",
+    "paragraf": 1,
+    "kata": 35,
+    "durasi_bicara_s": 13.62,
+    "kata_per_menit_tanpa_jeda_paragraf": 154.2,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.17,
+    "sim_sampelC": 0.896,
+    "sim_sampelB": 0.877
+   },
+   {
+    "audio": "ART-C08",
+    "paragraf": 2,
+    "kata": 23,
+    "durasi_bicara_s": 9.36,
+    "kata_per_menit_tanpa_jeda_paragraf": 147.4,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.66,
+    "sim_sampelC": 0.863,
+    "sim_sampelB": 0.846
+   },
+   {
+    "audio": "ART-C08",
+    "paragraf": 3,
+    "kata": 40,
+    "durasi_bicara_s": 16.18,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.3,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.32,
+    "sim_sampelC": 0.863,
+    "sim_sampelB": 0.841
+   },
+   {
+    "audio": "ART-C08",
+    "paragraf": 4,
+    "kata": 42,
+    "durasi_bicara_s": 17.89,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.9,
+    "f0_median_hz": 227.0,
+    "f0_sd_semitone": 3.45,
+    "sim_sampelC": 0.879,
+    "sim_sampelB": 0.863
+   },
+   {
+    "audio": "ART-C08",
+    "paragraf": 5,
+    "kata": 39,
+    "durasi_bicara_s": 15.72,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.8,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.64,
+    "sim_sampelC": 0.879,
+    "sim_sampelB": 0.86
+   },
+   {
+    "audio": "ART-C08",
+    "paragraf": 6,
+    "kata": 38,
+    "durasi_bicara_s": 15.55,
+    "kata_per_menit_tanpa_jeda_paragraf": 146.7,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.38,
+    "sim_sampelC": 0.898,
+    "sim_sampelB": 0.877
+   },
+   {
+    "audio": "ART-C08",
+    "paragraf": 7,
+    "kata": 22,
+    "durasi_bicara_s": 9.06,
+    "kata_per_menit_tanpa_jeda_paragraf": 145.6,
+    "f0_median_hz": 225.0,
+    "f0_sd_semitone": 3.94,
+    "sim_sampelC": 0.876,
+    "sim_sampelB": 0.861
+   },
+   {
+    "audio": "ART-C08",
+    "paragraf": 8,
+    "kata": 43,
+    "durasi_bicara_s": 18.38,
+    "kata_per_menit_tanpa_jeda_paragraf": 140.4,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.16,
+    "sim_sampelC": 0.888,
+    "sim_sampelB": 0.872
+   }
+  ]
+ },
+ "produced_at": "2026-12-23T00:36:36+00:00",
+ "gen_seconds": 323.2,
+ "chunk_history": []
+}
