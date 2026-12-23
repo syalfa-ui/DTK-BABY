@@ -1,0 +1,311 @@
+{
+ "article_id": "ART-B03",
+ "legacy_ids": [
+  "ART-X02"
+ ],
+ "module": "Bilirubin",
+ "category_id": "BIL-K2",
+ "priority": "P1",
+ "title": "Kuning yang Wajar, yang Perlu Diperiksa, dan yang Berkepanjangan",
+ "alt_title": "Kapan kuning pada bayi perlu dikhawatirkan?",
+ "deck": "Sebagian besar kuning pada bayi baru lahir ringan, tetapi ada keadaan yang perlu segera diperiksa dan ada pula yang perlu diperiksa walaupun bayi tampak sehat. Bunda tidak perlu menggolongkannya sendiri; cukup kenali tandanya.",
+ "paired_video_topic_ids": [
+  "VTOP-B02"
+ ],
+ "related": [
+  "ART-B02",
+  "ART-B06",
+  "ART-B07",
+  "ART-B08",
+  "VTOP-B02"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "origin": "drafted_from_source_pack_v1.0",
+ "read_minutes": 3,
+ "word_count": 590,
+ "hero": {
+  "asset_id": "PHOTO-002",
+  "file": "PHOTO_EDITORIAL/PHOTO-002_healthcare_worker_newborn.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-B03",
+  "file": "ARTICLE_THUMBNAILS/ART-B03.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Warna kuning pada bayi baru lahir cukup sering terjadi, dan sebagian besar bersifat ringan. Namun, ada keadaan tertentu yang tidak boleh ditunggu, dan ada pula kuning yang perlu diperiksa walaupun bayi tampak baik-baik saja. Bunda tidak perlu menentukan sendiri jenis kuningnya. Yang penting adalah mengenali tanda-tanda kapan bayi perlu dibawa ke tenaga kesehatan.",
+   "source_ids": []
+  },
+  {
+   "type": "lead",
+   "text": "Artikel ini membahas dua istilah yang mungkin Bunda dengar dari dokter, keadaan yang perlu segera diperiksa, kuning yang berlangsung terlalu lama, dan alasan mengapa pemeriksaan klinis tetap diperlukan.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dua istilah yang mungkin Bunda dengar"
+  },
+  {
+   "type": "paragraph",
+   "text": "Tenaga kesehatan sering membedakan kuning menjadi dua kelompok. Kuning fisiologis biasanya ringan dan sementara, sebagai bagian dari penyesuaian tubuh bayi setelah lahir. Kuning patologis adalah kuning yang memerlukan pencarian penyebab dan mungkin penanganan khusus.",
+   "source_ids": [
+    "S07"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Penggolongan ini dilakukan oleh tenaga kesehatan berdasarkan pemeriksaan, bukan berdasarkan penampilan bayi saja. Jadi, bila Bunda mendengar salah satu istilah tersebut, Bunda dapat bertanya apa artinya bagi bayi dan apa langkah berikutnya.",
+   "source_ids": [
+    "S07"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Keadaan yang perlu segera diperiksa"
+  },
+  {
+   "type": "paragraph",
+   "text": "Beberapa keadaan memerlukan pemeriksaan secepatnya, tanpa menunggu jadwal kontrol berikutnya:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Bayi sudah tampak kuning dalam 24 jam pertama setelah lahir.",
+    "Warna kuning menyebar sampai ke kaki.",
+    "Telapak tangan atau telapak kaki tampak kuning pada usia berapa pun.",
+    "Bayi tidak mau menyusu, isapannya lemah, atau tampak sangat lemas."
+   ],
+   "source_ids": [
+    "S04",
+    "S01",
+    "S06"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Kuning yang muncul pada hari pertama perlu dinilai segera oleh tenaga kesehatan. Kuning yang menyebar sampai ke kaki dinilai sebagai kuning yang berat dan memerlukan penanganan segera. Telapak tangan atau telapak kaki yang tampak kuning juga termasuk tanda yang perlu segera dinilai, sama seperti yang dijelaskan dalam artikel \"Tanda Bahaya dan Kapan Mencari Pertolongan\".",
+   "source_ids": [
+    "S04",
+    "S01",
+    "S06"
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Bila Bunda melihat salah satu keadaan di atas, segera bawa bayi ke fasilitas kesehatan. Jangan menunggu hasil foto, skrining, atau notifikasi aplikasi. Daftar tanda bahaya yang lengkap ada di artikel \"Tanda Bahaya dan Kapan Mencari Pertolongan\".",
+   "source_ids": [],
+   "title": "Jangan menunggu"
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-BIL-002",
+   "file": "MEDICAL_FIGURES/PNG/FIG-BIL-002.png",
+   "alt": "Garis waktu sederhana hari-hari pertama bayi dengan penanda 24 jam pertama",
+   "caption": "Garis waktu edukasi: kuning yang sudah terlihat dalam 24 jam pertama perlu segera diperiksa. Skema ini bukan alat menentukan diagnosis atau tingkat kegawatan.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Kuning yang perlu diperiksa walaupun bayi tampak baik"
+  },
+  {
+   "type": "paragraph",
+   "text": "Ada pula kuning yang tidak tampak berbahaya, tetapi berlangsung terlalu lama. Pedoman NICE menyebut kuning yang masih terlihat lebih dari 14 hari pada bayi cukup bulan, atau lebih dari 21 hari pada bayi prematur, sebagai kuning berkepanjangan yang perlu diperiksa. Pemeriksaan ini termasuk menanyakan warna feses dan urine bayi.",
+   "source_ids": [
+    "S04"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Perhatikan juga dua hal berikut, karena keduanya perlu disampaikan kepada tenaga kesehatan:",
+   "source_ids": [
+    "S04"
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    "Feses atau tinja bayi tampak pucat, misalnya putih, abu-abu, atau seperti dempul.",
+    "Urine bayi berwarna gelap, misalnya seperti teh, atau meninggalkan noda pada popok."
+   ],
+   "source_ids": []
+  },
+  {
+   "type": "paragraph",
+   "text": "Bunda dapat mencatat warna feses dan urine di aplikasi atau di Buku KIA, lalu menunjukkannya saat konsultasi.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mengapa pemeriksaan klinis tetap diperlukan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Warna kuning tidak selalu mudah dinilai dengan mata, misalnya pada kulit yang lebih gelap. Karena itu, kadar bilirubin tidak boleh ditebak hanya dari pengamatan mata. PNPK Kementerian Kesehatan juga menyebut bahwa penilaian visual tidak andal untuk menentukan kadar bilirubin.",
+   "source_ids": [
+    "S04",
+    "S01"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Sebaliknya, bila Bunda tidak melihat warna kuning, itu juga belum berarti bayi pasti aman. Warna kuning dapat sulit terlihat, dan kadar bilirubin tidak dapat ditebak dari penampilan bayi. Karena itu, tetap ikuti jadwal pemeriksaan dari tenaga kesehatan dan perhatikan tanda bahaya lain, misalnya bayi tidak mau menyusu atau tampak sangat lemas.",
+   "source_ids": [
+    "S04",
+    "S01"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila diperlukan, tenaga kesehatan akan memeriksa kadar bilirubin melalui kulit (TcB) atau melalui darah (TSB). Kedua pemeriksaan ini dijelaskan di artikel \"Pemeriksaan TcB dan TSB\". Pengamatan Bunda tetap penting, tetapi gunanya adalah membantu memutuskan kapan bayi perlu diperiksa, bukan menggantikan pemeriksaan.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ringkasan untuk Bunda"
+  },
+  {
+   "type": "paragraph",
+   "text": "Bunda tidak perlu memutuskan apakah kuning bayi wajar atau tidak. Cukup ingat tiga hal: kuning dalam 24 jam pertama, kuning yang menyebar sampai ke kaki, atau telapak tangan dan kaki yang kuning perlu segera diperiksa; kuning yang berlangsung terlalu lama, feses pucat, atau urine gelap perlu disampaikan kepada tenaga kesehatan; dan pengamatan mata tidak dapat menentukan kadar bilirubin, sehingga tidak tampak kuning pun bukan jaminan bayi aman. Bila ragu, hubungi bidan atau dokter.",
+   "source_ids": [
+    "S04",
+    "S01",
+    "S06"
+   ]
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Ikterus neonatal",
+   "definition": "Kondisi ketika kulit dan/atau bagian putih mata bayi baru lahir tampak kekuningan karena bilirubin meningkat.",
+   "glossary_id": "GLS-BIL-02"
+  },
+  {
+   "term": "Sklera",
+   "definition": "Bagian putih pada mata.",
+   "glossary_id": "GLS-BIL-06"
+  },
+  {
+   "term": "IGD",
+   "definition": "Instalasi Gawat Darurat, yaitu bagian fasilitas kesehatan yang menangani kondisi darurat.",
+   "glossary_id": "GLS-BIL-15"
+  },
+  {
+   "term": "Fisiologis",
+   "definition": "Istilah tenaga kesehatan untuk kuning yang biasanya ringan dan sementara.",
+   "glossary_id": null
+  },
+  {
+   "term": "Patologis",
+   "definition": "Istilah tenaga kesehatan untuk kuning yang memerlukan pencarian penyebab dan penanganan. Penggolongannya dilakukan oleh tenaga kesehatan.",
+   "glossary_id": null
+  },
+  {
+   "term": "Telapak",
+   "definition": "Bagian bawah kaki atau bagian dalam tangan.",
+   "glossary_id": null
+  },
+  {
+   "term": "Feses pucat",
+   "definition": "Tinja yang warnanya jauh lebih pucat dari biasanya, misalnya putih, abu-abu, atau seperti dempul.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S07",
+   "author": "Ansong-Assoku B, Ankola PA; StatPearls",
+   "title": "Neonatal Jaundice, NCBI Bookshelf NBK532930",
+   "year": "Updated periodically",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532930/",
+   "verification_status": "PARTIALLY VERIFIED (abstrak)",
+   "use_note": "Sumber sekunder; jangan jadikan satu-satunya dasar keputusan klinis.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S04",
+   "author": "NICE",
+   "title": "Jaundice in newborn babies under 28 days (CG98) — Recommendations",
+   "year": "2010; updated 2016/2023",
+   "url": "https://www.nice.org.uk/guidance/CG98/chapter/recommendations",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Kuning dalam 24 jam pertama memerlukan penilaian segera; adaptasi ke layanan Indonesia perlu klinisi.",
+   "role": "primer"
+  },
+  {
+   "id": "S01",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Hiperbilirubinemia, KMK HK.01.07/MENKES/240/2019",
+   "year": "2019",
+   "url": "https://keslan.kemkes.go.id/unduhan/fileunduhan_1610349726_94555.pdf",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor keputusan terkonfirmasi di daftar resmi Kemenkes; isi PDF dalam dossier sebelumnya baru dibaca sebagian.",
+   "role": "primer"
+  },
+  {
+   "id": "S06",
+   "author": "World Health Organization",
+   "title": "WHO recommendations on maternal and newborn care for a positive postnatal experience",
+   "year": "2022",
+   "url": "https://www.who.int/publications/i/item/9789240045989",
+   "verification_status": "REQUIRES PRIMARY SOURCE",
+   "use_note": "Halaman publikasi WHO terkonfirmasi; periksa teks guideline sebelum memakai klaim rekomendasi spesifik.",
+   "role": "pendukung"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Keadaan yang perlu segera diperiksa",
+    "note": "Tanda telapak tangan/telapak kaki kuning ditulis kembali sesuai keputusan PIC (22 Des 2026) agar konsisten dengan ART-B07. Sumbernya S06 (WHO 2022), yang berlabel REQUIRES PRIMARY SOURCE di File 04 dan belum dicocokkan dengan dokumen WHO asli (GAP-11). Mohon verifikasi sebelum terbit.",
+    "source_ids": [
+     "S06"
+    ]
+   },
+   {
+    "section": "Kuning yang perlu diperiksa walaupun bayi tampak baik",
+    "note": "Kartu warna feses (stool colour card) belum dimasukkan karena masih NEEDS FURTHER RESEARCH (GAP-07). Batas usia kehamilan untuk \"cukup bulan\" (37 minggu, dipakai di draf ART-B07) tidak dicantumkan di sini; mohon putuskan apakah angka itu ditampilkan secara konsisten di kedua artikel.",
+    "source_ids": [
+     "S04"
+    ]
+   }
+  ],
+  "questions": [
+   "Apakah keempat keadaan \"perlu segera diperiksa\" (termasuk telapak tangan/kaki kuning dari S06, ditambahkan sesuai keputusan PIC) sudah tepat dan cukup lengkap untuk orang tua, dan apakah urutannya sesuai prioritas klinis?",
+   "Kalimat baru \"tidak tampak kuning belum berarti bayi pasti aman\" (keputusan PIC 5D): apakah redaksinya tepat dan tidak menimbulkan kecemasan berlebihan?",
+   "Untuk kuning dalam 24 jam pertama, NICE menyebut pemeriksaan bilirubin serum dalam 2 jam. Artikel hanya menulis \"segera diperiksa\". Apakah perlu kata yang lebih tegas atau rujukan langsung ke IGD?",
+   "Mohon cocokkan S06 (WHO 2022) dengan teks asli untuk klaim telapak tangan/kaki dan tidak mau menyusu (GAP-11).",
+   "Apakah batas 14 hari (cukup bulan) dan 21 hari (prematur) dari NICE sesuai dipakai di Indonesia, dan apakah definisi cukup bulan (37 minggu) perlu ditampilkan?",
+   "Contoh warna feses pucat (\"putih, abu-abu, seperti dempul\") dan urine gelap (\"seperti teh\") diambil dari draf ART-B07. Mohon konfirmasi bahwa contoh ini tepat.",
+   "Apakah kartu warna feses perlu diteliti dan ditambahkan kemudian (GAP-07)?"
+  ],
+  "sources_not_for_final_claims": [
+   "S06"
+  ],
+  "blueprint_sources": [
+   "S01",
+   "S04",
+   "S06",
+   "S07"
+  ],
+  "blueprint_sources_not_cited": []
+ }
+}

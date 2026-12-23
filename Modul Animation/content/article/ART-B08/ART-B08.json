@@ -1,0 +1,303 @@
+{
+ "article_id": "ART-B08",
+ "legacy_ids": [],
+ "module": "Bilirubin",
+ "category_id": "BIL-K5",
+ "priority": "P1",
+ "title": "Pemeriksaan TcB dan TSB",
+ "alt_title": "Bagaimana kadar bilirubin bayi diukur?",
+ "deck": "Kadar bilirubin bayi tidak dapat diketahui dari warna kulit. Tenaga kesehatan mengukurnya melalui kulit (TcB) atau melalui darah (TSB). Artikel ini menjelaskan bedanya dan cara mencatat hasilnya.",
+ "paired_video_topic_ids": [
+  "VTOP-B06"
+ ],
+ "related": [
+  "ART-B06",
+  "ART-B07",
+  "ART-B14",
+  "ART-B12",
+  "VTOP-B06"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "read_minutes": 3,
+ "word_count": 514,
+ "hero": {
+  "asset_id": "PHOTO-002",
+  "file": "PHOTO_EDITORIAL/PHOTO-002_healthcare_worker_newborn.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-B08",
+  "file": "ARTICLE_THUMBNAILS/ART-B08.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Warna kuning pada kulit bayi dapat memberi petunjuk, tetapi tidak dapat menunjukkan berapa kadar bilirubin yang sebenarnya. Untuk mengetahuinya, tenaga kesehatan melakukan pemeriksaan. Ada dua cara yang paling sering dipakai: pemeriksaan melalui kulit yang disebut TcB, dan pemeriksaan melalui darah yang disebut TSB.",
+   "source_ids": [
+    "S04"
+   ]
+  },
+  {
+   "type": "lead",
+   "text": "Artikel ini menjelaskan apa itu TcB dan TSB, bagaimana keduanya saling berhubungan, dan apa yang sebaiknya Bunda catat setelah bayi diperiksa.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "TcB: perkiraan melalui kulit"
+  },
+  {
+   "type": "paragraph",
+   "text": "TcB adalah singkatan dari transcutaneous bilirubin, atau bilirubin transkutan. Pada pemeriksaan ini, tenaga kesehatan menempelkan alat khusus ke kulit bayi. Alat tersebut memberikan perkiraan kadar bilirubin tanpa perlu mengambil darah.",
+   "source_ids": [
+    "S02",
+    "S04"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Karena hasilnya berupa perkiraan, TcB dipakai sebagai pemeriksaan awal. Pedoman NICE menyebut TcB dapat dipakai untuk bayi yang lahir pada usia kehamilan 35 minggu atau lebih dan sudah berusia lebih dari 24 jam.",
+   "source_ids": [
+    "S04"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "TSB: pemeriksaan melalui darah"
+  },
+  {
+   "type": "paragraph",
+   "text": "TSB adalah singkatan dari total serum bilirubin. Pemeriksaan ini mengukur kadar bilirubin dari sampel darah bayi. TSB merupakan pemeriksaan definitif, yaitu pemeriksaan yang dijadikan acuan. Keputusan tentang terapi, misalnya fototerapi, didasarkan pada hasil TSB beserta usia bayi dalam jam, usia kehamilan, dan faktor risikonya.",
+   "source_ids": [
+    "S02"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila bayi sudah tampak kuning dalam 24 jam pertama, tenaga kesehatan biasanya langsung memeriksa kadar bilirubin, termasuk pemeriksaan darah, secepatnya.",
+   "source_ids": [
+    "S04",
+    "S01"
+   ]
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-BIL-003",
+   "file": "MEDICAL_FIGURES/PNG/FIG-BIL-003.png",
+   "alt": "Perbandingan skematik dua cara pemeriksaan bilirubin: alat yang ditempelkan ke kulit dan pengambilan sampel darah",
+   "caption": "TcB memberi perkiraan melalui kulit, sedangkan TSB mengukur kadar dari darah. Gambar ini skematik dan tidak menunjukkan ambang atau nilai hasil.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Bagaimana keduanya saling berhubungan"
+  },
+  {
+   "type": "paragraph",
+   "text": "TcB dan TSB saling melengkapi. Bila hasil TcB mendekati batas yang dipakai untuk menentukan terapi, tenaga kesehatan biasanya melanjutkan dengan pemeriksaan TSB untuk memastikan.",
+   "source_ids": [
+    "S01",
+    "S02",
+    "S04"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Batas kapan TcB perlu dilanjutkan dengan TSB berbeda antara pedoman PNPK Kementerian Kesehatan, AAP, dan NICE. Karena itu, aplikasi ini tidak menampilkan angka batas. Keputusan kapan bayi perlu diperiksa ulang atau diperiksa darahnya ditentukan oleh tenaga kesehatan yang merawat bayi.",
+   "source_ids": [
+    "S01",
+    "S02",
+    "S04"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mengapa pemeriksaan tetap diperlukan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pengamatan dengan mata tidak dapat menentukan kadar bilirubin. Bayi yang tampak hanya sedikit kuning dapat memiliki kadar yang memerlukan penanganan, dan sebaliknya. Hasil pemeriksaan membantu tenaga kesehatan memutuskan apakah bayi cukup dipantau, perlu diperiksa ulang, atau memerlukan terapi.",
+   "source_ids": [
+    "S04",
+    "S02"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Pada hari-hari pertama, hasil pemeriksaan dinilai menurut usia bayi dalam jam, bukan hanya angka hasilnya. Karena itu, angka yang sama dapat memiliki arti berbeda pada bayi yang berbeda usia. Bunda tidak perlu menafsirkan angka hasil sendiri. Tanyakan kepada tenaga kesehatan apa arti hasil tersebut bagi bayi dan apa langkah berikutnya.",
+   "source_ids": [
+    "S01"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mencatat hasil pemeriksaan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila bayi sudah diperiksa, Bunda dapat mencatat hasilnya di Buku KIA atau di aplikasi. Catatan yang lengkap memudahkan tenaga kesehatan berikutnya membaca riwayat bayi. Catat hal-hal berikut:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Jenis pemeriksaan: TcB (melalui kulit) atau TSB (melalui darah).",
+    "Angka hasil beserta satuannya, misalnya mg/dL atau µmol/L. Satuan perlu dicatat karena kedua satuan ini dipakai di tempat yang berbeda.",
+    "Tanggal dan jam pemeriksaan.",
+    "Nama fasilitas kesehatan tempat pemeriksaan dilakukan.",
+    "Catatan atau anjuran dari tenaga kesehatan, misalnya jadwal pemeriksaan ulang."
+   ],
+   "source_ids": [
+    "S01",
+    "S04"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Aplikasi menyimpan hasil yang Bunda masukkan sebagai catatan, bukan sebagai penilaian. Aplikasi tidak menyatakan apakah hasil tersebut normal atau tidak.",
+   "source_ids": []
+  },
+  {
+   "type": "callout",
+   "text": "Walaupun bayi sudah dijadwalkan untuk pemeriksaan ulang, segera bawa bayi ke fasilitas kesehatan bila warna kuning bertambah atau menyebar sampai ke kaki, bayi tidak mau menyusu, tampak sangat lemas, menangis melengking, atau kejang. Daftar lengkapnya ada di artikel \"Tanda Bahaya dan Kapan Mencari Pertolongan\".",
+   "source_ids": [
+    "S01"
+   ],
+   "title": "Jangan menunggu jadwal pemeriksaan bila ada tanda bahaya"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Penutup"
+  },
+  {
+   "type": "paragraph",
+   "text": "TcB dan TSB adalah cara tenaga kesehatan mengetahui kadar bilirubin bayi. Peran Bunda adalah memastikan bayi diperiksa saat diperlukan, mencatat hasilnya dengan lengkap, dan menanyakan arti hasil tersebut kepada tenaga kesehatan.",
+   "source_ids": []
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "TcB (Transcutaneous Bilirubin)",
+   "definition": "Pemeriksaan perkiraan bilirubin menggunakan alat khusus yang mengukur melalui kulit, tanpa mengambil darah.",
+   "glossary_id": "GLS-BIL-07"
+  },
+  {
+   "term": "TSB (Total Serum Bilirubin)",
+   "definition": "Pemeriksaan kadar bilirubin dari sampel darah bayi.",
+   "glossary_id": "GLS-BIL-08"
+  },
+  {
+   "term": "Bilirubin",
+   "definition": "Zat berwarna kuning-jingga yang terbentuk ketika tubuh memecah komponen heme, terutama dari sel darah merah yang sudah tua.",
+   "glossary_id": "GLS-BIL-01"
+  },
+  {
+   "term": "Fototerapi",
+   "definition": "Terapi menggunakan cahaya khusus untuk membantu menurunkan kadar bilirubin pada bayi yang memenuhi indikasi.",
+   "glossary_id": "GLS-BIL-09"
+  },
+  {
+   "term": "mg/dL",
+   "definition": "Miligram per desiliter, salah satu satuan kadar bilirubin.",
+   "glossary_id": null
+  },
+  {
+   "term": "µmol/L",
+   "definition": "Mikromol per liter, satuan lain kadar bilirubin yang dipakai di sebagian pedoman dan fasilitas.",
+   "glossary_id": null
+  },
+  {
+   "term": "Ambang fototerapi",
+   "definition": "Batas kadar bilirubin yang dipakai tenaga kesehatan untuk menentukan perlu tidaknya fototerapi. Ambang ini berbeda menurut usia bayi dalam jam, usia kehamilan, dan faktor risiko.",
+   "glossary_id": null
+  },
+  {
+   "term": "Usia dalam jam",
+   "definition": "Usia bayi dihitung dalam jam sejak lahir. Pada hari-hari pertama, hasil pemeriksaan bilirubin dinilai menurut usia ini.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S04",
+   "author": "NICE",
+   "title": "Jaundice in newborn babies under 28 days (CG98) — Recommendations",
+   "year": "2010; updated 2016/2023",
+   "url": "https://www.nice.org.uk/guidance/CG98/chapter/recommendations",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Kuning dalam 24 jam pertama memerlukan penilaian segera; adaptasi ke layanan Indonesia perlu klinisi.",
+   "role": "primer"
+  },
+  {
+   "id": "S02",
+   "author": "Kemper AR et al.; AAP",
+   "title": "Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation",
+   "year": "2022",
+   "url": "https://doi.org/10.1542/peds.2022-058859",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Pedoman untuk bayi gestasi ≥35 minggu; jangan generalisasi ambang tanpa konteks klinis.",
+   "role": "primer"
+  },
+  {
+   "id": "S01",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Hiperbilirubinemia, KMK HK.01.07/MENKES/240/2019",
+   "year": "2019",
+   "url": "https://keslan.kemkes.go.id/unduhan/fileunduhan_1610349726_94555.pdf",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor keputusan terkonfirmasi di daftar resmi Kemenkes; isi PDF dalam dossier sebelumnya baru dibaca sebagian.",
+   "role": "primer"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Bagaimana keduanya saling berhubungan",
+    "note": "Ambang konfirmasi TSB berbeda antarpedoman: PNPK sekitar 2–3 mg/dL dari ambang fototerapi atau 70% ambang (S01); AAP dalam 3 mg/dL dari ambang atau TcB ≥15 mg/dL (S02); NICE di atas 250 µmol/L (S04). Sesuai keputusan blueprint, angka ini TIDAK ditampilkan kepada orang tua. Mohon konfirmasi keputusan ini.",
+    "source_ids": [
+     "S01",
+     "S02",
+     "S04"
+    ]
+   },
+   {
+    "section": "Mencatat hasil pemeriksaan",
+    "note": "Pengubahan angka antarsatuan (mg/dL ke µmol/L) sengaja tidak dituliskan karena faktor konversi tidak ada di evidence mapping. Kalimat bahwa aplikasi tidak menilai hasil perlu dicocokkan dengan fitur rapor yang sebenarnya (lihat ART-B12).",
+    "source_ids": [
+     "S01"
+    ]
+   }
+  ],
+  "questions": [
+   "Apakah keputusan tidak menampilkan ambang konfirmasi TSB dan ambang fototerapi kepada orang tua sudah disetujui? (PNPK, AAP, dan NICE berbeda.)",
+   "Kalimat \"bila hasil TcB mendekati batas, nakes biasanya melanjutkan dengan TSB\" diringkas dari tiga pedoman. Apakah kata \"biasanya\" tepat untuk praktik di Indonesia?",
+   "Untuk kuning dalam 24 jam pertama, apakah tepat menulis bahwa nakes biasanya langsung memeriksa kadar bilirubin, termasuk pemeriksaan darah? NICE menyebut serum dalam 2 jam; PNPK menyebut TcB atau TSB.",
+   "Apakah perlu menjelaskan perbedaan satuan mg/dL dan µmol/L lebih rinci, termasuk faktor konversi? Bila ya, mohon sumbernya.",
+   "Kalimat \"bayi yang tampak sedikit kuning dapat memiliki kadar yang memerlukan penanganan\" diturunkan dari S04/S01 (penilaian visual tidak andal). Mohon konfirmasi bahwa ini tidak menakutkan secara berlebihan.",
+   "Apakah daftar data yang dicatat sudah sesuai dengan kolom di fitur rapor aplikasi?"
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S01",
+   "S02",
+   "S04"
+  ],
+  "blueprint_sources_not_cited": []
+ }
+}

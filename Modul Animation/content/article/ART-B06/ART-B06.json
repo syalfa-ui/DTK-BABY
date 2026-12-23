@@ -1,0 +1,305 @@
+{
+ "article_id": "ART-B06",
+ "legacy_ids": [],
+ "module": "Bilirubin",
+ "category_id": "BIL-K4",
+ "priority": "P1",
+ "title": "Mengenali Kuning pada Kulit dan Mata Bayi",
+ "alt_title": "Bagaimana cara melihat apakah bayi kuning?",
+ "deck": "Bunda dapat membantu dengan mengamati kulit, bagian putih mata, dan gusi bayi di tempat yang terang. Pengamatan ini berguna untuk memutuskan kapan bayi perlu diperiksa, tetapi tidak dapat menentukan kadar bilirubin.",
+ "paired_video_topic_ids": [
+  "VTOP-B02"
+ ],
+ "related": [
+  "ART-B03",
+  "ART-B07",
+  "ART-B08",
+  "ART-B02",
+  "VTOP-B02"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "origin": "drafted_from_source_pack_v1.0",
+ "read_minutes": 3,
+ "word_count": 475,
+ "hero": {
+  "asset_id": "PHOTO-001",
+  "file": "PHOTO_EDITORIAL/PHOTO-001_newborn_swaddled_parent.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-B06",
+  "file": "ARTICLE_THUMBNAILS/ART-B06.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Mengamati bayi adalah bagian dari keseharian Bunda. Pada hari-hari pertama, Bunda dapat menambahkan satu hal ke dalam pengamatan itu: memperhatikan apakah kulit atau mata bayi tampak kuning. Pengamatan Bunda membantu menentukan kapan bayi perlu dibawa untuk diperiksa.",
+   "source_ids": []
+  },
+  {
+   "type": "lead",
+   "text": "Namun, ada satu hal penting yang perlu diingat sejak awal: mata tidak dapat menentukan seberapa tinggi kadar bilirubin. Pengamatan hanya membantu memutuskan kapan meminta pemeriksaan, bukan menggantikan pemeriksaan.",
+   "source_ids": [
+    "S04"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Di mana melihat"
+  },
+  {
+   "type": "paragraph",
+   "text": "Warna kuning dapat terlihat di tiga tempat:",
+   "source_ids": [
+    "S04"
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    "Kulit, misalnya kulit wajah, dada, perut, dan kaki.",
+    "Bagian putih mata (sklera).",
+    "Gusi atau bagian dalam mulut."
+   ],
+   "source_ids": []
+  },
+  {
+   "type": "paragraph",
+   "text": "Bagian putih mata dan gusi sangat membantu, terutama pada bayi dengan warna kulit yang lebih gelap.",
+   "source_ids": [
+    "S04"
+   ]
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-BIL-005",
+   "file": "MEDICAL_FIGURES/PNG/FIG-BIL-005.png",
+   "alt": "Gambar tubuh bayi dengan penanda area pengamatan: mata, gusi, wajah, dada, perut, dan kaki",
+   "caption": "Area yang dapat diamati: bagian putih mata, gusi, dan kulit. Gambar ini membantu mengenali tempat melihat, bukan untuk menentukan tingkat keparahan atau kadar bilirubin.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cara mengamati"
+  },
+  {
+   "type": "paragraph",
+   "text": "Beberapa langkah sederhana dapat membantu Bunda mengamati dengan lebih baik:",
+   "source_ids": [
+    "S04"
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    "Amati bayi di tempat yang terang, sebaiknya dengan cahaya alami dari jendela.",
+    "Tekan kulit bayi dengan lembut menggunakan ujung jari selama sebentar, lalu lepaskan. Perhatikan warna kulit di bekas tekanan sebelum warnanya kembali.",
+    "Lihat bagian putih mata saat bayi membuka mata.",
+    "Bila memungkinkan, lihat warna gusi dengan menarik bibir bayi secara perlahan."
+   ],
+   "source_ids": []
+  },
+  {
+   "type": "callout",
+   "text": "Mengamati bayi di dekat jendela yang terang berbeda dengan menjemur bayi. Pedoman tidak menganjurkan menjemur bayi di bawah sinar matahari untuk menurunkan kuning. Bila bayi tampak kuning, yang diperlukan adalah pemeriksaan oleh tenaga kesehatan.",
+   "source_ids": [
+    "S01",
+    "S04"
+   ],
+   "title": "Cahaya alami bukan berarti menjemur bayi"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Pada kulit yang lebih gelap"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pada bayi dengan warna kulit yang lebih gelap, kuning lebih sulit dikenali dari kulit. Pada keadaan ini, perhatikan terutama bagian putih mata dan gusi, karena warna kuning biasanya lebih mudah terlihat di sana.",
+   "source_ids": [
+    "S04"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila Bunda ragu apakah bayi tampak kuning, hal itu sudah cukup menjadi alasan untuk bertanya kepada bidan atau dokter.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Batas pengamatan dengan mata"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pengamatan Bunda penting, tetapi ada batasnya. Kadar bilirubin tidak boleh ditebak hanya dari pengamatan mata. PNPK Kementerian Kesehatan juga menyebut bahwa penilaian visual tidak andal untuk menentukan kadar bilirubin. Artinya, bayi yang tampak sedikit kuning belum tentu kadar bilirubinnya rendah. Begitu pula sebaliknya: bila Bunda tidak melihat warna kuning, itu belum berarti bayi pasti aman. Tetap ikuti jadwal pemeriksaan dari tenaga kesehatan dan perhatikan tanda bahaya lain.",
+   "source_ids": [
+    "S04",
+    "S01"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Karena itu, aplikasi ini tidak menyediakan kartu warna pembanding untuk menilai kuning. Pedoman NICE tidak menganjurkan penggunaan icterometer, yaitu alat pembanding warna, untuk menilai kuning pada bayi. Pemeriksaan kadar bilirubin dilakukan oleh tenaga kesehatan melalui kulit (TcB) atau darah (TSB), seperti dijelaskan dalam artikel \"Pemeriksaan TcB dan TSB\".",
+   "source_ids": [
+    "S04"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Kapan pengamatan Bunda perlu ditindaklanjuti"
+  },
+  {
+   "type": "paragraph",
+   "text": "Sampaikan pengamatan Bunda kepada tenaga kesehatan bila bayi tampak kuning. Segera bawa bayi ke fasilitas kesehatan bila:",
+   "source_ids": [
+    "S04",
+    "S01"
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    "Bayi sudah tampak kuning dalam 24 jam pertama setelah lahir.",
+    "Warna kuning tampak menyebar sampai ke kaki.",
+    "Telapak tangan atau telapak kaki tampak kuning pada usia berapa pun.",
+    "Bayi tidak mau menyusu, tampak sangat lemas, atau sulit dibangunkan."
+   ],
+   "source_ids": [
+    "S06"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Daftar tanda bahaya yang lengkap ada di artikel \"Tanda Bahaya dan Kapan Mencari Pertolongan\".",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Penutup"
+  },
+  {
+   "type": "paragraph",
+   "text": "Bunda tidak perlu menjadi ahli untuk mengamati bayi. Lihat di tempat yang terang, perhatikan kulit, bagian putih mata, dan gusi, lalu sampaikan bila ada yang membuat Bunda khawatir. Keputusan tentang pemeriksaan dan terapi tetap diambil oleh tenaga kesehatan.",
+   "source_ids": []
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Sklera",
+   "definition": "Bagian putih pada mata.",
+   "glossary_id": "GLS-BIL-06"
+  },
+  {
+   "term": "Ikterus neonatal",
+   "definition": "Kondisi ketika kulit dan/atau bagian putih mata bayi baru lahir tampak kekuningan karena bilirubin meningkat.",
+   "glossary_id": "GLS-BIL-02"
+  },
+  {
+   "term": "TcB (Transcutaneous Bilirubin)",
+   "definition": "Pemeriksaan perkiraan bilirubin menggunakan alat khusus yang mengukur melalui kulit, tanpa mengambil darah.",
+   "glossary_id": "GLS-BIL-07"
+  },
+  {
+   "term": "TSB (Total Serum Bilirubin)",
+   "definition": "Pemeriksaan kadar bilirubin dari sampel darah bayi.",
+   "glossary_id": "GLS-BIL-08"
+  },
+  {
+   "term": "Gusi",
+   "definition": "Bagian lunak di dalam mulut tempat gigi akan tumbuh. Pada bayi baru lahir, gusi dapat membantu melihat warna kuning.",
+   "glossary_id": null
+  },
+  {
+   "term": "Kadar bilirubin",
+   "definition": "Jumlah bilirubin di dalam darah. Kadar hanya dapat diketahui melalui pemeriksaan oleh tenaga kesehatan.",
+   "glossary_id": null
+  },
+  {
+   "term": "Icterometer",
+   "definition": "Alat berupa kartu atau penggaris berwarna untuk membandingkan warna kulit bayi. Pedoman NICE tidak menganjurkan alat ini untuk menilai kuning.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S04",
+   "author": "NICE",
+   "title": "Jaundice in newborn babies under 28 days (CG98) — Recommendations",
+   "year": "2010; updated 2016/2023",
+   "url": "https://www.nice.org.uk/guidance/CG98/chapter/recommendations",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Kuning dalam 24 jam pertama memerlukan penilaian segera; adaptasi ke layanan Indonesia perlu klinisi.",
+   "role": "primer"
+  },
+  {
+   "id": "S01",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Hiperbilirubinemia, KMK HK.01.07/MENKES/240/2019",
+   "year": "2019",
+   "url": "https://keslan.kemkes.go.id/unduhan/fileunduhan_1610349726_94555.pdf",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor keputusan terkonfirmasi di daftar resmi Kemenkes; isi PDF dalam dossier sebelumnya baru dibaca sebagian.",
+   "role": "primer"
+  },
+  {
+   "id": "S06",
+   "author": "World Health Organization",
+   "title": "WHO recommendations on maternal and newborn care for a positive postnatal experience",
+   "year": "2022",
+   "url": "https://www.who.int/publications/i/item/9789240045989",
+   "verification_status": "REQUIRES PRIMARY SOURCE",
+   "use_note": "Halaman publikasi WHO terkonfirmasi; periksa teks guideline sebelum memakai klaim rekomendasi spesifik.",
+   "role": "pendukung"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Di mana melihat",
+    "note": "FIG-BIL-005 berupa peta tubuh. Mohon pastikan gambar tidak terbaca sebagai skala keparahan (misalnya zona Kramer). Blueprint tidak memakai zona Kramer, dan artikel ini tidak menjelaskan urutan penyebaran warna kuning.",
+    "source_ids": [
+     "S04"
+    ]
+   },
+   {
+    "section": "Cara mengamati",
+    "note": "Penjelasan mengapa cahaya lampu kekuningan dapat mengecoh tidak ditulis karena belum bersumber. Durasi menekan kulit tidak dituliskan karena tidak ada di evidence mapping.",
+    "source_ids": [
+     "S04"
+    ]
+   }
+  ],
+  "questions": [
+   "Apakah langkah menekan kulit (blanching) sudah dijelaskan dengan cukup jelas dan aman untuk orang tua? Perlukah dicantumkan durasi?",
+   "Apakah anjuran melihat gusi dengan menarik bibir bayi secara perlahan dapat dipertahankan untuk orang tua?",
+   "Perlukah ditambahkan penjelasan bahwa cahaya lampu kekuningan dapat mengecoh pengamatan? Bila ya, mohon sumbernya.",
+   "Apakah artikel perlu menyebut bahwa kuning biasanya terlihat mulai dari wajah lalu ke bawah? Saat ini tidak ditulis karena urutan penyebaran tidak ada di evidence mapping untuk orang tua.",
+   "S06 tercantum di daftar sumber blueprint, tetapi tidak dipakai dalam teks karena belum diverifikasi dari dokumen asli (GAP-11). Apakah ada bagian yang perlu ditambahkan dari WHO setelah verifikasi?",
+   "Mohon konfirmasi bahwa keputusan tidak menyediakan kartu warna pembanding sudah sesuai rencana fitur aplikasi."
+  ],
+  "sources_not_for_final_claims": [
+   "S06"
+  ],
+  "blueprint_sources": [
+   "S01",
+   "S04",
+   "S06"
+  ],
+  "blueprint_sources_not_cited": []
+ }
+}

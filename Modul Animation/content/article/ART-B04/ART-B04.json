@@ -1,0 +1,328 @@
+{
+ "article_id": "ART-B04",
+ "legacy_ids": [],
+ "module": "Bilirubin",
+ "category_id": "BIL-K3",
+ "priority": "P2",
+ "title": "Penyebab dan Faktor Risiko Bayi Kuning",
+ "alt_title": "Apakah bayi saya perlu dipantau lebih ketat?",
+ "deck": "Kuning pada bayi dapat terjadi karena berbagai sebab, dan beberapa keadaan membuat bayi perlu dipantau lebih ketat. Artikel ini membantu Bunda mengenali informasi yang perlu disampaikan kepada tenaga kesehatan, bukan untuk menghitung risiko sendiri.",
+ "paired_video_topic_ids": [
+  "VTOP-B03"
+ ],
+ "related": [
+  "ART-B02",
+  "ART-B03",
+  "ART-B05",
+  "ART-B07",
+  "VTOP-B03"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "read_minutes": 3,
+ "word_count": 587,
+ "hero": {
+  "asset_id": "PHOTO-002",
+  "file": "PHOTO_EDITORIAL/PHOTO-002_healthcare_worker_newborn.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-B04",
+  "file": "ARTICLE_THUMBNAILS/ART-B04.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Kuning pada bayi baru lahir dapat terjadi karena beberapa sebab. Sebagian besar merupakan bagian dari penyesuaian tubuh yang wajar, tetapi ada keadaan yang membuat bilirubin lebih mudah meningkat. Mengenal keadaan-keadaan ini membantu Bunda menyampaikan informasi yang tepat kepada tenaga kesehatan.",
+   "source_ids": [
+    "S07"
+   ]
+  },
+  {
+   "type": "lead",
+   "text": "Artikel ini tidak dimaksudkan untuk menghitung risiko bayi sendiri. Faktor risiko bukan diagnosis. Bayi yang memiliki faktor risiko belum tentu mengalami kuning berat, dan bayi tanpa faktor risiko pun tetap bisa kuning. Penilaian dilakukan oleh tenaga kesehatan.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Penyebab kuning yang umum"
+  },
+  {
+   "type": "paragraph",
+   "text": "Beberapa penyebab kuning yang sering dibahas tenaga kesehatan antara lain:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Proses fisiologis, yaitu penyesuaian tubuh bayi setelah lahir yang membuat bilirubin sementara lebih tinggi.",
+    "Asupan yang belum cukup, misalnya pada bayi yang menyusu eksklusif tetapi jumlah ASI yang diminum masih kurang.",
+    "Kuning yang berkaitan dengan ASI (breast milk jaundice), yang biasanya muncul pada minggu kedua atau setelahnya dan dapat berlangsung beberapa minggu.",
+    "Pemecahan sel darah merah yang berlebihan (hemolisis) dan infeksi, yang memerlukan pemeriksaan dan penanganan oleh tenaga kesehatan."
+   ],
+   "source_ids": [
+    "S07",
+    "S02",
+    "S05"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Penyebab pasti kuning yang berkaitan dengan ASI belum diketahui dengan jelas, dan pada keadaan ini sebagian besar bayi tetap dapat menyusu. Hubungan antara menyusu dan kuning dibahas lebih rinci dalam artikel \"Menyusu, Asupan, dan Popok Bayi\".",
+   "source_ids": [
+    "S05"
+   ]
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-BIL-001",
+   "file": "MEDICAL_FIGURES/PNG/FIG-BIL-001.png",
+   "alt": "Skema perjalanan bilirubin dari sel darah merah ke hati lalu keluar bersama empedu",
+   "caption": "Bilirubin terbentuk dari pemecahan sel darah merah. Bila sel darah merah pecah lebih banyak, bilirubin yang terbentuk juga lebih banyak. Ilustrasi skematik untuk edukasi, bukan alat menilai risiko.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Faktor risiko menurut pedoman"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pedoman American Academy of Pediatrics (AAP) tahun 2022 untuk bayi yang lahir pada usia kehamilan 35 minggu atau lebih menyebut sejumlah faktor yang membuat kuning lebih mungkin menjadi berat. Beberapa di antaranya:",
+   "source_ids": [
+    "S02"
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    "Usia kehamilan saat lahir yang lebih rendah.",
+    "Kuning yang sudah terlihat dalam 24 jam pertama.",
+    "Hemolisis, termasuk karena defisiensi G6PD.",
+    "Orang tua atau saudara kandung bayi pernah menjalani fototerapi.",
+    "Memar yang luas atau sefalhematoma saat lahir.",
+    "Menyusu eksklusif dengan asupan yang kurang."
+   ],
+   "source_ids": [
+    "S02"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Daftar di pedoman lebih panjang daripada yang ditulis di sini, dan tenaga kesehatan menilai faktor-faktor tersebut bersama hasil pemeriksaan bayi. Aplikasi ini tidak membuat skor risiko dari daftar tersebut.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Bayi yang lahir prematur"
+  },
+  {
+   "type": "paragraph",
+   "text": "Bayi yang lahir pada usia kehamilan lebih rendah memiliki risiko kuning berat yang lebih tinggi. Ambang untuk memulai terapi pada bayi prematur juga berbeda, karena bergantung pada usia kehamilan saat lahir. PNPK Kementerian Kesehatan memiliki grafik (nomogram) terpisah untuk bayi prematur. Karena itu, angka hasil pemeriksaan bayi prematur tidak dapat dibandingkan begitu saja dengan bayi cukup bulan. Tenaga kesehatanlah yang menafsirkannya.",
+   "source_ids": [
+    "S02",
+    "S01"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Bila golongan darah ibu dan bayi berbeda"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pada sebagian bayi, perbedaan golongan darah dengan ibu dapat menyebabkan sel darah merah bayi dipecah lebih cepat. Keadaan ini termasuk hemolisis yang menjadi faktor risiko kuning. Bila diperlukan, tenaga kesehatan dapat memeriksa golongan darah bayi dan melakukan tes darah tambahan yang disebut DAT.",
+   "source_ids": [
+    "S02",
+    "S04"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila Bunda mengetahui golongan darah dan rhesus Bunda, informasi ini bermanfaat untuk disampaikan saat pemeriksaan bayi. Bila belum tahu, Bunda dapat menanyakannya kepada bidan atau dokter yang mendampingi persalinan.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Informasi yang perlu disampaikan kepada tenaga kesehatan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Saat bayi diperiksa karena kuning, Bunda dapat membantu dengan menyiapkan informasi berikut:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Usia kehamilan saat bayi lahir dan tanggal serta jam lahir.",
+    "Apakah kakak bayi atau orang tua pernah menjalani fototerapi saat bayi.",
+    "Golongan darah dan rhesus ibu, bila diketahui.",
+    "Apakah ada memar atau benjolan di kepala bayi setelah persalinan.",
+    "Bagaimana bayi menyusu dan berapa kali popoknya basah atau kotor."
+   ],
+   "source_ids": []
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila Bunda tidak tahu jawaban salah satu pertanyaan, katakan saja \"tidak tahu\". Jawaban \"tidak tahu\" tidak sama dengan \"tidak ada\". Tenaga kesehatan dapat memeriksa atau mencari tahu informasi tersebut.",
+   "source_ids": []
+  },
+  {
+   "type": "callout",
+   "text": "Ada atau tidaknya faktor risiko, segera cari pertolongan bila bayi kuning dalam 24 jam pertama, kuning menyebar sampai ke kaki, atau bayi tampak sangat lemas dan tidak mau menyusu. Daftar lengkapnya ada di artikel \"Tanda Bahaya dan Kapan Mencari Pertolongan\".",
+   "source_ids": [
+    "S04",
+    "S01"
+   ],
+   "title": "Faktor risiko bukan alasan untuk menunggu"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Penutup"
+  },
+  {
+   "type": "paragraph",
+   "text": "Mengenali penyebab dan faktor risiko membantu Bunda bertanya dan bercerita dengan lebih lengkap kepada tenaga kesehatan. Keputusan tentang pemeriksaan, pemantauan, dan terapi tetap diambil oleh tenaga kesehatan berdasarkan kondisi bayi.",
+   "source_ids": []
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Ikterus neonatal",
+   "definition": "Kondisi ketika kulit dan/atau bagian putih mata bayi baru lahir tampak kekuningan karena bilirubin meningkat.",
+   "glossary_id": "GLS-BIL-02"
+  },
+  {
+   "term": "Hiperbilirubinemia",
+   "definition": "Keadaan ketika kadar bilirubin dalam darah lebih tinggi dari yang diharapkan untuk kondisi bayi.",
+   "glossary_id": "GLS-BIL-10"
+  },
+  {
+   "term": "Prematur",
+   "definition": "Bayi yang lahir sebelum usia kehamilan cukup bulan.",
+   "glossary_id": null
+  },
+  {
+   "term": "Hemolisis",
+   "definition": "Pemecahan sel darah merah yang lebih cepat atau lebih banyak daripada biasanya, sehingga bilirubin yang terbentuk juga lebih banyak.",
+   "glossary_id": null
+  },
+  {
+   "term": "G6PD",
+   "definition": "Enzim di dalam sel darah merah. Kekurangan enzim ini (defisiensi G6PD) adalah kondisi bawaan yang dapat membuat sel darah merah lebih mudah pecah.",
+   "glossary_id": null
+  },
+  {
+   "term": "Golongan darah",
+   "definition": "Jenis darah seseorang, misalnya A, B, AB, atau O, beserta rhesusnya.",
+   "glossary_id": null
+  },
+  {
+   "term": "Sefalhematoma",
+   "definition": "Kumpulan darah di bawah kulit kepala bayi yang dapat terjadi saat persalinan dan tampak sebagai benjolan.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S07",
+   "author": "Ansong-Assoku B, Ankola PA; StatPearls",
+   "title": "Neonatal Jaundice, NCBI Bookshelf NBK532930",
+   "year": "Updated periodically",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532930/",
+   "verification_status": "PARTIALLY VERIFIED (abstrak)",
+   "use_note": "Sumber sekunder; jangan jadikan satu-satunya dasar keputusan klinis.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S02",
+   "author": "Kemper AR et al.; AAP",
+   "title": "Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation",
+   "year": "2022",
+   "url": "https://doi.org/10.1542/peds.2022-058859",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Pedoman untuk bayi gestasi ≥35 minggu; jangan generalisasi ambang tanpa konteks klinis.",
+   "role": "primer"
+  },
+  {
+   "id": "S05",
+   "author": "CDC",
+   "title": "Jaundice and Breastfeeding",
+   "year": "Reviewed 8 Dec 2025",
+   "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/jaundice.html",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Keputusan suplementasi bersifat case-by-case oleh provider.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S01",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Hiperbilirubinemia, KMK HK.01.07/MENKES/240/2019",
+   "year": "2019",
+   "url": "https://keslan.kemkes.go.id/unduhan/fileunduhan_1610349726_94555.pdf",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor keputusan terkonfirmasi di daftar resmi Kemenkes; isi PDF dalam dossier sebelumnya baru dibaca sebagian.",
+   "role": "primer"
+  },
+  {
+   "id": "S04",
+   "author": "NICE",
+   "title": "Jaundice in newborn babies under 28 days (CG98) — Recommendations",
+   "year": "2010; updated 2016/2023",
+   "url": "https://www.nice.org.uk/guidance/CG98/chapter/recommendations",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Kuning dalam 24 jam pertama memerlukan penilaian segera; adaptasi ke layanan Indonesia perlu klinisi.",
+   "role": "primer"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Faktor risiko menurut pedoman",
+    "note": "Daftar faktor risiko lengkap AAP (Tabel faktor risiko hiperbilirubinemia signifikan dan faktor risiko neurotoksisitas) perlu ditinjau dokter anak untuk memilih yang ditampilkan kepada orang tua. AAP berlaku untuk bayi ≥35 minggu dan disusun untuk layanan di Amerika Serikat.",
+    "source_ids": [
+     "S02"
+    ]
+   },
+   {
+    "section": "Bila golongan darah ibu dan bayi berbeda",
+    "note": "Penjelasan perbedaan golongan darah (inkompatibilitas) perlu ditinjau agar akurat dan tidak menakutkan. Penyebutan rhesus belum dipetakan ke sumber tertentu; mohon konfirmasi atau hapus. Perlu juga diputuskan apakah artikel boleh menenangkan pembaca bahwa banyak perbedaan golongan darah tidak bermasalah; kalimat itu tidak ditulis karena belum bersumber. Mekanisme antibodi ibu sengaja tidak dijelaskan.",
+    "source_ids": [
+     "S02",
+     "S04"
+    ]
+   }
+  ],
+  "questions": [
+   "Faktor risiko mana dari daftar AAP 2022 yang sebaiknya ditampilkan kepada orang tua, dan apakah perlu disesuaikan dengan PNPK 2019?",
+   "Apakah definisi G6PD, hemolisis, dan sefalhematoma di bagian istilah sudah tepat dan tidak menakutkan?",
+   "Penjelasan perbedaan golongan darah: apakah boleh menyebut \"rhesus\" dan \"tes DAT\" kepada orang tua? Kalimat yang menenangkan bahwa tidak semua perbedaan golongan darah bermasalah belum ditulis karena belum bersumber.",
+   "Mohon konfirmasi bahwa \"infeksi\" layak disebut sebagai penyebab kuning dalam artikel untuk orang tua (S07, S02).",
+   "S01 dipakai untuk nomogram bayi prematur dan S04 untuk DAT, tetapi keduanya tidak tercantum di daftar sumber blueprint ART-B04. Apakah dapat ditambahkan?",
+   "Daftar \"informasi yang perlu disampaikan\" disusun dari faktor risiko di atas; mohon konfirmasi relevansinya untuk layanan di Indonesia."
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S02",
+   "S05",
+   "S07",
+   "S09"
+  ],
+  "blueprint_sources_not_cited": [
+   "S09"
+  ]
+ }
+}

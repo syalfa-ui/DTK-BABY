@@ -1,0 +1,669 @@
+EDUCATION CONTENT PACKAGE
+
+Tanda Bahaya dan
+Kapan Mencari Pertolongan
+
+ART-B07 | BILIRUBIN / NEONATAL JAUNDICE
+
+Paket konten: artikel orang tua • naskah audio • copy infografis • kuis
+• spesifikasi integrasi
+
+  -----------------------------------------------------------------------
+  Identitas                           Keterangan
+  ----------------------------------- -----------------------------------
+  Content ID                          ART-B07
+
+  Kategori                            BIL-K4 — Gejala dan Tanda
+
+  Target pengguna                     Orang tua dan pengasuh bayi baru
+                                      lahir
+
+  Tujuan                              Membantu pengguna mengenali tanda
+                                      bahaya dan mencari pertolongan
+                                      tanpa menunggu hasil aplikasi
+
+  Versi                               Draft konten v0.1 — 7 Desember 2026
+
+  Status                              PROPOSED — NEEDS CLINICAL REVIEW
+
+  Kegunaan                            Education Center dan layar Tanda
+                                      Bahaya; dirancang untuk akses cepat
+                                      dan luring
+  -----------------------------------------------------------------------
+
++-----------------------------------------------------------------------+
+| PERINGATAN PENTING — DRAF BELUM DISETUJUI MEDIS                       |
+|                                                                       |
+| Konten ini adalah draf edukasi, bukan alat diagnosis atau pengganti   |
+| penilaian tenaga kesehatan. Pengelompokan tingkat urgensi, pilihan    |
+| kata, dan instruksi tindakan harus ditinjau serta disetujui dokter    |
+| anak/neonatolog dan bidan sebelum dipublikasikan.                     |
++=======================================================================+
++-----------------------------------------------------------------------+
+
+Dokumen ini mengikuti ruang lingkup dan keputusan konten File 04 v1.0.
+Rujukan klinis ditampilkan pada bagian akhir.
+
+BAGIAN 1 • NASKAH ARTIKEL UNTUK APLIKASI
+
+Kapan harus segera membawa bayi ke fasilitas kesehatan?
+
+Bayi baru lahir dapat mengalami kulit atau mata yang tampak kuning.
+Kondisi ini cukup sering terjadi, tetapi ada tanda tertentu yang tidak
+boleh ditunggu. Kenali perubahan pada bayi dan segera cari pertolongan
+bila muncul tanda bahaya.
+
++-----------------------------------------------------------------------+
+| JANGAN MENUNGGU HASIL FOTO ATAU STATUS APLIKASI                       |
+|                                                                       |
+| Foto dan hasil skrining aplikasi bukan diagnosis dan tidak dapat      |
+| memastikan bayi aman. Jika bayi menunjukkan tanda bahaya, segera cari |
+| pertolongan medis. Jangan menunda perjalanan untuk mengambil foto,    |
+| mengulang skrining, mengisi checklist, atau menunggu notifikasi.      |
++=======================================================================+
++-----------------------------------------------------------------------+
+
+1. Segera cari pertolongan medis
+
+Bawa bayi ke IGD atau fasilitas kesehatan yang mampu menangani bayi baru
+lahir sekarang juga apabila terdapat salah satu tanda berikut. Bila bayi
+tampak sangat sakit atau sulit dibawa dengan aman, hubungi layanan
+darurat setempat.
+
+  -----------------------------------------------------------------------
+  Tanda yang terlihat                 Contoh yang dapat diperhatikan
+  ----------------------------------- -----------------------------------
+  Kejang atau gerakan tidak biasa     Tubuh tersentak berulang, kaku,
+                                      mata mendelik, atau gerakan yang
+                                      dicurigai sebagai kejang.
+
+  Sangat lemas atau sulit dibangunkan Bayi tidak bergerak seperti
+                                      biasanya, tampak lunglai, respons
+                                      menurun, atau tidak mampu menyusu.
+
+  Isapan sangat lemah atau tidak mau  Bayi tidak dapat menyusu dengan
+  menyusu                             baik atau tidak mampu mengisap
+                                      seperti biasanya.
+
+  Menangis melengking atau tubuh      Tangisan terdengar sangat tinggi
+  melengkung/kaku                     dan tidak biasa, leher tertarik ke
+                                      belakang, atau badan
+                                      melengkung/kaku.
+
+  Gangguan napas                      Bayi tampak kesulitan bernapas,
+                                      napas cepat (lebih dari 60 kali per
+                                      menit), dada tertarik ke dalam,
+                                      atau napas berhenti sesaat.
+
+  Suhu tidak normal                   Suhu yang diukur lebih dari 37,5 °C
+                                      atau kurang dari 35,5 °C. Jangan
+                                      menunggu pengukuran bila bayi
+                                      tampak sangat sakit.
+  -----------------------------------------------------------------------
+
+Catatan klinis: Tanda neurologis seperti isapan buruk, tangisan
+lemah/melengking, perubahan tonus tubuh, leher atau badan melengkung,
+gangguan kesadaran, apnea, dan kejang dibahas dalam PNPK
+Hiperbilirubinemia sebagai manifestasi ensefalopati bilirubin akut. WHO
+juga mencantumkan tidak menyusu dengan baik, kejang, napas cepat,
+tarikan dada berat, tidak ada gerakan spontan, demam, dan suhu rendah
+sebagai tanda bahaya neonatus [1,3].
+
+2. Kuning pada waktu atau bagian tubuh yang perlu segera diperiksa
+
+-   Bayi tampak kuning dalam 24 jam pertama setelah lahir. Kuning yang
+    muncul pada hari pertama perlu dinilai segera oleh tenaga kesehatan;
+    jangan menunggu sampai jadwal kontrol berikutnya.
+
+-   Telapak tangan atau telapak kaki tampak kuning pada usia berapa pun.
+    Ini merupakan tanda yang perlu segera diperiksa.
+
++-----------------------------------------------------------------------+
+| BILA KUNING MUNCUL DALAM 24 JAM PERTAMA                               |
+|                                                                       |
+| Segera bawa bayi untuk pemeriksaan. Pedoman NICE menganjurkan         |
+| pemeriksaan bilirubin serum secara mendesak pada bayi dengan ikterus  |
+| yang muncul dalam 24 jam pertama, disertai penilaian medis segera     |
+| [2].                                                                  |
++=======================================================================+
++-----------------------------------------------------------------------+
+
+3. Hubungi bidan atau dokter secepatnya
+
+Hubungi bidan atau dokter untuk mendapatkan arahan pemeriksaan apabila:
+
+-   Warna kuning menetap atau belum menghilang sesuai waktu yang
+    diharapkan. NICE menyarankan evaluasi ikterus yang berlangsung lebih
+    dari 14 hari pada bayi dengan usia gestasi 37 minggu atau lebih, dan
+    lebih dari 21 hari pada bayi dengan usia gestasi kurang dari 37
+    minggu [2].
+
+-   Urine tampak gelap seperti teh dan meninggalkan noda pada popok.
+
+-   Tinja atau feses tampak sangat pucat, putih, atau seperti dempul.
+
+-   Warna kuning tampak bertambah atau orang tua merasa kondisi bayi
+    berubah, meskipun belum melihat tanda lain.
+
+Penting: Urine gelap dan feses pucat perlu disampaikan kepada tenaga
+kesehatan. Pada bayi dengan ikterus berkepanjangan, NICE
+merekomendasikan pemeriksaan lanjutan termasuk pemeriksaan bilirubin
+terkonjugasi dan penilaian warna feses serta urine [2].
+
+4. Apa yang perlu disiapkan saat mencari pertolongan?
+
+-   Buku KIA dan dokumen pemeriksaan bayi, bila tersedia.
+
+-   Tanggal dan jam lahir serta usia kehamilan saat bayi dilahirkan,
+    jika diketahui.
+
+-   Catatan menyusu/minum dan perubahan jumlah popok basah maupun BAB.
+
+-   Hasil pemeriksaan TcB atau TSB sebelumnya beserta tanggal, jam, dan
+    satuannya, jika ada.
+
+-   Catatan perubahan kondisi bayi dan kapan tanda tersebut mulai
+    terlihat.
+
+5. Hal yang perlu diingat
+
+-   Jangan menunggu hasil skrining kamera atau status aplikasi sebelum
+    mencari pertolongan.
+
+-   Warna kulit atau foto tidak dapat digunakan untuk memastikan kadar
+    bilirubin bayi. Pemeriksaan klinis tetap diperlukan [2].
+
+-   Jangan memulai obat atau terapi sendiri tanpa arahan tenaga
+    kesehatan.
+
+-   Jangan menghentikan ASI secara sepihak. Bayi dengan ikterus biasanya
+    dapat tetap menyusu; bila bayi sulit menyusu, mintalah bantuan
+    tenaga kesehatan [2].
+
+BAGIAN 2 • NASKAH AUDIO REKAMAN MANUSIA
+
+Naskah audio: Tanda bahaya dan kapan mencari pertolongan
+
+  -----------------------------------------------------------------------
+  Elemen                              Spesifikasi
+  ----------------------------------- -----------------------------------
+  Audio ID                            AUD-B07
+
+  Format                              Rekaman suara manusia
+
+  Bahasa                              Bahasa Indonesia
+
+  Gaya baca                           Tenang, hangat, jelas, tegas pada
+                                      instruksi keselamatan
+
+  Durasi perkiraan                    3–5 menit; sesuaikan tempo dan jeda
+                                      saat rekaman
+
+  Akses                               Diusahakan tersedia untuk pemutaran
+                                      offline
+
+  Transkrip                           TRN-B07 — gunakan naskah ini
+                                      sebagai transkrip yang sinkron
+  -----------------------------------------------------------------------
+
++-----------------------------------------------------------------------+
+| ARAHAN UNTUK NARATOR                                                  |
+|                                                                       |
+| Bacakan perlahan. Beri jeda setelah daftar tanda bahaya. Jangan       |
+| menggunakan intonasi dramatis atau menakut-nakuti. Bagian instruksi   |
+| tindakan harus terdengar jelas dan tegas.                             |
++=======================================================================+
++-----------------------------------------------------------------------+
+
+Bayi baru lahir dapat mengalami kulit atau mata yang tampak kuning.
+Kondisi ini cukup sering terjadi. Namun, ada tanda tertentu yang perlu
+diperhatikan dan tidak boleh ditunggu.
+
+Hal paling penting untuk diingat: bila bayi menunjukkan tanda bahaya,
+segera cari pertolongan medis. Jangan menunggu hasil foto, hasil
+skrining, atau notifikasi dari aplikasi ini.
+
+Segera bawa bayi ke instalasi gawat darurat atau fasilitas kesehatan
+yang mampu menangani bayi baru lahir apabila bayi mengalami kejang,
+tampak sangat lemas, sulit dibangunkan, atau tidak bergerak seperti
+biasanya.
+
+Perhatikan juga bila bayi tidak mau menyusu, tidak mampu mengisap dengan
+baik, atau isapannya sangat lemah. Tangisan yang sangat melengking,
+tubuh yang kaku atau melengkung ke belakang, dan perubahan kesadaran
+juga merupakan tanda yang perlu segera diperiksa.
+
+Gangguan napas juga tidak boleh ditunggu. Contohnya, bayi tampak
+kesulitan bernapas, napas sangat cepat, dada tertarik ke dalam, atau
+napas berhenti sesaat. Bila suhu bayi yang diukur lebih dari tiga puluh
+tujuh koma lima derajat Celsius, atau kurang dari tiga puluh lima koma
+lima derajat Celsius, segera cari penilaian tenaga kesehatan. Jangan
+menunda pertolongan bila bayi tampak sakit.
+
+Ada pula tanda kuning yang memerlukan pemeriksaan segera. Bila bayi
+tampak kuning dalam dua puluh empat jam pertama setelah lahir, segera
+bawa bayi untuk diperiksa. Bila telapak tangan atau telapak kaki tampak
+kuning pada usia berapa pun, bayi juga perlu segera dinilai oleh tenaga
+kesehatan.
+
+Hubungi bidan atau dokter secepatnya bila kuning menetap, tampak
+bertambah, atau disertai urine berwarna gelap seperti teh dan tinja yang
+sangat pucat, putih, atau seperti dempul. Kuning yang berlangsung lebih
+dari empat belas hari pada bayi dengan usia kehamilan tiga puluh tujuh
+minggu atau lebih, atau lebih dari dua puluh satu hari pada bayi dengan
+usia kehamilan kurang dari tiga puluh tujuh minggu, memerlukan
+pemeriksaan lanjutan.
+
+Saat mencari pertolongan, bawalah Buku KIA jika tersedia. Siapkan
+informasi waktu lahir, usia kehamilan, catatan menyusu dan popok, serta
+hasil pemeriksaan bilirubin sebelumnya. Informasi ini dapat membantu
+tenaga kesehatan memahami kondisi bayi.
+
+Jangan memulai obat atau terapi sendiri tanpa arahan tenaga kesehatan.
+ASI biasanya dapat diteruskan pada bayi dengan ikterus. Bila bayi sulit
+menyusu, segera mintalah bantuan tenaga kesehatan.
+
+Ingat, foto dan hasil skrining aplikasi bukan pemeriksaan kadar
+bilirubin dan tidak dapat memastikan bayi aman. Jangan pernah menunda
+pertolongan untuk menunggu hasil aplikasi. Bila Anda merasa khawatir
+atau melihat perubahan pada bayi, segera minta bantuan tenaga kesehatan.
+
+Catatan pascaproduksi: Setelah rekaman, cocokkan audio dengan naskah
+final yang telah disetujui. Jika naskah klinis berubah, rekaman dan
+transkrip harus diperbarui bersama.
+
+BAGIAN 3 • COPY INFOGRAFIS DAN LAYAR TANDA BAHAYA
+
+Teks infografis: Jangan tunggu hasil aplikasi
+
+Tujuan: satu materi visual ringkas untuk layar Tanda Bahaya dan
+ringkasan artikel. Gunakan teks pendek, ikon sederhana, kontras tinggi,
+serta label yang tidak hanya mengandalkan warna.
+
++-----------------------------------------------------------------------+
+| JANGAN TUNGGU — CARI PERTOLONGAN MEDIS SEKARANG                       |
+|                                                                       |
+| Kejang • sangat lemas atau sulit dibangunkan • tidak mau/tidak mampu  |
+| menyusu • tangisan melengking atau tubuh kaku/melengkung • sulit      |
+| bernapas atau dada tertarik ke dalam • suhu sangat tinggi atau        |
+| rendah.                                                               |
++=======================================================================+
++-----------------------------------------------------------------------+
+
++-----------------------------------------------------------------------+
+| KUNING YANG HARUS SEGERA DIPERIKSA                                    |
+|                                                                       |
+| Kuning dalam 24 jam pertama setelah lahir, atau telapak               |
+| tangan/telapak kaki tampak kuning pada usia berapa pun.               |
++=======================================================================+
++-----------------------------------------------------------------------+
+
++-----------------------------------------------------------------------+
+| HUBUNGI BIDAN / DOKTER SECEPATNYA                                     |
+|                                                                       |
+| Kuning menetap atau bertambah; urine gelap seperti teh; tinja sangat  |
+| pucat/putih; atau kuning berlangsung lebih dari 14 hari (usia gestasi |
+| ≥37 minggu) / 21 hari (usia gestasi <37 minggu).                      |
++=======================================================================+
++-----------------------------------------------------------------------+
+
++-----------------------------------------------------------------------+
+| INGAT                                                                 |
+|                                                                       |
+| Foto dan status aplikasi bukan diagnosis. Jangan menunda pemeriksaan  |
+| untuk mengambil foto atau menunggu hasil skrining.                    |
++=======================================================================+
++-----------------------------------------------------------------------+
+
+Arahan desain
+
+-   Gunakan tiga blok tindakan dengan label teks eksplisit: “SEKARANG”,
+    “SEGERA DIPERIKSA”, dan “HUBUNGI TENAGA KESEHATAN”. Kategori dan
+    penempatan final harus disetujui dokter anak.
+
+-   Jangan memakai gradasi warna kulit atau ilustrasi kuning sebagai
+    pengukur kadar bilirubin.
+
+-   Ikon harus mudah dipahami: kejang, napas, menyusu, suhu, aktivitas
+    bayi, popok/tinja, dan fasilitas kesehatan.
+
+-   Tombol “Tanda Bahaya” perlu terlihat dari halaman utama Education
+    Center dan dapat dibuka tanpa login.
+
+-   Konten inti Tanda Bahaya dan nomor kontak lokal terverifikasi perlu
+    disediakan offline.
+
+-   Tambahkan field nomor kontak/IGD mitra hanya setelah fasilitas dan
+    nomor tersebut diverifikasi. Jangan mengarang nomor darurat.
+
+Aset yang berkaitan
+
+Aset ini mendukung satu sumber konten ART-B07 di Education Center dan
+layar Tanda Bahaya. Semua aset harus menggunakan istilah, daftar tanda,
+dan tindakan yang sama dengan naskah artikel yang telah disetujui.
+
+  -----------------------------------------------------------------------
+  Asset ID          Aset              Tujuan            Status
+  ----------------- ----------------- ----------------- -----------------
+  ILL-03            Ikon tanda bahaya Menemani daftar   Need Creation /
+                                      tanda yang        Medical Review
+                                      memerlukan        
+                                      pertolongan       
+                                      segera            
+
+  ILL-22            Infografis tanda  Dipakai di        Need Creation /
+                    bahaya            ART-B07 dan layar Medical Review
+                                      Tanda Bahaya      
+
+  AUD-B07           Audio rekaman     Membacakan        Need Recording
+                    manusia           artikel ART-B07   
+
+  TRN-B07           Transkrip audio   Aksesibilitas dan Need Creation
+                                      sinkronisasi      
+                                      audio             
+
+  ART-B07           Artikel utama     Konten edukasi    Draft — Needs
+                                      dan sumber layar  Clinical Review
+                                      ringkas           
+  -----------------------------------------------------------------------
+
+Kriteria aset siap diserahkan
+
+-   ILL-22 disediakan dalam format vektor dan memiliki teks alternatif.
+
+-   AUD-B07 harus cocok dengan versi naskah yang disetujui; simpan
+    transkrip TRN-B07.
+
+-   Aset dapat dimuat secara lokal/offline dan nama file mengikuti ID
+    aset.
+
+-   Tidak menggunakan foto pasien/bayi tanpa izin tertulis dan
+    persetujuan penggunaan.
+
+BAGIAN 4 • KNOWLEDGE CHECK DAN INTERAKSI
+
+Kuis pemahaman
+
+Kuis ini menguji pemahaman tindakan mencari pertolongan, bukan kemampuan
+orang tua mendiagnosis bayi. Jawaban benar ditampilkan setelah pengguna
+memilih.
+
+1. Bayi berusia 3 hari tampak sangat lemas dan tidak mau menyusu. Apa tindakan yang paling tepat?
+
+  A. Menunggu sampai jadwal kontrol berikutnya
+  B. Mengulang foto skrining beberapa kali
+  C. Segera mencari pertolongan medis
+
+  Jawaban: C
+
+  Umpan balik: Lemas dan tidak mau menyusu termasuk tanda bahaya pada
+  bayi baru lahir. Jangan menunggu hasil aplikasi.
+
+2. Bayi tampak kuning saat usianya baru 18 jam. Apa yang harus dilakukan?
+
+  A. Menunggu sampai besok
+  B. Segera membawa bayi untuk pemeriksaan
+  C. Menjemur bayi terlebih dahulu
+
+  Jawaban: B
+
+  Umpan balik: Ikterus yang tampak dalam 24 jam pertama memerlukan
+  pemeriksaan segera oleh tenaga kesehatan.
+
+3. Bayi mengalami kuning berkepanjangan dan urine tampak gelap seperti teh. Apa langkah yang tepat?
+
+  A. Mengabaikannya jika bayi masih tidur
+  B. Memberi air putih
+  C. Menghubungi tenaga kesehatan secepatnya untuk pemeriksaan
+
+  Jawaban: C
+
+  Umpan balik: Urine gelap dan ikterus berkepanjangan perlu dinilai
+  tenaga kesehatan.
+
+4. Aplikasi menampilkan status “gambar berhasil diambil”, tetapi bayi tampak sulit bernapas. Apa yang harus dilakukan?
+
+  A. Menunggu hasil analisis gambar
+  B. Mengambil gambar ulang
+  C. Segera mencari pertolongan medis
+
+  Jawaban: C
+
+  Umpan balik: Status pengambilan gambar bukan penilaian kondisi klinis.
+  Tanda bahaya harus ditangani tanpa menunggu aplikasi.
+
+Checklist interaktif — Siapkan informasi untuk tenaga kesehatan
+
+-   ☐ Buku KIA / dokumen pemeriksaan
+
+-   ☐ Tanggal dan jam lahir bayi
+
+-   ☐ Usia kehamilan saat lahir (jika diketahui)
+
+-   ☐ Catatan menyusu dan popok
+
+-   ☐ Hasil TcB/TSB sebelumnya (tanggal, jam, satuan)
+
+-   ☐ Catatan kapan tanda atau perubahan mulai terlihat
+
+Penting: Checklist ini membantu menyiapkan informasi. Jangan
+menyelesaikannya terlebih dahulu bila bayi menunjukkan tanda bahaya;
+segera cari pertolongan.
+
+Elemen interaksi aplikasi
+
+  -----------------------------------------------------------------------
+  Komponen                Perilaku yang           Catatan implementasi
+                          diharapkan              
+  ----------------------- ----------------------- -----------------------
+  Emergency banner        Selalu menampilkan      Konten tersedia offline
+                          pesan jangan menunggu   
+                          aplikasi jika ada tanda 
+                          bahaya                  
+
+  Quick access            Tanda Bahaya dapat      Tanpa login
+                          dibuka dari Education   
+                          Center utama            
+
+  Audio player            Play, pause, resume,    AUD-B07 file audio
+                          stop, speed, progress   lokal; TRN-B07 sebagai
+                                                  transkrip
+
+  Checklist persiapan     Pengguna dapat          Tidak boleh menghambat
+                          mencentang informasi    tombol bantuan
+                          yang sudah disiapkan    
+
+  Contact CTA             Membuka kontak          Nomor dan tujuan perlu
+                          fasilitas/layanan       disuplai
+                          darurat terverifikasi   kelompok/fasilitas
+
+  Knowledge check         Menampilkan feedback    Tidak menghasilkan
+                          setelah jawaban         diagnosis atau skor
+                                                  risiko
+  -----------------------------------------------------------------------
+
+BAGIAN 5 • SPESIFIKASI SERAH TERIMA KE FRONTEND
+
+Data konten untuk integrasi
+
+Data berikut adalah rancangan struktur, bukan implementasi final.
+Pertahankan ID ART-B07 dan referensi ke media terkait sesuai File 04
+v1.0.
+
+  {
+  "article_id": "ART-B07",
+  "module": "bilirubin",
+  "category_id": "BIL-K4",
+  "title": "Tanda Bahaya dan Kapan Mencari Pertolongan",
+  "alt_title": "Kapan harus segera ke fasilitas kesehatan?",
+  "priority": "P1",
+  "review_status": "Proposed",
+  "offline": true,
+  "audio": {
+  "mode": "recorded",
+  "ref": "AUD-B07",
+  "transcript_ref": "TRN-B07",
+  "offline": true
+  },
+  "illustration_refs": ["ILL-03", "ILL-22"],
+  "video_refs": [],
+  "animation_refs": [],
+  "references": ["S01", "S04", "S06", "R-WHO-2025"],
+  "interactive": ["emergency_banner", "checklist", "knowledge_check"],
+  "medical_review": {
+  "status": "NEEDS_CLINICAL_REVIEW",
+  "reviewer": null,
+  "reviewed_at": null
+  }
+  }
+
+Aturan pemakaian konten
+
+-   ART-B07 harus tersedia tanpa login dan dapat dibuka saat offline
+    sesuai blueprint v1.0.
+
+-   Ringkasan tanda bahaya yang muncul pada dashboard dan halaman Tanda
+    Bahaya harus berasal dari sumber konten yang sama agar tidak berbeda
+    dari artikel.
+
+-   Jika dokter mengubah pengelompokan urgensi, perbarui artikel,
+    infografis, audio, dan layar Tanda Bahaya dalam satu siklus versi.
+
+-   Jangan tampilkan prediksi kadar bilirubin atau label “normal/aman”
+    dari artikel atau foto.
+
+-   Jika nomor fasilitas belum dikonfirmasi, tampilkan instruksi umum
+    untuk menuju IGD/fasilitas kesehatan terdekat dan jangan menampilkan
+    nomor dummy.
+
+Checklist sebelum integrasi
+
+-   ☐ Naskah, pengelompokan urgensi, infografis, audio/transkrip, akses
+    offline, dan nomor bantuan lokal sudah diperiksa serta disetujui.
+
+BAGIAN 6 • CATATAN UNTUK REVIEWER MEDIS
+
+Hal yang wajib dikonfirmasi sebelum publikasi
+
+  -----------------------------------------------------------------------
+  Topik review            Pertanyaan untuk        Reviewer
+                          reviewer                
+  ----------------------- ----------------------- -----------------------
+  Pengelompokan urgensi   Apakah semua tanda      Dokter anak/neonatolog
+                          dalam bagian “segera”   
+                          harus diarahkan ke IGD, 
+                          atau ada kondisi yang   
+                          perlu dirujuk ke        
+                          fasilitas tertentu?     
+
+  Tanda neurologis        Apakah daftar gejala    Dokter anak/neonatolog
+                          ensefalopati bilirubin  
+                          akut telah dijelaskan   
+                          dengan bahasa awam yang 
+                          tepat?                  
+
+  Kriteria suhu dan napas Apakah ambang           Dokter anak/bidan
+                          suhu >37,5 °C / <35,5   
+                          °C dan napas >60/menit  
+                          sesuai konteks edukasi  
+                          orang tua dan alat ukur 
+                          yang tersedia?          
+
+  Jaundice <24 jam        Pastikan instruksi      Dokter anak/bidan
+                          pemeriksaan segera      
+                          sesuai alur fasilitas   
+                          kesehatan lokal.        
+
+  Telapak tangan/kaki     Pastikan redaksi dan    Dokter anak/bidan
+  kuning                  tindakan rujukan sesuai 
+                          pedoman yang digunakan. 
+
+  Kuning berkepanjangan   Pastikan definisi usia  Dokter anak
+                          gestasi dan durasi >14  
+                          hari / >21 hari ditulis 
+                          dengan tepat.           
+
+  Feses pucat dan urine   Pastikan istilah mudah  Dokter anak
+  gelap                   dikenali dan instruksi  
+                          tindak lanjut tepat.    
+
+  Nomor bantuan lokal     Tentukan fasilitas      Kelompok/fasilitas
+                          rujukan, nomor kontak,  mitra
+                          dan ketersediaan        
+                          layanan setelah         
+                          diverifikasi.           
+  -----------------------------------------------------------------------
+
+Batasan editorial dan klinis
+
+-   Daftar tanda bahaya ini bukan algoritma diagnosis dan tidak
+    menentukan kadar bilirubin.
+
+-   Pengelompokan urgensi pada draf ini mengikuti rancangan konten File
+    01 dan perlu disetujui klinisi sebelum digunakan sebagai instruksi
+    resmi.
+
+-   WHO merekomendasikan rujukan untuk evaluasi lebih lanjut jika
+    ditemukan tanda bahaya neonatus; tingkat fasilitas dan jalur rujukan
+    perlu disesuaikan dengan sistem layanan setempat.
+
+-   NICE memberikan rekomendasi khusus pada jaundice dalam 24 jam
+    pertama dan prolonged jaundice; batas waktu tindakan klinis untuk
+    orang tua perlu disesuaikan dan disetujui reviewer lokal.
+
+-   Konten tidak boleh mengarahkan orang tua untuk menunggu, melakukan
+    terapi rumahan, atau menggunakan hasil foto sebagai pengganti
+    pemeriksaan.
+
+BAGIAN 7 • REFERENSI
+
+Sumber utama yang digunakan
+
+[1] Kementerian Kesehatan Republik Indonesia. Keputusan Menteri
+Kesehatan Nomor HK.01.07/MENKES/240/2019, Pedoman Nasional Pelayanan
+Kedokteran Tata Laksana Hiperbilirubinemia. 2019.
+https://www.kemkes.go.id/app_asset/file_content_download/1700729594655f12fa11f943.39577800.pdf
+
+  Relevansi: Dipakai untuk tanda neurologis/manifestasi ensefalopati
+  bilirubin akut dan konteks hiperbilirubinemia neonatal. Catatan: hasil
+  ekstraksi teks PDF menunjukkan ketidakkonsistenan nomor 240/2019 pada
+  halaman keputusan dan 290/2019 pada kepala lampiran; nomor bibliografi
+  perlu pemeriksaan manusia terhadap dokumen asli sebelum publikasi.
+
+[2] National Institute for Health and Care Excellence (NICE). Jaundice
+in newborn babies under 28 days (CG98). Published 2010; updated 2016 and
+2023. https://www.nice.org.uk/guidance/cg98/chapter/recommendations
+
+  Relevansi: Dipakai untuk ikterus dalam 24 jam pertama, informasi orang
+  tua, prolonged jaundice (>14 hari pada gestasi ≥37 minggu; >21 hari
+  pada gestasi <37 minggu), feses pucat dan urine gelap, serta batas
+  pemeriksaan visual.
+
+[3] World Health Organization. WHO recommendations on maternal and
+newborn care for a positive postnatal experience. 2022. Recommendation
+25: Assessment of the newborn for danger signs.
+https://www.who.int/publications/i/item/9789240045989
+
+  Relevansi: Dipakai untuk tanda bahaya: tidak menyusu dengan baik,
+  riwayat kejang, napas cepat >60/menit, tarikan dada berat, tidak ada
+  gerakan spontan, suhu >37,5 °C, suhu <35,5 °C, ikterus dalam 24 jam
+  pertama, dan telapak tangan/telapak kaki kuning.
+
+[4] World Health Organization. WHO recommendations on maternal health:
+guidelines approved by the WHO Guidelines Review Committee. 2nd edition.
+Geneva: WHO; 2025.
+https://www.ncbi.nlm.nih.gov/books/NBK615641/table/part1.tab142/
+
+  Relevansi: Cross-check untuk rekomendasi tanda bahaya neonatus yang
+  sama; digunakan sebagai pembaruan penelusuran sumber.
+
++-----------------------------------------------------------------------+
+| STATUS DOKUMEN                                                        |
+|                                                                       |
+| Draft konten v0.1. Belum disetujui secara klinis. Status yang benar   |
+| untuk artikel ini adalah PROPOSED — NEEDS CLINICAL REVIEW. Tidak      |
+| boleh dipublikasikan sebagai panduan tindakan final sebelum peninjau  |
+| medis menyetujui daftar tanda, pengelompokan urgensi, redaksi, dan    |
+| rujukan lokal.                                                        |
++=======================================================================+
++-----------------------------------------------------------------------+

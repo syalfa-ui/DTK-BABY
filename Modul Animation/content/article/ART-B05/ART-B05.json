@@ -1,0 +1,296 @@
+{
+ "article_id": "ART-B05",
+ "legacy_ids": [],
+ "module": "Bilirubin",
+ "category_id": "BIL-K9",
+ "priority": "P1",
+ "title": "Menyusu, Asupan, dan Popok Bayi",
+ "alt_title": "Apakah bayi saya cukup minum?",
+ "deck": "Menyusu yang sering membantu tubuh bayi membuang bilirubin, sedangkan asupan yang kurang termasuk faktor risiko kuning. Artikel ini membantu Bunda memahami seberapa sering bayi menyusu, tanda asupan cukup, dan kapan meminta bantuan.",
+ "paired_video_topic_ids": [
+  "VTOP-B04"
+ ],
+ "related": [
+  "ART-B04",
+  "ART-B15",
+  "ART-X03",
+  "ART-B07",
+  "VTOP-B04"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "read_minutes": 3,
+ "word_count": 539,
+ "hero": {
+  "asset_id": "PHOTO-001",
+  "file": "PHOTO_EDITORIAL/PHOTO-001_newborn_swaddled_parent.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-B05",
+  "file": "ARTICLE_THUMBNAILS/ART-B05.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Pada hari-hari pertama setelah lahir, menyusu bukan hanya soal kenyang. Menyusu yang lebih sering dapat menurunkan risiko kuning pada bayi, sedangkan asupan yang kurang pada bayi yang menyusu eksklusif termasuk faktor risiko kuning yang lebih berat. Karena itu, mengamati cara bayi menyusu dan isi popoknya adalah bagian penting dari merawat bayi baru lahir.",
+   "source_ids": [
+    "S05",
+    "S02"
+   ]
+  },
+  {
+   "type": "lead",
+   "text": "Kabar baiknya, sebagian besar bayi yang tampak kuning tetap dapat terus menyusu. Artikel ini menjelaskan seberapa sering bayi dianjurkan menyusu, apa saja yang dapat Bunda amati, dan apa yang sebaiknya tidak dilakukan.",
+   "source_ids": [
+    "S05"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Menyusu dan kuning saling berkaitan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Bilirubin dibuang dari tubuh antara lain melalui feses. Ketika bayi menyusu dengan baik, asupannya mencukupi dan proses ini dapat berjalan lebih lancar. Sebaliknya, bila bayi belum cukup minum, risiko kuning yang lebih berat meningkat. Pedoman lembaga kesehatan menyebut bahwa menyusu lebih sering dapat menurunkan risiko kuning.",
+   "source_ids": [
+    "S02",
+    "S05"
+   ]
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-BIL-001",
+   "file": "MEDICAL_FIGURES/PNG/FIG-BIL-001.png",
+   "alt": "Skema perjalanan bilirubin dari sel darah merah ke hati lalu keluar bersama empedu",
+   "caption": "Skema perjalanan bilirubin di dalam tubuh. Ilustrasi skematik untuk edukasi; tidak menunjukkan jumlah minum atau target asupan.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Seberapa sering bayi menyusu?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pedoman AAP 2022 menganjurkan bayi menyusu paling sedikit 8 kali dalam 24 jam. PNPK Kementerian Kesehatan menyebut 8–12 kali per hari. Artinya, pada hari-hari pertama bayi biasanya menyusu cukup sering, siang maupun malam.",
+   "source_ids": [
+    "S02",
+    "S01"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila jadwal atau anjuran dari bidan, dokter, atau konselor laktasi yang mendampingi Bunda berbeda, ikuti arahan mereka. Mereka mengetahui kondisi Bunda dan bayi secara langsung.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Tanda bayi cukup minum"
+  },
+  {
+   "type": "paragraph",
+   "text": "Tenaga kesehatan menilai kecukupan asupan bayi dari beberapa hal: seberapa sering bayi menyusu, berapa kali bayi buang air besar dan buang air kecil (popok kotor dan popok basah), serta perubahan berat badannya pada hari-hari pertama.",
+   "source_ids": [
+    "S01"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Bunda dapat membantu dengan mencatat setiap kali bayi menyusu, serta setiap kali popoknya basah atau kotor. Catatan ini dapat diisi di aplikasi atau di Buku KIA, lalu ditunjukkan saat kontrol. Catatan bukan target yang harus dicapai, melainkan bahan diskusi dengan tenaga kesehatan.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Yang tidak dianjurkan: air putih atau air gula"
+  },
+  {
+   "type": "paragraph",
+   "text": "Di sebagian keluarga masih ada anjuran memberi air putih atau air gula agar kuning bayi cepat hilang. Pedoman tidak menganjurkan hal ini. Air putih atau air gula tidak diberikan untuk mencegah atau menurunkan bilirubin. PNPK juga menyebut bahwa air atau cairan gula (dekstrosa) tidak diberikan secara rutin pada bayi yang menyusu dan tidak mengalami dehidrasi.",
+   "source_ids": [
+    "S02",
+    "S01"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila Bunda khawatir bayi kekurangan cairan, jangan menambahkan minum sendiri. Hubungi tenaga kesehatan agar bayi dapat dinilai.",
+   "source_ids": []
+  },
+  {
+   "type": "callout",
+   "text": "Air putih atau air gula tidak membantu menurunkan bilirubin dan tidak dianjurkan oleh pedoman. Teruskan menyusu dan ikuti arahan tenaga kesehatan.",
+   "source_ids": [
+    "S02",
+    "S01"
+   ],
+   "title": "Jangan memberi air putih atau air gula untuk menurunkan kuning"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Kuning yang berkaitan dengan ASI"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pada sebagian bayi, kuning dapat berkaitan dengan ASI. Kuning jenis ini biasanya muncul pada minggu kedua atau setelahnya dan dapat berlangsung beberapa minggu. Pada keadaan ini, sebagian besar bayi tetap dapat menyusu. Menghentikan menyusu untuk sementara jarang diperlukan. Bila tenaga kesehatan memintanya, produksi ASI dapat dipertahankan dengan memerah.",
+   "source_ids": [
+    "S05"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Meski begitu, kuning yang berlangsung lama tetap perlu diperiksa untuk memastikan penyebabnya. Penjelasannya ada di artikel \"Kuning yang Wajar, yang Perlu Diperiksa, dan yang Berkepanjangan\".",
+   "source_ids": [
+    "S04"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Bila bayi memerlukan minum tambahan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Ada kalanya bayi memerlukan tambahan minum selain menyusu langsung. Keputusan ini dibuat oleh tenaga kesehatan untuk masing-masing bayi. Pilihannya dapat berupa ASI perah, ASI donor, atau susu formula. Artikel \"Memerah dan Memberikan ASI Perah\" menjelaskan cara mempertahankan produksi ASI dan cara memberikannya.",
+   "source_ids": [
+    "S05"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Kapan meminta bantuan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Hubungi bidan, dokter, atau konselor laktasi bila Bunda merasa bayi belum menyusu dengan baik, popok basahnya jauh berkurang, atau Bunda ragu apakah bayi cukup minum. Asupan yang kurang dapat dinilai dan dibantu sejak dini.",
+   "source_ids": [
+    "S01"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Segera bawa bayi ke fasilitas kesehatan bila bayi tidak mau menyusu, isapannya sangat lemah, atau bayi tampak sangat lemas atau sulit dibangunkan. Tanda-tanda ini termasuk tanda bahaya yang tidak boleh ditunggu.",
+   "source_ids": [
+    "S01"
+   ]
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "ASI perah",
+   "definition": "Air susu ibu yang dikeluarkan dari payudara dengan tangan atau pompa untuk diberikan kepada bayi kemudian.",
+   "glossary_id": "GLS-SH-01"
+  },
+  {
+   "term": "Ikterus neonatal",
+   "definition": "Kondisi ketika kulit dan/atau bagian putih mata bayi baru lahir tampak kekuningan karena bilirubin meningkat.",
+   "glossary_id": "GLS-BIL-02"
+  },
+  {
+   "term": "Asupan",
+   "definition": "Jumlah ASI atau minum yang benar-benar diterima bayi.",
+   "glossary_id": null
+  },
+  {
+   "term": "Suplementasi",
+   "definition": "Pemberian minum tambahan selain menyusu langsung, misalnya ASI perah, ASI donor, atau susu formula, yang diputuskan oleh tenaga kesehatan.",
+   "glossary_id": null
+  },
+  {
+   "term": "Breast milk jaundice",
+   "definition": "Kuning yang berkaitan dengan ASI, biasanya muncul pada minggu kedua atau setelahnya dan dapat berlangsung beberapa minggu.",
+   "glossary_id": null
+  },
+  {
+   "term": "Dehidrasi",
+   "definition": "Keadaan ketika tubuh kekurangan cairan. Penilaiannya dilakukan oleh tenaga kesehatan.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S05",
+   "author": "CDC",
+   "title": "Jaundice and Breastfeeding",
+   "year": "Reviewed 8 Dec 2025",
+   "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/jaundice.html",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Keputusan suplementasi bersifat case-by-case oleh provider.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S02",
+   "author": "Kemper AR et al.; AAP",
+   "title": "Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation",
+   "year": "2022",
+   "url": "https://doi.org/10.1542/peds.2022-058859",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Pedoman untuk bayi gestasi ≥35 minggu; jangan generalisasi ambang tanpa konteks klinis.",
+   "role": "primer"
+  },
+  {
+   "id": "S01",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Hiperbilirubinemia, KMK HK.01.07/MENKES/240/2019",
+   "year": "2019",
+   "url": "https://keslan.kemkes.go.id/unduhan/fileunduhan_1610349726_94555.pdf",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor keputusan terkonfirmasi di daftar resmi Kemenkes; isi PDF dalam dossier sebelumnya baru dibaca sebagian.",
+   "role": "primer"
+  },
+  {
+   "id": "S04",
+   "author": "NICE",
+   "title": "Jaundice in newborn babies under 28 days (CG98) — Recommendations",
+   "year": "2010; updated 2016/2023",
+   "url": "https://www.nice.org.uk/guidance/CG98/chapter/recommendations",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Kuning dalam 24 jam pertama memerlukan penilaian segera; adaptasi ke layanan Indonesia perlu klinisi.",
+   "role": "primer"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Menyusu dan kuning saling berkaitan",
+    "note": "Kalimat \"bilirubin dibuang antara lain melalui feses\" dan hubungannya dengan menyusu adalah penjelasan penghubung dari ART-B01 (S09, GAP-09). Mohon putuskan apakah penjelasan mekanisme ini perlu dipertahankan di artikel menyusu.",
+    "source_ids": []
+   },
+   {
+    "section": "Tanda bayi cukup minum",
+    "note": "PNPK memuat angka indikator kecukupan asupan (jumlah BAB, BAK, dan batas penurunan berat badan dalam 5 hari pertama). Sesuai blueprint, angka tersebut BELUM ditampilkan dan berstatus NEEDS CLINICAL REVIEW. Mohon tentukan apakah angka akan ditampilkan dan dalam bentuk apa.",
+    "source_ids": [
+     "S01"
+    ]
+   }
+  ],
+  "questions": [
+   "Apakah angka indikator kecukupan asupan dari PNPK (BAB, BAK, penurunan berat badan pada 5 hari pertama) akan ditampilkan? Bila ya, dalam bentuk apa dan dengan catatan apa?",
+   "Anjuran frekuensi berbeda (AAP: paling sedikit 8 kali per 24 jam; PNPK: 8–12 kali per hari). Apakah keduanya ditampilkan seperti ini atau dipilih satu? Peninjau yang disarankan: konselor laktasi.",
+   "Penjelasan mekanisme \"bilirubin dibuang melalui feses sehingga menyusu membantu\" belum dipetakan ke sumber untuk artikel ini (GAP-09). Pertahankan atau hapus?",
+   "Kalimat \"asupan yang kurang dapat dinilai dan dibantu sejak dini\" memakai S01 secara umum; mohon pastikan rujukan bagiannya.",
+   "Fitur pencatatan menyusu dan popok di aplikasi: apakah sudah tersedia di aplikasi saat ini? Bila belum, kalimat tentang pencatatan di aplikasi perlu disesuaikan."
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S01",
+   "S02",
+   "S05"
+  ],
+  "blueprint_sources_not_cited": []
+ }
+}

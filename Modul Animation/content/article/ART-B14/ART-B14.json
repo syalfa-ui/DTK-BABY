@@ -1,0 +1,301 @@
+{
+ "article_id": "ART-B14",
+ "legacy_ids": [],
+ "module": "Bilirubin",
+ "category_id": "BIL-K8",
+ "priority": "P2",
+ "title": "Memahami Fototerapi",
+ "alt_title": "Bayi saya perlu disinar. Apa yang terjadi?",
+ "deck": "Fototerapi adalah terapi dengan lampu khusus yang diberikan di bawah pengawasan tenaga kesehatan. Artikel ini menjelaskan apa itu fototerapi, siapa yang memutuskannya, apa yang dapat Bunda harapkan, dan mengapa menyusui tetap dilanjutkan.",
+ "paired_video_topic_ids": [
+  "VTOP-B09"
+ ],
+ "related": [
+  "ART-B08",
+  "ART-B05",
+  "ART-X03",
+  "ART-B15",
+  "VTOP-B09"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "read_minutes": 3,
+ "word_count": 438,
+ "hero": {
+  "asset_id": "PHOTO-002",
+  "file": "PHOTO_EDITORIAL/PHOTO-002_healthcare_worker_newborn.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-B14",
+  "file": "ARTICLE_THUMBNAILS/ART-B14.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Mendengar bahwa bayi perlu \"disinar\" dapat membuat Bunda cemas. Kecemasan itu wajar. Fototerapi adalah salah satu terapi untuk bayi dengan kadar bilirubin yang tinggi, dan terapi ini diberikan serta dipantau oleh tenaga kesehatan.",
+   "source_ids": []
+  },
+  {
+   "type": "lead",
+   "text": "Artikel ini membantu Bunda memahami apa yang terjadi selama fototerapi, sehingga Bunda dapat bertanya dan mendampingi bayi dengan lebih tenang.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Apa itu fototerapi?"
+  },
+  {
+   "type": "paragraph",
+   "text": "Fototerapi adalah terapi memakai lampu khusus. Lampu ini memancarkan cahaya biru dengan panjang gelombang tertentu, yaitu sekitar 430–490 nanometer, dengan intensitas yang terukur.",
+   "source_ids": [
+    "S01"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Lampu fototerapi berbeda dengan lampu biasa atau sinar matahari. Cahaya, intensitas, dan lamanya fototerapi diatur dan dipantau oleh tenaga kesehatan.",
+   "source_ids": []
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-BIL-006",
+   "file": "MEDICAL_FIGURES/PNG/FIG-BIL-006.png",
+   "alt": "Ilustrasi bayi di bawah lampu fototerapi di fasilitas kesehatan, didampingi tenaga kesehatan",
+   "caption": "Fototerapi diberikan di fasilitas kesehatan dengan lampu khusus dan dipantau tenaga kesehatan. Ilustrasi untuk edukasi; pengaturan perawatan mengikuti protokol fasilitas.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Siapa yang memutuskan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Keputusan untuk memulai dan menghentikan fototerapi diambil oleh dokter. Keputusan ini didasarkan pada hasil pemeriksaan bilirubin darah (TSB), usia bayi dalam jam, usia kehamilan, dan faktor risiko bayi. Pada bayi prematur, ambang untuk memulai fototerapi berbeda dan ditentukan dengan grafik tersendiri.",
+   "source_ids": [
+    "S02",
+    "S01"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Karena itu, Bunda tidak perlu mencari tahu sendiri apakah angka hasil pemeriksaan memerlukan fototerapi. Tanyakan kepada dokter alasan fototerapi diberikan dan kapan bayi akan diperiksa ulang.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Selama fototerapi"
+  },
+  {
+   "type": "paragraph",
+   "text": "Selama fototerapi, tenaga kesehatan akan memantau bayi dan memeriksa kadar bilirubinnya secara berkala. Pengaturan lain, seperti pelindung mata bayi dan cara menjaga suhu tubuhnya, mengikuti protokol fasilitas kesehatan.",
+   "source_ids": []
+  },
+  {
+   "type": "paragraph",
+   "text": "Bunda dapat bertanya kepada tenaga kesehatan tentang:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Berapa lama kira-kira fototerapi akan diberikan.",
+    "Kapan dan bagaimana Bunda dapat menyusui atau menggendong bayi.",
+    "Apa yang perlu Bunda perhatikan dan laporkan."
+   ],
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Menyusui tetap dilanjutkan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Selama fototerapi, menyusui umumnya tetap dilanjutkan. Menyusu membantu bayi tetap mendapat asupan yang cukup. Bila bayi memerlukan minum tambahan, misalnya ASI perah, ASI donor, atau susu formula, keputusannya dibuat oleh tenaga kesehatan untuk masing-masing bayi.",
+   "source_ids": [
+    "S02",
+    "S01",
+    "S05"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila bayi sementara tidak dapat menyusu langsung, Bunda dapat memerah ASI untuk mempertahankan produksinya. Caranya dijelaskan dalam artikel \"Memerah dan Memberikan ASI Perah\".",
+   "source_ids": [
+    "S05"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Fototerapi di rumah"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pada kondisi tertentu, fototerapi dapat diberikan di rumah. PNPK Kementerian Kesehatan menyebut fototerapi di rumah hanya untuk bayi dengan risiko lebih rendah, dan keputusannya dibuat oleh tenaga kesehatan. Bila bayi mendapat fototerapi di rumah, ikuti petunjuk dari tenaga kesehatan dan fasilitas yang memberikannya.",
+   "source_ids": [
+    "S01"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Menjemur bayi bukan pengganti fototerapi"
+  },
+  {
+   "type": "paragraph",
+   "text": "Di sebagian keluarga masih ada kebiasaan menjemur bayi di bawah sinar matahari agar kuningnya hilang. Pedoman tidak menganjurkan sinar matahari sebagai terapi kuning. PNPK juga tidak menganjurkan paparan sinar matahari langsung. Menjemur bayi tidak sama dengan fototerapi, karena cahaya, intensitas, dan pemantauannya tidak terkendali.",
+   "source_ids": [
+    "S02",
+    "S04",
+    "S01"
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Jangan menjemur bayi untuk menurunkan kuning. Bila bayi tampak kuning, bawa bayi untuk diperiksa. Bila dokter menyatakan bayi perlu fototerapi, terapi diberikan dengan lampu khusus di bawah pengawasan tenaga kesehatan.",
+   "source_ids": [
+    "S01",
+    "S02",
+    "S04"
+   ],
+   "title": "Menjemur bayi tidak dianjurkan"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Setelah fototerapi"
+  },
+  {
+   "type": "paragraph",
+   "text": "Setelah fototerapi selesai, dokter mungkin meminta pemeriksaan ulang. Tindak lanjut ini bergantung pada hasil pemeriksaan, usia bayi dalam jam, usia kehamilan, dan faktor risiko. Catat jadwal dan hasil pemeriksaan di Buku KIA atau di aplikasi, dan tetap perhatikan tanda bahaya setelah bayi pulang.",
+   "source_ids": [
+    "S02"
+   ]
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Fototerapi",
+   "definition": "Terapi menggunakan cahaya khusus untuk membantu menurunkan kadar bilirubin pada bayi yang memenuhi indikasi.",
+   "glossary_id": "GLS-BIL-09"
+  },
+  {
+   "term": "TSB (Total Serum Bilirubin)",
+   "definition": "Pemeriksaan kadar bilirubin dari sampel darah bayi.",
+   "glossary_id": "GLS-BIL-08"
+  },
+  {
+   "term": "Hiperbilirubinemia",
+   "definition": "Keadaan ketika kadar bilirubin dalam darah lebih tinggi dari yang diharapkan untuk kondisi bayi.",
+   "glossary_id": "GLS-BIL-10"
+  },
+  {
+   "term": "ASI perah",
+   "definition": "Air susu ibu yang dikeluarkan dari payudara dengan tangan atau pompa untuk diberikan kepada bayi kemudian.",
+   "glossary_id": "GLS-SH-01"
+  },
+  {
+   "term": "Panjang gelombang",
+   "definition": "Ukuran yang menunjukkan jenis atau warna cahaya. Lampu fototerapi memakai cahaya dengan panjang gelombang tertentu.",
+   "glossary_id": null
+  },
+  {
+   "term": "Intensitas",
+   "definition": "Kekuatan cahaya yang sampai ke kulit bayi. Pada fototerapi, intensitas diukur dan diatur oleh tenaga kesehatan.",
+   "glossary_id": null
+  },
+  {
+   "term": "Suplementasi",
+   "definition": "Pemberian minum tambahan selain menyusu langsung, misalnya ASI perah, ASI donor, atau susu formula, yang diputuskan oleh tenaga kesehatan.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S01",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Hiperbilirubinemia, KMK HK.01.07/MENKES/240/2019",
+   "year": "2019",
+   "url": "https://keslan.kemkes.go.id/unduhan/fileunduhan_1610349726_94555.pdf",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor keputusan terkonfirmasi di daftar resmi Kemenkes; isi PDF dalam dossier sebelumnya baru dibaca sebagian.",
+   "role": "primer"
+  },
+  {
+   "id": "S02",
+   "author": "Kemper AR et al.; AAP",
+   "title": "Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation",
+   "year": "2022",
+   "url": "https://doi.org/10.1542/peds.2022-058859",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Pedoman untuk bayi gestasi ≥35 minggu; jangan generalisasi ambang tanpa konteks klinis.",
+   "role": "primer"
+  },
+  {
+   "id": "S05",
+   "author": "CDC",
+   "title": "Jaundice and Breastfeeding",
+   "year": "Reviewed 8 Dec 2025",
+   "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/jaundice.html",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Keputusan suplementasi bersifat case-by-case oleh provider.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S04",
+   "author": "NICE",
+   "title": "Jaundice in newborn babies under 28 days (CG98) — Recommendations",
+   "year": "2010; updated 2016/2023",
+   "url": "https://www.nice.org.uk/guidance/CG98/chapter/recommendations",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Kuning dalam 24 jam pertama memerlukan penilaian segera; adaptasi ke layanan Indonesia perlu klinisi.",
+   "role": "primer"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Apa itu fototerapi?",
+    "note": "Mekanisme bagaimana cahaya menurunkan bilirubin belum bersumber (EVIDENCE GAP, GAP-03) dan sengaja tidak dijelaskan. Kata \"biru\" ditambahkan sebagai penjelasan awam untuk rentang 430–490 nm; mohon konfirmasi. Posisi bayi dan luas kulit yang terpapar sengaja tidak dijelaskan karena belum bersumber.",
+    "source_ids": [
+     "S01"
+    ]
+   },
+   {
+    "section": "Selama fototerapi",
+    "note": "Pemantauan berkala, pelindung mata, dan pengaturan suhu ditulis tanpa sumber dan tanpa rincian karena berstatus NEEDS CLINICAL REVIEW (GAP-03). Mohon konfirmasi kalimat \"memeriksa kadar bilirubinnya secara berkala\" dan putuskan apakah pelindung mata perlu disebut.",
+    "source_ids": []
+   }
+  ],
+  "questions": [
+   "Apakah boleh menyebut rentang 430–490 nm dan kata \"cahaya biru\" kepada orang tua?",
+   "Mekanisme fototerapi (GAP-03) sengaja tidak dijelaskan. Apakah artikel memerlukan penjelasan mekanisme? Bila ya, mohon sumbernya.",
+   "Pelindung mata dan pengaturan suhu: perlukah disebut secara eksplisit, dan dengan rujukan apa?",
+   "Kalimat \"memeriksa kadar bilirubinnya secara berkala\" belum dipetakan ke sumber. Konfirmasi atau hapus?",
+   "Apakah kriteria fototerapi di rumah (risiko lebih rendah, diputuskan nakes) sudah tepat dan cukup?",
+   "S05 dipakai untuk suplementasi dan memerah ASI, tetapi tidak tercantum di daftar sumber blueprint ART-B14 (S01, S02, S04). Apakah dapat ditambahkan? Outline blueprint memang merujuk S05.",
+   "Kalimat bahwa menjemur bayi \"cahaya, intensitas, dan pemantauannya tidak terkendali\" adalah penjelasan penghubung. Apakah dapat dipertahankan?"
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S01",
+   "S02",
+   "S04"
+  ],
+  "blueprint_sources_not_cited": []
+ }
+}

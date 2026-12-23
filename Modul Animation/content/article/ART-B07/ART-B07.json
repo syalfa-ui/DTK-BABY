@@ -1,0 +1,296 @@
+{
+ "article_id": "ART-B07",
+ "legacy_ids": [],
+ "module": "Bilirubin",
+ "category_id": "BIL-K4",
+ "priority": "P1",
+ "title": "Tanda Bahaya dan Kapan Mencari Pertolongan",
+ "alt_title": "Kapan harus segera membawa bayi ke fasilitas kesehatan?",
+ "deck": "Tanda yang tidak boleh ditunggu, kuning yang perlu segera diperiksa, dan hal yang perlu disiapkan saat mencari pertolongan.",
+ "paired_video_topic_ids": [
+  "VTOP-B05"
+ ],
+ "related": [
+  "ART-B03",
+  "ART-B06",
+  "ART-B08",
+  "ART-B15",
+  "VTOP-B05"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1 (draf 7 Des 2026; sapaan audio diseragamkan 22 Des 2026)",
+ "created": "2026-12-07",
+ "origin": "existing_draft_ART-B07_Draft_Content_Package_v0.1",
+ "read_minutes": 3,
+ "word_count": 595,
+ "hero": {
+  "asset_id": "PHOTO-002",
+  "file": "PHOTO_EDITORIAL/PHOTO-002_healthcare_worker_newborn.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-B07",
+  "file": "ARTICLE_THUMBNAILS/ART-B07.png"
+ },
+ "audio": {
+  "mode": "narration",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "produced — DRAFT (dibuat sebelum review klinis)",
+  "narration_id": "ART-B07"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Bayi baru lahir dapat mengalami kulit atau mata yang tampak kuning. Kondisi ini cukup sering terjadi, tetapi ada tanda tertentu yang tidak boleh ditunggu. Kenali perubahan pada bayi dan segera cari pertolongan bila muncul tanda bahaya.",
+   "source_ids": []
+  },
+  {
+   "type": "callout",
+   "text": "Foto dan hasil skrining aplikasi bukan diagnosis dan tidak dapat memastikan bayi aman. Jika bayi menunjukkan tanda bahaya, segera cari pertolongan medis. Jangan menunda perjalanan untuk mengambil foto, mengulang skrining, mengisi checklist, atau menunggu notifikasi.",
+   "source_ids": [],
+   "title": "Jangan menunggu hasil foto atau status aplikasi"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Segera cari pertolongan medis"
+  },
+  {
+   "type": "paragraph",
+   "text": "Bawa bayi ke IGD atau fasilitas kesehatan yang mampu menangani bayi baru lahir sekarang juga apabila terdapat salah satu tanda berikut. Bila bayi tampak sangat sakit atau sulit dibawa dengan aman, hubungi layanan darurat setempat.",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Kejang atau gerakan tidak biasa: tubuh tersentak berulang, kaku, mata mendelik, atau gerakan yang dicurigai sebagai kejang.",
+    "Sangat lemas atau sulit dibangunkan: bayi tidak bergerak seperti biasanya, tampak lunglai, respons menurun, atau tidak mampu menyusu.",
+    "Isapan sangat lemah atau tidak mau menyusu: bayi tidak dapat menyusu dengan baik atau tidak mampu mengisap seperti biasanya.",
+    "Menangis melengking atau tubuh melengkung/kaku: tangisan terdengar sangat tinggi dan tidak biasa, leher tertarik ke belakang, atau badan melengkung/kaku.",
+    "Gangguan napas: bayi tampak kesulitan bernapas, napas cepat (lebih dari 60 kali per menit), dada tertarik ke dalam, atau napas berhenti sesaat.",
+    "Suhu tidak normal: suhu yang diukur lebih dari 37,5 °C atau kurang dari 35,5 °C. Jangan menunggu pengukuran bila bayi tampak sangat sakit."
+   ],
+   "source_ids": [
+    "S01",
+    "S06"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Catatan klinis: Tanda neurologis seperti isapan buruk, tangisan lemah/melengking, perubahan tonus tubuh, leher atau badan melengkung, gangguan kesadaran, apnea, dan kejang dibahas dalam PNPK Hiperbilirubinemia sebagai manifestasi ensefalopati bilirubin akut. WHO juga mencantumkan tidak menyusu dengan baik, kejang, napas cepat, tarikan dada berat, tidak ada gerakan spontan, demam, dan suhu rendah sebagai tanda bahaya neonatus.",
+   "source_ids": [
+    "S01",
+    "S06"
+   ]
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-BIL-005",
+   "file": "MEDICAL_FIGURES/PNG/FIG-BIL-005.png",
+   "alt": "Gambar tubuh bayi dengan penanda area pengamatan: mata, gusi, wajah, dada, perut, dan kaki",
+   "caption": "Area pengamatan pada bayi. Gambar ini membantu mengenali tempat melihat, bukan untuk menentukan kadar bilirubin atau tingkat keparahan.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Kuning pada waktu atau bagian tubuh yang perlu segera diperiksa"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Bayi tampak kuning dalam 24 jam pertama setelah lahir. Kuning yang muncul pada hari pertama perlu dinilai segera oleh tenaga kesehatan; jangan menunggu sampai jadwal kontrol berikutnya.",
+    "Telapak tangan atau telapak kaki tampak kuning pada usia berapa pun. Ini merupakan tanda yang perlu segera diperiksa."
+   ],
+   "source_ids": [
+    "S04",
+    "S06"
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Segera bawa bayi untuk pemeriksaan. Pedoman NICE menganjurkan pemeriksaan bilirubin serum secara mendesak pada bayi dengan ikterus yang muncul dalam 24 jam pertama, disertai penilaian medis segera.",
+   "source_ids": [
+    "S04"
+   ],
+   "title": "Bila kuning muncul dalam 24 jam pertama"
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-BIL-002",
+   "file": "MEDICAL_FIGURES/PNG/FIG-BIL-002.png",
+   "alt": "Garis waktu sederhana hari-hari pertama bayi dengan penanda 24 jam pertama",
+   "caption": "Kuning yang sudah terlihat dalam 24 jam pertama perlu segera diperiksa. Skema ini bukan alat menentukan diagnosis atau tingkat kegawatan.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Hubungi bidan atau dokter secepatnya"
+  },
+  {
+   "type": "paragraph",
+   "text": "Hubungi bidan atau dokter untuk mendapatkan arahan pemeriksaan apabila:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Warna kuning menetap atau belum menghilang sesuai waktu yang diharapkan. NICE menyarankan evaluasi ikterus yang berlangsung lebih dari 14 hari pada bayi dengan usia gestasi 37 minggu atau lebih, dan lebih dari 21 hari pada bayi dengan usia gestasi kurang dari 37 minggu.",
+    "Urine tampak gelap seperti teh dan meninggalkan noda pada popok.",
+    "Tinja atau feses tampak sangat pucat, putih, atau seperti dempul.",
+    "Warna kuning tampak bertambah atau orang tua merasa kondisi bayi berubah, meskipun belum melihat tanda lain."
+   ],
+   "source_ids": [
+    "S04"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Penting: Urine gelap dan feses pucat perlu disampaikan kepada tenaga kesehatan. Pada bayi dengan ikterus berkepanjangan, NICE merekomendasikan pemeriksaan lanjutan termasuk pemeriksaan bilirubin terkonjugasi dan penilaian warna feses serta urine.",
+   "source_ids": [
+    "S04"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Apa yang perlu disiapkan saat mencari pertolongan?"
+  },
+  {
+   "type": "checklist",
+   "items": [
+    "Buku KIA dan dokumen pemeriksaan bayi, bila tersedia.",
+    "Tanggal dan jam lahir serta usia kehamilan saat bayi dilahirkan, jika diketahui.",
+    "Catatan menyusu/minum dan perubahan jumlah popok basah maupun BAB.",
+    "Hasil pemeriksaan TcB atau TSB sebelumnya beserta tanggal, jam, dan satuannya, jika ada.",
+    "Catatan perubahan kondisi bayi dan kapan tanda tersebut mulai terlihat."
+   ],
+   "source_ids": [],
+   "title": "Siapkan informasi untuk tenaga kesehatan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Checklist ini membantu menyiapkan informasi. Jangan menyelesaikannya terlebih dahulu bila bayi menunjukkan tanda bahaya; segera cari pertolongan.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Hal yang perlu diingat"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Jangan menunggu hasil skrining kamera atau status aplikasi sebelum mencari pertolongan.",
+    "Warna kulit atau foto tidak dapat digunakan untuk memastikan kadar bilirubin bayi. Pemeriksaan klinis tetap diperlukan.",
+    "Jangan memulai obat atau terapi sendiri tanpa arahan tenaga kesehatan.",
+    "Jangan menghentikan ASI secara sepihak. Bayi dengan ikterus biasanya dapat tetap menyusu; bila bayi sulit menyusu, mintalah bantuan tenaga kesehatan."
+   ],
+   "source_ids": [
+    "S04"
+   ]
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Ikterus neonatal",
+   "definition": "Kondisi ketika kulit dan/atau bagian putih mata bayi baru lahir tampak kekuningan karena bilirubin meningkat.",
+   "glossary_id": "GLS-BIL-02"
+  },
+  {
+   "term": "TcB (Transcutaneous Bilirubin)",
+   "definition": "Pemeriksaan perkiraan bilirubin menggunakan alat khusus yang mengukur melalui kulit, tanpa mengambil darah.",
+   "glossary_id": "GLS-BIL-07"
+  },
+  {
+   "term": "TSB (Total Serum Bilirubin)",
+   "definition": "Pemeriksaan kadar bilirubin dari sampel darah bayi.",
+   "glossary_id": "GLS-BIL-08"
+  },
+  {
+   "term": "Buku KIA",
+   "definition": "Buku Kesehatan Ibu dan Anak yang digunakan keluarga untuk mencatat dan mengikuti informasi kesehatan ibu serta anak.",
+   "glossary_id": "GLS-BIL-14"
+  },
+  {
+   "term": "IGD",
+   "definition": "Instalasi Gawat Darurat, yaitu bagian fasilitas kesehatan yang menangani kondisi darurat.",
+   "glossary_id": "GLS-BIL-15"
+  },
+  {
+   "term": "Ensefalopati bilirubin akut",
+   "definition": "Gangguan pada otak bayi akibat kadar bilirubin yang sangat tinggi. Tanda-tandanya perlu segera dinilai tenaga kesehatan.",
+   "glossary_id": null
+  },
+  {
+   "term": "Apnea",
+   "definition": "Napas yang berhenti sesaat.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S01",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Hiperbilirubinemia, KMK HK.01.07/MENKES/240/2019",
+   "year": "2019",
+   "url": "https://keslan.kemkes.go.id/unduhan/fileunduhan_1610349726_94555.pdf",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor keputusan terkonfirmasi di daftar resmi Kemenkes; isi PDF dalam dossier sebelumnya baru dibaca sebagian.",
+   "role": "primer"
+  },
+  {
+   "id": "S06",
+   "author": "World Health Organization",
+   "title": "WHO recommendations on maternal and newborn care for a positive postnatal experience",
+   "year": "2022",
+   "url": "https://www.who.int/publications/i/item/9789240045989",
+   "verification_status": "REQUIRES PRIMARY SOURCE",
+   "use_note": "Halaman publikasi WHO terkonfirmasi; periksa teks guideline sebelum memakai klaim rekomendasi spesifik.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S04",
+   "author": "NICE",
+   "title": "Jaundice in newborn babies under 28 days (CG98) — Recommendations",
+   "year": "2010; updated 2016/2023",
+   "url": "https://www.nice.org.uk/guidance/CG98/chapter/recommendations",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Kuning dalam 24 jam pertama memerlukan penilaian segera; adaptasi ke layanan Indonesia perlu klinisi.",
+   "role": "primer"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Hal yang perlu diingat",
+    "note": "Teks artikel ini diambil apa adanya dari ART-B07 Draft Content Package v0.1 (7 Des 2026, PROPOSED — NEEDS CLINICAL REVIEW), Bagian 1. Rujukan [1] dipetakan ke S01, [2] ke S04, [3] ke S06. Rujukan [4] (WHO 2025, cross-check) tidak ada di SOURCE_REGISTER dan dicatat di metadata referensi tambahan. Kuis pemahaman dan copy infografis dari paket asli tidak ditampilkan di halaman artikel sesuai keputusan terbaru (kuis hanya di video); keduanya disimpan di content/articles/ART-B07/legacy/. Pengelompokan urgensi, ambang suhu 37,5/35,5 °C, napas >60/menit, serta batas 14/21 hari tetap perlu disetujui dokter anak.",
+    "source_ids": []
+   }
+  ],
+  "questions": [
+   "Pengelompokan urgensi: apakah semua tanda dalam bagian \"segera\" harus diarahkan ke IGD, atau ada kondisi yang perlu dirujuk ke fasilitas tertentu?",
+   "Tanda neurologis: apakah daftar gejala ensefalopati bilirubin akut telah dijelaskan dengan bahasa awam yang tepat?",
+   "Kriteria suhu dan napas: apakah ambang suhu >37,5 °C / <35,5 °C dan napas >60/menit sesuai konteks edukasi orang tua dan alat ukur yang tersedia?",
+   "Kuning <24 jam: pastikan instruksi pemeriksaan segera sesuai alur fasilitas kesehatan lokal.",
+   "Telapak tangan/kaki kuning: pastikan redaksi dan tindakan rujukan sesuai pedoman yang digunakan (S06 masih REQUIRES PRIMARY SOURCE).",
+   "Kuning berkepanjangan: pastikan definisi usia gestasi dan durasi >14 hari / >21 hari ditulis dengan tepat.",
+   "Feses pucat dan urine gelap: pastikan istilah mudah dikenali dan instruksi tindak lanjut tepat.",
+   "Nomor bantuan lokal: tentukan fasilitas rujukan, nomor kontak, dan ketersediaan layanan setelah diverifikasi (tidak ada nomor yang ditampilkan sebelum diverifikasi)."
+  ],
+  "sources_not_for_final_claims": [
+   "S06"
+  ],
+  "blueprint_sources": [
+   "S01",
+   "S04",
+   "S06"
+  ],
+  "blueprint_sources_not_cited": []
+ }
+}
