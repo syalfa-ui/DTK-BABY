@@ -1,0 +1,162 @@
+{
+ "video_topic_id": "VTOP-C10",
+ "title": "Perawatan Jangka Panjang dan Dukungan Keluarga",
+ "module": "Cleft",
+ "duration_ms": 34180,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-C10/VTOP-C10.mp4",
+ "poster_file": "assets/education/videos/VTOP-C10/VTOP-C10.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-C10/VTOP-C10.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-C10.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-C10",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Perjalanan tumbuh kembang",
+   "start_ms": 0,
+   "end_ms": 7880,
+   "narration_start_ms": 2160,
+   "narration_end_ms": 7480,
+   "narration": "Perawatan celah tidak selalu selesai dalam satu tahap; kebutuhan anak dapat berubah seiring pertumbuhan.",
+   "onscreen_text": "Pemantauan berlanjut seiring tumbuh.",
+   "visual_direction": "Anak digambarkan bertumbuh melalui beberapa tahap usia dengan perubahan lingkungan.",
+   "camera": "Cinematic time-lapse antarusia, kamera tracking mengikuti anak.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Pendengaran dan telinga",
+   "start_ms": 7880,
+   "end_ms": 13660,
+   "narration_start_ms": 8180,
+   "narration_end_ms": 13260,
+   "narration": "Pemantauan pendengaran dan telinga merupakan bagian dari perhatian jangka panjang pada sebagian anak.",
+   "onscreen_text": "Perhatikan pendengaran dan telinga.",
+   "visual_direction": "Ilustrasi telinga dan jalur pendengaran muncul, lalu anak menjalani evaluasi bersama tenaga terkait.",
+   "camera": "Camera macro pada model telinga, transition ke ruang konsultasi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Bicara dan komunikasi",
+   "start_ms": 13660,
+   "end_ms": 18799,
+   "narration_start_ms": 13960,
+   "narration_end_ms": 18419,
+   "narration": "Perkembangan bicara dan komunikasi perlu dipantau dan didukung sesuai kebutuhan anak.",
+   "onscreen_text": "Dukung bicara dan komunikasi.",
+   "visual_direction": "Anak berinteraksi dan berbicara dengan keluarga, dilengkapi ilustrasi dukungan terapi wicara.",
+   "camera": "Tracking shot mengikuti interaksi anak, cut ke sesi edukasi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Gigi dan kesehatan mulut",
+   "start_ms": 18799,
+   "end_ms": 23919,
+   "narration_start_ms": 19099,
+   "narration_end_ms": 23360,
+   "narration": "Perawatan gigi dan kesehatan mulut menjadi bagian dari pemantauan tumbuh kembang.",
+   "onscreen_text": "Perhatikan kesehatan gigi dan mulut.",
+   "visual_direction": "Anak menjalani pemeriksaan gigi dalam suasana ramah.",
+   "camera": "Camera dolly-in pada model gigi dan kursi pemeriksaan, tanpa detail klinis.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Dukungan keluarga dan kontrol",
+   "start_ms": 23919,
+   "end_ms": 34180,
+   "narration_start_ms": 24220,
+   "narration_end_ms": 31000,
+   "narration": "Simpan catatan dan ikuti rencana tim multidisiplin. Dukungan keluarga juga bagian penting dari perjalanan perawatan.",
+   "onscreen_text": "Pantau bersama tim dan keluarga.",
+   "visual_direction": "Orang tua menyiapkan catatan perkembangan, daftar pertanyaan, dan jadwal tim.",
+   "camera": "Montage catatan, kalender, tim; final pull-back.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-C10-Q1",
+   "video_topic_id": "VTOP-C10",
+   "after_shot": 2,
+   "question": "Apakah pemantauan berhenti setelah satu operasi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ya"
+    },
+    {
+     "id": "b",
+     "text": "Tidak"
+    },
+    {
+     "id": "c",
+     "text": "Saat anak sekolah"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Tumbuh kembang, pendengaran, bicara, dan gigi dapat dipantau berkelanjutan.",
+   "feedback_incorrect": "Belum tepat. Kebutuhan anak berubah seiring pertumbuhan.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S11",
+    "S14"
+   ],
+   "timestamp_ms": 13560
+  },
+  {
+   "quiz_id": "VTOP-C10-Q2",
+   "video_topic_id": "VTOP-C10",
+   "after_shot": 4,
+   "question": "Apa yang membantu keluarga saat kontrol?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Catatan perkembangan dan pertanyaan"
+    },
+    {
+     "id": "b",
+     "text": "Mengingat sebagian"
+    },
+    {
+     "id": "c",
+     "text": "Melewatkan kontrol"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_correct": "Tepat sekali! Catatan membantu tim menilai perkembangan dan rencana tindak lanjut.",
+   "feedback_incorrect": "Belum tepat. Siapkan catatan dan ikuti jadwal kontrol.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S11",
+    "S14"
+   ],
+   "timestamp_ms": 23710
+  }
+ ],
+ "cues": 10,
+ "narration_package": "content/videos/narration/VTOP-C10/"
+}

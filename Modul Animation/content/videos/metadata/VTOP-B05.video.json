@@ -1,0 +1,162 @@
+{
+ "video_topic_id": "VTOP-B05",
+ "title": "Mengenali Tanda Bahaya pada Bayi Kuning",
+ "module": "Bilirubin",
+ "duration_ms": 41520,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-B05/VTOP-B05.mp4",
+ "poster_file": "assets/education/videos/VTOP-B05/VTOP-B05.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-B05/VTOP-B05.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-B05.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-B05",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Kenali perubahan kondisi",
+   "start_ms": 0,
+   "end_ms": 9000,
+   "narration_start_ms": 2260,
+   "narration_end_ms": 8459,
+   "narration": "Ada tanda pada bayi kuning yang tidak boleh diabaikan, terutama bila bayi tampak sangat lemas atau tidak mau menyusu.",
+   "onscreen_text": "Kenali tanda bahaya.",
+   "visual_direction": "Bayi bersama orang tua; perubahan perilaku bayi ditampilkan secara hati-hati, fokus pada kondisi lemas dan kesulitan menyusu.",
+   "camera": "Dolly-in dari ruang keluarga menuju ekspresi bayi dan perhatian orang tua.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Tanda neurologis dan kondisi umum",
+   "start_ms": 9000,
+   "end_ms": 18959,
+   "narration_start_ms": 9300,
+   "narration_end_ms": 18459,
+   "narration": "Tanda seperti tubuh sangat lemas, tangis tidak biasa, tubuh kaku atau melengkung, gangguan napas, demam, suhu rendah, atau kejang memerlukan pertolongan segera.",
+   "onscreen_text": "Tanda bahaya membutuhkan pertolongan segera.",
+   "visual_direction": "Ilustrasi 3D medis non-grafis memperlihatkan tanda yang perlu diwaspadai: lemah, tangis lemah/melengking, kaku atau melengkung, kesadaran berubah, kejang, gangguan napas, suhu tidak normal.",
+   "camera": "Potongan close-up ilustrasi simbolik dengan transisi bersih; hindari adegan penderitaan atau efek menakutkan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Kuning dalam 24 jam pertama",
+   "start_ms": 18959,
+   "end_ms": 25179,
+   "narration_start_ms": 19259,
+   "narration_end_ms": 24680,
+   "narration": "Jika bayi tampak kuning sebelum berusia 24 jam, segera cari evaluasi tenaga kesehatan.",
+   "onscreen_text": "Kuning sebelum 24 jam: segera diperiksa.",
+   "visual_direction": "Timeline 0–24 jam bergerak dan menyoroti periode awal; tenaga kesehatan melakukan evaluasi.",
+   "camera": "Tracking mengikuti indikator timeline yang meluncur menuju 24 jam.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Jangan menunggu aplikasi",
+   "start_ms": 25179,
+   "end_ms": 32580,
+   "narration_start_ms": 25479,
+   "narration_end_ms": 32119,
+   "narration": "Jangan menunggu hasil foto atau skrining aplikasi ketika ada tanda bahaya. Aplikasi bukan pengganti pemeriksaan.",
+   "onscreen_text": "Jangan menunggu hasil aplikasi.",
+   "visual_direction": "Orang tua terlihat hendak membuka telepon, lalu mengalihkan fokus ke menghubungi fasilitas/tenaga kesehatan.",
+   "camera": "Camera push-in pada ponsel lalu rack focus ke bayi dan petugas; ponsel tidak menampilkan hasil diagnosis.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Bersiap mencari pertolongan",
+   "start_ms": 32580,
+   "end_ms": 41519,
+   "narration_start_ms": 32880,
+   "narration_end_ms": 38420,
+   "narration": "Bawa Buku KIA dan informasi waktu lahir, pemeriksaan, pola menyusu, serta catatan popok.",
+   "onscreen_text": "Segera cari pertolongan; bawa catatan bayi.",
+   "visual_direction": "Keluarga menyiapkan Buku KIA dan catatan kelahiran, lalu berdiskusi dengan tenaga kesehatan.",
+   "camera": "Montage singkat barang penting, kemudian pull-back keluarga menuju bantuan.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-B05-Q1",
+   "video_topic_id": "VTOP-B05",
+   "after_shot": 2,
+   "question": "Bayi sangat lemas dan tidak mau menyusu. Apa yang sebaiknya dilakukan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menunggu"
+    },
+    {
+     "id": "b",
+     "text": "Segera mencari pertolongan medis"
+    },
+    {
+     "id": "c",
+     "text": "Mengulang foto skrining"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Sangat lemas dan tidak mau menyusu termasuk tanda bahaya.",
+   "feedback_incorrect": "Belum tepat. Jangan menunda dengan menunggu atau mengulang foto aplikasi.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S04",
+    "S06"
+   ],
+   "timestamp_ms": 18810
+  },
+  {
+   "quiz_id": "VTOP-B05-Q2",
+   "video_topic_id": "VTOP-B05",
+   "after_shot": 4,
+   "question": "Bila bayi tampak kuning sebelum 24 jam, bolehkah menunggu hasil aplikasi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Boleh"
+    },
+    {
+     "id": "b",
+     "text": "Tidak, perlu evaluasi segera"
+    },
+    {
+     "id": "c",
+     "text": "Tunggu besok"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Jangan menunggu hasil foto aplikasi jika bayi perlu evaluasi segera.",
+   "feedback_incorrect": "Belum tepat. Prioritaskan evaluasi tenaga kesehatan.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S04",
+    "S06"
+   ],
+   "timestamp_ms": 32470
+  }
+ ],
+ "cues": 11,
+ "narration_package": "content/videos/narration/VTOP-B05/"
+}

@@ -1,0 +1,162 @@
+{
+ "video_topic_id": "VTOP-C08",
+ "title": "Perjalanan Evaluasi dan Operasi",
+ "module": "Cleft",
+ "duration_ms": 36570,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-C08/VTOP-C08.mp4",
+ "poster_file": "assets/education/videos/VTOP-C08/VTOP-C08.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-C08/VTOP-C08.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-C08.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-C08",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Pertemuan evaluasi",
+   "start_ms": 0,
+   "end_ms": 8239,
+   "narration_start_ms": 2239,
+   "narration_end_ms": 7900,
+   "narration": "Evaluasi awal membantu tim memahami kondisi bayi, kebutuhan keluarga, dan rencana perawatan.",
+   "onscreen_text": "Evaluasi disusun untuk setiap anak.",
+   "visual_direction": "Keluarga hadir di ruang konsultasi dengan tim multidisiplin.",
+   "camera": "Wide establishing shot, pan perlahan antarprofesi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Pemeriksaan dan kesiapan",
+   "start_ms": 8239,
+   "end_ms": 15299,
+   "narration_start_ms": 8540,
+   "narration_end_ms": 14820,
+   "narration": "Tim dapat mempertimbangkan kesehatan umum, pertumbuhan, nutrisi, dan kondisi celah saat merencanakan tindakan.",
+   "onscreen_text": "Kesiapan dinilai secara menyeluruh.",
+   "visual_direction": "Visual dokumen pertumbuhan, pemeriksaan kesehatan, dan catatan minum sebagai elemen diskusi.",
+   "camera": "Camera glide melintasi catatan dan model anatomi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Operasi perbaikan bibir dan langit-langit",
+   "start_ms": 15299,
+   "end_ms": 21119,
+   "narration_start_ms": 15600,
+   "narration_end_ms": 20660,
+   "narration": "Dua operasi yang sering dibahas adalah operasi perbaikan bibir dan operasi perbaikan langit-langit.",
+   "onscreen_text": "Operasi perbaikan bibir (cheiloplasty) dan operasi perbaikan langit-langit (palatoplasty).",
+   "visual_direction": "Animasi model anatomi menunjukkan lokasi perbaikan bibir dan langit-langit dengan garis ilustratif, tanpa detail bedah.",
+   "camera": "Model 3D berputar; kamera close-up pada dua lokasi anatomi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Rencana individual",
+   "start_ms": 21119,
+   "end_ms": 26799,
+   "narration_start_ms": 21419,
+   "narration_end_ms": 26360,
+   "narration": "Waktu, urutan, dan kebutuhan tindakan ditentukan oleh tim berdasarkan kondisi anak.",
+   "onscreen_text": "Rencana tidak sama untuk semua anak.",
+   "visual_direction": "Kalender tanpa tanggal spesifik memperlihatkan rencana yang disesuaikan setiap anak.",
+   "camera": "Camera tilt ke kalender kosong dan kembali ke tim.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Persiapan bertanya",
+   "start_ms": 26799,
+   "end_ms": 36570,
+   "narration_start_ms": 27099,
+   "narration_end_ms": 33360,
+   "narration": "Bunda berhak memahami tujuan tindakan dan meminta penjelasan mengenai persiapan serta perawatan setelahnya.",
+   "onscreen_text": "Siapkan pertanyaan sebelum tindakan.",
+   "visual_direction": "Orang tua mencatat pertanyaan tentang tujuan tindakan, persiapan, risiko, dan tindak lanjut.",
+   "camera": "Close-up notes then two-shot dengan dokter.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-C08-Q1",
+   "video_topic_id": "VTOP-C08",
+   "after_shot": 2,
+   "question": "Apa tujuan evaluasi awal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menentukan kebutuhan dan rencana individual"
+    },
+    {
+     "id": "b",
+     "text": "Menetapkan tanggal operasi yang sama"
+    },
+    {
+     "id": "c",
+     "text": "Mengganti pemeriksaan lanjutan"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_correct": "Tepat sekali! Evaluasi membantu tim memahami kebutuhan setiap bayi.",
+   "feedback_incorrect": "Belum tepat. Rencana disusun dari pemeriksaan dan kondisi individual.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S11",
+    "S12"
+   ],
+   "timestamp_ms": 15170
+  },
+  {
+   "quiz_id": "VTOP-C08-Q2",
+   "video_topic_id": "VTOP-C08",
+   "after_shot": 4,
+   "question": "Apakah jadwal operasi sama untuk semua anak?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ya"
+    },
+    {
+     "id": "b",
+     "text": "Tidak"
+    },
+    {
+     "id": "c",
+     "text": "Selalu usia sama persis"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Jadwal ditentukan oleh tim berdasarkan kondisi dan kesiapan anak.",
+   "feedback_incorrect": "Belum tepat. Rentang pedoman bukan jadwal pribadi.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S11",
+    "S12"
+   ],
+   "timestamp_ms": 26699
+  }
+ ],
+ "cues": 10,
+ "narration_package": "content/videos/narration/VTOP-C08/"
+}

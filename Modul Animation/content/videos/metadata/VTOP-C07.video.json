@@ -1,0 +1,164 @@
+{
+ "video_topic_id": "VTOP-C07",
+ "title": "Mengenali Iritasi dan Masalah pada Alat",
+ "module": "Cleft",
+ "duration_ms": 35490,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-C07/VTOP-C07.mp4",
+ "poster_file": "assets/education/videos/VTOP-C07/VTOP-C07.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-C07/VTOP-C07.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-C07.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-C07",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Mengamati area sekitar alat",
+   "start_ms": 0,
+   "end_ms": 7760,
+   "narration_start_ms": 2139,
+   "narration_end_ms": 7240,
+   "narration": "Kulit di sekitar perangkat perlu diamati sesuai arahan tim karena dapat terjadi iritasi atau luka.",
+   "onscreen_text": "Amati perubahan di sekitar alat.",
+   "visual_direction": "Ilustrasi hidung bayi dan perangkat generik menunjukkan area kulit yang perlu diamati, tanpa prosedur menyentuh alat.",
+   "camera": "Close-up ilustrasi anatomi, camera move lembut.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Perubahan yang perlu disampaikan",
+   "start_ms": 7760,
+   "end_ms": 14560,
+   "narration_start_ms": 8060,
+   "narration_end_ms": 14140,
+   "narration": "Sampaikan kepada tim jika terlihat kemerahan, lecet, luka, perdarahan, atau alat tampak bermasalah.",
+   "onscreen_text": "Laporkan kemerahan, lecet, atau luka.",
+   "visual_direction": "Ilustrasi perubahan kemerahan, lecet, atau luka ditampilkan secara non-grafis.",
+   "camera": "Rack focus dari kulit normal ilustratif ke area tanda iritasi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Jangan memodifikasi sendiri",
+   "start_ms": 14560,
+   "end_ms": 20499,
+   "narration_start_ms": 14860,
+   "narration_end_ms": 20000,
+   "narration": "Jangan memaksa, memotong, merekatkan ulang, atau menyesuaikan alat tanpa instruksi tim.",
+   "onscreen_text": "Jangan ubah alat sendiri.",
+   "visual_direction": "Tangan orang tua berhenti sebelum mengubah posisi alat; visual beralih ke petugas.",
+   "camera": "Close-up tangan berhenti, quick focus shift ke petugas.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Hubungi tim",
+   "start_ms": 20499,
+   "end_ms": 26639,
+   "narration_start_ms": 20799,
+   "narration_end_ms": 26060,
+   "narration": "Gunakan jalur kontak yang sudah diberikan oleh fasilitas dan jelaskan perubahan yang terlihat.",
+   "onscreen_text": "Hubungi fasilitas yang merawat.",
+   "visual_direction": "Orang tua menghubungi fasilitas perawatan melalui kanal yang sudah diberikan.",
+   "camera": "Medium shot telepon; tidak tampilkan nomor fiktif.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Catat perubahan",
+   "start_ms": 26639,
+   "end_ms": 35490,
+   "narration_start_ms": 26939,
+   "narration_end_ms": 32320,
+   "narration": "Catatan membantu tim memahami kapan perubahan mulai terlihat dan bagaimana kondisinya berkembang.",
+   "onscreen_text": "Catat kapan perubahan terlihat.",
+   "visual_direction": "Orang tua menulis waktu dan perubahan untuk disampaikan ketika berkonsultasi.",
+   "camera": "Top-down shot catatan dengan tanggal dan pengingat kontrol.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-C07-Q1",
+   "video_topic_id": "VTOP-C07",
+   "after_shot": 2,
+   "question": "Apa yang perlu dilaporkan kepada tim?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Kemerahan, lecet, luka, atau masalah alat"
+    },
+    {
+     "id": "b",
+     "text": "Warna baju bayi"
+    },
+    {
+     "id": "c",
+     "text": "Jam tidur orang tua"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_correct": "Tepat sekali! Perubahan kulit dan masalah perangkat perlu diinformasikan.",
+   "feedback_incorrect": "Belum tepat. Catat perubahan dan hubungi tim sesuai instruksi.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S17",
+    "S18",
+    "S20"
+   ],
+   "timestamp_ms": 14460
+  },
+  {
+   "quiz_id": "VTOP-C07-Q2",
+   "video_topic_id": "VTOP-C07",
+   "after_shot": 4,
+   "question": "Jika alat terlepas dan tidak dapat digunakan sesuai instruksi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Memaksa memasang"
+    },
+    {
+     "id": "b",
+     "text": "Memodifikasi alat"
+    },
+    {
+     "id": "c",
+     "text": "Menghubungi tim"
+    }
+   ],
+   "correct_option_id": "c",
+   "explanation_correct": "Tepat sekali! Jangan memaksa atau mengubah alat; hubungi tim perawatan.",
+   "feedback_incorrect": "Belum tepat. Jangan memaksa atau memodifikasi perangkat.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S17",
+    "S18",
+    "S20"
+   ],
+   "timestamp_ms": 26410
+  }
+ ],
+ "cues": 10,
+ "narration_package": "content/videos/narration/VTOP-C07/"
+}

@@ -1,0 +1,162 @@
+{
+ "video_topic_id": "VTOP-C09",
+ "title": "Setelah Operasi: Mengikuti Arahan Tim",
+ "module": "Cleft",
+ "duration_ms": 32900,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-C09/VTOP-C09.mp4",
+ "poster_file": "assets/education/videos/VTOP-C09/VTOP-C09.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-C09/VTOP-C09.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-C09.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-C09",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Pulang setelah operasi",
+   "start_ms": 0,
+   "end_ms": 6860,
+   "narration_start_ms": 2200,
+   "narration_end_ms": 6459,
+   "narration": "Setelah operasi, orang tua menerima rencana perawatan khusus dari tim bedah.",
+   "onscreen_text": "Ikuti rencana pulang dari tim.",
+   "visual_direction": "Keluarga menerima dokumen pulang dari tim bedah.",
+   "camera": "Medium shot, kamera mengikuti proses serah terima dokumen.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Instruksi berbeda tiap pasien",
+   "start_ms": 6860,
+   "end_ms": 13780,
+   "narration_start_ms": 7160,
+   "narration_end_ms": 13320,
+   "narration": "Instruksi obat, pemberian minum, perawatan luka, dan kontrol dapat berbeda sesuai tindakan dan kondisi anak.",
+   "onscreen_text": "Instruksi bersifat individual.",
+   "visual_direction": "Dokumen generik ditampilkan dengan bagian obat, makan/minum, luka, dan jadwal kontrol diberi label “sesuai instruksi tim”, tanpa detail dosis atau langkah.",
+   "camera": "Camera track sepanjang dokumen, tidak menampilkan instruksi spesifik.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Jangan memakai tutorial umum",
+   "start_ms": 13780,
+   "end_ms": 19119,
+   "narration_start_ms": 14080,
+   "narration_end_ms": 18560,
+   "narration": "Jangan mengganti instruksi dokter bedah dengan tutorial umum atau pengalaman orang lain.",
+   "onscreen_text": "Instruksi tim menjadi acuan.",
+   "visual_direction": "Ponsel menampilkan video umum yang ditutup; keluarga mengacu pada lembar instruksi fasilitas.",
+   "camera": "Rack focus dari ponsel ke dokumen resmi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Jika ada masalah atau bingung",
+   "start_ms": 19119,
+   "end_ms": 25479,
+   "narration_start_ms": 19419,
+   "narration_end_ms": 24919,
+   "narration": "Jika instruksi belum jelas atau kondisi anak berubah, hubungi tim yang merawat sesuai jalur yang diberikan.",
+   "onscreen_text": "Hubungi tim bila belum jelas.",
+   "visual_direction": "Orang tua membaca informasi kontak fasilitas dan menyiapkan pertanyaan.",
+   "camera": "Close-up kontak fasilitas tanpa nomor fiktif; dolly-in pada keluarga.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Penutup",
+   "start_ms": 25479,
+   "end_ms": 32900,
+   "narration_start_ms": 25779,
+   "narration_end_ms": 29799,
+   "narration": "Simpan instruksi tertulis dan ikuti jadwal tindak lanjut dari tim bedah.",
+   "onscreen_text": "Simpan instruksi dan ikuti kontrol.",
+   "visual_direction": "Keluarga menjalani kontrol sesuai jadwal yang diberikan.",
+   "camera": "Pull-back dari kalender menuju keluarga.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-C09-Q1",
+   "video_topic_id": "VTOP-C09",
+   "after_shot": 2,
+   "question": "Apa acuan utama perawatan setelah operasi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Video umum"
+    },
+    {
+     "id": "b",
+     "text": "Instruksi dokter bedah dan protokol fasilitas"
+    },
+    {
+     "id": "c",
+     "text": "Pengalaman keluarga lain"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Instruksi tim bedah menjadi acuan utama.",
+   "feedback_incorrect": "Belum tepat. Ikuti rencana individual dari tim bedah.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S12",
+    "S20"
+   ],
+   "timestamp_ms": 13670
+  },
+  {
+   "quiz_id": "VTOP-C09-Q2",
+   "video_topic_id": "VTOP-C09",
+   "after_shot": 4,
+   "question": "Jika instruksi pulang belum dipahami?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menebak sendiri"
+    },
+    {
+     "id": "b",
+     "text": "Meminta tim menjelaskan ulang"
+    },
+    {
+     "id": "c",
+     "text": "Menunggu masalah"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Minta penjelasan ulang sebelum pulang.",
+   "feedback_incorrect": "Belum tepat. Pastikan seluruh instruksi dipahami dan kontak bantuan tersedia.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S12",
+    "S20"
+   ],
+   "timestamp_ms": 25270
+  }
+ ],
+ "cues": 9,
+ "narration_package": "content/videos/narration/VTOP-C09/"
+}

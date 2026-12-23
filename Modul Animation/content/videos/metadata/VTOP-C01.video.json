@@ -1,0 +1,229 @@
+{
+ "video_topic_id": "VTOP-C01",
+ "title": "Mengenal Bibir Sumbing dan Jenis-Jenis Celah",
+ "module": "Cleft",
+ "duration_ms": 61820,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-C01/VTOP-C01.mp4",
+ "poster_file": "assets/education/videos/VTOP-C01/VTOP-C01.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-C01/VTOP-C01.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-C01.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-C01",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Pembuka anatomi wajah",
+   "start_ms": 0,
+   "end_ms": 10020,
+   "narration_start_ms": 1980,
+   "narration_end_ms": 9440,
+   "narration": "Celah bibir dan celah langit-langit adalah kondisi bawaan ketika struktur bibir atau langit-langit tidak menyatu sepenuhnya selama perkembangan janin.",
+   "onscreen_text": "Mengenal celah bibir dan langit-langit.",
+   "visual_direction": "Model 3D wajah bayi tampak depan, kemudian lapisan anatomi bibir dan langit-langit divisualisasikan dengan lembut.",
+   "camera": "Wide-to-close orbit di sekitar model wajah; lighting lembut dan bersih.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Memahami struktur",
+   "start_ms": 10020,
+   "end_ms": 13940,
+   "narration_start_ms": 10320,
+   "narration_end_ms": 13540,
+   "narration": "Celah dapat melibatkan bibir, langit-langit, atau keduanya.",
+   "onscreen_text": "Celah dapat mengenai bibir, langit-langit, atau keduanya.",
+   "visual_direction": "Model membandingkan struktur wajah dan rongga mulut yang utuh dengan ilustrasi celah, secara anatomi non-grafis.",
+   "camera": "Camera split comparison lalu dolly ke bagian bibir dan langit-langit.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Bentuk dan lokasi celah",
+   "start_ms": 13940,
+   "end_ms": 18080,
+   "narration_start_ms": 14240,
+   "narration_end_ms": 17540,
+   "narration": "Celah bibir dan langit-langit memiliki beberapa bentuk dan lokasi.",
+   "onscreen_text": "Jenis celah dapat berbeda.",
+   "visual_direction": "Model 3D wajah menampilkan beberapa variasi celah secara terpisah dalam model medis netral.",
+   "camera": "Camera orbit ringan di atas susunan model anatomi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Celah unilateral dan bilateral",
+   "start_ms": 18080,
+   "end_ms": 23819,
+   "narration_start_ms": 18380,
+   "narration_end_ms": 23360,
+   "narration": "Celah unilateral melibatkan satu sisi bibir, sedangkan bilateral melibatkan kedua sisi.",
+   "onscreen_text": "Unilateral: satu sisi. Bilateral: dua sisi.",
+   "visual_direction": "Dua model memperlihatkan celah pada satu sisi dan dua sisi bibir.",
+   "camera": "Split-screen berubah dengan camera dolly ke masing-masing sisi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Celah langit-langit",
+   "start_ms": 23819,
+   "end_ms": 29279,
+   "narration_start_ms": 24119,
+   "narration_end_ms": 28740,
+   "narration": "Celah langit-langit berada pada bagian atap rongga mulut dan tidak selalu terlihat dari luar.",
+   "onscreen_text": "Celah langit-langit dapat tidak tampak dari luar.",
+   "visual_direction": "Model rongga mulut berputar perlahan untuk memperlihatkan celah di langit-langit.",
+   "camera": "Camera tilt dari tampak depan ke tampak dalam rongga mulut.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 6,
+   "purpose": "Kombinasi celah",
+   "start_ms": 29279,
+   "end_ms": 33720,
+   "narration_start_ms": 29580,
+   "narration_end_ms": 33300,
+   "narration": "Sebagian anak memiliki celah bibir dan langit-langit secara bersamaan.",
+   "onscreen_text": "Celah dapat terjadi bersamaan.",
+   "visual_direction": "Model memperlihatkan celah bibir bersama celah langit-langit.",
+   "camera": "Transition morph antara model bibir dan langit-langit; gunakan anatomi akurat.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 7,
+   "purpose": "Penilaian tim",
+   "start_ms": 33720,
+   "end_ms": 39940,
+   "narration_start_ms": 34019,
+   "narration_end_ms": 39559,
+   "narration": "Klasifikasi kondisi bayi ditentukan melalui pemeriksaan tenaga kesehatan, bukan dari gambar umum.",
+   "onscreen_text": "Pastikan jenis celah melalui pemeriksaan.",
+   "visual_direction": "Petugas meninjau anatomi dan menjelaskan kondisi spesifik kepada keluarga.",
+   "camera": "Over-the-shoulder ke model anatomi dan diskusi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 8,
+   "purpose": "Dampak yang mungkin",
+   "start_ms": 39940,
+   "end_ms": 47560,
+   "narration_start_ms": 40240,
+   "narration_end_ms": 47240,
+   "narration": "Kondisi ini dapat memengaruhi proses minum, pendengaran, bicara, dan kesehatan gigi, bergantung pada jenis celah.",
+   "onscreen_text": "Dampak berbeda pada setiap bayi.",
+   "visual_direction": "Animasi jalur minum dan rongga mulut menunjukkan mengapa sebagian bayi dapat mengalami kesulitan minum; tidak semua bayi sama.",
+   "camera": "Camera path mengikuti aliran minum simbolik, lalu cut ke bayi menyusu dengan pendampingan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 9,
+   "purpose": "Tim multidisiplin",
+   "start_ms": 47560,
+   "end_ms": 53540,
+   "narration_start_ms": 47860,
+   "narration_end_ms": 53120,
+   "narration": "Perawatan biasanya melibatkan lebih dari satu profesi dan berlangsung mengikuti kebutuhan anak.",
+   "onscreen_text": "Perawatan melibatkan tim.",
+   "visual_direction": "Dokter anak, bedah plastik, dokter gigi, THT, dan tenaga terkait ditampilkan bekerja sebagai tim.",
+   "camera": "Orbit kamera di meja diskusi tim, cut ke konsultasi keluarga.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 10,
+   "purpose": "Pesan optimis dan realistis",
+   "start_ms": 53540,
+   "end_ms": 61820,
+   "narration_start_ms": 53839,
+   "narration_end_ms": 59019,
+   "narration": "Informasi yang tepat membantu keluarga memahami pilihan perawatan dan berdiskusi dengan tim.",
+   "onscreen_text": "Keluarga tidak harus menjalani ini sendiri.",
+   "visual_direction": "Orang tua menerima penjelasan dan rencana dari tim, bayi berada dalam pelukan.",
+   "camera": "Slow pull-back dengan komposisi hangat, tanpa menyiratkan hasil yang sama untuk semua.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-C01-Q1",
+   "video_topic_id": "VTOP-C01",
+   "after_shot": 7,
+   "question": "Celah langit-langit terjadi pada bagian mana?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Atap rongga mulut"
+    },
+    {
+     "id": "b",
+     "text": "Daun telinga"
+    },
+    {
+     "id": "c",
+     "text": "Telapak kaki"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_correct": "Tepat sekali! Langit-langit adalah bagian atas rongga mulut.",
+   "feedback_incorrect": "Belum tepat. Cleft palate adalah celah pada atap rongga mulut.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S11",
+    "S14",
+    "S15"
+   ],
+   "timestamp_ms": 39840
+  },
+  {
+   "quiz_id": "VTOP-C01-Q2",
+   "video_topic_id": "VTOP-C01",
+   "after_shot": 9,
+   "question": "Apakah semua anak memiliki jenis celah dan kebutuhan sama?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ya"
+    },
+    {
+     "id": "b",
+     "text": "Tidak"
+    },
+    {
+     "id": "c",
+     "text": "Hanya jika terlihat dari luar"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Jenis celah dan kebutuhan perawatan berbeda antar-anak.",
+   "feedback_incorrect": "Belum tepat. Kebutuhan anak dinilai secara individual.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S11",
+    "S14",
+    "S15"
+   ],
+   "timestamp_ms": 53440
+  }
+ ],
+ "cues": 17,
+ "narration_package": "content/videos/narration/VTOP-C01/"
+}

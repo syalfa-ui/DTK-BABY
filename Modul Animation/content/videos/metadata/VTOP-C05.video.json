@@ -1,0 +1,168 @@
+{
+ "video_topic_id": "VTOP-C05",
+ "title": "Mengenal Nasal Stent, NAM, dan Alat Praoperasi",
+ "module": "Cleft",
+ "duration_ms": 40400,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-C05/VTOP-C05.mp4",
+ "poster_file": "assets/education/videos/VTOP-C05/VTOP-C05.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-C05/VTOP-C05.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-C05.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-C05",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Istilah yang mirip, alat berbeda",
+   "start_ms": 0,
+   "end_ms": 10299,
+   "narration_start_ms": 2160,
+   "narration_end_ms": 9820,
+   "narration": "Istilah nasal stent dapat merujuk pada alat yang berbeda. NAM dan retainer pascaoperasi tidak selalu memiliki tujuan yang sama.",
+   "onscreen_text": "Kenali jenis alat dan tujuannya.",
+   "visual_direction": "Tiga model alat ditampilkan dalam kotak display klinis: NAM dengan stent, retainer/conformer pascaoperasi, serta plat/alat lain secara generik.",
+   "camera": "Slow orbit mengitari model alat dengan label terpisah; hindari shot penggunaan pada bayi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "NAM secara umum",
+   "start_ms": 10299,
+   "end_ms": 16740,
+   "narration_start_ms": 10600,
+   "narration_end_ms": 16180,
+   "narration": "Pada NAM, komponen hidung merupakan bagian dari pendekatan praoperasi yang direncanakan oleh tim.",
+   "onscreen_text": "NAM adalah pendekatan praoperasi.",
+   "visual_direction": "Model konsep memperlihatkan plat mulut dan komponen hidung sebagai satu sistem NAM, tanpa instruksi pemasangan.",
+   "camera": "Camera orbit pada model alat di meja klinis; tidak ada tangan melakukan langkah prosedural.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Retainer setelah operasi",
+   "start_ms": 16740,
+   "end_ms": 22080,
+   "narration_start_ms": 17040,
+   "narration_end_ms": 21599,
+   "narration": "Retainer atau conformer dapat digunakan dalam konteks setelah operasi, sesuai keputusan tim.",
+   "onscreen_text": "Retainer dapat memiliki konteks berbeda.",
+   "visual_direction": "Model retainer hidung generik ditampilkan terpisah dari NAM.",
+   "camera": "Dolly-in ke retainer dan transition wipe ke kalender perawatan pascaoperasi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Tidak semua bayi membutuhkan alat yang sama",
+   "start_ms": 22080,
+   "end_ms": 30439,
+   "narration_start_ms": 22380,
+   "narration_end_ms": 30020,
+   "narration": "Jenis alat dan kebutuhan penggunaannya ditentukan oleh kondisi bayi serta protokol fasilitas.",
+   "onscreen_text": "Tidak semua bayi memakai alat yang sama.",
+   "visual_direction": "Tiga kartu anatomi/riwayat berbeda berganti, menunjukkan kebutuhan individual.",
+   "camera": "Camera pan antarprofil ilustratif, kemudian stop pada tim multidisiplin.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Pertanyaan untuk tim",
+   "start_ms": 30439,
+   "end_ms": 40400,
+   "narration_start_ms": 30740,
+   "narration_end_ms": 37300,
+   "narration": "Pastikan nama alat, tujuan, jadwal evaluasi, dan instruksi tertulis dari tim yang merawat.",
+   "onscreen_text": "Tanyakan nama, tujuan, dan instruksi alat.",
+   "visual_direction": "Orang tua menyiapkan pertanyaan “alat apa ini?”, “apa tujuannya?”, “siapa yang mengajarkan perawatan?”.",
+   "camera": "Close-up daftar pertanyaan tertulis, lalu medium shot konsultasi.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-C05-Q1",
+   "video_topic_id": "VTOP-C05",
+   "after_shot": 2,
+   "question": "Apakah NAM dan retainer pascaoperasi selalu sama?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ya"
+    },
+    {
+     "id": "b",
+     "text": "Tidak"
+    },
+    {
+     "id": "c",
+     "text": "Bisa saling menggantikan"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Jenis dan tujuan alat dapat berbeda.",
+   "feedback_incorrect": "Belum tepat. Pastikan nama dan tujuan alat dari tim.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S11",
+    "S16",
+    "S19",
+    "S20",
+    "S21"
+   ],
+   "timestamp_ms": 16530
+  },
+  {
+   "quiz_id": "VTOP-C05-Q2",
+   "video_topic_id": "VTOP-C05",
+   "after_shot": 4,
+   "question": "Apa yang dilakukan sebelum merawat atau menyesuaikan alat?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ikuti video umum"
+    },
+    {
+     "id": "b",
+     "text": "Pastikan jenis alat dan instruksi tim"
+    },
+    {
+     "id": "c",
+     "text": "Mencoba sendiri"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Perawatan mengikuti perangkat dan protokol fasilitas.",
+   "feedback_incorrect": "Belum tepat. Jangan menebak; tanyakan instruksi khusus kepada tim.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S11",
+    "S16",
+    "S19",
+    "S20",
+    "S21"
+   ],
+   "timestamp_ms": 30339
+  }
+ ],
+ "cues": 10,
+ "narration_package": "content/videos/narration/VTOP-C05/"
+}

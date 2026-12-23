@@ -1,0 +1,162 @@
+{
+ "video_topic_id": "VTOP-B08",
+ "title": "Memahami Rapor dan Menyiapkan Kontrol",
+ "module": "Bilirubin",
+ "duration_ms": 39050,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-B08/VTOP-B08.mp4",
+ "poster_file": "assets/education/videos/VTOP-B08/VTOP-B08.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-B08/VTOP-B08.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-B08.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-B08",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Menerima rapor",
+   "start_ms": 0,
+   "end_ms": 8540,
+   "narration_start_ms": 2200,
+   "narration_end_ms": 8119,
+   "narration": "Rapor membantu menyimpan informasi pemeriksaan, tetapi perlu dibaca bersama penjelasan tenaga kesehatan.",
+   "onscreen_text": "Memahami rapor bayi.",
+   "visual_direction": "Orang tua menerima ringkasan pemeriksaan bayi.",
+   "camera": "Medium shot, camera tilt ke dokumen/layar.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Bagian-bagian rapor",
+   "start_ms": 8540,
+   "end_ms": 14820,
+   "narration_start_ms": 8840,
+   "narration_end_ms": 14480,
+   "narration": "Perhatikan tanggal, usia bayi saat pemeriksaan, metode yang digunakan, dan catatan tindak lanjut.",
+   "onscreen_text": "Periksa tanggal, usia, dan metode.",
+   "visual_direction": "Elemen seperti tanggal, metode pemeriksaan, hasil, usia bayi, dan catatan dipisahkan secara grafis; tidak menampilkan angka ambang fiktif.",
+   "camera": "Camera slide melewati bagian dokumen, setiap elemen muncul sesuai urutan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Jangan menafsirkan sendiri",
+   "start_ms": 14820,
+   "end_ms": 21979,
+   "narration_start_ms": 15120,
+   "narration_end_ms": 21419,
+   "narration": "Makna hasil tidak ditentukan dari satu angka saja. Tenaga kesehatan menilainya sesuai usia dan kondisi bayi.",
+   "onscreen_text": "Hasil perlu konteks klinis.",
+   "visual_direction": "Nilai pemeriksaan berada di layar, tenaga kesehatan mengaitkannya dengan usia dalam jam dan kondisi klinis.",
+   "camera": "Over-the-shoulder, lalu focus pull ke diskusi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Menyiapkan kontrol",
+   "start_ms": 21979,
+   "end_ms": 28220,
+   "narration_start_ms": 22279,
+   "narration_end_ms": 27779,
+   "narration": "Siapkan Buku KIA, hasil pemeriksaan, catatan bayi, dan pertanyaan yang ingin Bunda sampaikan.",
+   "onscreen_text": "Siapkan dokumen dan pertanyaan.",
+   "visual_direction": "Kalender kontrol, Buku KIA, daftar pertanyaan, dan catatan menyusu/popok ditata.",
+   "camera": "Top-down dolly sepanjang meja persiapan, objek bergerak alami.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Tindak lanjut",
+   "start_ms": 28220,
+   "end_ms": 39050,
+   "narration_start_ms": 28520,
+   "narration_end_ms": 35839,
+   "narration": "Ikuti jadwal kontrol dan arahan yang diberikan. Hubungi fasilitas bila kondisi bayi berubah atau muncul tanda bahaya.",
+   "onscreen_text": "Ikuti rencana tindak lanjut.",
+   "visual_direction": "Keluarga bertemu petugas untuk membahas langkah berikutnya.",
+   "camera": "Wide shot ruang konsultasi; kamera pull-back.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-B08-Q1",
+   "video_topic_id": "VTOP-B08",
+   "after_shot": 2,
+   "question": "Status sesi aplikasi menunjukkan apa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diagnosis akhir"
+    },
+    {
+     "id": "b",
+     "text": "Keadaan proses pengambilan data"
+    },
+    {
+     "id": "c",
+     "text": "Kadar bilirubin pasti"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Status sesi menjelaskan proses data, bukan diagnosis.",
+   "feedback_incorrect": "Belum tepat. Status sesi tidak sama dengan hasil pemeriksaan klinis.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S02",
+    "S04"
+   ],
+   "timestamp_ms": 14720
+  },
+  {
+   "quiz_id": "VTOP-B08-Q2",
+   "video_topic_id": "VTOP-B08",
+   "after_shot": 4,
+   "question": "Siapa yang menjelaskan hasil klinis dan tindak lanjut?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tenaga kesehatan"
+    },
+    {
+     "id": "b",
+     "text": "Pengguna sendiri"
+    },
+    {
+     "id": "c",
+     "text": "Komentar media sosial"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_correct": "Tepat sekali! Hasil dibaca dalam konteks klinis oleh tenaga kesehatan.",
+   "feedback_incorrect": "Belum tepat. Tanyakan hasil dan langkah berikutnya kepada tim.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S01",
+    "S02",
+    "S04"
+   ],
+   "timestamp_ms": 28119
+  }
+ ],
+ "cues": 10,
+ "narration_package": "content/videos/narration/VTOP-B08/"
+}
