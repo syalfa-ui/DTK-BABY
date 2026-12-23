@@ -1,0 +1,85 @@
+name: bumiliy_education
+description: >-
+  Education Center Bumiliy (DTK-BABY / NewbornCare Assistant): artikel editorial,
+  narasi suara AI dengan sorotan per kata, video animasi 3D dengan subtitle dan
+  kuis interaktif, untuk modul Bilirubin dan Celah Bibir & Langit-langit.
+version: 0.9.0
+publish_to: none
+
+environment:
+  sdk: ^3.13.7
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.6
+  video_player: ^2.14.1
+  audioplayers: ^6.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  # Flutter only bundles files directly inside each listed folder, so every
+  # sub-folder is listed. Access from the host app uses the package prefix,
+  # e.g. 'packages/bumiliy_education/assets/education/catalog/education_catalog.json'.
+  assets:
+    - assets/education/catalog/
+    - assets/education/articles/
+    - assets/education/glossary/
+    - assets/education/illustrations/
+    - assets/education/thumbnails/
+    - assets/education/narration/ART-B01/
+    - assets/education/narration/ART-B02/
+    - assets/education/narration/ART-B03/
+    - assets/education/narration/ART-B04/
+    - assets/education/narration/ART-B05/
+    - assets/education/narration/ART-B06/
+    - assets/education/narration/ART-B07/
+    - assets/education/narration/ART-B08/
+    - assets/education/narration/ART-B09/
+    - assets/education/narration/ART-B10/
+    - assets/education/narration/ART-B12/
+    - assets/education/narration/ART-B13/
+    - assets/education/narration/ART-B14/
+    - assets/education/narration/ART-B15/
+    - assets/education/narration/ART-C01/
+    - assets/education/narration/ART-C02/
+    - assets/education/narration/ART-C03/
+    - assets/education/narration/ART-C04/
+    - assets/education/narration/ART-C05/
+    - assets/education/narration/ART-C07/
+    - assets/education/narration/ART-C08/
+    - assets/education/narration/ART-C09/
+    - assets/education/narration/ART-C10/
+    - assets/education/narration/ART-C11/
+    - assets/education/narration/ART-C12/
+    - assets/education/narration/ART-C13/
+    - assets/education/narration/ART-C14/
+    - assets/education/narration/ART-X03/
+    - assets/education/greetings/GREET-MALAM/
+    - assets/education/greetings/GREET-PAGI/
+    - assets/education/greetings/GREET-SIANG/
+    - assets/education/greetings/GREET-SORE/
+    - assets/education/videos/VTOP-B01/
+    - assets/education/videos/VTOP-B02/
+    - assets/education/videos/VTOP-B03/
+    - assets/education/videos/VTOP-B04/
+    - assets/education/videos/VTOP-B05/
+    - assets/education/videos/VTOP-B06/
+    - assets/education/videos/VTOP-B07/
+    - assets/education/videos/VTOP-B08/
+    - assets/education/videos/VTOP-B09/
+    - assets/education/videos/VTOP-B10/
+    - assets/education/videos/VTOP-C01/
+    - assets/education/videos/VTOP-C02/
+    - assets/education/videos/VTOP-C03/
+    - assets/education/videos/VTOP-C04/
+    - assets/education/videos/VTOP-C05/
+    - assets/education/videos/VTOP-C06/
+    - assets/education/videos/VTOP-C07/
+    - assets/education/videos/VTOP-C08/
+    - assets/education/videos/VTOP-C09/
+    - assets/education/videos/VTOP-C10/
