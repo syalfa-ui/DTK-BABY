@@ -1,0 +1,53 @@
+1
+00:00:02,340 --> 00:00:06,400
+Teknologi smartphone sedang diteliti
+untuk membantu skrining, tetapi foto
+
+2
+00:00:06,420 --> 00:00:09,510
+tidak dapat menggantikan pemeriksaan
+bilirubin klinis.
+
+3
+00:00:09,860 --> 00:00:13,270
+Pencahayaan ruangan dapat memengaruhi
+tampilan warna foto.
+
+4
+00:00:13,540 --> 00:00:17,690
+Dalam alur penelitian, citra dengan
+dan tanpa flash dapat dibandingkan.
+
+5
+00:00:18,140 --> 00:00:21,420
+Sistem pengolahan citra berupaya
+mengurangi pengaruh pencahayaan
+
+6
+00:00:21,440 --> 00:00:23,830
+sebelum karakteristik warna
+dianalisis.
+
+7
+00:00:24,200 --> 00:00:28,370
+Perbandingan individual dari waktu ke
+waktu adalah pendekatan penelitian.
+
+8
+00:00:28,520 --> 00:00:32,540
+Ini bukan pengukuran kadar bilirubin
+yang telah tervalidasi untuk aplikasi
+
+9
+00:00:32,560 --> 00:00:33,050
+ini.
+
+10
+00:00:33,640 --> 00:00:37,080
+Jangan menggunakan foto untuk
+memutuskan bayi aman atau menunda
+
+11
+00:00:37,100 --> 00:00:41,050
+pertolongan. Ikuti pemeriksaan dan
+arahan tenaga kesehatan.
