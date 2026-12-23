@@ -1,0 +1,545 @@
+{
+ "id": "ART-C02",
+ "type": "article",
+ "title": "Jenis-Jenis Celah Bibir dan Langit-Langit",
+ "module": "Cleft",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-ARTICLE-C",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "9274d5695ea0c95a9b00b084e13e5d7031417ffd51f7baf384f8354f75fc8b9d",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "ART-C02.script.txt",
+  "spoken": "ART-C02.spoken.txt",
+  "source": {
+   "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+   "file": "content/articles/ART-C02/ART-C02.json",
+   "sha256": "d078853c550b1743a22ae6ba34dd43e76c298eafb985471e5df394f63aea5fcc",
+   "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "ART-C02.mp3",
+   "bytes": 4715181,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "8e592b0f608232878027bf068b4af01f9caba366d00a8340d41dc4c5b7348ac9"
+  },
+  "wav": {
+   "file": "ART-C02.wav",
+   "bytes": 18854732,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "10a8afc5e8395e4841496f19ffc6f546f3929590fa98b131904296dddeb0ed1b",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "ART-C02.words.json",
+  "pauses": "ART-C02.pauses.json",
+  "paragraphs": "ART-C02.paragraphs.json"
+ },
+ "duration_s": 196.4,
+ "words": 435,
+ "words_per_minute": 132.9,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Paragraf 1",
+   "first_word": 0,
+   "last_word": 30,
+   "start_ms": 180,
+   "end_ms": 14050
+  },
+  {
+   "index": 2,
+   "label": "Paragraf 2",
+   "first_word": 31,
+   "last_word": 59,
+   "start_ms": 14775,
+   "end_ms": 28571
+  },
+  {
+   "index": 3,
+   "label": "Paragraf 3",
+   "first_word": 60,
+   "last_word": 103,
+   "start_ms": 29329,
+   "end_ms": 47912
+  },
+  {
+   "index": 4,
+   "label": "Paragraf 4",
+   "first_word": 104,
+   "last_word": 129,
+   "start_ms": 48577,
+   "end_ms": 58709
+  },
+  {
+   "index": 5,
+   "label": "Paragraf 5",
+   "first_word": 130,
+   "last_word": 173,
+   "start_ms": 59384,
+   "end_ms": 78367
+  },
+  {
+   "index": 6,
+   "label": "Paragraf 6",
+   "first_word": 174,
+   "last_word": 199,
+   "start_ms": 79022,
+   "end_ms": 89780
+  },
+  {
+   "index": 7,
+   "label": "Paragraf 7",
+   "first_word": 200,
+   "last_word": 248,
+   "start_ms": 90472,
+   "end_ms": 111212
+  },
+  {
+   "index": 8,
+   "label": "Paragraf 8",
+   "first_word": 249,
+   "last_word": 294,
+   "start_ms": 112090,
+   "end_ms": 131036
+  },
+  {
+   "index": 9,
+   "label": "Paragraf 9",
+   "first_word": 295,
+   "last_word": 337,
+   "start_ms": 131838,
+   "end_ms": 151079
+  },
+  {
+   "index": 10,
+   "label": "Paragraf 10",
+   "first_word": 338,
+   "last_word": 369,
+   "start_ms": 151764,
+   "end_ms": 168193
+  },
+  {
+   "index": 11,
+   "label": "Paragraf 11",
+   "first_word": 370,
+   "last_word": 391,
+   "start_ms": 168938,
+   "end_ms": 176861
+  },
+  {
+   "index": 12,
+   "label": "Paragraf 12",
+   "first_word": 392,
+   "last_word": 434,
+   "start_ms": 177601,
+   "end_ms": 196053
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.022,
+  "whisper_transcript": "Saat pemeriksaan, dokter mungkin memakai istilah seperti unilateral, komplet, atau submukosa. Istilah -istilah ini menjelaskan jenis celah pada bayi. Memahaminya dapat membantu bunda mengikuti penjelasan tim dan menanyakan hal yang belum jelas. Pedoman Nasional Pelayanan Kedokteran, PNPK, Kementerian Kesehatan membedakan celah berdasarkan bagian yang terkena, jumlah sisi, dan seberapa lengkap celahnya. Jenis celah pada bayi bunda ditentukan oleh dokter berdasarkan pemeriksaan. Celah bibir satu sisi, unilateral. Celah bibir unilateral adalah celah yang terdapat pada satu sisi bibir atas. PNPK membagi celah bibir unilateral menjadi tiga bentuk. Mikroform yaitu bentuk yang sangat ringan. Inkomplet yaitu celah yang tidak memanjang penuh. Komplet yaitu celah yang memanjang penuh. Celah bibir dua sisi, bilateral. Celah bibir bilateral adalah celah yang terdapat pada kedua sisi bibir atas. Celah bilateral juga dapat berupa celah inkomplet atau komplet. Celah langit -langit. Celah langit -langit dapat ditemukan dalam beberapa bentuk. Bersama celah bibir, yaitu celah yang mengenai bibir dan langit -langit sekaligus. Terisolasi, yaitu celah langit -langit tanpa celah bibir. Submukosa, yaitu celah langit -langit yang tertutup selaput lendir, sehingga tidak selalu tampak saat melihat ke dalam mulut. Karena celah submukosa tidak selalu terlihat, dokter dapat menemukannya melalui pemeriksaan yang lebih teliti. Bila bayi sering batuk atau tersedak saat minum, sampaikan kepada tenaga kesehatan. Pelajari lebih lanjut, klasifikasi FO. PNPK juga memakai klasifikasi FO untuk menggolongkan celah langit -langit menjadi empat tingkat, yaitu FO 1 sampai FO 4. Bunda tidak perlu menghafal klasifikasi ini. Bila dokter menyebut FO, diikuti angka, bunda dapat menanyakan bagian mana yang terkena dan apa artinya bagi rencana perawatan bayi. Jenis celah bayi bunda. Gambar di aplikasi bersifat edukatif dan tidak dipakai untuk menentukan jenis celah bayi. Jenis celah ditentukan oleh dokter berdasarkan pemeriksaan. Di profil bayi, bunda dapat mengisi jenis celah sesuai keterangan dokter. Bila belum tahu, pilih belum tahu, dan tanyakan pada kunjungan berikutnya. Mengapa jenis celah penting? Jenis celah memengaruhi beberapa hal dalam perawatan bayi. Pertama, cara minum. Celah bibir terutama memengaruhi pelekatan saat menyusu, sedangkan celah langit -langit menyulitkan bayi menghisap dan meningkatkan risiko aspirasi. Karena itu, bayi dengan celah langit -langit biasanya memerlukan sistem minum khusus. Kedua, rencana operasi. Celah bibir diperbaiki melalui operasi bibir. Celoplasty, sedangkan celah langit -langit diperbaiki melalui operasi langit -langit. Palatoplasty, yang dilakukan pada usia berbeda. Penjelasannya ada di artikel operasi bibir dan operasi langit -langit. Dengan memahami jenis celah bayi, bunda dapat lebih mudah mengikuti alasan dibalik saran tim, baik tentang cara minum maupun tahapan perawatan. Informasi ini bertujuan membantu bunda memahami kesehatan si kecil dan bukan merupakan diagnosis. Jika bunda khawatir dengan kondisi si kecil atau menemukan tanda bahaya, segera hubungi tenaga kesehatan atau kunjungi fasilitas kesehatan terdekat. Jika kondisi bayi tampak darurat, segera cari pertolongan di IGD.",
+  "whisper_beam": 1,
+  "word_timestamps_method": "raw alignment carried through the pause edits",
+  "pause_comma_s": [
+   0.15,
+   0.17,
+   0.15,
+   0.21,
+   0.15,
+   0.18,
+   0.1,
+   0.15,
+   0.15,
+   0.18,
+   0.15,
+   0.15,
+   0.15,
+   0.18,
+   0.16,
+   0.18,
+   0.15,
+   0.21,
+   0.17,
+   0.15,
+   0.15,
+   0.15,
+   0.17,
+   0.15,
+   0.15,
+   0.17,
+   0.18,
+   0.16,
+   0.19,
+   0.2,
+   0.17
+  ],
+  "pause_sentence_s": [
+   0.35,
+   0.39,
+   0.36,
+   0.37,
+   0.43,
+   0.37,
+   0.38,
+   0.37,
+   0.43,
+   0.35,
+   0.39,
+   0.38,
+   0.39,
+   0.35,
+   0.38,
+   0.38,
+   0.36,
+   0.43,
+   0.38,
+   0.39,
+   0.36,
+   0.39,
+   0.35,
+   0.41,
+   0.35,
+   0.37,
+   0.44,
+   0.4
+  ],
+  "pause_paragraph_s": [
+   0.73,
+   0.69,
+   0.63,
+   0.68,
+   0.68,
+   0.62,
+   0.74,
+   0.66,
+   0.68,
+   0.67,
+   0.65
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 30,
+   "onset_err_ms_max": 93,
+   "first_word_vs_sound_ms": 50,
+   "last_word_vs_sound_ms": -247,
+   "fa_vs_whisper_start_ms_median": 47,
+   "low_score_words": [
+    {
+     "i": 7,
+     "text": "\"unilateral\",",
+     "start_ms": 3270,
+     "end_ms": 3930,
+     "score": 0.47
+    },
+    {
+     "i": 77,
+     "text": "PNPK",
+     "start_ms": 36501,
+     "end_ms": 37081,
+     "score": 0.238
+    },
+    {
+     "i": 81,
+     "text": "unilateral",
+     "start_ms": 38201,
+     "end_ms": 38761,
+     "score": 0.468
+    },
+    {
+     "i": 85,
+     "text": "Microform,",
+     "start_ms": 40050,
+     "end_ms": 40690,
+     "score": 0.112
+    },
+    {
+     "i": 92,
+     "text": "yaitu",
+     "start_ms": 43497,
+     "end_ms": 43817,
+     "score": 0.254
+    },
+    {
+     "i": 99,
+     "text": "yaitu",
+     "start_ms": 46312,
+     "end_ms": 46672,
+     "score": 0.369
+    },
+    {
+     "i": 108,
+     "text": "(bilateral).",
+     "start_ms": 50017,
+     "end_ms": 50617,
+     "score": 0.465
+    },
+    {
+     "i": 113,
+     "text": "celah",
+     "start_ms": 52574,
+     "end_ms": 52794,
+     "score": 0.28
+    },
+    {
+     "i": 174,
+     "text": "Karena",
+     "start_ms": 79022,
+     "end_ms": 79242,
+     "score": 0.246
+    },
+    {
+     "i": 205,
+     "text": "PNPK",
+     "start_ms": 93162,
+     "end_ms": 93662,
+     "score": 0.225
+    },
+    {
+     "i": 217,
+     "text": "yaitu",
+     "start_ms": 98515,
+     "end_ms": 98835,
+     "score": 0.192
+    },
+    {
+     "i": 221,
+     "text": "Veau",
+     "start_ms": 99835,
+     "end_ms": 99875,
+     "score": 0.075
+    },
+    {
+     "i": 232,
+     "text": "\"Veau\"",
+     "start_ms": 104715,
+     "end_ms": 104775,
+     "score": 0.04
+    },
+    {
+     "i": 248,
+     "text": "bayi.",
+     "start_ms": 111012,
+     "end_ms": 111212,
+     "score": 0.404
+    },
+    {
+     "i": 265,
+     "text": "bayi.",
+     "start_ms": 118118,
+     "end_ms": 118298,
+     "score": 0.48
+    },
+    {
+     "i": 273,
+     "text": "Di",
+     "start_ms": 122474,
+     "end_ms": 122554,
+     "score": 0.425
+    },
+    {
+     "i": 290,
+     "text": "dan",
+     "start_ms": 129156,
+     "end_ms": 129276,
+     "score": 0.203
+    },
+    {
+     "i": 337,
+     "text": "khusus.",
+     "start_ms": 150719,
+     "end_ms": 151079,
+     "score": 0.186
+    },
+    {
+     "i": 347,
+     "text": "(cheiloplasty),",
+     "start_ms": 156694,
+     "end_ms": 157254,
+     "score": 0.111
+    },
+    {
+     "i": 355,
+     "text": "(palatoplasty),",
+     "start_ms": 161287,
+     "end_ms": 161967,
+     "score": 0.443
+    },
+    {
+     "i": 366,
+     "text": "Bibir",
+     "start_ms": 166573,
+     "end_ms": 166853,
+     "score": 0.468
+    },
+    {
+     "i": 374,
+     "text": "bayi,",
+     "start_ms": 170358,
+     "end_ms": 170558,
+     "score": 0.183
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.9,
+   "sim_sample_B": 0.877,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "ART-C02",
+    "paragraf": 1,
+    "kata": 31,
+    "durasi_bicara_s": 13.87,
+    "kata_per_menit_tanpa_jeda_paragraf": 134.1,
+    "f0_median_hz": 242.6,
+    "f0_sd_semitone": 3.31,
+    "sim_sampelC": 0.878,
+    "sim_sampelB": 0.855
+   },
+   {
+    "audio": "ART-C02",
+    "paragraf": 2,
+    "kata": 29,
+    "durasi_bicara_s": 13.8,
+    "kata_per_menit_tanpa_jeda_paragraf": 126.1,
+    "f0_median_hz": 222.5,
+    "f0_sd_semitone": 3.65,
+    "sim_sampelC": 0.863,
+    "sim_sampelB": 0.85
+   },
+   {
+    "audio": "ART-C02",
+    "paragraf": 3,
+    "kata": 44,
+    "durasi_bicara_s": 18.58,
+    "kata_per_menit_tanpa_jeda_paragraf": 142.1,
+    "f0_median_hz": 245.4,
+    "f0_sd_semitone": 3.66,
+    "sim_sampelC": 0.873,
+    "sim_sampelB": 0.852
+   },
+   {
+    "audio": "ART-C02",
+    "paragraf": 4,
+    "kata": 26,
+    "durasi_bicara_s": 10.13,
+    "kata_per_menit_tanpa_jeda_paragraf": 154.0,
+    "f0_median_hz": 235.7,
+    "f0_sd_semitone": 3.02,
+    "sim_sampelC": 0.815,
+    "sim_sampelB": 0.786
+   },
+   {
+    "audio": "ART-C02",
+    "paragraf": 5,
+    "kata": 44,
+    "durasi_bicara_s": 18.98,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.1,
+    "f0_median_hz": 234.3,
+    "f0_sd_semitone": 3.37,
+    "sim_sampelC": 0.851,
+    "sim_sampelB": 0.821
+   },
+   {
+    "audio": "ART-C02",
+    "paragraf": 6,
+    "kata": 26,
+    "durasi_bicara_s": 10.76,
+    "kata_per_menit_tanpa_jeda_paragraf": 145.0,
+    "f0_median_hz": 233.7,
+    "f0_sd_semitone": 3.01,
+    "sim_sampelC": 0.858,
+    "sim_sampelB": 0.839
+   },
+   {
+    "audio": "ART-C02",
+    "paragraf": 7,
+    "kata": 49,
+    "durasi_bicara_s": 20.74,
+    "kata_per_menit_tanpa_jeda_paragraf": 141.8,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.47,
+    "sim_sampelC": 0.89,
+    "sim_sampelB": 0.868
+   },
+   {
+    "audio": "ART-C02",
+    "paragraf": 8,
+    "kata": 46,
+    "durasi_bicara_s": 18.95,
+    "kata_per_menit_tanpa_jeda_paragraf": 145.7,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.45,
+    "sim_sampelC": 0.88,
+    "sim_sampelB": 0.855
+   },
+   {
+    "audio": "ART-C02",
+    "paragraf": 9,
+    "kata": 43,
+    "durasi_bicara_s": 19.24,
+    "kata_per_menit_tanpa_jeda_paragraf": 134.1,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.58,
+    "sim_sampelC": 0.889,
+    "sim_sampelB": 0.871
+   },
+   {
+    "audio": "ART-C02",
+    "paragraf": 10,
+    "kata": 32,
+    "durasi_bicara_s": 16.43,
+    "kata_per_menit_tanpa_jeda_paragraf": 116.9,
+    "f0_median_hz": 229.0,
+    "f0_sd_semitone": 3.46,
+    "sim_sampelC": 0.864,
+    "sim_sampelB": 0.836
+   },
+   {
+    "audio": "ART-C02",
+    "paragraf": 11,
+    "kata": 22,
+    "durasi_bicara_s": 7.92,
+    "kata_per_menit_tanpa_jeda_paragraf": 166.6,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 2.84,
+    "sim_sampelC": 0.86,
+    "sim_sampelB": 0.833
+   },
+   {
+    "audio": "ART-C02",
+    "paragraf": 12,
+    "kata": 43,
+    "durasi_bicara_s": 18.45,
+    "kata_per_menit_tanpa_jeda_paragraf": 139.8,
+    "f0_median_hz": 230.3,
+    "f0_sd_semitone": 3.3,
+    "sim_sampelC": 0.894,
+    "sim_sampelB": 0.877
+   }
+  ]
+ },
+ "produced_at": "2026-12-23T00:27:59+00:00",
+ "gen_seconds": 542.1,
+ "chunk_history": []
+}
