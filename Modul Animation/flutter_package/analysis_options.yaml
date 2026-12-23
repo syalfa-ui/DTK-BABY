@@ -1,0 +1,5 @@
+# The package keeps the analyzer's default diagnostics. It does not include a lint
+# set of its own, so it adds no lint findings to the host app's `flutter analyze`.
+analyzer:
+  exclude:
+    - build/**
