@@ -1,0 +1,219 @@
+{
+ "id": "VTOP-C06",
+ "type": "video",
+ "title": "Memahami Perawatan Nasal Stent sesuai Jenis Alat",
+ "module": "Cleft",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW · PUBLICATION RESTRICTED_PROTOCOL_GATED (keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi)",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-C06.script.txt",
+  "spoken": "VTOP-C06.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (narasi per shot, disunting ringan untuk tuturan lisan \"Bunda\")"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-C06.mp3",
+   "bytes": 695853,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "074c9f313c563c3c1ce0e63c6c0f2aa9e7a5412e6418d356519efa0b3fe67b5c"
+  },
+  "wav": {
+   "file": "VTOP-C06.wav",
+   "bytes": 2778284,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "b829c57c7f50a276e2030c9748b9da826d9adeaf6fca2f6e7fa4b22a51cf52ba",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-C06.words.json",
+  "pauses": "VTOP-C06.pauses.json",
+  "paragraphs": "VTOP-C06.paragraphs.json"
+ },
+ "duration_s": 28.94,
+ "words": 65,
+ "words_per_minute": 134.8,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Perawatan tergantung jenis alat",
+   "first_word": 0,
+   "last_word": 14,
+   "start_ms": 760,
+   "end_ms": 7140
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Instruksi dari fasilitas",
+   "first_word": 15,
+   "last_word": 26,
+   "start_ms": 7980,
+   "end_ms": 12580
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Jangan meniru panduan umum",
+   "first_word": 27,
+   "last_word": 38,
+   "start_ms": 13360,
+   "end_ms": 18140
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Bila instruksi belum jelas",
+   "first_word": 39,
+   "last_word": 52,
+   "start_ms": 19020,
+   "end_ms": 23860
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Penutup",
+   "first_word": 53,
+   "last_word": 64,
+   "start_ms": 24680,
+   "end_ms": 28720
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.015,
+  "whisper_transcript": "Perawatan harian nasal stand tidak dapat disamaratakan, karena jenis alat dan instruksi fasilitas dapat berbeda. Mintalah demonstrasi dan instruksi tertulis dari tim yang memasang atau memantau alat. Jangan mengubah cara perawatan hanya berdasarkan video umum atau pengalaman keluarga lain. Jika ada bagian yang belum jelas, tanyakan kepada tim sebelum mencoba merawat alat sendiri. Gunakan panduan khusus dari tim yang mengetahui jenis alat dan kondisi bayi.",
+  "pause_comma_s": [
+   0.17,
+   0.17
+  ],
+  "pause_sentence_s": [],
+  "pause_paragraph_s": [
+   0.67,
+   0.71,
+   0.71,
+   0.66
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 70,
+   "onset_err_ms_max": 100,
+   "first_word_vs_sound_ms": -10,
+   "last_word_vs_sound_ms": -130,
+   "fa_vs_whisper_start_ms_median": 90,
+   "low_score_words": [
+    {
+     "i": 3,
+     "text": "stent",
+     "start_ms": 2060,
+     "end_ms": 2280,
+     "score": 0.119
+    },
+    {
+     "i": 23,
+     "text": "memasang",
+     "start_ms": 11080,
+     "end_ms": 11520,
+     "score": 0.492
+    },
+    {
+     "i": 33,
+     "text": "video",
+     "start_ms": 15900,
+     "end_ms": 16160,
+     "score": 0.143
+    },
+    {
+     "i": 64,
+     "text": "bayi.",
+     "start_ms": 28560,
+     "end_ms": 28720,
+     "score": 0.209
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.906,
+   "sim_sample_B": 0.909,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-C06",
+    "paragraf": 1,
+    "kata": 15,
+    "durasi_bicara_s": 6.38,
+    "kata_per_menit_tanpa_jeda_paragraf": 141.1,
+    "f0_median_hz": 257.0,
+    "f0_sd_semitone": 3.77,
+    "sim_sampelC": 0.859,
+    "sim_sampelB": 0.854
+   },
+   {
+    "audio": "VTOP-C06",
+    "paragraf": 2,
+    "kata": 12,
+    "durasi_bicara_s": 4.6,
+    "kata_per_menit_tanpa_jeda_paragraf": 156.5,
+    "f0_median_hz": 238.4,
+    "f0_sd_semitone": 3.17,
+    "sim_sampelC": 0.829,
+    "sim_sampelB": 0.839
+   },
+   {
+    "audio": "VTOP-C06",
+    "paragraf": 3,
+    "kata": 12,
+    "durasi_bicara_s": 4.78,
+    "kata_per_menit_tanpa_jeda_paragraf": 150.6,
+    "f0_median_hz": 223.7,
+    "f0_sd_semitone": 2.75,
+    "sim_sampelC": 0.805,
+    "sim_sampelB": 0.8
+   },
+   {
+    "audio": "VTOP-C06",
+    "paragraf": 4,
+    "kata": 14,
+    "durasi_bicara_s": 4.84,
+    "kata_per_menit_tanpa_jeda_paragraf": 173.6,
+    "f0_median_hz": 237.0,
+    "f0_sd_semitone": 3.0,
+    "sim_sampelC": 0.853,
+    "sim_sampelB": 0.854
+   },
+   {
+    "audio": "VTOP-C06",
+    "paragraf": 5,
+    "kata": 12,
+    "durasi_bicara_s": 4.04,
+    "kata_per_menit_tanpa_jeda_paragraf": 178.2,
+    "f0_median_hz": 239.8,
+    "f0_sd_semitone": 3.44,
+    "sim_sampelC": 0.805,
+    "sim_sampelB": 0.809
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T16:59:08+00:00",
+ "gen_seconds": 464.5,
+ "chunk_history": []
+}

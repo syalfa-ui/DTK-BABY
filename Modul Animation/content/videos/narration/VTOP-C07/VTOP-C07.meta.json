@@ -1,0 +1,220 @@
+{
+ "id": "VTOP-C07",
+ "type": "video",
+ "title": "Mengenali Iritasi dan Masalah pada Alat",
+ "module": "Cleft",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW · PUBLICATION RESTRICTED_PROTOCOL_GATED (keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi)",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-C07.script.txt",
+  "spoken": "VTOP-C07.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (narasi per shot, disunting ringan untuk tuturan lisan \"Bunda\")"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-C07.mp3",
+   "bytes": 747693,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "043c439921627445f8fda05ccb1897ba0a5763a54155631308a5ad32044543ed"
+  },
+  "wav": {
+   "file": "VTOP-C07.wav",
+   "bytes": 2984876,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "f13b843529bef882bf68564b6d6db7f49000bb645d44353da3c8ec6d416a9bcb",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-C07.words.json",
+  "pauses": "VTOP-C07.pauses.json",
+  "paragraphs": "VTOP-C07.paragraphs.json"
+ },
+ "duration_s": 31.09,
+ "words": 64,
+ "words_per_minute": 123.5,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Mengamati area sekitar alat",
+   "first_word": 0,
+   "last_word": 14,
+   "start_ms": 740,
+   "end_ms": 5840
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Perubahan yang perlu disampaikan",
+   "first_word": 15,
+   "last_word": 27,
+   "start_ms": 6660,
+   "end_ms": 12740
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Jangan memodifikasi sendiri",
+   "first_word": 28,
+   "last_word": 38,
+   "start_ms": 13460,
+   "end_ms": 18600
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Hubungi tim",
+   "first_word": 39,
+   "last_word": 51,
+   "start_ms": 19400,
+   "end_ms": 24660
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Catat perubahan",
+   "first_word": 52,
+   "last_word": 63,
+   "start_ms": 25540,
+   "end_ms": 30920
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.016,
+  "whisper_transcript": "Kulit di sekitar alat perlu diamati sesuai arahan tim, karena dapat terjadi iritasi atau luka. Sampaikan kepada tim bila terlihat kemerahan, lecet, luka, perdarahan, atau alat tampak bermasalah. Jangan memaksa, memotong, merekatkan ulang, atau menyesuaikan alat tanpa instruksi tim. Gunakan jalur kontak yang sudah diberikan oleh fasilitas, lalu jelaskan perubahan yang terlihat. Gak catatan membantu tim memahami kapan perubahan mulai terlihat. Dan bagaimana kondisinya berkembang.",
+  "pause_comma_s": [
+   0.19,
+   0.17,
+   0.15,
+   0.15,
+   0.15,
+   0.15,
+   0.15,
+   0.15,
+   0.17
+  ],
+  "pause_sentence_s": [],
+  "pause_paragraph_s": [
+   0.64,
+   0.61,
+   0.64,
+   0.63
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 45,
+   "onset_err_ms_max": 270,
+   "first_word_vs_sound_ms": 20,
+   "last_word_vs_sound_ms": -80,
+   "fa_vs_whisper_start_ms_median": 80,
+   "low_score_words": [
+    {
+     "i": 0,
+     "text": "Kulit",
+     "start_ms": 740,
+     "end_ms": 980,
+     "score": 0.379
+    },
+    {
+     "i": 54,
+     "text": "tim",
+     "start_ms": 26480,
+     "end_ms": 26580,
+     "score": 0.178
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.891,
+   "sim_sample_B": 0.888,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-C07",
+    "paragraf": 1,
+    "kata": 15,
+    "durasi_bicara_s": 5.1,
+    "kata_per_menit_tanpa_jeda_paragraf": 176.5,
+    "f0_median_hz": 241.2,
+    "f0_sd_semitone": 3.53,
+    "sim_sampelC": 0.843,
+    "sim_sampelB": 0.842
+   },
+   {
+    "audio": "VTOP-C07",
+    "paragraf": 2,
+    "kata": 13,
+    "durasi_bicara_s": 6.08,
+    "kata_per_menit_tanpa_jeda_paragraf": 128.3,
+    "f0_median_hz": 226.3,
+    "f0_sd_semitone": 3.79,
+    "sim_sampelC": 0.824,
+    "sim_sampelB": 0.819
+   },
+   {
+    "audio": "VTOP-C07",
+    "paragraf": 3,
+    "kata": 11,
+    "durasi_bicara_s": 5.14,
+    "kata_per_menit_tanpa_jeda_paragraf": 128.4,
+    "f0_median_hz": 244.7,
+    "f0_sd_semitone": 2.85,
+    "sim_sampelC": 0.807,
+    "sim_sampelB": 0.81
+   },
+   {
+    "audio": "VTOP-C07",
+    "paragraf": 4,
+    "kata": 13,
+    "durasi_bicara_s": 5.26,
+    "kata_per_menit_tanpa_jeda_paragraf": 148.3,
+    "f0_median_hz": 237.0,
+    "f0_sd_semitone": 3.15,
+    "sim_sampelC": 0.815,
+    "sim_sampelB": 0.803
+   },
+   {
+    "audio": "VTOP-C07",
+    "paragraf": 5,
+    "kata": 12,
+    "durasi_bicara_s": 5.38,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.8,
+    "f0_median_hz": 231.6,
+    "f0_sd_semitone": 3.2,
+    "sim_sampelC": 0.822,
+    "sim_sampelB": 0.826
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T18:20:26+00:00",
+ "gen_seconds": 114.5,
+ "chunk_history": [
+  {
+   "chunk": 5,
+   "replaced_at": "20261222172005",
+   "old_spoken_text": "catatan membantu tim memahami kapan perubahan mulai terlihat dan bagaimana kondisinya berkembang.",
+   "old_file": "replaced/20261222172005_VTOP-C07.BUMILIY-VOICE-VIDEO-B.chunk05.wav",
+   "reason": "QA paragraf: transkrip Whisper menunjukkan kata terlewat/terdistorsi; dibuat ulang jalur tunggal seed 42"
+  }
+ ]
+}

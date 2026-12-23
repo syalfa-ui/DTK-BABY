@@ -1,0 +1,233 @@
+{
+ "id": "VTOP-C08",
+ "type": "video",
+ "title": "Perjalanan Evaluasi dan Operasi",
+ "module": "Cleft",
+ "batch": "batch03",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-C08.script.txt",
+  "spoken": "VTOP-C08.spoken.txt",
+  "source": {
+   "document": "Storyboard perbaikan PIC 22 Des 2026 (keputusan 5A/5B) di atas DTK_BABY Education Package v1.3",
+   "file": "content/videos/storyboard_fixes_20261222.json",
+   "sha256": "f22443d0a6dc6221322b518074e74a5d66273ae3fe023011a4269c2af8df7e50",
+   "field": "<VTOP>[].voiceover_seed (narasi per shot)",
+   "upstream": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   }
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-C08.mp3",
+   "bytes": 773613,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "943506c2a78b7afc6f156070488bc6fd3078adcd6dfb02688a07e8ccf12a053a"
+  },
+  "wav": {
+   "file": "VTOP-C08.wav",
+   "bytes": 3088556,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "9711e3c54abbf0e75934c7aa13074e1fa20941aef3ac18feb0464a32a039ffae",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-C08.words.json",
+  "pauses": "VTOP-C08.pauses.json",
+  "paragraphs": "VTOP-C08.paragraphs.json"
+ },
+ "duration_s": 32.17,
+ "words": 62,
+ "words_per_minute": 115.6,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Pertemuan evaluasi",
+   "first_word": 0,
+   "last_word": 11,
+   "start_ms": 840,
+   "end_ms": 6500
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Pemeriksaan dan kesiapan",
+   "first_word": 12,
+   "last_word": 24,
+   "start_ms": 7140,
+   "end_ms": 13420
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Operasi perbaikan bibir dan langit-langit",
+   "first_word": 25,
+   "last_word": 37,
+   "start_ms": 14200,
+   "end_ms": 19260
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Rencana individual",
+   "first_word": 38,
+   "last_word": 48,
+   "start_ms": 20020,
+   "end_ms": 24960
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Persiapan bertanya",
+   "first_word": 49,
+   "last_word": 61,
+   "start_ms": 25700,
+   "end_ms": 31960
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.0,
+  "whisper_transcript": "Evaluasi awal membantu tim memahami kondisi bayi, kebutuhan keluarga, dan rencana perawatan. Tim dapat mempertimbangkan kesehatan umum, pertumbuhan, nutrisi dan kondisi celah saat merencanakan tindakan. Dua operasi yang sering dibahas adalah operasi perbaikan bibir dan operasi perbaikan langit -langit. Waktu, urutan, dan kebutuhan tindakan ditentukan oleh tim berdasarkan kondisi anak. Bunda berhak memahami tujuan tindakan dan meminta penjelasan mengenai persiapan. Serta perawatan setelahnya.",
+  "pause_comma_s": [
+   0.17,
+   0.15,
+   0.16,
+   0.15,
+   0.0,
+   0.15,
+   0.15
+  ],
+  "pause_sentence_s": [],
+  "pause_paragraph_s": [
+   0.59,
+   0.64,
+   0.72,
+   0.67
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [
+   "nutrisi,"
+  ],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 50,
+   "onset_err_ms_max": 70,
+   "first_word_vs_sound_ms": 30,
+   "last_word_vs_sound_ms": -120,
+   "fa_vs_whisper_start_ms_median": 100,
+   "low_score_words": [
+    {
+     "i": 6,
+     "text": "bayi,",
+     "start_ms": 3440,
+     "end_ms": 3620,
+     "score": 0.091
+    },
+    {
+     "i": 50,
+     "text": "berhak",
+     "start_ms": 26080,
+     "end_ms": 26320,
+     "score": 0.414
+    },
+    {
+     "i": 56,
+     "text": "penjelasan",
+     "start_ms": 28760,
+     "end_ms": 29220,
+     "score": 0.296
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.902,
+   "sim_sample_B": 0.903,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-C08",
+    "paragraf": 1,
+    "kata": 12,
+    "durasi_bicara_s": 5.66,
+    "kata_per_menit_tanpa_jeda_paragraf": 127.2,
+    "f0_median_hz": 245.4,
+    "f0_sd_semitone": 4.13,
+    "sim_sampelC": 0.845,
+    "sim_sampelB": 0.846
+   },
+   {
+    "audio": "VTOP-C08",
+    "paragraf": 2,
+    "kata": 13,
+    "durasi_bicara_s": 6.28,
+    "kata_per_menit_tanpa_jeda_paragraf": 124.2,
+    "f0_median_hz": 239.8,
+    "f0_sd_semitone": 3.58,
+    "sim_sampelC": 0.862,
+    "sim_sampelB": 0.866
+   },
+   {
+    "audio": "VTOP-C08",
+    "paragraf": 3,
+    "kata": 13,
+    "durasi_bicara_s": 5.06,
+    "kata_per_menit_tanpa_jeda_paragraf": 154.2,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 3.0,
+    "sim_sampelC": 0.835,
+    "sim_sampelB": 0.841
+   },
+   {
+    "audio": "VTOP-C08",
+    "paragraf": 4,
+    "kata": 11,
+    "durasi_bicara_s": 4.94,
+    "kata_per_menit_tanpa_jeda_paragraf": 133.6,
+    "f0_median_hz": 246.8,
+    "f0_sd_semitone": 3.44,
+    "sim_sampelC": 0.836,
+    "sim_sampelB": 0.828
+   },
+   {
+    "audio": "VTOP-C08",
+    "paragraf": 5,
+    "kata": 13,
+    "durasi_bicara_s": 6.26,
+    "kata_per_menit_tanpa_jeda_paragraf": 124.6,
+    "f0_median_hz": 234.3,
+    "f0_sd_semitone": 3.91,
+    "sim_sampelC": 0.864,
+    "sim_sampelB": 0.862
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T09:53:55+00:00",
+ "gen_seconds": 563.9,
+ "chunk_history": [
+  {
+   "chunk": 3,
+   "replaced_at": "20261222164809",
+   "old_spoken_text": "Cheiloplasty adalah operasi perbaikan bibir; palatoplasty adalah operasi perbaikan langit-langit.",
+   "old_file": "replaced/20261222164809_VTOP-C08.BUMILIY-VOICE-VIDEO-B.chunk03.wav",
+   "reason": "PIC 22 Des 2026 (keputusan 5B): istilah Cheiloplasty/palatoplasty diganti bahasa orang tua (operasi perbaikan bibir/langit-langit)"
+  }
+ ]
+}

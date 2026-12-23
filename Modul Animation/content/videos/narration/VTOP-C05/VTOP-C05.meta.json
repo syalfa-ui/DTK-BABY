@@ -1,0 +1,232 @@
+{
+ "id": "VTOP-C05",
+ "type": "video",
+ "title": "Mengenal Nasal Stent, NAM, dan Alat Praoperasi",
+ "module": "Cleft",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW · PUBLICATION RESTRICTED_PROTOCOL_GATED (keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi)",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-C05.script.txt",
+  "spoken": "VTOP-C05.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (narasi per shot, disunting ringan untuk tuturan lisan \"Bunda\")"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-C05.mp3",
+   "bytes": 865773,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "9808fa0d6f8d02ceb22368c1558a19777263280e4eb357a03aa5bbe2a603a50d"
+  },
+  "wav": {
+   "file": "VTOP-C05.wav",
+   "bytes": 3456332,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "c04cf07894e6131c26264b4310b17ed3d2abb898ac3af457dbce5277f8772df8",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-C05.words.json",
+  "pauses": "VTOP-C05.pauses.json",
+  "paragraphs": "VTOP-C05.paragraphs.json"
+ },
+ "duration_s": 36.0,
+ "words": 78,
+ "words_per_minute": 130.0,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Istilah yang mirip, alat berbeda",
+   "first_word": 0,
+   "last_word": 19,
+   "start_ms": 760,
+   "end_ms": 8420
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — NAM secara umum",
+   "first_word": 20,
+   "last_word": 33,
+   "start_ms": 9200,
+   "end_ms": 14780
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Retainer setelah operasi",
+   "first_word": 34,
+   "last_word": 43,
+   "start_ms": 15640,
+   "end_ms": 20200
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Tidak semua bayi membutuhkan alat yang sama",
+   "first_word": 44,
+   "last_word": 62,
+   "start_ms": 20980,
+   "end_ms": 28620
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Pertanyaan untuk tim",
+   "first_word": 63,
+   "last_word": 77,
+   "start_ms": 29340,
+   "end_ms": 35900
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.012,
+  "whisper_transcript": "Istilah nasal stand dapat merujuk pada alat yang berbeda. NAM dan retainer setelah operasi tidak selalu memiliki tujuan yang sama. Pada NAM, bagian hidung merupakan bagian dari pendekatan sebelum operasi yang direncanakan oleh tim. Retainer atau conformer dapat digunakan setelah operasi, sesuai keputusan tim. Jenis alat dan kebutuhan pemakaiannya ditentukan oleh kondisi bayi serta protokol fasilitas. Tidak semua bayi memakai alat yang sama. Pastikan Bunda mengetahui nama alat, tujuannya, jadwal evaluasi, dan instruksi tertulis dari tim yang merawat.",
+  "pause_comma_s": [
+   0.15,
+   0.17,
+   0.16,
+   0.15,
+   0.15
+  ],
+  "pause_sentence_s": [
+   0.4,
+   0.41
+  ],
+  "pause_paragraph_s": [
+   0.7,
+   0.72,
+   0.59,
+   0.66
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 40,
+   "onset_err_ms_max": 100,
+   "first_word_vs_sound_ms": 30,
+   "last_word_vs_sound_ms": -20,
+   "fa_vs_whisper_start_ms_median": 80,
+   "low_score_words": [
+    {
+     "i": 2,
+     "text": "stent",
+     "start_ms": 1560,
+     "end_ms": 1800,
+     "score": 0.167
+    },
+    {
+     "i": 9,
+     "text": "NAM",
+     "start_ms": 4280,
+     "end_ms": 4720,
+     "score": 0.344
+    },
+    {
+     "i": 11,
+     "text": "retainer",
+     "start_ms": 5020,
+     "end_ms": 5460,
+     "score": 0.379
+    },
+    {
+     "i": 23,
+     "text": "hidung",
+     "start_ms": 10620,
+     "end_ms": 10860,
+     "score": 0.024
+    },
+    {
+     "i": 36,
+     "text": "conformer",
+     "start_ms": 16480,
+     "end_ms": 16960,
+     "score": 0.326
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.897,
+   "sim_sample_B": 0.894,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-C05",
+    "paragraf": 1,
+    "kata": 20,
+    "durasi_bicara_s": 7.66,
+    "kata_per_menit_tanpa_jeda_paragraf": 156.7,
+    "f0_median_hz": 231.0,
+    "f0_sd_semitone": 3.41,
+    "sim_sampelC": 0.858,
+    "sim_sampelB": 0.855
+   },
+   {
+    "audio": "VTOP-C05",
+    "paragraf": 2,
+    "kata": 14,
+    "durasi_bicara_s": 5.58,
+    "kata_per_menit_tanpa_jeda_paragraf": 150.5,
+    "f0_median_hz": 218.6,
+    "f0_sd_semitone": 3.51,
+    "sim_sampelC": 0.853,
+    "sim_sampelB": 0.848
+   },
+   {
+    "audio": "VTOP-C05",
+    "paragraf": 3,
+    "kata": 10,
+    "durasi_bicara_s": 4.56,
+    "kata_per_menit_tanpa_jeda_paragraf": 131.6,
+    "f0_median_hz": 244.0,
+    "f0_sd_semitone": 3.6,
+    "sim_sampelC": 0.846,
+    "sim_sampelB": 0.854
+   },
+   {
+    "audio": "VTOP-C05",
+    "paragraf": 4,
+    "kata": 19,
+    "durasi_bicara_s": 7.64,
+    "kata_per_menit_tanpa_jeda_paragraf": 149.2,
+    "f0_median_hz": 238.4,
+    "f0_sd_semitone": 3.04,
+    "sim_sampelC": 0.859,
+    "sim_sampelB": 0.853
+   },
+   {
+    "audio": "VTOP-C05",
+    "paragraf": 5,
+    "kata": 15,
+    "durasi_bicara_s": 6.56,
+    "kata_per_menit_tanpa_jeda_paragraf": 137.2,
+    "f0_median_hz": 244.0,
+    "f0_sd_semitone": 3.45,
+    "sim_sampelC": 0.857,
+    "sim_sampelB": 0.853
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T16:58:24+00:00",
+ "gen_seconds": 504.5,
+ "chunk_history": []
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "paragraph": 1,
+  "first_word": 0,
+  "last_word": 19,
+  "chunk": "VTOP-C05.BUMILIY-VOICE-VIDEO-B.chunk01.wav"
+ },
+ {
+  "paragraph": 2,
+  "first_word": 20,
+  "last_word": 33,
+  "chunk": "VTOP-C05.BUMILIY-VOICE-VIDEO-B.chunk02.wav"
+ },
+ {
+  "paragraph": 3,
+  "first_word": 34,
+  "last_word": 43,
+  "chunk": "VTOP-C05.BUMILIY-VOICE-VIDEO-B.chunk03.wav"
+ },
+ {
+  "paragraph": 4,
+  "first_word": 44,
+  "last_word": 62,
+  "chunk": "VTOP-C05.BUMILIY-VOICE-VIDEO-B.chunk04.wav"
+ },
+ {
+  "paragraph": 5,
+  "first_word": 63,
+  "last_word": 77,
+  "chunk": "VTOP-C05.BUMILIY-VOICE-VIDEO-B.chunk05.wav"
+ }
+]

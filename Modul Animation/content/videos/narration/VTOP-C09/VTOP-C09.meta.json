@@ -1,0 +1,201 @@
+{
+ "id": "VTOP-C09",
+ "type": "video",
+ "title": "Setelah Operasi: Mengikuti Arahan Tim",
+ "module": "Cleft",
+ "batch": "batch04",
+ "content_review_status": "DRAFT — NEEDS CLINICAL REVIEW · PUBLICATION RESTRICTED_PROTOCOL_GATED (keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi)",
+ "audio_status": "DRAFT — dibuat sebelum review klinis",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "voice_profile": {
+  "profile_id": "BUMILIY-VOICE-VIDEO-B",
+  "version": "v6",
+  "status": "APPROVED BY PIC",
+  "reference_sha256": "7546672765ad39ad3d903af7e184a860dc9fedfff3f7678b3e11fefb6026d019",
+  "engine": "VoxCPM2",
+  "model_id": "openbmb/VoxCPM2",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "seed": 42
+ },
+ "text": {
+  "script": "VTOP-C09.script.txt",
+  "spoken": "VTOP-C09.spoken.txt",
+  "source": {
+   "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+   "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+   "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+   "field": "videos[].storyboard[].voiceover_seed (narasi per shot, disunting ringan untuk tuturan lisan \"Bunda\")"
+  }
+ },
+ "files": {
+  "mp3": {
+   "file": "VTOP-C09.mp3",
+   "bytes": 685485,
+   "sample_rate": 48000,
+   "bitrate_kbps": 192,
+   "channels": 1,
+   "sha256": "f5aa3cb568bd4716cd0c4cc49a4d98e3e2785bfd7ef0e84ba5ca910e861eb50e"
+  },
+  "wav": {
+   "file": "VTOP-C09.wav",
+   "bytes": 2736428,
+   "sample_rate": 48000,
+   "subtype": "PCM_16",
+   "sha256": "fd6d83284d1743c2b0eb11b97bfcb110715f1f94bddc5b3439d6e05166e95e64",
+   "location": "production backup (tidak dibundel di aplikasi)"
+  },
+  "words": "VTOP-C09.words.json",
+  "pauses": "VTOP-C09.pauses.json",
+  "paragraphs": "VTOP-C09.paragraphs.json"
+ },
+ "duration_s": 28.5,
+ "words": 65,
+ "words_per_minute": 136.8,
+ "segments": [
+  {
+   "index": 1,
+   "label": "Shot 1 — Pulang setelah operasi",
+   "first_word": 0,
+   "last_word": 10,
+   "start_ms": 800,
+   "end_ms": 5060
+  },
+  {
+   "index": 2,
+   "label": "Shot 2 — Instruksi berbeda tiap pasien",
+   "first_word": 11,
+   "last_word": 25,
+   "start_ms": 5760,
+   "end_ms": 11920
+  },
+  {
+   "index": 3,
+   "label": "Shot 3 — Jangan memakai tutorial umum",
+   "first_word": 26,
+   "last_word": 37,
+   "start_ms": 12680,
+   "end_ms": 17160
+  },
+  {
+   "index": 4,
+   "label": "Shot 4 — Jika ada masalah atau bingung",
+   "first_word": 38,
+   "last_word": 53,
+   "start_ms": 18020,
+   "end_ms": 23520
+  },
+  {
+   "index": 5,
+   "label": "Shot 5 — Penutup",
+   "first_word": 54,
+   "last_word": 64,
+   "start_ms": 24380,
+   "end_ms": 28400
+  }
+ ],
+ "checks": {
+  "whisper_wer": 0.0,
+  "whisper_transcript": "Setelah operasi, Bunda akan menerima rencana perawatan khusus dari tim bedah. Instruksi obat, pemberian minum, perawatan luka, dan kontrol dapat berbeda sesuai tindakan dan kondisi anak. Jangan mengganti instruksi dokter bedah dengan tutorial umum atau pengalaman orang lain. Jika instruksi belum jelas atau kondisi anak berubah, hubungi tim yang merawat sesuai jalur yang diberikan. Simpan instruksi tertulis dan ikuti jadwal tindak lanjut dari tim bedah.",
+  "pause_comma_s": [
+   0.15,
+   0.15,
+   0.14,
+   0.14,
+   0.18
+  ],
+  "pause_sentence_s": [],
+  "pause_paragraph_s": [
+   0.68,
+   0.68,
+   0.71,
+   0.67
+  ],
+  "pause_before_ya_s": [],
+  "pauses_left_as_spoken": [],
+  "alignment": {
+   "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian",
+   "words_without_time": [],
+   "onset_err_ms_median": 45,
+   "onset_err_ms_max": 120,
+   "first_word_vs_sound_ms": 60,
+   "last_word_vs_sound_ms": 20,
+   "fa_vs_whisper_start_ms_median": 80,
+   "low_score_words": [
+    {
+     "i": 64,
+     "text": "bedah.",
+     "start_ms": 28100,
+     "end_ms": 28400,
+     "score": 0.228
+    }
+   ]
+  },
+  "ya": [],
+  "identity_ecapa": {
+   "sim_sample_C": 0.905,
+   "sim_sample_B": 0.905,
+   "note": "ECAPA cannot separate sample C from sample B (0.982); this checks drift, not identity."
+  },
+  "per_segment": [
+   {
+    "audio": "VTOP-C09",
+    "paragraf": 1,
+    "kata": 11,
+    "durasi_bicara_s": 4.26,
+    "kata_per_menit_tanpa_jeda_paragraf": 154.9,
+    "f0_median_hz": 254.1,
+    "f0_sd_semitone": 3.48,
+    "sim_sampelC": 0.881,
+    "sim_sampelB": 0.877
+   },
+   {
+    "audio": "VTOP-C09",
+    "paragraf": 2,
+    "kata": 15,
+    "durasi_bicara_s": 6.16,
+    "kata_per_menit_tanpa_jeda_paragraf": 146.1,
+    "f0_median_hz": 239.8,
+    "f0_sd_semitone": 3.97,
+    "sim_sampelC": 0.841,
+    "sim_sampelB": 0.845
+   },
+   {
+    "audio": "VTOP-C09",
+    "paragraf": 3,
+    "kata": 12,
+    "durasi_bicara_s": 4.48,
+    "kata_per_menit_tanpa_jeda_paragraf": 160.7,
+    "f0_median_hz": 227.7,
+    "f0_sd_semitone": 3.34,
+    "sim_sampelC": 0.817,
+    "sim_sampelB": 0.809
+   },
+   {
+    "audio": "VTOP-C09",
+    "paragraf": 4,
+    "kata": 16,
+    "durasi_bicara_s": 5.5,
+    "kata_per_menit_tanpa_jeda_paragraf": 174.5,
+    "f0_median_hz": 237.0,
+    "f0_sd_semitone": 3.54,
+    "sim_sampelC": 0.86,
+    "sim_sampelB": 0.867
+   },
+   {
+    "audio": "VTOP-C09",
+    "paragraf": 5,
+    "kata": 11,
+    "durasi_bicara_s": 4.02,
+    "kata_per_menit_tanpa_jeda_paragraf": 164.2,
+    "f0_median_hz": 233.0,
+    "f0_sd_semitone": 2.81,
+    "sim_sampelC": 0.8,
+    "sim_sampelB": 0.791
+   }
+  ]
+ },
+ "produced_at": "2026-12-22T17:00:47+00:00",
+ "gen_seconds": 101.5,
+ "chunk_history": []
+}
