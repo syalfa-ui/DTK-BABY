@@ -1,0 +1,325 @@
+{
+ "batch_id": "batch01",
+ "created": "2026-12-22",
+ "note": "ART-B07 (pilot), 4 sapaan, 10 video modul Bilirubin",
+ "items": [
+  {
+   "id": "ART-B07",
+   "type": "article",
+   "title": "Tanda Bahaya dan Kapan Mencari Pertolongan",
+   "module": "Bilirubin",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/ART-B07.txt",
+   "source": {
+    "document": "ART-B07 Draft Content Package v0.1 (7 Des 2026)",
+    "section": "Bagian 2 — Naskah audio AUD-B07 / transkrip TRN-B07",
+    "document_status": "PROPOSED — NEEDS CLINICAL REVIEW",
+    "sha256": "63330b9e69f615487e61bc6fc16a8664c976e89f7de3deeac05e31868528a195"
+   },
+   "segment_labels": null
+  },
+  {
+   "id": "VTOP-B01",
+   "type": "video",
+   "title": "Perjalanan Bilirubin: Dari Sel Darah Merah hingga Keluar dari Tubuh",
+   "module": "Bilirubin",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-B01.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Pembuka: dari sel darah merah (00:00–00:42)",
+    "Shot 2 — Menuju hati (00:42–01:24)",
+    "Shot 3 — Proses pengolahan (01:24–02:06)",
+    "Shot 4 — Keluar melalui empedu dan usus (02:06–02:48)",
+    "Shot 5 — Ketika terjadi penumpukan (02:48–03:30)"
+   ]
+  },
+  {
+   "id": "VTOP-B02",
+   "type": "video",
+   "title": "Kapan Bayi Kuning Perlu Diperiksa?",
+   "module": "Bilirubin",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-B02.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Bayi baru lahir (00:00–00:42)",
+    "Shot 2 — Mengapa warna kuning terlihat (00:42–01:24)",
+    "Shot 3 — Kuning yang perlu dinilai (01:24–02:06)",
+    "Shot 4 — Perbedaan pola dan evaluasi (02:06–02:48)",
+    "Shot 5 — Pesan utama (02:48–03:30)"
+   ]
+  },
+  {
+   "id": "VTOP-B03",
+   "type": "video",
+   "title": "Penyebab dan Faktor Risiko Bayi Kuning",
+   "module": "Bilirubin",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-B03.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Pembuka: tidak semua bayi sama (00:00–00:42)",
+    "Shot 2 — Usia gestasi dan kondisi lahir (00:42–01:24)",
+    "Shot 3 — Faktor darah dan kondisi medis (01:24–02:06)",
+    "Shot 4 — Riwayat dan pengamatan (02:06–02:48)",
+    "Shot 5 — Pesan utama (02:48–03:30)"
+   ]
+  },
+  {
+   "id": "VTOP-B04",
+   "type": "video",
+   "title": "Menyusu, Asupan, dan Popok Bayi",
+   "module": "Bilirubin",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-B04.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Momen menyusu (00:00–00:42)",
+    "Shot 2 — Mengamati proses minum (00:42–01:24)",
+    "Shot 3 — Catatan popok (01:24–02:06)",
+    "Shot 4 — ASI perah sebagai opsi (02:06–02:48)",
+    "Shot 5 — Diskusi dengan tim (02:48–03:30)"
+   ]
+  },
+  {
+   "id": "VTOP-B05",
+   "type": "video",
+   "title": "Mengenali Tanda Bahaya pada Bayi Kuning",
+   "module": "Bilirubin",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-B05.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Kenali perubahan kondisi (00:00–00:36)",
+    "Shot 2 — Tanda neurologis dan kondisi umum (00:36–01:12)",
+    "Shot 3 — Kuning dalam 24 jam pertama (01:12–01:48)",
+    "Shot 4 — Jangan menunggu aplikasi (01:48–02:24)",
+    "Shot 5 — Bersiap mencari pertolongan (02:24–03:00)"
+   ]
+  },
+  {
+   "id": "VTOP-B06",
+   "type": "video",
+   "title": "Bagaimana TcB dan TSB Memeriksa Bilirubin?",
+   "module": "Bilirubin",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-B06.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Pertanyaan tentang pemeriksaan (00:00–00:42)",
+    "Shot 2 — TcB melalui kulit (00:42–01:24)",
+    "Shot 3 — TSB melalui darah (01:24–02:06)",
+    "Shot 4 — Mengapa hasil dapat ditindaklanjuti (02:06–02:48)",
+    "Shot 5 — Pesan penutup (02:48–03:30)"
+   ]
+  },
+  {
+   "id": "VTOP-B07",
+   "type": "video",
+   "title": "Skrining Kamera Smartphone: Dua Foto, Satu Batas Penting",
+   "module": "Bilirubin",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-B07.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Kamera smartphone bukan alat diagnosis (00:00–00:42)",
+    "Shot 2 — Dua kondisi pencahayaan (00:42–01:24)",
+    "Shot 3 — Pengolahan citra (01:24–02:06)",
+    "Shot 4 — Baseline individual (02:06–02:48)",
+    "Shot 5 — Pesan batasan (02:48–03:30)"
+   ]
+  },
+  {
+   "id": "VTOP-B08",
+   "type": "video",
+   "title": "Memahami Rapor dan Menyiapkan Kontrol",
+   "module": "Bilirubin",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-B08.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Menerima rapor (00:00–00:42)",
+    "Shot 2 — Bagian-bagian rapor (00:42–01:24)",
+    "Shot 3 — Jangan menafsirkan sendiri (01:24–02:06)",
+    "Shot 4 — Menyiapkan kontrol (02:06–02:48)",
+    "Shot 5 — Tindak lanjut (02:48–03:30)"
+   ]
+  },
+  {
+   "id": "VTOP-B09",
+   "type": "video",
+   "title": "Mengenal Fototerapi",
+   "module": "Bilirubin",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-B09.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Mengenal cahaya terapi (00:00–00:42)",
+    "Shot 2 — Bagaimana cahaya bekerja (00:42–01:24)",
+    "Shot 3 — Perawatan dipantau (01:24–02:06)",
+    "Shot 4 — Peran orang tua (02:06–02:48)",
+    "Shot 5 — Bukan sinar matahari (02:48–03:30)"
+   ]
+  },
+  {
+   "id": "VTOP-B10",
+   "type": "video",
+   "title": "Merawat Bayi di Rumah: Pemantauan dan Mitos",
+   "module": "Bilirubin",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-B10.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Rutinitas di rumah (00:00–00:42)",
+    "Shot 2 — Catat perubahan (00:42–01:24)",
+    "Shot 3 — Mitos dan fakta (01:24–02:06)",
+    "Shot 4 — Mengenali kapan perlu bantuan (02:06–02:48)",
+    "Shot 5 — Penutup (02:48–03:30)"
+   ]
+  },
+  {
+   "id": "GREET-PAGI",
+   "type": "greeting",
+   "title": "Sapaan pagi",
+   "module": "Shared",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "content_status": "DRAFT — sapaan, bukan konten klinis",
+   "text": "narration_src/GREET-PAGI.txt",
+   "source": {
+    "document": "Standar desain artikel (02_ARTICLE_BLUEPRINTS): \"Audio: sapaan waktu lokal/umum lalu narasi otomatis\""
+   },
+   "segment_labels": null
+  },
+  {
+   "id": "GREET-SIANG",
+   "type": "greeting",
+   "title": "Sapaan siang",
+   "module": "Shared",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "content_status": "DRAFT — sapaan, bukan konten klinis",
+   "text": "narration_src/GREET-SIANG.txt",
+   "source": {
+    "document": "Standar desain artikel (02_ARTICLE_BLUEPRINTS): \"Audio: sapaan waktu lokal/umum lalu narasi otomatis\""
+   },
+   "segment_labels": null
+  },
+  {
+   "id": "GREET-SORE",
+   "type": "greeting",
+   "title": "Sapaan sore",
+   "module": "Shared",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "content_status": "DRAFT — sapaan, bukan konten klinis",
+   "text": "narration_src/GREET-SORE.txt",
+   "source": {
+    "document": "Standar desain artikel (02_ARTICLE_BLUEPRINTS): \"Audio: sapaan waktu lokal/umum lalu narasi otomatis\""
+   },
+   "segment_labels": null
+  },
+  {
+   "id": "GREET-MALAM",
+   "type": "greeting",
+   "title": "Sapaan malam",
+   "module": "Shared",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "content_status": "DRAFT — sapaan, bukan konten klinis",
+   "text": "narration_src/GREET-MALAM.txt",
+   "source": {
+    "document": "Standar desain artikel (02_ARTICLE_BLUEPRINTS): \"Audio: sapaan waktu lokal/umum lalu narasi otomatis\""
+   },
+   "segment_labels": null
+  }
+ ],
+ "status": "done",
+ "finished": "2026-12-22T14:24+07:00",
+ "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian @ c481c72ac326e0a1ca6ea64dd09add845d0ef42a",
+ "chunk_replacements": [
+  {
+   "item": "VTOP-B06",
+   "chunk": 2,
+   "reason": "te-ce-be di awal paragraf: ±1 detik bunyi tanpa arti sebelum kata (Whisper: \"Magra Peita\")"
+  },
+  {
+   "item": "VTOP-B06",
+   "chunk": 3,
+   "reason": "te-es-be di awal paragraf: bunyi tanpa arti sebelum kata (Whisper: \"Marhat\")"
+  },
+  {
+   "item": "VTOP-B03",
+   "chunk": 4,
+   "reason": "\"Catat\" terbaca dengan k"
+  },
+  {
+   "item": "VTOP-B04",
+   "chunk": 3,
+   "reason": "\"Catatan\" terbaca dengan k"
+  },
+  {
+   "item": "VTOP-B10",
+   "chunk": 2,
+   "reason": "\"Catatan\" terbaca dengan k"
+  }
+ ]
+}

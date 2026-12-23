@@ -1,0 +1,157 @@
+{
+ "batch_id": "batch02",
+ "created": "2026-12-22",
+ "note": "6 video narasi modul Cleft (non-BLOCKED)",
+ "items": [
+  {
+   "id": "VTOP-C01",
+   "type": "video",
+   "title": "Mengenal Bibir Sumbing dan Jenis-Jenis Celah",
+   "module": "Cleft",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-C01.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Pembuka anatomi wajah (00:00–00:42)",
+    "Shot 2 — Memahami struktur (00:42–01:24)",
+    "Shot 3 — Dampak yang mungkin (01:24–02:06)",
+    "Shot 4 — Tim multidisiplin (02:06–02:48)",
+    "Shot 5 — Pesan optimis dan realistis (02:48–03:30)"
+   ]
+  },
+  {
+   "id": "VTOP-C02",
+   "type": "video",
+   "title": "Penyebab dan Faktor Risiko Celah Bibir dan Langit-Langit",
+   "module": "Cleft",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-C02.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Pembuka variasi anatomi (00:00–00:36)",
+    "Shot 2 — Celah unilateral dan bilateral (00:36–01:12)",
+    "Shot 3 — Celah langit-langit (01:12–01:48)",
+    "Shot 4 — Kombinasi celah (01:48–02:24)",
+    "Shot 5 — Penilaian tim (02:24–03:00)"
+   ]
+  },
+  {
+   "id": "VTOP-C03",
+   "type": "video",
+   "title": "Mengapa Menyusu Dapat Lebih Menantang?",
+   "module": "Cleft",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-C03.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Memulai dengan empati (00:00–00:42)",
+    "Shot 2 — Perkembangan wajah janin (00:42–01:24)",
+    "Shot 3 — Faktor yang berkaitan (01:24–02:06)",
+    "Shot 4 — Tidak menyalahkan keluarga (02:06–02:48)",
+    "Shot 5 — Pesan penutup (02:48–03:30)"
+   ]
+  },
+  {
+   "id": "VTOP-C04",
+   "type": "video",
+   "title": "Alat Bantu Minum, Posisi, dan Pemantauan Pertumbuhan",
+   "module": "Cleft",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-C04.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Mengapa minum menantang (00:00–00:42)",
+    "Shot 2 — Tanda yang perlu diamati (00:42–01:24)",
+    "Shot 3 — Pilihan dukungan (01:24–02:06)",
+    "Shot 4 — Pendampingan posisi (02:06–02:48)",
+    "Shot 5 — Tindak lanjut pertumbuhan (02:48–03:30)"
+   ]
+  },
+  {
+   "id": "VTOP-C08",
+   "type": "video",
+   "title": "Perjalanan Evaluasi dan Operasi",
+   "module": "Cleft",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-C08.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Pertemuan evaluasi (00:00–00:42)",
+    "Shot 2 — Pemeriksaan dan kesiapan (00:42–01:24)",
+    "Shot 3 — Cheiloplasty dan palatoplasty (01:24–02:06)",
+    "Shot 4 — Rencana individual (02:06–02:48)",
+    "Shot 5 — Persiapan bertanya (02:48–03:30)"
+   ]
+  },
+  {
+   "id": "VTOP-C10",
+   "type": "video",
+   "title": "Perawatan Jangka Panjang dan Dukungan Keluarga",
+   "module": "Cleft",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-C10.txt",
+   "source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Perjalanan tumbuh kembang (00:00–00:42)",
+    "Shot 2 — Pendengaran dan telinga (00:42–01:24)",
+    "Shot 3 — Bicara dan komunikasi (01:24–02:06)",
+    "Shot 4 — Gigi dan kesehatan mulut (02:06–02:48)",
+    "Shot 5 — Dukungan keluarga dan kontrol (02:48–03:30)"
+   ]
+  }
+ ],
+ "status": "done",
+ "finished": "2026-12-22T15:55+07:00",
+ "aligner": "indonesian-nlp/wav2vec2-large-xlsr-indonesian @ c481c72ac326e0a1ca6ea64dd09add845d0ef42a",
+ "chunk_replacements": [],
+ "open_issues": [
+  {
+   "item": "VTOP-C08",
+   "issue": "Pelafalan \"Cheiloplasty\" dan \"palatoplasty\" perlu didengar PIC. Whisper mendengar \"Ciloplasty\" dan \"palatoplasti\"; aligner memberi skor rendah pada kedua kata. Lexicon belum punya aturan untuk istilah ini; tidak disintesis ulang sebelum PIC menentukan lafal yang benar."
+  },
+  {
+   "item": "VTOP-C08",
+   "issue": "Koma setelah \"nutrisi,\" terucap tanpa jeda (0,0 s); satu jeda paragraf 0,59 s (batas bawah 0,60 s)."
+  },
+  {
+   "item": "VTOP-C02;VTOP-C03",
+   "issue": "Ketidaksesuaian di sumber (Education Package v1.2/v1.3): narasi VTOP-C02 (judul \"Penyebab dan Faktor Risiko…\") berisi jenis-jenis celah, dan narasi VTOP-C03 (judul \"Mengapa Menyusu Dapat Lebih Menantang?\") berisi penyebab celah. Audio dibuat apa adanya dari storyboard; perlu keputusan PIC sebelum dipakai."
+  }
+ ]
+}

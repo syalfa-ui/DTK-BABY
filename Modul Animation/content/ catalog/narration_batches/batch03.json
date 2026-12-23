@@ -1,0 +1,143 @@
+{
+ "batch_id": "batch03",
+ "created": "2026-12-22",
+ "note": "Perbaikan sesuai keputusan PIC 22 Des 2026: VTOP-C01 (+blok jenis celah), VTOP-C02 (penyebab), VTOP-C03 (menyusu, naskah baru), VTOP-C08 (shot 3 bahasa awam), ART-B07 (sapaan Bunda). Profil v6 terkunci; hanya potongan terdampak yang disintesis ulang.",
+ "items": [
+  {
+   "id": "VTOP-C01",
+   "type": "video",
+   "title": "Mengenal Bibir Sumbing dan Jenis-Jenis Celah",
+   "module": "Cleft",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-C01.txt",
+   "source": {
+    "document": "Storyboard perbaikan PIC 22 Des 2026 (keputusan 5A/5B) di atas DTK_BABY Education Package v1.3",
+    "file": "content/videos/storyboard_fixes_20261222.json",
+    "sha256": "f22443d0a6dc6221322b518074e74a5d66273ae3fe023011a4269c2af8df7e50",
+    "field": "<VTOP>[].voiceover_seed (narasi per shot)",
+    "upstream": {
+     "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+     "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+     "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+     "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+    }
+   },
+   "segment_labels": [
+    "Shot 1 — Pembuka anatomi wajah",
+    "Shot 2 — Memahami struktur",
+    "Shot 3 — Bentuk dan lokasi celah",
+    "Shot 4 — Celah unilateral dan bilateral",
+    "Shot 5 — Celah langit-langit",
+    "Shot 6 — Kombinasi celah",
+    "Shot 7 — Penilaian tim",
+    "Shot 8 — Dampak yang mungkin",
+    "Shot 9 — Tim multidisiplin",
+    "Shot 10 — Pesan optimis dan realistis"
+   ]
+  },
+  {
+   "id": "VTOP-C02",
+   "type": "video",
+   "title": "Penyebab dan Faktor Risiko Celah Bibir dan Langit-Langit",
+   "module": "Cleft",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-C02.txt",
+   "source": {
+    "document": "Storyboard perbaikan PIC 22 Des 2026 (keputusan 5A/5B) di atas DTK_BABY Education Package v1.3",
+    "file": "content/videos/storyboard_fixes_20261222.json",
+    "sha256": "f22443d0a6dc6221322b518074e74a5d66273ae3fe023011a4269c2af8df7e50",
+    "field": "<VTOP>[].voiceover_seed (narasi per shot)",
+    "upstream": {
+     "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+     "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+     "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+     "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+    }
+   },
+   "segment_labels": [
+    "Shot 1 — Penyebabnya kompleks",
+    "Shot 2 — Perkembangan wajah janin",
+    "Shot 3 — Faktor yang berkaitan",
+    "Shot 4 — Tidak menyalahkan keluarga",
+    "Shot 5 — Pesan penutup"
+   ]
+  },
+  {
+   "id": "VTOP-C03",
+   "type": "video",
+   "title": "Mengapa Menyusu Dapat Lebih Menantang?",
+   "module": "Cleft",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-C03.txt",
+   "source": {
+    "document": "Storyboard perbaikan PIC 22 Des 2026 (keputusan 5A/5B) di atas DTK_BABY Education Package v1.3",
+    "file": "content/videos/storyboard_fixes_20261222.json",
+    "sha256": "f22443d0a6dc6221322b518074e74a5d66273ae3fe023011a4269c2af8df7e50",
+    "field": "<VTOP>[].voiceover_seed (narasi per shot)",
+    "upstream": {
+     "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+     "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+     "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+     "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+    }
+   },
+   "segment_labels": [
+    "Shot 1 — Menyusu bukan soal kesalahan",
+    "Shot 2 — Mengapa minum bisa sulit",
+    "Shot 3 — Cara minum khusus",
+    "Shot 4 — ASI perah dan alat bantu",
+    "Shot 5 — Minta bantuan tim sejak awal"
+   ]
+  },
+  {
+   "id": "VTOP-C08",
+   "type": "video",
+   "title": "Perjalanan Evaluasi dan Operasi",
+   "module": "Cleft",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/VTOP-C08.txt",
+   "source": {
+    "document": "Storyboard perbaikan PIC 22 Des 2026 (keputusan 5A/5B) di atas DTK_BABY Education Package v1.3",
+    "file": "content/videos/storyboard_fixes_20261222.json",
+    "sha256": "f22443d0a6dc6221322b518074e74a5d66273ae3fe023011a4269c2af8df7e50",
+    "field": "<VTOP>[].voiceover_seed (narasi per shot)",
+    "upstream": {
+     "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+     "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+     "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+     "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+    }
+   },
+   "segment_labels": [
+    "Shot 1 — Pertemuan evaluasi",
+    "Shot 2 — Pemeriksaan dan kesiapan",
+    "Shot 3 — Operasi perbaikan bibir dan langit-langit",
+    "Shot 4 — Rencana individual",
+    "Shot 5 — Persiapan bertanya"
+   ]
+  },
+  {
+   "id": "ART-B07",
+   "type": "article",
+   "title": "Tanda Bahaya dan Kapan Mencari Pertolongan",
+   "module": "Bilirubin",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "text": "narration_src/ART-B07.txt",
+   "source": {
+    "document": "ART-B07 Draft Content Package v0.1 (7 Des 2026)",
+    "section": "Bagian 2 — Naskah audio AUD-B07 / transkrip TRN-B07",
+    "document_status": "PROPOSED — NEEDS CLINICAL REVIEW",
+    "sha256": "63330b9e69f615487e61bc6fc16a8664c976e89f7de3deeac05e31868528a195",
+    "change": "PIC 22 Des 2026 (keputusan 5E): paragraf 10 \"Anda\" -> \"Bunda\""
+   },
+   "segment_labels": null
+  }
+ ],
+ "status": "finished",
+ "finished": "2026-12-22T17:24:19+07:00"
+}

@@ -1,0 +1,1087 @@
+{
+ "schema": "bumiliy-education-catalog/2",
+ "generated": "2026-12-22",
+ "note": "Tiga status terpisah: content_status, audio_status, publication_status (video juga video_status). availability mengatur tampilan di aplikasi: available, research_only, blocked (hanya mode review klinis), pending (belum ada file). Status review klinis bersifat internal; aplikasi tidak menampilkan label draf.",
+ "modules": [
+  {
+   "id": "bilirubin",
+   "title": "Bilirubin",
+   "subtitle": "Kenali bayi kuning, pemeriksaan, perawatan, dan tanda bahaya."
+  },
+  {
+   "id": "cleft",
+   "title": "Celah Bibir & Langit-langit",
+   "subtitle": "Kenali celah bibir dan langit-langit, cara minum, dan perawatan bersama tim."
+  }
+ ],
+ "greetings": {
+  "pagi": "GREET-PAGI",
+  "siang": "GREET-SIANG",
+  "sore": "GREET-SORE",
+  "malam": "GREET-MALAM"
+ },
+ "articles": [
+  {
+   "id": "ART-B01",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K1",
+   "title": "Apa Itu Bilirubin dan Bagaimana Tubuh Mengolahnya",
+   "question": "Dari mana warna kuning pada bayi berasal?",
+   "deck": "Warna kuning pada kulit dan mata bayi berasal dari bilirubin. Mengenal perjalanannya di dalam tubuh membantu Bunda memahami mengapa tenaga kesehatan memperhatikan warna kuning sejak hari-hari pertama.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-B01.json",
+   "thumbnail": "assets/education/thumbnails/ART-B01.png",
+   "paired_video_ids": [
+    "VTOP-B01"
+   ],
+   "narration_id": "ART-B01",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-B02",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K2",
+   "title": "Mengapa Bayi Baru Lahir Bisa Kuning",
+   "question": "Kenapa bayi saya tampak kuning?",
+   "deck": "Banyak bayi baru lahir tampak kuning pada minggu pertama. Artikel ini menjelaskan mengapa hal itu sering terjadi dan mengapa warna kuning tetap perlu dinilai oleh tenaga kesehatan.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-B02.json",
+   "thumbnail": "assets/education/thumbnails/ART-B02.png",
+   "paired_video_ids": [
+    "VTOP-B01"
+   ],
+   "narration_id": "ART-B02",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-B03",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K2",
+   "title": "Kuning yang Wajar, yang Perlu Diperiksa, dan yang Berkepanjangan",
+   "question": "Kapan kuning pada bayi perlu dikhawatirkan?",
+   "deck": "Sebagian besar kuning pada bayi baru lahir ringan, tetapi ada keadaan yang perlu segera diperiksa dan ada pula yang perlu diperiksa walaupun bayi tampak sehat. Bunda tidak perlu menggolongkannya sendiri; cukup kenali tandanya.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-B03.json",
+   "thumbnail": "assets/education/thumbnails/ART-B03.png",
+   "paired_video_ids": [
+    "VTOP-B02"
+   ],
+   "narration_id": "ART-B03",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-B04",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K3",
+   "title": "Penyebab dan Faktor Risiko Bayi Kuning",
+   "question": "Apakah bayi saya perlu dipantau lebih ketat?",
+   "deck": "Kuning pada bayi dapat terjadi karena berbagai sebab, dan beberapa keadaan membuat bayi perlu dipantau lebih ketat. Artikel ini membantu Bunda mengenali informasi yang perlu disampaikan kepada tenaga kesehatan, bukan untuk menghitung risiko sendiri.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-B04.json",
+   "thumbnail": "assets/education/thumbnails/ART-B04.png",
+   "paired_video_ids": [
+    "VTOP-B03"
+   ],
+   "narration_id": "ART-B04",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-B05",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K9",
+   "title": "Menyusu, Asupan, dan Popok Bayi",
+   "question": "Apakah bayi saya cukup minum?",
+   "deck": "Menyusu yang sering membantu tubuh bayi membuang bilirubin, sedangkan asupan yang kurang termasuk faktor risiko kuning. Artikel ini membantu Bunda memahami seberapa sering bayi menyusu, tanda asupan cukup, dan kapan meminta bantuan.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-B05.json",
+   "thumbnail": "assets/education/thumbnails/ART-B05.png",
+   "paired_video_ids": [
+    "VTOP-B04"
+   ],
+   "narration_id": "ART-B05",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-B06",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K4",
+   "title": "Mengenali Kuning pada Kulit dan Mata Bayi",
+   "question": "Bagaimana cara melihat apakah bayi kuning?",
+   "deck": "Bunda dapat membantu dengan mengamati kulit, bagian putih mata, dan gusi bayi di tempat yang terang. Pengamatan ini berguna untuk memutuskan kapan bayi perlu diperiksa, tetapi tidak dapat menentukan kadar bilirubin.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-B06.json",
+   "thumbnail": "assets/education/thumbnails/ART-B06.png",
+   "paired_video_ids": [
+    "VTOP-B02"
+   ],
+   "narration_id": "ART-B06",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-B07",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K4",
+   "title": "Tanda Bahaya dan Kapan Mencari Pertolongan",
+   "question": "Kapan harus segera membawa bayi ke fasilitas kesehatan?",
+   "deck": "Tanda yang tidak boleh ditunggu, kuning yang perlu segera diperiksa, dan hal yang perlu disiapkan saat mencari pertolongan.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-B07.json",
+   "thumbnail": "assets/education/thumbnails/ART-B07.png",
+   "paired_video_ids": [
+    "VTOP-B05"
+   ],
+   "narration_id": "ART-B07",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-B08",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K5",
+   "title": "Pemeriksaan TcB dan TSB",
+   "question": "Bagaimana kadar bilirubin bayi diukur?",
+   "deck": "Kadar bilirubin bayi tidak dapat diketahui dari warna kulit. Tenaga kesehatan mengukurnya melalui kulit (TcB) atau melalui darah (TSB). Artikel ini menjelaskan bedanya dan cara mencatat hasilnya.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-B08.json",
+   "thumbnail": "assets/education/thumbnails/ART-B08.png",
+   "paired_video_ids": [
+    "VTOP-B06"
+   ],
+   "narration_id": "ART-B08",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-B09",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K6",
+   "title": "Skrining dengan Kamera Smartphone: Apa yang Bisa dan Tidak Bisa",
+   "question": "Bisakah ponsel mengukur kuning?",
+   "deck": "Para peneliti sedang mempelajari apakah kamera ponsel dapat membantu skrining kuning pada bayi. Di aplikasi ini, fitur kamera hanya dipakai untuk penelitian dan tidak menampilkan angka bilirubin atau hasil pemeriksaan.",
+   "read_minutes": 4,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-B09.json",
+   "thumbnail": "assets/education/thumbnails/ART-B09.png",
+   "paired_video_ids": [
+    "VTOP-B07"
+   ],
+   "narration_id": "ART-B09",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-B10",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K6",
+   "title": "Panduan Persiapan, Pengambilan Gambar, dan Arti Status",
+   "question": "Cara mengambil gambar untuk penelitian",
+   "deck": "Panduan ini untuk peserta Mode Penelitian yang sudah memberi persetujuan. Di dalamnya ada langkah persiapan, cara memotret dengan aman, cara mengenali foto yang tidak dapat dipakai, dan arti status yang muncul setelah sesi.",
+   "read_minutes": 4,
+   "availability": "research_only",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "RESEARCH_PARTICIPANTS_ONLY",
+   "file": "assets/education/articles/ART-B10.json",
+   "thumbnail": "assets/education/thumbnails/ART-B10.png",
+   "paired_video_ids": [
+    "VTOP-B07"
+   ],
+   "narration_id": "ART-B10",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-B12",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K7",
+   "title": "Membaca Rapor Bilirubin Bayi",
+   "question": "Cara membaca rapor bilirubin bayi",
+   "deck": "Rapor bilirubin di aplikasi merangkum catatan pemeriksaan bayi, sesi foto penelitian, catatan tenaga kesehatan, dan pengingat. Artikel ini membantu Bunda membaca setiap bagiannya tanpa perlu menafsirkan diagnosis sendiri.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-B12.json",
+   "thumbnail": "assets/education/thumbnails/ART-B12.png",
+   "paired_video_ids": [
+    "VTOP-B08"
+   ],
+   "narration_id": "ART-B12",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-B13",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K7",
+   "title": "Jadwal Kontrol dan Arahan Tenaga Kesehatan",
+   "question": "Mengikuti jadwal kontrol dan arahan tenaga kesehatan",
+   "deck": "Jadwal kontrol bayi yang kuning ditentukan oleh tenaga kesehatan berdasarkan kondisi masing-masing bayi. Aplikasi membantu mengingatkan, tetapi pengingat dapat terlambat. Artikel ini menjelaskan asal jadwal, cara memakai pengingat, dan apa yang dilakukan bila jadwal terlewat.",
+   "read_minutes": 2,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-B13.json",
+   "thumbnail": "assets/education/thumbnails/ART-B13.png",
+   "paired_video_ids": [
+    "VTOP-B08"
+   ],
+   "narration_id": "ART-B13",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-B14",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K8",
+   "title": "Memahami Fototerapi",
+   "question": "Bayi saya perlu disinar. Apa yang terjadi?",
+   "deck": "Fototerapi adalah terapi dengan lampu khusus yang diberikan di bawah pengawasan tenaga kesehatan. Artikel ini menjelaskan apa itu fototerapi, siapa yang memutuskannya, apa yang dapat Bunda harapkan, dan mengapa menyusui tetap dilanjutkan.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-B14.json",
+   "thumbnail": "assets/education/thumbnails/ART-B14.png",
+   "paired_video_ids": [
+    "VTOP-B09"
+   ],
+   "narration_id": "ART-B14",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-B15",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "category_id": "BIL-K9",
+   "title": "Merawat dan Memantau Bayi di Rumah (termasuk Mitos dan Fakta)",
+   "question": "Memantau bayi kuning di rumah",
+   "deck": "Setelah pulang dari fasilitas kesehatan, Bunda tetap berperan penting dalam memantau bayi. Artikel ini menjelaskan apa yang perlu diamati dan dicatat, kebiasaan yang tidak dianjurkan, dan kapan harus segera mencari pertolongan.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-B15.json",
+   "thumbnail": "assets/education/thumbnails/ART-B15.png",
+   "paired_video_ids": [
+    "VTOP-B10"
+   ],
+   "narration_id": "ART-B15",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-C01",
+   "module_ids": [
+    "cleft"
+   ],
+   "category_id": "CLP-K1",
+   "title": "Mengenal Bibir Sumbing dan Celah Langit-Langit",
+   "question": "Apa yang terjadi pada bibir dan langit-langit bayi saya?",
+   "deck": "Celah bibir dan celah langit-langit adalah kondisi bawaan yang dapat dirawat secara bertahap oleh tim tenaga kesehatan. Artikel ini menjelaskan apa itu celah, kapan terbentuk, apa saja yang mungkin terpengaruh, dan siapa yang akan mendampingi Bunda.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-C01.json",
+   "thumbnail": "assets/education/thumbnails/ART-C01.png",
+   "paired_video_ids": [
+    "VTOP-C01"
+   ],
+   "narration_id": "ART-C01",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-C02",
+   "module_ids": [
+    "cleft"
+   ],
+   "category_id": "CLP-K2",
+   "title": "Jenis-Jenis Celah Bibir dan Langit-Langit",
+   "question": "Mengenal jenis celah",
+   "deck": "Dokter membedakan celah menurut bagian yang terkena, satu atau dua sisi, dan seberapa lengkap celahnya. Artikel ini menjelaskan istilah-istilah yang mungkin Bunda dengar, agar lebih mudah memahami penjelasan tim yang merawat bayi.",
+   "read_minutes": 2,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-C02.json",
+   "thumbnail": "assets/education/thumbnails/ART-C02.png",
+   "paired_video_ids": [
+    "VTOP-C01"
+   ],
+   "narration_id": "ART-C02",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-C03",
+   "module_ids": [
+    "cleft"
+   ],
+   "category_id": "CLP-K3",
+   "title": "Penyebab dan Faktor Risiko Celah Bibir dan Langit-Langit",
+   "question": "Mengapa ini terjadi pada bayi saya?",
+   "deck": "Pertanyaan tentang penyebab sering muncul setelah orang tua mengetahui bayinya memiliki celah. Artikel ini menjelaskan apa yang sudah dan belum diketahui, dengan jujur dan tanpa menyalahkan siapa pun.",
+   "read_minutes": 2,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-C03.json",
+   "thumbnail": "assets/education/thumbnails/ART-C03.png",
+   "paired_video_ids": [
+    "VTOP-C02"
+   ],
+   "narration_id": "ART-C03",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-C04",
+   "module_ids": [
+    "cleft"
+   ],
+   "category_id": "CLP-K4",
+   "title": "Mengapa Minum Bisa Sulit dan Pilihan Pemberian ASI",
+   "question": "Bayi saya sulit menyusu. Apa yang bisa dilakukan?",
+   "deck": "Bayi dengan celah sering memerlukan cara minum yang berbeda, terutama bila celahnya mengenai langit-langit. Artikel ini menjelaskan mengapa minum bisa sulit, pilihan untuk tetap memberikan ASI, dan kapan meminta bantuan tim.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-C04.json",
+   "thumbnail": "assets/education/thumbnails/ART-C04.png",
+   "paired_video_ids": [
+    "VTOP-C03"
+   ],
+   "narration_id": "ART-C04",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-C05",
+   "module_ids": [
+    "cleft"
+   ],
+   "category_id": "CLP-K4",
+   "title": "Botol Khusus, Posisi Minum, dan Memantau Pertumbuhan",
+   "question": "Cara memberi minum dengan aman",
+   "deck": "Bayi dengan celah langit-langit biasanya memerlukan sistem minum khusus, posisi yang tegak, dan waktu minum yang tidak terlalu lama. Artikel ini juga menjelaskan cara memantau minum dan pertumbuhan bersama tim.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-C05.json",
+   "thumbnail": "assets/education/thumbnails/ART-C05.png",
+   "paired_video_ids": [
+    "VTOP-C04"
+   ],
+   "narration_id": "ART-C05",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-C07",
+   "module_ids": [
+    "cleft"
+   ],
+   "category_id": "CLP-K5",
+   "title": "Mengenal Nasal Stent, NAM, dan Alat Praoperasi Lain",
+   "question": "Alat apa yang mungkin dipakai bayi saya?",
+   "deck": "Tim celah kadang membahas alat seperti NAM, nasal stent, retainer, atau plat. Artikel ini menjelaskan bedanya secara umum, mengapa alat dipakai, dan mengapa keputusan pemakaiannya selalu ada pada tim yang merawat bayi.",
+   "read_minutes": 2,
+   "availability": "blocked",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED",
+   "file": "assets/education/articles/ART-C07.json",
+   "thumbnail": "assets/education/thumbnails/ART-C07.png",
+   "paired_video_ids": [
+    "VTOP-C05"
+   ],
+   "narration_id": "ART-C07",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true,
+   "note": "Protocol-gated: konten dan audio disiapkan atas keputusan PIC 22 Des 2026; publikasi dibatasi sampai protokol fasilitas dan review klinis. Tampil hanya di mode review klinis host."
+  },
+  {
+   "id": "ART-C08",
+   "module_ids": [
+    "cleft"
+   ],
+   "category_id": "CLP-K5",
+   "title": "Gambaran Pemasangan dan Perawatan Harian Nasal Stent",
+   "question": "Merawat nasal stent setiap hari",
+   "deck": "Perawatan nasal stent berbeda menurut jenis alatnya. Artikel ini menjelaskan prinsip umumnya dan mengapa pemasangan serta perawatan harian selalu mengikuti ajaran langsung dan petunjuk tertulis dari tim.",
+   "read_minutes": 2,
+   "availability": "blocked",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED",
+   "file": "assets/education/articles/ART-C08.json",
+   "thumbnail": "assets/education/thumbnails/ART-C08.png",
+   "paired_video_ids": [
+    "VTOP-C06"
+   ],
+   "narration_id": "ART-C08",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true,
+   "note": "Protocol-gated: konten dan audio disiapkan atas keputusan PIC 22 Des 2026; publikasi dibatasi sampai protokol fasilitas dan review klinis. Tampil hanya di mode review klinis host."
+  },
+  {
+   "id": "ART-C09",
+   "module_ids": [
+    "cleft"
+   ],
+   "category_id": "CLP-K5",
+   "title": "Tanda Iritasi, Luka, dan Masalah Alat",
+   "question": "Kapan perlu menghubungi tim karena alat?",
+   "deck": "Alat pada bayi dengan celah dapat menimbulkan iritasi, atau terlepas dan hilang. Artikel ini membantu Bunda mengenali masalah yang perlu dilaporkan, sementara tingkat kegawatan dan langkah berikutnya selalu ditentukan oleh tim.",
+   "read_minutes": 2,
+   "availability": "blocked",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED",
+   "file": "assets/education/articles/ART-C09.json",
+   "thumbnail": "assets/education/thumbnails/ART-C09.png",
+   "paired_video_ids": [
+    "VTOP-C07"
+   ],
+   "narration_id": "ART-C09",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true,
+   "note": "Protocol-gated: konten dan audio disiapkan atas keputusan PIC 22 Des 2026; publikasi dibatasi sampai protokol fasilitas dan review klinis. Tampil hanya di mode review klinis host."
+  },
+  {
+   "id": "ART-C10",
+   "module_ids": [
+    "cleft"
+   ],
+   "category_id": "CLP-K6",
+   "title": "Evaluasi Awal dan Persiapan Operasi",
+   "question": "Langkah awal setelah bayi lahir",
+   "deck": "Bayi dengan celah sebaiknya dievaluasi oleh tim sedini mungkin. Artikel ini menjelaskan apa yang biasanya diperiksa pada evaluasi awal, bagaimana tim menilai kesiapan operasi, dan apa yang dapat Bunda siapkan.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-C10.json",
+   "thumbnail": "assets/education/thumbnails/ART-C10.png",
+   "paired_video_ids": [
+    "VTOP-C08"
+   ],
+   "narration_id": "ART-C10",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-C11",
+   "module_ids": [
+    "cleft"
+   ],
+   "category_id": "CLP-K6",
+   "title": "Operasi Bibir dan Operasi Langit-Langit",
+   "question": "Mengenal cheiloplasty dan palatoplasty",
+   "deck": "Celah bibir dan celah langit-langit biasanya diperbaiki melalui operasi yang dilakukan pada usia berbeda. Artikel ini menjelaskan tujuan kedua operasi tersebut dan rentang usia yang tercantum dalam pedoman, tanpa menjadikannya jadwal pribadi bayi.",
+   "read_minutes": 2,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-C11.json",
+   "thumbnail": "assets/education/thumbnails/ART-C11.png",
+   "paired_video_ids": [
+    "VTOP-C08"
+   ],
+   "narration_id": "ART-C11",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-C12",
+   "module_ids": [
+    "cleft"
+   ],
+   "category_id": "CLP-K6",
+   "title": "Perawatan Setelah Operasi",
+   "question": "Merawat bayi setelah operasi",
+   "deck": "Setelah operasi bibir atau langit-langit, instruksi tertulis dari tim bedah adalah acuan utama Bunda. Artikel ini menjelaskan apa yang sudah diketahui tentang minum setelah operasi dan hal yang dipantau oleh dokter.",
+   "read_minutes": 2,
+   "availability": "blocked",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED",
+   "file": "assets/education/articles/ART-C12.json",
+   "thumbnail": "assets/education/thumbnails/ART-C12.png",
+   "paired_video_ids": [
+    "VTOP-C09"
+   ],
+   "narration_id": "ART-C12",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true,
+   "note": "Protocol-gated: konten dan audio disiapkan atas keputusan PIC 22 Des 2026; publikasi dibatasi sampai protokol fasilitas dan review klinis. Tampil hanya di mode review klinis host."
+  },
+  {
+   "id": "ART-C13",
+   "module_ids": [
+    "cleft"
+   ],
+   "category_id": "CLP-K7",
+   "title": "Pemantauan Jangka Panjang: Tumbuh Kembang, Telinga, Bicara, dan Gigi",
+   "question": "Perawatan yang berlanjut sampai anak besar",
+   "deck": "Perawatan celah tidak selesai setelah operasi pertama. Tim akan terus memantau pertumbuhan, pendengaran, bicara, dan gigi anak sampai usia remaja. Artikel ini menjelaskan apa saja yang dipantau dan bagaimana Bunda dapat mencatat perkembangannya.",
+   "read_minutes": 2,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-C13.json",
+   "thumbnail": "assets/education/thumbnails/ART-C13.png",
+   "paired_video_ids": [
+    "VTOP-C10"
+   ],
+   "narration_id": "ART-C13",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-C14",
+   "module_ids": [
+    "cleft"
+   ],
+   "category_id": "CLP-K7",
+   "title": "Dukungan untuk Orang Tua dan Persiapan Kontrol",
+   "question": "Bunda tidak sendiri",
+   "deck": "Merawat anak dengan celah adalah perjalanan panjang, dan dukungan bagi keluarga merupakan bagian dari perawatan. Artikel ini membahas kebutuhan dukungan emosional dan praktis, serta cara menyiapkan kunjungan kontrol agar lebih bermanfaat.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-C14.json",
+   "thumbnail": "assets/education/thumbnails/ART-C14.png",
+   "paired_video_ids": [
+    "VTOP-C10"
+   ],
+   "narration_id": "ART-C14",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true
+  },
+  {
+   "id": "ART-X03",
+   "module_ids": [
+    "bilirubin",
+    "cleft"
+   ],
+   "category_id": "SHARED-FEEDING",
+   "title": "Memerah dan Memberikan ASI Perah",
+   "question": "Tetap memberi ASI saat menyusu langsung sulit",
+   "deck": "Ada saatnya bayi belum dapat menyusu langsung dengan cukup, misalnya karena celah langit-langit atau selama perawatan kuning. Memerah ASI membantu Bunda tetap memberikan ASI dan mempertahankan produksinya, sesuai rencana yang disepakati bersama tenaga kesehatan.",
+   "read_minutes": 3,
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "file": "assets/education/articles/ART-X03.json",
+   "thumbnail": "assets/education/thumbnails/ART-X03.png",
+   "paired_video_ids": [
+    "VTOP-B04",
+    "VTOP-C03"
+   ],
+   "narration_id": "ART-X03",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "canonical": true,
+   "note": "Materi lintas modul (Bilirubin dan Celah), termasuk dalam 28 artikel kanonik; bukan artikel ke-29."
+  }
+ ],
+ "videos": [
+  {
+   "id": "VTOP-B01",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "title": "Perjalanan Bilirubin: Dari Sel Darah Merah hingga Keluar dari Tubuh",
+   "article_ids": [
+    "ART-B01",
+    "ART-B02"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 35210,
+   "meta_file": "assets/education/videos/VTOP-B01/VTOP-B01.video.json",
+   "poster": "assets/education/videos/VTOP-B01/VTOP-B01.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-B02",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "title": "Kapan Bayi Kuning Perlu Diperiksa?",
+   "article_ids": [
+    "ART-B03",
+    "ART-B06"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 40490,
+   "meta_file": "assets/education/videos/VTOP-B02/VTOP-B02.video.json",
+   "poster": "assets/education/videos/VTOP-B02/VTOP-B02.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-B03",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "title": "Penyebab dan Faktor Risiko Bayi Kuning",
+   "article_ids": [
+    "ART-B04"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 38520,
+   "meta_file": "assets/education/videos/VTOP-B03/VTOP-B03.video.json",
+   "poster": "assets/education/videos/VTOP-B03/VTOP-B03.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-B04",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "title": "Menyusu, Asupan, dan Popok Bayi",
+   "article_ids": [
+    "ART-B05",
+    "ART-X03"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 39010,
+   "meta_file": "assets/education/videos/VTOP-B04/VTOP-B04.video.json",
+   "poster": "assets/education/videos/VTOP-B04/VTOP-B04.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-B05",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "title": "Mengenali Tanda Bahaya pada Bayi Kuning",
+   "article_ids": [
+    "ART-B07"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 41520,
+   "meta_file": "assets/education/videos/VTOP-B05/VTOP-B05.video.json",
+   "poster": "assets/education/videos/VTOP-B05/VTOP-B05.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-B06",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "title": "Bagaimana TcB dan TSB Memeriksa Bilirubin?",
+   "article_ids": [
+    "ART-B08"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 36660,
+   "meta_file": "assets/education/videos/VTOP-B06/VTOP-B06.video.json",
+   "poster": "assets/education/videos/VTOP-B06/VTOP-B06.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-B07",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "title": "Skrining Kamera Smartphone: Dua Foto, Satu Batas Penting",
+   "article_ids": [
+    "ART-B09",
+    "ART-B10"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 43880,
+   "meta_file": "assets/education/videos/VTOP-B07/VTOP-B07.video.json",
+   "poster": "assets/education/videos/VTOP-B07/VTOP-B07.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-B08",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "title": "Memahami Rapor dan Menyiapkan Kontrol",
+   "article_ids": [
+    "ART-B12",
+    "ART-B13"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 39050,
+   "meta_file": "assets/education/videos/VTOP-B08/VTOP-B08.video.json",
+   "poster": "assets/education/videos/VTOP-B08/VTOP-B08.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-B09",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "title": "Mengenal Fototerapi",
+   "article_ids": [
+    "ART-B14"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 34820,
+   "meta_file": "assets/education/videos/VTOP-B09/VTOP-B09.video.json",
+   "poster": "assets/education/videos/VTOP-B09/VTOP-B09.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-B10",
+   "module_ids": [
+    "bilirubin"
+   ],
+   "title": "Merawat Bayi di Rumah: Pemantauan dan Mitos",
+   "article_ids": [
+    "ART-B15"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 35690,
+   "meta_file": "assets/education/videos/VTOP-B10/VTOP-B10.video.json",
+   "poster": "assets/education/videos/VTOP-B10/VTOP-B10.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-C01",
+   "module_ids": [
+    "cleft"
+   ],
+   "title": "Mengenal Bibir Sumbing dan Jenis-Jenis Celah",
+   "article_ids": [
+    "ART-C01",
+    "ART-C02"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 61820,
+   "meta_file": "assets/education/videos/VTOP-C01/VTOP-C01.video.json",
+   "poster": "assets/education/videos/VTOP-C01/VTOP-C01.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-C02",
+   "module_ids": [
+    "cleft"
+   ],
+   "title": "Penyebab dan Faktor Risiko Celah Bibir dan Langit-Langit",
+   "article_ids": [
+    "ART-C03"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 37300,
+   "meta_file": "assets/education/videos/VTOP-C02/VTOP-C02.video.json",
+   "poster": "assets/education/videos/VTOP-C02/VTOP-C02.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-C03",
+   "module_ids": [
+    "cleft"
+   ],
+   "title": "Mengapa Menyusu Dapat Lebih Menantang?",
+   "article_ids": [
+    "ART-C04",
+    "ART-X03"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 45490,
+   "meta_file": "assets/education/videos/VTOP-C03/VTOP-C03.video.json",
+   "poster": "assets/education/videos/VTOP-C03/VTOP-C03.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-C04",
+   "module_ids": [
+    "cleft"
+   ],
+   "title": "Alat Bantu Minum, Posisi, dan Pemantauan Pertumbuhan",
+   "article_ids": [
+    "ART-C05"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 33250,
+   "meta_file": "assets/education/videos/VTOP-C04/VTOP-C04.video.json",
+   "poster": "assets/education/videos/VTOP-C04/VTOP-C04.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-C05",
+   "module_ids": [
+    "cleft"
+   ],
+   "title": "Mengenal Nasal Stent, NAM, dan Alat Praoperasi",
+   "article_ids": [
+    "ART-C07"
+   ],
+   "availability": "blocked",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED",
+   "duration_ms": 40400,
+   "meta_file": "assets/education/videos/VTOP-C05/VTOP-C05.video.json",
+   "poster": "assets/education/videos/VTOP-C05/VTOP-C05.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": "Protocol-gated: tampil hanya di mode review klinis host."
+  },
+  {
+   "id": "VTOP-C06",
+   "module_ids": [
+    "cleft"
+   ],
+   "title": "Memahami Perawatan Nasal Stent sesuai Jenis Alat",
+   "article_ids": [
+    "ART-C08"
+   ],
+   "availability": "blocked",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED",
+   "duration_ms": 33340,
+   "meta_file": "assets/education/videos/VTOP-C06/VTOP-C06.video.json",
+   "poster": "assets/education/videos/VTOP-C06/VTOP-C06.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": "Protocol-gated: tampil hanya di mode review klinis host."
+  },
+  {
+   "id": "VTOP-C07",
+   "module_ids": [
+    "cleft"
+   ],
+   "title": "Mengenali Iritasi dan Masalah pada Alat",
+   "article_ids": [
+    "ART-C09"
+   ],
+   "availability": "blocked",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED",
+   "duration_ms": 35490,
+   "meta_file": "assets/education/videos/VTOP-C07/VTOP-C07.video.json",
+   "poster": "assets/education/videos/VTOP-C07/VTOP-C07.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": "Protocol-gated: tampil hanya di mode review klinis host."
+  },
+  {
+   "id": "VTOP-C08",
+   "module_ids": [
+    "cleft"
+   ],
+   "title": "Perjalanan Evaluasi dan Operasi",
+   "article_ids": [
+    "ART-C10",
+    "ART-C11"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 36570,
+   "meta_file": "assets/education/videos/VTOP-C08/VTOP-C08.video.json",
+   "poster": "assets/education/videos/VTOP-C08/VTOP-C08.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  },
+  {
+   "id": "VTOP-C09",
+   "module_ids": [
+    "cleft"
+   ],
+   "title": "Setelah Operasi: Mengikuti Arahan Tim",
+   "article_ids": [
+    "ART-C12"
+   ],
+   "availability": "blocked",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED",
+   "duration_ms": 32900,
+   "meta_file": "assets/education/videos/VTOP-C09/VTOP-C09.video.json",
+   "poster": "assets/education/videos/VTOP-C09/VTOP-C09.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": "Protocol-gated: tampil hanya di mode review klinis host."
+  },
+  {
+   "id": "VTOP-C10",
+   "module_ids": [
+    "cleft"
+   ],
+   "title": "Perawatan Jangka Panjang dan Dukungan Keluarga",
+   "article_ids": [
+    "ART-C13",
+    "ART-C14"
+   ],
+   "availability": "available",
+   "content_status": "CONTENT_READY",
+   "audio_status": "AUDIO_READY",
+   "video_status": "VIDEO_READY",
+   "publication_status": "VISIBLE_DRAFT_PENDING_CLINICAL_REVIEW",
+   "duration_ms": 34180,
+   "meta_file": "assets/education/videos/VTOP-C10/VTOP-C10.video.json",
+   "poster": "assets/education/videos/VTOP-C10/VTOP-C10.poster.jpg",
+   "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "note": null
+  }
+ ]
+}

@@ -1,0 +1,1300 @@
+{
+ "catalog_version": "1",
+ "created": "2026-12-22",
+ "voice_config": "v6 — APPROVED BY PIC",
+ "items": [
+  {
+   "id": "ART-B01",
+   "type": "article",
+   "title": "Apa Itu Bilirubin dan Bagaimana Tubuh Mengolahnya",
+   "module": "Bilirubin",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B01"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B01.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-B01/ART-B01.json",
+    "sha256": "e33d3478a014213d54149f9eb010e74d637256797db3c51095a17078c58d36bf",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 225.45 s; WER 0.011",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-B01/",
+   "audio_files": "narration/ART-B01/"
+  },
+  {
+   "id": "ART-B02",
+   "type": "article",
+   "title": "Mengapa Bayi Baru Lahir Bisa Kuning",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B01"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B02.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-B02/ART-B02.json",
+    "sha256": "15f45dc74d3e85304630a15a22b05b67523b7bf5d938deddd8e3a84c7de84137",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 240.47 s; WER 0.011",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-B02/",
+   "audio_files": "narration/ART-B02/"
+  },
+  {
+   "id": "ART-B03",
+   "type": "article",
+   "title": "Kuning yang Wajar, yang Perlu Diperiksa, dan yang Berkepanjangan",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B02"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B03.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-B03/ART-B03.json",
+    "sha256": "298480fb39457b9906f3386db20770fa6daa617369fa734bab5c97afab7e2ed2",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 285.74 s; WER 0.019",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-B03/",
+   "audio_files": "narration/ART-B03/"
+  },
+  {
+   "id": "ART-B04",
+   "type": "article",
+   "title": "Penyebab dan Faktor Risiko Bayi Kuning",
+   "module": "Bilirubin",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B03"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B04.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-B04/ART-B04.json",
+    "sha256": "52fe803dadb417d46ed60333f14d547cb1e0d6f32df3c5f34f753a7621d18037",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 288.82 s; WER 0.031",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-B04/",
+   "audio_files": "narration/ART-B04/"
+  },
+  {
+   "id": "ART-B05",
+   "type": "article",
+   "title": "Menyusu, Asupan, dan Popok Bayi",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B04"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B05.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-B05/ART-B05.json",
+    "sha256": "fbf18704975d8b9cd214a9a44dc4187989baba945beb0d0382f3a2c0a470ec3b",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 271.16 s; WER 0.006",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-B05/",
+   "audio_files": "narration/ART-B05/"
+  },
+  {
+   "id": "ART-B06",
+   "type": "article",
+   "title": "Mengenali Kuning pada Kulit dan Mata Bayi",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B02"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B06.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-B06/ART-B06.json",
+    "sha256": "b867b54c3ee49977ef9d60d8b3ebae8619323a86805a13292c150c6906d3c534",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 236.36 s; WER 0.016",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-B06/",
+   "audio_files": "narration/ART-B06/"
+  },
+  {
+   "id": "ART-B07",
+   "type": "article",
+   "title": "Tanda Bahaya dan Kapan Mencari Pertolongan",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B05"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B07.txt",
+   "narration_source": {
+    "document": "ART-B07 Draft Content Package v0.1 (7 Des 2026)",
+    "section": "Bagian 2 — Naskah audio AUD-B07 / transkrip TRN-B07",
+    "document_status": "PROPOSED — NEEDS CLINICAL REVIEW",
+    "sha256": "63330b9e69f615487e61bc6fc16a8664c976e89f7de3deeac05e31868528a195",
+    "change": "PIC 22 Des 2026 (keputusan 5E): paragraf 10 \"Anda\" -> \"Bunda\""
+   },
+   "audio_status": "DRAFT — dibuat sebelum review klinis",
+   "audio_files": "narration/ART-B07/",
+   "segment_labels": null,
+   "batch": "batch03",
+   "duration_s": 158.54,
+   "pic_decision_20261222": "Keputusan 5E: paragraf 10 disintesis ulang dengan sapaan \"Bunda\" (sebelumnya \"Anda\")."
+  },
+  {
+   "id": "ART-B08",
+   "type": "article",
+   "title": "Pemeriksaan TcB dan TSB",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B06"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B08.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-B08/ART-B08.json",
+    "sha256": "77be1dacef247aeeff909e66870765ce7326fb63f021bdf79ec1f635c1290fbf",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 272.12 s; WER 0.055",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-B08/",
+   "audio_files": "narration/ART-B08/"
+  },
+  {
+   "id": "ART-B09",
+   "type": "article",
+   "title": "Skrining dengan Kamera Smartphone: Apa yang Bisa dan Tidak Bisa",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B07"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B09.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-B09/ART-B09.json",
+    "sha256": "e6325ef994c84adec45a16387fa77a1d3211e37e0080f2c4fe88547c9d8e938d",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 307.65 s; WER 0.017",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-B09/",
+   "audio_files": "narration/ART-B09/"
+  },
+  {
+   "id": "ART-B10",
+   "type": "article",
+   "title": "Panduan Persiapan, Pengambilan Gambar, dan Arti Status",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B07"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B10.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-B10/ART-B10.json",
+    "sha256": "cb0eda5a8339f84645ac81842786ba564286f663f81237b03dac439d3bed5f19",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 316.59 s; WER 0.011",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-B10/",
+   "audio_files": "narration/ART-B10/"
+  },
+  {
+   "id": "ART-B12",
+   "type": "article",
+   "title": "Membaca Rapor Bilirubin Bayi",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B08"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B12.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-B12/ART-B12.json",
+    "sha256": "4e960968bb9e0e4e02fcf36874c58d3be88ead054af6512ad9e276c408901e8b",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 225.21 s; WER 0.033",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-B12/",
+   "audio_files": "narration/ART-B12/"
+  },
+  {
+   "id": "ART-B13",
+   "type": "article",
+   "title": "Jadwal Kontrol dan Arahan Tenaga Kesehatan",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B08"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B13.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-B13/ART-B13.json",
+    "sha256": "343573d2dd96145be59a5cc988d298cc7541347f1e36122adb2a31d2255f1e77",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 206.0 s; WER 0.01",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-B13/",
+   "audio_files": "narration/ART-B13/"
+  },
+  {
+   "id": "ART-B14",
+   "type": "article",
+   "title": "Memahami Fototerapi",
+   "module": "Bilirubin",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B09"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B14.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-B14/ART-B14.json",
+    "sha256": "81e230e97906170cdafd9757a06d8e5863c4c5ceee15a59fcfec0ddb13519372",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 236.6 s; WER 0.015",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-B14/",
+   "audio_files": "narration/ART-B14/"
+  },
+  {
+   "id": "ART-B15",
+   "type": "article",
+   "title": "Merawat dan Memantau Bayi di Rumah (termasuk Mitos dan Fakta)",
+   "module": "Bilirubin",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B10"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-B15.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-B15/ART-B15.json",
+    "sha256": "0aad8f3c6a6e5a68f372546dedee5505e465eb8e1e6afbb02c9bb7eeff408a69",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 268.46 s; WER 0.019",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-B15/",
+   "audio_files": "narration/ART-B15/"
+  },
+  {
+   "id": "ART-C01",
+   "type": "article",
+   "title": "Mengenal Bibir Sumbing dan Celah Langit-Langit",
+   "module": "Cleft Lip & Palate",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-C01"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-C01.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-C01/ART-C01.json",
+    "sha256": "619544206e173b0ba8277e2596e165ba6a1454a52e8d13446d18b2a98d3db364",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 251.35 s; WER 0.002",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-C01/",
+   "audio_files": "narration/ART-C01/"
+  },
+  {
+   "id": "ART-C02",
+   "type": "article",
+   "title": "Jenis-Jenis Celah Bibir dan Langit-Langit",
+   "module": "Cleft Lip & Palate",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-C01"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-C02.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-C02/ART-C02.json",
+    "sha256": "d078853c550b1743a22ae6ba34dd43e76c298eafb985471e5df394f63aea5fcc",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 196.4 s; WER 0.022",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-C02/",
+   "audio_files": "narration/ART-C02/"
+  },
+  {
+   "id": "ART-C03",
+   "type": "article",
+   "title": "Penyebab dan Faktor Risiko Celah Bibir dan Langit-Langit",
+   "module": "Cleft Lip & Palate",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-C02"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-C03.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-C03/ART-C03.json",
+    "sha256": "22299ab1d2e0bf556e9298579d4962e7c1930de06b0e77085ce4736743bcff0d",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 181.34 s; WER 0.019",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-C03/",
+   "audio_files": "narration/ART-C03/"
+  },
+  {
+   "id": "ART-C04",
+   "type": "article",
+   "title": "Mengapa Minum Bisa Sulit dan Pilihan Pemberian ASI",
+   "module": "Cleft Lip & Palate",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-C03"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-C04.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-C04/ART-C04.json",
+    "sha256": "0ab6c4a29b3dabf908de299da2ce4b06f782f4e00dcb0b9ee4d30855c08aeb6f",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 224.28 s; WER 0.026",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-C04/",
+   "audio_files": "narration/ART-C04/"
+  },
+  {
+   "id": "ART-C05",
+   "type": "article",
+   "title": "Botol Khusus, Posisi Minum, dan Memantau Pertumbuhan",
+   "module": "Cleft Lip & Palate",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-C04"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-C05.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-C05/ART-C05.json",
+    "sha256": "bd7959fc4b4252c90d71e50919bf906311e089ac58d4f0c8410a393e0cc8cd42",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 214.8 s; WER 0.004",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-C05/",
+   "audio_files": "narration/ART-C05/"
+  },
+  {
+   "id": "ART-C07",
+   "type": "article",
+   "title": "Mengenal Nasal Stent, NAM, dan Alat Praoperasi Lain",
+   "module": "Cleft Lip & Palate",
+   "priority": "BLOCKED",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-C05"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW (protocol-gated)",
+   "narration_script": "narration_src/ART-C07.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-C07/ART-C07.json",
+    "sha256": "cee1600f8952e5b48c87081dd3780ac665e36da41ecc74d0442da2bbb2d3af10",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 166.08 s; WER 0.033",
+   "audio_files": "narration/ART-C07/",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED — keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi"
+  },
+  {
+   "id": "ART-C08",
+   "type": "article",
+   "title": "Gambaran Pemasangan dan Perawatan Harian Nasal Stent",
+   "module": "Cleft Lip & Palate",
+   "priority": "BLOCKED",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-C06"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW (protocol-gated)",
+   "narration_script": "narration_src/ART-C08.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-C08/ART-C08.json",
+    "sha256": "800b109e9a8a74755f987c6a15f562698125fe269f9e3ef95459ed3f1eaed1a2",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 121.29 s; WER 0.044",
+   "audio_files": "narration/ART-C08/",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED — keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi"
+  },
+  {
+   "id": "ART-C09",
+   "type": "article",
+   "title": "Tanda Iritasi, Luka, dan Masalah Alat",
+   "module": "Cleft Lip & Palate",
+   "priority": "BLOCKED",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-C07"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW (protocol-gated)",
+   "narration_script": "narration_src/ART-C09.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-C09/ART-C09.json",
+    "sha256": "7263ddae7231d534dff601a4eb55e2eb43a1e9537e0b76bf893760476e372ae8",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 111.08 s; WER 0.026",
+   "audio_files": "narration/ART-C09/",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED — keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi"
+  },
+  {
+   "id": "ART-C10",
+   "type": "article",
+   "title": "Evaluasi Awal dan Persiapan Operasi",
+   "module": "Cleft Lip & Palate",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-C08"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-C10.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-C10/ART-C10.json",
+    "sha256": "2541c4d835ea8f133b872e0caecf64f1476db479cc8a49c7e8703c876fb782ba",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 204.59 s; WER 0.031",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-C10/",
+   "audio_files": "narration/ART-C10/"
+  },
+  {
+   "id": "ART-C11",
+   "type": "article",
+   "title": "Operasi Bibir dan Operasi Langit-Langit",
+   "module": "Cleft Lip & Palate",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-C08"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-C11.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-C11/ART-C11.json",
+    "sha256": "5333073c9a3a2553692c4a56399b1df7cfcf0159a086316d71c8cee6f5dd7615",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 199.5 s; WER 0.034",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-C11/",
+   "audio_files": "narration/ART-C11/"
+  },
+  {
+   "id": "ART-C12",
+   "type": "article",
+   "title": "Perawatan Setelah Operasi",
+   "module": "Cleft Lip & Palate",
+   "priority": "BLOCKED",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-C09"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW (protocol-gated)",
+   "narration_script": "narration_src/ART-C12.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-C12/ART-C12.json",
+    "sha256": "264f1c686b6b3b95196022a56b3a0019180848d4cee0bfef33ea729056ec2239",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 133.65 s; WER 0.003",
+   "audio_files": "narration/ART-C12/",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED — keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi"
+  },
+  {
+   "id": "ART-C13",
+   "type": "article",
+   "title": "Pemantauan Jangka Panjang: Tumbuh Kembang, Telinga, Bicara, dan Gigi",
+   "module": "Cleft Lip & Palate",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-C10"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-C13.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-C13/ART-C13.json",
+    "sha256": "1fc107417dcbdf14d8f1ec14b44a9d3e415f1b91e3c528c0593a0d42e2a399c2",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 190.0 s; WER 0.005",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-C13/",
+   "audio_files": "narration/ART-C13/"
+  },
+  {
+   "id": "ART-C14",
+   "type": "article",
+   "title": "Dukungan untuk Orang Tua dan Persiapan Kontrol",
+   "module": "Cleft Lip & Palate",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-C10"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-C14.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-C14/ART-C14.json",
+    "sha256": "6df0a3360f13ecb2d8cd0d78688ac82e8a0f6bbb7313283ffe7e2753cf0e8c1b",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 236.23 s; WER 0.002",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-C14/",
+   "audio_files": "narration/ART-C14/"
+  },
+  {
+   "id": "ART-X03",
+   "type": "article",
+   "title": "Memerah dan Memberikan ASI Perah",
+   "module": "Shared",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "paired": [
+    "VTOP-B04",
+    "VTOP-C03"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/ART-X03.txt",
+   "narration_source": {
+    "document": "Artikel draf v0.1 (BUMILIY Article Drafting Source Pack v1.0)",
+    "file": "content/articles/ART-X03/ART-X03.json",
+    "sha256": "b4ca8198878ae89a97157fb257ddabed0234e53349e40c91ee0c35b8592366b3",
+    "field": "content_blocks → naskah lisan (scripts/article_scripts.py: heading dibaca natural, daftar/checklist jadi kalimat, gambar & referensi tidak dibaca, safety note modul di akhir)"
+   },
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 216.16 s; WER 0.0",
+   "article_text": "DRAFT_WRITTEN v0.1-draft (22 Des 2026) — Bumiliy_Article_Drafts_v0.1/articles/ART-X03/",
+   "audio_files": "narration/ART-X03/"
+  },
+  {
+   "id": "VTOP-B01",
+   "type": "video",
+   "title": "Perjalanan Bilirubin: Dari Sel Darah Merah hingga Keluar dari Tubuh",
+   "module": "Bilirubin",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-B01",
+    "ART-B02"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-B01.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Pembuka: dari sel darah merah (00:00–00:42)",
+    "Shot 2 — Menuju hati (00:42–01:24)",
+    "Shot 3 — Proses pengolahan (01:24–02:06)",
+    "Shot 4 — Keluar melalui empedu dan usus (02:06–02:48)",
+    "Shot 5 — Ketika terjadi penumpukan (02:48–03:30)"
+   ],
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 30.81 s",
+   "audio_files": "narration/VTOP-B01/"
+  },
+  {
+   "id": "VTOP-B02",
+   "type": "video",
+   "title": "Kapan Bayi Kuning Perlu Diperiksa?",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-B03",
+    "ART-B06"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-B02.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Bayi baru lahir (00:00–00:42)",
+    "Shot 2 — Mengapa warna kuning terlihat (00:42–01:24)",
+    "Shot 3 — Kuning yang perlu dinilai (01:24–02:06)",
+    "Shot 4 — Perbedaan pola dan evaluasi (02:06–02:48)",
+    "Shot 5 — Pesan utama (02:48–03:30)"
+   ],
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 36.09 s",
+   "audio_files": "narration/VTOP-B02/"
+  },
+  {
+   "id": "VTOP-B03",
+   "type": "video",
+   "title": "Penyebab dan Faktor Risiko Bayi Kuning",
+   "module": "Bilirubin",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-B04"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-B03.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Pembuka: tidak semua bayi sama (00:00–00:42)",
+    "Shot 2 — Usia gestasi dan kondisi lahir (00:42–01:24)",
+    "Shot 3 — Faktor darah dan kondisi medis (01:24–02:06)",
+    "Shot 4 — Riwayat dan pengamatan (02:06–02:48)",
+    "Shot 5 — Pesan utama (02:48–03:30)"
+   ],
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 34.12 s",
+   "audio_files": "narration/VTOP-B03/"
+  },
+  {
+   "id": "VTOP-B04",
+   "type": "video",
+   "title": "Menyusu, Asupan, dan Popok Bayi",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-B05",
+    "ART-X03"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-B04.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Momen menyusu (00:00–00:42)",
+    "Shot 2 — Mengamati proses minum (00:42–01:24)",
+    "Shot 3 — Catatan popok (01:24–02:06)",
+    "Shot 4 — ASI perah sebagai opsi (02:06–02:48)",
+    "Shot 5 — Diskusi dengan tim (02:48–03:30)"
+   ],
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 34.61 s",
+   "audio_files": "narration/VTOP-B04/"
+  },
+  {
+   "id": "VTOP-B05",
+   "type": "video",
+   "title": "Mengenali Tanda Bahaya pada Bayi Kuning",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-B07"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-B05.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Kenali perubahan kondisi (00:00–00:36)",
+    "Shot 2 — Tanda neurologis dan kondisi umum (00:36–01:12)",
+    "Shot 3 — Kuning dalam 24 jam pertama (01:12–01:48)",
+    "Shot 4 — Jangan menunggu aplikasi (01:48–02:24)",
+    "Shot 5 — Bersiap mencari pertolongan (02:24–03:00)"
+   ],
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 37.12 s",
+   "audio_files": "narration/VTOP-B05/"
+  },
+  {
+   "id": "VTOP-B06",
+   "type": "video",
+   "title": "Bagaimana TcB dan TSB Memeriksa Bilirubin?",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-B08"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-B06.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Pertanyaan tentang pemeriksaan (00:00–00:42)",
+    "Shot 2 — TcB melalui kulit (00:42–01:24)",
+    "Shot 3 — TSB melalui darah (01:24–02:06)",
+    "Shot 4 — Mengapa hasil dapat ditindaklanjuti (02:06–02:48)",
+    "Shot 5 — Pesan penutup (02:48–03:30)"
+   ],
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 32.26 s",
+   "audio_files": "narration/VTOP-B06/"
+  },
+  {
+   "id": "VTOP-B07",
+   "type": "video",
+   "title": "Skrining Kamera Smartphone: Dua Foto, Satu Batas Penting",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-B09",
+    "ART-B10"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-B07.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Kamera smartphone bukan alat diagnosis (00:00–00:42)",
+    "Shot 2 — Dua kondisi pencahayaan (00:42–01:24)",
+    "Shot 3 — Pengolahan citra (01:24–02:06)",
+    "Shot 4 — Baseline individual (02:06–02:48)",
+    "Shot 5 — Pesan batasan (02:48–03:30)"
+   ],
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 39.48 s",
+   "audio_files": "narration/VTOP-B07/"
+  },
+  {
+   "id": "VTOP-B08",
+   "type": "video",
+   "title": "Memahami Rapor dan Menyiapkan Kontrol",
+   "module": "Bilirubin",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-B12",
+    "ART-B13"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-B08.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Menerima rapor (00:00–00:42)",
+    "Shot 2 — Bagian-bagian rapor (00:42–01:24)",
+    "Shot 3 — Jangan menafsirkan sendiri (01:24–02:06)",
+    "Shot 4 — Menyiapkan kontrol (02:06–02:48)",
+    "Shot 5 — Tindak lanjut (02:48–03:30)"
+   ],
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 34.65 s",
+   "audio_files": "narration/VTOP-B08/"
+  },
+  {
+   "id": "VTOP-B09",
+   "type": "video",
+   "title": "Mengenal Fototerapi",
+   "module": "Bilirubin",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-B14"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-B09.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Mengenal cahaya terapi (00:00–00:42)",
+    "Shot 2 — Bagaimana cahaya bekerja (00:42–01:24)",
+    "Shot 3 — Perawatan dipantau (01:24–02:06)",
+    "Shot 4 — Peran orang tua (02:06–02:48)",
+    "Shot 5 — Bukan sinar matahari (02:48–03:30)"
+   ],
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 30.42 s",
+   "audio_files": "narration/VTOP-B09/"
+  },
+  {
+   "id": "VTOP-B10",
+   "type": "video",
+   "title": "Merawat Bayi di Rumah: Pemantauan dan Mitos",
+   "module": "Bilirubin",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-B15"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-B10.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Rutinitas di rumah (00:00–00:42)",
+    "Shot 2 — Catat perubahan (00:42–01:24)",
+    "Shot 3 — Mitos dan fakta (01:24–02:06)",
+    "Shot 4 — Mengenali kapan perlu bantuan (02:06–02:48)",
+    "Shot 5 — Penutup (02:48–03:30)"
+   ],
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 31.29 s",
+   "audio_files": "narration/VTOP-B10/"
+  },
+  {
+   "id": "VTOP-C01",
+   "type": "video",
+   "title": "Mengenal Bibir Sumbing dan Jenis-Jenis Celah",
+   "module": "Cleft",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-C01",
+    "ART-C02"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-C01.txt",
+   "narration_source": {
+    "document": "Storyboard perbaikan PIC 22 Des 2026 (keputusan 5A/5B) di atas DTK_BABY Education Package v1.3",
+    "file": "content/videos/storyboard_fixes_20261222.json",
+    "sha256": "f22443d0a6dc6221322b518074e74a5d66273ae3fe023011a4269c2af8df7e50",
+    "field": "<VTOP>[].voiceover_seed (narasi per shot)",
+    "upstream": {
+     "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+     "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+     "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+     "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+    }
+   },
+   "segment_labels": [
+    "Shot 1 — Pembuka anatomi wajah",
+    "Shot 2 — Memahami struktur",
+    "Shot 3 — Bentuk dan lokasi celah",
+    "Shot 4 — Celah unilateral dan bilateral",
+    "Shot 5 — Celah langit-langit",
+    "Shot 6 — Kombinasi celah",
+    "Shot 7 — Penilaian tim",
+    "Shot 8 — Dampak yang mungkin",
+    "Shot 9 — Tim multidisiplin",
+    "Shot 10 — Pesan optimis dan realistis"
+   ],
+   "audio_status": "DRAFT — dibuat sebelum review klinis",
+   "batch": "batch03",
+   "duration_s": 57.42,
+   "pic_decision_20261222": "Isi jenis celah (sebelumnya di VTOP-C02) digabung ke VTOP-C01 sesuai judul katalog; audio lama dipakai ulang tanpa sintesis ulang."
+  },
+  {
+   "id": "VTOP-C02",
+   "type": "video",
+   "title": "Penyebab dan Faktor Risiko Celah Bibir dan Langit-Langit",
+   "module": "Cleft",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-C03"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-C02.txt",
+   "narration_source": {
+    "document": "Storyboard perbaikan PIC 22 Des 2026 (keputusan 5A/5B) di atas DTK_BABY Education Package v1.3",
+    "file": "content/videos/storyboard_fixes_20261222.json",
+    "sha256": "f22443d0a6dc6221322b518074e74a5d66273ae3fe023011a4269c2af8df7e50",
+    "field": "<VTOP>[].voiceover_seed (narasi per shot)",
+    "upstream": {
+     "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+     "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+     "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+     "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+    }
+   },
+   "segment_labels": [
+    "Shot 1 — Penyebabnya kompleks",
+    "Shot 2 — Perkembangan wajah janin",
+    "Shot 3 — Faktor yang berkaitan",
+    "Shot 4 — Tidak menyalahkan keluarga",
+    "Shot 5 — Pesan penutup"
+   ],
+   "audio_status": "DRAFT — dibuat sebelum review klinis",
+   "editorial_flag": "Isi narasi storyboard tidak sesuai judul video di sumber (C02 berisi jenis celah, C03 berisi penyebab). Perlu keputusan PIC.",
+   "batch": "batch03",
+   "duration_s": 32.9,
+   "pic_decision_20261222": "Keputusan 5A: VTOP-C02 kini membahas penyebab dan faktor risiko; audio lama VTOP-C03 (penyebab) dipakai ulang tanpa sintesis ulang."
+  },
+  {
+   "id": "VTOP-C03",
+   "type": "video",
+   "title": "Mengapa Menyusu Dapat Lebih Menantang?",
+   "module": "Cleft",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-C04",
+    "ART-X03"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-C03.txt",
+   "narration_source": {
+    "document": "Storyboard perbaikan PIC 22 Des 2026 (keputusan 5A/5B) di atas DTK_BABY Education Package v1.3",
+    "file": "content/videos/storyboard_fixes_20261222.json",
+    "sha256": "f22443d0a6dc6221322b518074e74a5d66273ae3fe023011a4269c2af8df7e50",
+    "field": "<VTOP>[].voiceover_seed (narasi per shot)",
+    "upstream": {
+     "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+     "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+     "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+     "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+    }
+   },
+   "segment_labels": [
+    "Shot 1 — Menyusu bukan soal kesalahan",
+    "Shot 2 — Mengapa minum bisa sulit",
+    "Shot 3 — Cara minum khusus",
+    "Shot 4 — ASI perah dan alat bantu",
+    "Shot 5 — Minta bantuan tim sejak awal"
+   ],
+   "audio_status": "DRAFT — dibuat sebelum review klinis",
+   "editorial_flag": "Isi narasi storyboard tidak sesuai judul video di sumber (C02 berisi jenis celah, C03 berisi penyebab). Perlu keputusan PIC.",
+   "batch": "batch03",
+   "duration_s": 41.09,
+   "pic_decision_20261222": "Keputusan 5A: VTOP-C03 kini membahas kesulitan menyusu; 5 paragraf baru disintesis dengan profil VIDEO-B yang sama."
+  },
+  {
+   "id": "VTOP-C04",
+   "type": "video",
+   "title": "Alat Bantu Minum, Posisi, dan Pemantauan Pertumbuhan",
+   "module": "Cleft",
+   "priority": "P1",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-C05"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-C04.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Mengapa minum menantang (00:00–00:42)",
+    "Shot 2 — Tanda yang perlu diamati (00:42–01:24)",
+    "Shot 3 — Pilihan dukungan (01:24–02:06)",
+    "Shot 4 — Pendampingan posisi (02:06–02:48)",
+    "Shot 5 — Tindak lanjut pertumbuhan (02:48–03:30)"
+   ],
+   "audio_status": "produced in batch02 — DRAFT (sebelum review klinis); 28.85 s"
+  },
+  {
+   "id": "VTOP-C05",
+   "type": "video",
+   "title": "Mengenal Nasal Stent, NAM, dan Alat Praoperasi",
+   "module": "Cleft",
+   "priority": "BLOCKED — E4",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-C07"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW (protocol-gated)",
+   "narration_script": "narration_src/VTOP-C05.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (narasi per shot, disunting ringan untuk tuturan lisan \"Bunda\")"
+   },
+   "segment_labels": [
+    "Shot 1 — Istilah yang mirip, alat berbeda (00:00–00:36)",
+    "Shot 2 — NAM secara umum (00:36–01:12)",
+    "Shot 3 — Retainer setelah operasi (01:12–01:48)",
+    "Shot 4 — Tidak semua bayi membutuhkan alat yang sama (01:48–02:24)",
+    "Shot 5 — Pertanyaan untuk tim (02:24–03:00)"
+   ],
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 36.0 s; WER 0.012",
+   "audio_files": "narration/VTOP-C05/",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED — keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi"
+  },
+  {
+   "id": "VTOP-C06",
+   "type": "video",
+   "title": "Memahami Perawatan Nasal Stent sesuai Jenis Alat",
+   "module": "Cleft",
+   "priority": "BLOCKED — E4",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-C08"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW (protocol-gated)",
+   "narration_script": "narration_src/VTOP-C06.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (narasi per shot, disunting ringan untuk tuturan lisan \"Bunda\")"
+   },
+   "segment_labels": [
+    "Shot 1 — Perawatan tergantung jenis alat (00:00–00:36)",
+    "Shot 2 — Instruksi dari fasilitas (00:36–01:12)",
+    "Shot 3 — Jangan meniru panduan umum (01:12–01:48)",
+    "Shot 4 — Bila instruksi belum jelas (01:48–02:24)",
+    "Shot 5 — Penutup (02:24–03:00)"
+   ],
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 28.94 s; WER 0.015",
+   "audio_files": "narration/VTOP-C06/",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED — keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi"
+  },
+  {
+   "id": "VTOP-C07",
+   "type": "video",
+   "title": "Mengenali Iritasi dan Masalah pada Alat",
+   "module": "Cleft",
+   "priority": "BLOCKED — E4",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-C09"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW (protocol-gated)",
+   "narration_script": "narration_src/VTOP-C07.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (narasi per shot, disunting ringan untuk tuturan lisan \"Bunda\")"
+   },
+   "segment_labels": [
+    "Shot 1 — Mengamati area sekitar alat (00:00–00:36)",
+    "Shot 2 — Perubahan yang perlu disampaikan (00:36–01:12)",
+    "Shot 3 — Jangan memodifikasi sendiri (01:12–01:48)",
+    "Shot 4 — Hubungi tim (01:48–02:24)",
+    "Shot 5 — Catat perubahan (02:24–03:00)"
+   ],
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 31.09 s; WER 0.016",
+   "audio_files": "narration/VTOP-C07/",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED — keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi"
+  },
+  {
+   "id": "VTOP-C08",
+   "type": "video",
+   "title": "Perjalanan Evaluasi dan Operasi",
+   "module": "Cleft",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-C10",
+    "ART-C11"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-C08.txt",
+   "narration_source": {
+    "document": "Storyboard perbaikan PIC 22 Des 2026 (keputusan 5A/5B) di atas DTK_BABY Education Package v1.3",
+    "file": "content/videos/storyboard_fixes_20261222.json",
+    "sha256": "f22443d0a6dc6221322b518074e74a5d66273ae3fe023011a4269c2af8df7e50",
+    "field": "<VTOP>[].voiceover_seed (narasi per shot)",
+    "upstream": {
+     "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+     "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+     "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+     "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+    }
+   },
+   "segment_labels": [
+    "Shot 1 — Pertemuan evaluasi",
+    "Shot 2 — Pemeriksaan dan kesiapan",
+    "Shot 3 — Operasi perbaikan bibir dan langit-langit",
+    "Shot 4 — Rencana individual",
+    "Shot 5 — Persiapan bertanya"
+   ],
+   "audio_status": "DRAFT — dibuat sebelum review klinis",
+   "editorial_flag": "Pelafalan Cheiloplasty/palatoplasty perlu didengar PIC.",
+   "batch": "batch03",
+   "duration_s": 32.17,
+   "pic_decision_20261222": "Keputusan 5B: paragraf 3 disintesis ulang dengan \"operasi perbaikan bibir\" dan \"operasi perbaikan langit-langit\"."
+  },
+  {
+   "id": "VTOP-C09",
+   "type": "video",
+   "title": "Setelah Operasi: Mengikuti Arahan Tim",
+   "module": "Cleft",
+   "priority": "BLOCKED — GAP-04",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-C12"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW (protocol-gated)",
+   "narration_script": "narration_src/VTOP-C09.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (narasi per shot, disunting ringan untuk tuturan lisan \"Bunda\")"
+   },
+   "segment_labels": [
+    "Shot 1 — Pulang setelah operasi (00:00–00:36)",
+    "Shot 2 — Instruksi berbeda tiap pasien (00:36–01:12)",
+    "Shot 3 — Jangan memakai tutorial umum (01:12–01:48)",
+    "Shot 4 — Jika ada masalah atau bingung (01:48–02:24)",
+    "Shot 5 — Penutup (02:24–03:00)"
+   ],
+   "audio_status": "produced in batch04 — DRAFT (sebelum review klinis); 28.5 s; WER 0.0",
+   "audio_files": "narration/VTOP-C09/",
+   "publication_status": "RESTRICTED_PROTOCOL_GATED — keputusan PIC 22 Des 2026: konten & audio disiapkan, publikasi dibatasi"
+  },
+  {
+   "id": "VTOP-C10",
+   "type": "video",
+   "title": "Perawatan Jangka Panjang dan Dukungan Keluarga",
+   "module": "Cleft",
+   "priority": "P2",
+   "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+   "covers_articles": [
+    "ART-C13",
+    "ART-C14"
+   ],
+   "content_status": "DRAFT — NEEDS CLINICAL REVIEW",
+   "narration_script": "narration_src/VTOP-C10.txt",
+   "narration_source": {
+    "document": "DTK_BABY Complete Education Package (FULL, CHANGELOG v1.3)",
+    "file": "01_TOPIC_SOURCE_OF_TRUTH/topic_source_of_truth.json",
+    "sha256": "02cfeddca32c05262d61442f9bb437343d08848c8cdafb71cce181315d89af37",
+    "field": "videos[].storyboard[].voiceover_seed (Narasi inti per shot)"
+   },
+   "segment_labels": [
+    "Shot 1 — Perjalanan tumbuh kembang (00:00–00:42)",
+    "Shot 2 — Pendengaran dan telinga (00:42–01:24)",
+    "Shot 3 — Bicara dan komunikasi (01:24–02:06)",
+    "Shot 4 — Gigi dan kesehatan mulut (02:06–02:48)",
+    "Shot 5 — Dukungan keluarga dan kontrol (02:48–03:30)"
+   ],
+   "audio_status": "produced in batch02 — DRAFT (sebelum review klinis); 29.78 s"
+  },
+  {
+   "id": "GREET-PAGI",
+   "type": "greeting",
+   "title": "Sapaan pagi",
+   "module": "Shared",
+   "priority": null,
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "content_status": "DRAFT — sapaan, bukan konten klinis",
+   "narration_script": "narration_src/GREET-PAGI.txt",
+   "narration_source": {
+    "document": "Standar desain artikel (02_ARTICLE_BLUEPRINTS): \"Audio: sapaan waktu lokal/umum lalu narasi otomatis\""
+   },
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 1.83 s",
+   "audio_files": "narration/GREET-PAGI/"
+  },
+  {
+   "id": "GREET-SIANG",
+   "type": "greeting",
+   "title": "Sapaan siang",
+   "module": "Shared",
+   "priority": null,
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "content_status": "DRAFT — sapaan, bukan konten klinis",
+   "narration_script": "narration_src/GREET-SIANG.txt",
+   "narration_source": {
+    "document": "Standar desain artikel (02_ARTICLE_BLUEPRINTS): \"Audio: sapaan waktu lokal/umum lalu narasi otomatis\""
+   },
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 1.68 s",
+   "audio_files": "narration/GREET-SIANG/"
+  },
+  {
+   "id": "GREET-SORE",
+   "type": "greeting",
+   "title": "Sapaan sore",
+   "module": "Shared",
+   "priority": null,
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "content_status": "DRAFT — sapaan, bukan konten klinis",
+   "narration_script": "narration_src/GREET-SORE.txt",
+   "narration_source": {
+    "document": "Standar desain artikel (02_ARTICLE_BLUEPRINTS): \"Audio: sapaan waktu lokal/umum lalu narasi otomatis\""
+   },
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 1.73 s",
+   "audio_files": "narration/GREET-SORE/"
+  },
+  {
+   "id": "GREET-MALAM",
+   "type": "greeting",
+   "title": "Sapaan malam",
+   "module": "Shared",
+   "priority": null,
+   "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+   "content_status": "DRAFT — sapaan, bukan konten klinis",
+   "narration_script": "narration_src/GREET-MALAM.txt",
+   "narration_source": {
+    "document": "Standar desain artikel (02_ARTICLE_BLUEPRINTS): \"Audio: sapaan waktu lokal/umum lalu narasi otomatis\""
+   },
+   "audio_status": "produced in batch01 — DRAFT (sebelum review klinis); 1.51 s",
+   "audio_files": "narration/GREET-MALAM/"
+  }
+ ],
+ "updated": "2026-12-23T00:48:10+00:00"
+}

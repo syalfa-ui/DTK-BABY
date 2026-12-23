@@ -1,0 +1,3187 @@
+{
+  "package_version": "1.0",
+  "principle": "One topic source of truth feeds both detailed article and shorter interactive video.",
+  "articles": [
+    {
+      "topic_id": "ART-B01",
+      "title": "Apa Itu Bilirubin dan Bagaimana Tubuh Mengolahnya",
+      "module": "Bilirubin",
+      "category_id": "BIL-K1",
+      "priority": "P2",
+      "question": "Apa itu bilirubin, dari mana asalnya, dan bagaimana tubuh membuangnya?",
+      "learning_goal": "Pengguna memahami asal bilirubin dan peran hati secara sederhana.",
+      "core_summary": "Bilirubin adalah zat kuning-jingga hasil pemecahan heme dari sel darah merah. Hati mengolahnya agar dapat dibuang melalui empedu. Bila produksi lebih banyak daripada yang dapat diolah, bilirubin menumpuk dan kulit tampak kuning.",
+      "learning_outcomes": "• Menyebut bahwa bilirubin berasal dari pemecahan sel darah merah.\n• Menjelaskan peran hati dalam mengolah bilirubin.\n• Menyebut bahwa bilirubin dibuang melalui empedu ke usus dan keluar bersama feses.",
+      "outline_points": [
+        "Bilirubin itu apa?: Zat berwarna kuning-jingga hasil pemecahan heme dari sel darah merah [S08].",
+        "Perjalanan bilirubin: Dibawa darah ke hati; diolah (dikonjugasi) agar larut dan dapat dibuang [S09].",
+        "Keluar dari tubuh: Dialirkan bersama empedu ke usus, lalu keluar bersama feses [S09].",
+        "Kalau proses tidak seimbang: Bilirubin menumpuk dan kulit serta bagian putih mata tampak kuning [S07, S08]."
+      ],
+      "source_ids": [
+        "S07",
+        "S08",
+        "S09",
+        "S31"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B01"
+      ],
+      "glossary_terms": [
+        "bilirubin",
+        "heme",
+        "sel darah merah",
+        "hati",
+        "konjugasi (opsional)",
+        "empedu"
+      ],
+      "legacy_visual_ref": "ILL-01",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-B02",
+      "title": "Mengapa Bayi Baru Lahir Bisa Kuning",
+      "module": "Bilirubin",
+      "category_id": "BIL-K2",
+      "priority": "P1",
+      "question": "Mengapa bayi baru lahir lebih mudah mengalami ikterus?",
+      "learning_goal": "Pengguna memahami bahwa kuning sering terjadi pada bayi baru lahir dan mengapa tetap perlu dinilai.",
+      "core_summary": "Ikterus neonatal adalah warna kuning pada kulit dan bagian putih mata karena bilirubin meningkat. Kondisi ini sering terjadi pada minggu pertama. Pemecahan sel darah merah janin yang lebih banyak dan enzim hati yang belum matang membuat bayi lebih mudah kuning.",
+      "learning_outcomes": "• Menjelaskan ikterus neonatal dengan bahasa sendiri.\n• Menyebut dua alasan bayi baru lahir lebih mudah kuning.\n• Memahami bahwa kuning tetap perlu dinilai tenaga kesehatan.",
+      "outline_points": [
+        "Apa itu ikterus neonatal: Kulit, sklera, dan selaput lendir tampak kuning karena bilirubin serum meningkat [S07].",
+        "Seberapa sering: Sekitar 60% bayi cukup bulan dan 80% bayi prematur tampak kuning pada minggu pertama [S07]. Angka ditinjau ulang sebelum terbit.",
+        "Mengapa bayi lebih mudah kuning: Pemecahan sel darah merah janin meningkat dan enzim hati (UGT1A1) belum matang [S09].",
+        "Sebagian besar ringan, tetapi tetap dinilai: Sebagian besar ikterus bersifat fisiologis, tetapi harus dibedakan dari yang patologis oleh nakes [S07]; kadar tidak dapat ditebak dari mata [S04]."
+      ],
+      "source_ids": [
+        "S07",
+        "S09",
+        "S04"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B01"
+      ],
+      "glossary_terms": [
+        "ikterus neonatal",
+        "sklera",
+        "fisiologis",
+        "enzim hati"
+      ],
+      "legacy_visual_ref": "ILL-02",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-B03",
+      "title": "Kuning yang Wajar, yang Perlu Diperiksa, dan yang Berkepanjangan",
+      "module": "Bilirubin",
+      "category_id": "BIL-K2",
+      "priority": "P1",
+      "question": "Kapan warna kuning perlu dinilai tenaga kesehatan?",
+      "learning_goal": "Pengguna mengenali kondisi yang memerlukan pemeriksaan tanpa harus menggolongkan sendiri.",
+      "core_summary": "Istilah fisiologis dan patologis dipakai tenaga kesehatan. Orang tua cukup mengenali kondisi yang perlu segera diperiksa: kuning pada 24 jam pertama, telapak tangan atau kaki kuning, bayi tampak sakit atau malas menyusu, kuning yang berkepanjangan, serta feses pucat atau urine gelap.",
+      "learning_outcomes": "• Menyebut bahwa penggolongan fisiologis-patologis dilakukan nakes.\n• Mengenali minimal empat kondisi yang perlu segera diperiksa.\n• Memahami mengapa kadar tidak dapat ditebak dari warna kulit.",
+      "outline_points": [
+        "Dua istilah yang mungkin Anda dengar: Fisiologis biasanya ringan dan sementara; patologis memerlukan pencarian penyebab [S07]. Penggolongan dilakukan nakes.",
+        "Kondisi yang perlu segera diperiksa: Kuning pada 24 jam pertama [S04, S06]; telapak tangan dan kaki kuning [S06] atau kuning sampai kaki [S01]; bayi tidak mau menyusu atau tampak sakit [S06].",
+        "Kondisi yang perlu diperiksa walau bayi tampak baik: Kuning lebih dari 14 hari pada bayi cukup bulan atau lebih dari 21 hari pada bayi prematur; feses pucat atau urine gelap [S04].",
+        "Mengapa pemeriksaan klinis diperlukan: Kadar bilirubin tidak boleh ditebak dari mata [S04]; penilaian visual tidak andal [S01]."
+      ],
+      "source_ids": [
+        "S01",
+        "S04",
+        "S06",
+        "S07"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B02"
+      ],
+      "glossary_terms": [
+        "fisiologis",
+        "patologis",
+        "telapak",
+        "feses pucat"
+      ],
+      "legacy_visual_ref": "ILL-03",
+      "merged_update": "X02: topik kuning berkepanjangan, feses pucat dan urine gelap dipindahkan ke sini. Kartu warna feses membutuhkan sumber tambahan.",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-B04",
+      "title": "Penyebab dan Faktor Risiko Bayi Kuning",
+      "module": "Bilirubin",
+      "category_id": "BIL-K3",
+      "priority": "P2",
+      "question": "Apa penyebab bayi kuning dan faktor apa yang perlu disampaikan kepada tenaga kesehatan?",
+      "learning_goal": "Pengguna mengenali faktor risiko dan tahu informasi apa yang perlu ditanyakan kepada nakes.",
+      "core_summary": "Kuning dapat terjadi karena proses fisiologis, asupan yang belum cukup, ASI, pemecahan sel darah merah yang berlebihan, atau infeksi. Beberapa faktor membuat bayi perlu dipantau lebih ketat. Artikel ini membantu orang tua bertanya, bukan menghitung risiko.",
+      "learning_outcomes": "• Menyebut penyebab umum kuning pada bayi.\n• Mengenali faktor risiko utama menurut pedoman.\n• Menjelaskan secara sederhana perbedaan golongan darah ibu dan bayi.\n• Menyiapkan pertanyaan untuk nakes.",
+      "outline_points": [
+        "Penyebab yang umum: Proses fisiologis, asupan kurang, breast milk jaundice [S05], hemolisis, dan infeksi [S07, S02].",
+        "Faktor risiko menurut pedoman: Usia gestasi lebih rendah; kuning pada 24 jam pertama; hemolisis termasuk defisiensi G6PD; orang tua atau saudara pernah fototerapi; memar atau sefalhematoma; menyusu eksklusif dengan asupan kurang [S02].",
+        "Bayi prematur: Risiko lebih tinggi dan ambang terapi berbeda; PNPK memiliki nomogram terpisah [S01, S02].",
+        "Perbedaan golongan darah: Penjelasan sederhana inkompatibilitas dan pemeriksaan yang mungkin dilakukan nakes [S02, S04]. Perlu ditinjau agar tidak menakutkan.",
+        "Yang perlu ditanyakan: Jawaban 'tidak tahu' bukan berarti 'tidak ada'; tanyakan kepada nakes."
+      ],
+      "source_ids": [
+        "S02",
+        "S05",
+        "S07",
+        "S09"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B03"
+      ],
+      "glossary_terms": [
+        "prematur",
+        "hemolisis",
+        "G6PD",
+        "golongan darah",
+        "sefalhematoma"
+      ],
+      "legacy_visual_ref": "ILL-03",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-B05",
+      "title": "Menyusu, Asupan, dan Popok Bayi",
+      "module": "Bilirubin",
+      "category_id": "BIL-K9",
+      "priority": "P1",
+      "question": "Bagaimana orang tua mengamati kecukupan asupan bayi?",
+      "learning_goal": "Pengguna mendukung menyusu yang sering dan mengenali tanda asupan kurang.",
+      "core_summary": "Menyusu lebih sering dapat menurunkan risiko kuning, sedangkan asupan yang kurang termasuk faktor risiko. Pedoman menganjurkan menyusu sering dan memantau tanda kecukupan asupan. Air putih atau air gula tidak diberikan untuk menurunkan bilirubin.",
+      "learning_outcomes": "• Menjelaskan hubungan menyusu dan kuning.\n• Menyebut frekuensi menyusu yang dianjurkan pedoman.\n• Mengenali tanda asupan kurang dan kapan meminta bantuan.\n• Menolak anjuran memberi air putih untuk menurunkan kuning.",
+      "outline_points": [
+        "Menyusu dan kuning: Menyusu lebih sering dapat menurunkan risiko kuning [S05]; asupan kurang adalah faktor risiko [S02].",
+        "Seberapa sering: AAP: paling sedikit 8 kali per 24 jam [S02]; PNPK: 8–12 kali per hari [S01]. Bila berbeda dengan arahan nakes, ikuti nakes.",
+        "Tanda cukup minum: Indikator dari PNPK (jumlah BAB, BAK, dan penurunan berat) [S01]. NEEDS CLINICAL REVIEW sebelum angka ditampilkan.",
+        "Yang tidak dianjurkan: Air putih atau air gula tidak diberikan untuk mencegah atau menurunkan bilirubin [S02, S01].",
+        "Breast milk jaundice: Biasanya muncul pada minggu kedua atau setelahnya; sebagian besar bayi tetap menyusu [S05].",
+        "Kapan meminta bantuan: Sulit menyusu, popok basah jauh berkurang, atau bayi lemas."
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B04"
+      ],
+      "glossary_terms": [
+        "asupan",
+        "ASI perah",
+        "suplementasi",
+        "breast milk jaundice"
+      ],
+      "legacy_visual_ref": "ILL-10",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-B06",
+      "title": "Mengenali Kuning pada Kulit dan Mata Bayi",
+      "module": "Bilirubin",
+      "category_id": "BIL-K4",
+      "priority": "P1",
+      "question": "Apa yang dapat diamati orang tua dan apa batas pengamatan visual?",
+      "learning_goal": "Pengguna dapat mengamati tanda kuning dengan benar dan memahami batas pengamatan visual.",
+      "core_summary": "Kuning dapat terlihat pada kulit, bagian putih mata, dan gusi, paling jelas di cahaya terang. Pada kulit yang lebih gelap, kuning lebih sulit dikenali. Pengamatan hanya membantu memutuskan kapan memeriksakan bayi, bukan menentukan kadar.",
+      "learning_outcomes": "• Menyebut tiga lokasi pengamatan: kulit, bagian putih mata, gusi.\n• Menjelaskan cara mengamati di cahaya terang.\n• Memahami bahwa pengamatan mata tidak dapat menentukan kadar.",
+      "outline_points": [
+        "Di mana melihat: Kulit, sklera, dan gusi [S04].",
+        "Cara mengamati: Cahaya terang, sebaiknya alami; tekan ringan kulit untuk melihat warna dasar [S04].",
+        "Kulit yang lebih gelap: Kuning lebih sulit dikenali; perhatikan sklera dan gusi [S04].",
+        "Batas pengamatan: Kadar tidak boleh ditebak dari mata [S04]; penilaian visual tidak andal [S01]. Aplikasi tidak menyediakan kartu warna pembanding (icterometer tidak dianjurkan [S04])."
+      ],
+      "source_ids": [
+        "S01",
+        "S04",
+        "S06"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B02"
+      ],
+      "glossary_terms": [
+        "sklera",
+        "gusi",
+        "kadar bilirubin"
+      ],
+      "legacy_visual_ref": "ILL-02",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-B07",
+      "title": "Tanda Bahaya dan Kapan Mencari Pertolongan",
+      "module": "Bilirubin",
+      "category_id": "BIL-K4",
+      "priority": "P1",
+      "question": "Tanda apa yang membutuhkan pertolongan segera?",
+      "learning_goal": "Pengguna mengenali tanda bahaya dan bertindak tepat tanpa menunggu pemeriksaan aplikasi.",
+      "core_summary": "Beberapa tanda menunjukkan bayi memerlukan pertolongan segera, terlepas dari hasil aplikasi. Artikel ini disusun bertingkat: pergi sekarang, hubungi nakes hari ini, dan bertanya bila ragu.",
+      "learning_outcomes": "• Mengenali tanda bahaya yang memerlukan pertolongan segera.\n• Memahami bahwa kuning pada 24 jam pertama perlu diperiksa segera.\n• Membedakan kapan pergi ke IGD dan kapan menghubungi bidan atau dokter.\n• Menyiapkan informasi yang dibawa ke fasilitas.",
+      "outline_points": [
+        "Pergi sekarang: Isapan atau tangis lemah, tubuh lemas, rewel hebat, tangis melengking, tubuh kaku atau melengkung, leher tertarik ke belakang, demam, henti napas, kesadaran menurun, kejang [S01]; kuning sampai kaki [S01]; napas cepat, suhu rendah [S06].",
+        "Kuning pada 24 jam pertama: Perlu diperiksa segera [S04, S06].",
+        "Hubungi bidan atau dokter hari ini: Sulit menyusu atau asupan tampak kurang; feses pucat atau urine gelap [S04]; kuning tidak membaik. Urgensi tiap tanda ditetapkan dokter.",
+        "Bila ragu: Hubungi nakes. Aplikasi tidak menggantikan pemeriksaan.",
+        "Yang dibawa: Buku KIA, catatan pemeriksaan, waktu lahir, catatan menyusu dan popok."
+      ],
+      "source_ids": [
+        "S01",
+        "S04",
+        "S06"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B05"
+      ],
+      "glossary_terms": [
+        "ensefalopati bilirubin (dijelaskan sederhana)",
+        "IGD",
+        "kejang"
+      ],
+      "legacy_visual_ref": "ILL-03",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-B08",
+      "title": "Pemeriksaan TcB dan TSB",
+      "module": "Bilirubin",
+      "category_id": "BIL-K5",
+      "priority": "P1",
+      "question": "Apa perbedaan pemeriksaan TcB dan TSB?",
+      "learning_goal": "Pengguna memahami dua cara pengukuran dan perannya dalam keputusan nakes.",
+      "core_summary": "TcB mengukur perkiraan bilirubin melalui kulit tanpa jarum. TSB mengukur bilirubin dari darah dan menjadi pemeriksaan definitif. Bila TcB mendekati ambang, nakes biasanya meminta TSB. Ambang dan satuan berbeda antarpedoman.",
+      "learning_outcomes": "• Menjelaskan TcB sebagai perkiraan melalui kulit.\n• Menjelaskan TSB sebagai pemeriksaan darah yang menjadi acuan terapi.\n• Memahami bahwa kapan TcB dilanjutkan ke TSB ditentukan nakes.\n• Mencatat hasil beserta satuan dan sumbernya.",
+      "outline_points": [
+        "Apa itu TcB: Alat ditempelkan ke kulit; memberi perkiraan [S02, S04].",
+        "Apa itu TSB: Pemeriksaan darah; pemeriksaan definitif [S02].",
+        "Perbedaan dan hubungan: TSB dilakukan bila TcB mendekati ambang; ambang konfirmasi berbeda antar PNPK, AAP, dan NICE [S01, S02, S04]. Aplikasi tidak menampilkan ambang.",
+        "Mengapa pengukuran klinis penting: Mata tidak dapat menentukan kadar [S04].",
+        "Mencatat hasil: Satuan mg/dL atau µmol/L; waktu pengambilan; fasilitas."
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B06"
+      ],
+      "glossary_terms": [
+        "TcB",
+        "TSB",
+        "mg/dL",
+        "µmol/L",
+        "ambang fototerapi"
+      ],
+      "legacy_visual_ref": "ILL-04, ILL-05",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-B09",
+      "title": "Skrining dengan Kamera Smartphone: Apa yang Bisa dan Tidak Bisa",
+      "module": "Bilirubin",
+      "category_id": "BIL-K6",
+      "priority": "P1",
+      "question": "Apa kegunaan dan batas skrining citra menggunakan smartphone?",
+      "learning_goal": "Pengguna memahami status penelitian fitur kamera dan tidak menganggapnya diagnosis.",
+      "core_summary": "Peneliti sedang mengembangkan cara menilai warna kulit atau mata bayi dengan kamera. Hasil studi di luar negeri tidak otomatis berlaku untuk aplikasi ini. Di versi pertama, fitur kamera hanya untuk penelitian dan tidak menampilkan angka bilirubin.",
+      "learning_outcomes": "• Menjelaskan tujuan penelitian skrining berbasis kamera.\n• Menyebut minimal tiga faktor yang membatasi hasil.\n• Menyatakan bahwa hasil skrining bukan diagnosis.\n• Tetap memprioritaskan tanda bahaya dan pemeriksaan klinis.",
+      "outline_points": [
+        "Apa itu skrining berbasis kamera: Contoh penelitian pada sklera dengan layar sebagai flash [S22] dan pada beberapa area kulit [S23].",
+        "Status di aplikasi ini: Mode Penelitian; tidak ada angka atau label normal (keputusan blueprint aplikasi).",
+        "Batasan: Cahaya ruangan, perbedaan antar-ponsel [S27], warna kulit, kualitas foto; hasil studi tidak otomatis berlaku [S23].",
+        "Bukan diagnosis: Pemeriksaan TcB atau TSB dan tanda bahaya tetap utama [S04]. Status regulasi dikaji [S30]."
+      ],
+      "source_ids": [
+        "S22",
+        "S23",
+        "S27",
+        "S29"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B07"
+      ],
+      "glossary_terms": [
+        "skrining",
+        "diagnosis",
+        "Mode Penelitian",
+        "validasi"
+      ],
+      "legacy_visual_ref": "ILL-07",
+      "merged_update": "Tambahkan penjelasan flash-off dan flash-on, mengapa konsistensi perangkat penting, dan bahwa baseline adalah pembanding karakteristik warna, bukan kadar bilirubin. S27 hanya digunakan untuk konteks reproduksibilitas warna perangkat pada chemical (bio)sensors, bukan validasi warna kulit bayi.",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-B10",
+      "title": "Panduan Persiapan, Pengambilan Gambar, dan Arti Status",
+      "module": "Bilirubin",
+      "category_id": "BIL-K6",
+      "priority": "P1",
+      "question": "Apa yang perlu dipahami sebelum dan sesudah pengambilan gambar?",
+      "learning_goal": "Pengguna dapat mengikuti protokol pengambilan gambar dengan aman.",
+      "core_summary": "Sebelum memotret, cek tanda bahaya, pastikan bayi hangat dan tenang, lalu ikuti bingkai di layar. Foto yang buram, terlalu gelap, terlalu terang, atau tertutup tidak dapat dipakai. Banyak orang tua di studi lain gagal pada percobaan pertama, jadi panduan perlu jelas.",
+      "learning_outcomes": "• Menyebut langkah persiapan sebelum memotret.\n• Mengikuti panduan bingkai, area kulit, dan jarak.\n• Menjelaskan mengapa kualitas foto penting.\n• Menghentikan proses bila bayi tidak nyaman.",
+      "outline_points": [
+        "Sebelum memotret: Cek tanda bahaya; persetujuan penelitian; izin kamera; bayi hangat dan tersangga.",
+        "Cara mengambil gambar: Area dada sesuai protokol riset; bingkai; jarak; flash tidak mengarah ke mata.",
+        "Kualitas foto: Buram, gelap, terlalu terang, pantulan, kulit tertutup.",
+        "Bila gagal: Coba lagi saat bayi tenang; berhenti setelah batas percobaan. Pada studi lain, 55,8% orang tua gagal pada percobaan pertama [S24].",
+        "Keselamatan: Hentikan bila bayi kedinginan atau tidak nyaman."
+      ],
+      "source_ids": [
+        "S22",
+        "S23",
+        "S27",
+        "S29"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B07"
+      ],
+      "glossary_terms": [
+        "persetujuan penelitian",
+        "bingkai",
+        "flash"
+      ],
+      "legacy_visual_ref": "ILL-06, ILL-07",
+      "merged_update": "Seluruh isi B11 digabung ke bagian Arti Status Sesi. Status sesi menjelaskan proses data, bukan angka bilirubin atau diagnosis. Siapa yang mengambil gambar masih menunggu keputusan B4.",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-B12",
+      "title": "Membaca Rapor Bilirubin Bayi",
+      "module": "Bilirubin",
+      "category_id": "BIL-K7",
+      "priority": "P1",
+      "question": "Bagaimana membaca komponen rapor tanpa menafsirkan sendiri diagnosis?",
+      "learning_goal": "Pengguna membaca rapor dengan benar dan tidak menyamakan sesi foto dengan hasil klinis.",
+      "core_summary": "Rapor menampilkan tindakan berikutnya, garis waktu, grafik per sumber, catatan nakes, dan pengingat. Setiap entri memiliki sumber dan status verifikasi. Sesi citra tidak memiliki nilai bilirubin.",
+      "learning_outcomes": "• Mengenali tanggal, usia jam, jenis pemeriksaan, dan sumber data.\n• Membedakan penanda sesi citra, TcB, TSB, dan catatan nakes.\n• Memahami status verifikasi.\n• Membaca riwayat dan grafik per sumber.",
+      "outline_points": [
+        "Bagian rapor: Identitas, usia jam, tanggal, jenis pemeriksaan, sumber, verifikasi.",
+        "Penanda: Persegi kosong: sesi citra; belah ketupat: TcB; lingkaran penuh: TSB; ikon pesan: catatan nakes.",
+        "Riwayat dan grafik: Titik per sumber menurut usia jam; tidak digabung jadi satu garis.",
+        "Verifikasi: Diisi orang tua: belum diverifikasi."
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S29"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B08"
+      ],
+      "glossary_terms": [
+        "usia jam",
+        "verifikasi",
+        "sumber data"
+      ],
+      "legacy_visual_ref": "ILL-08",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-B13",
+      "title": "Jadwal Kontrol dan Arahan Tenaga Kesehatan",
+      "module": "Bilirubin",
+      "category_id": "BIL-K7",
+      "priority": "P1",
+      "question": "Apa yang perlu disiapkan untuk kontrol dan tindak lanjut?",
+      "learning_goal": "Pengguna memahami asal jadwal, fungsi pengingat, dan tindakan bila jadwal terlewat.",
+      "core_summary": "Jadwal kontrol ditentukan nakes berdasarkan hasil pemeriksaan, usia jam, usia gestasi, dan faktor risiko. Pengingat hanya membantu. Bila jadwal terlewat, hubungi nakes. Kategori urgensi di aplikasi adalah konsep yang masih menunggu persetujuan klinisi.",
+      "learning_outcomes": "• Menjelaskan bahwa jadwal berasal dari nakes atau protokol.\n• Memahami bahwa notifikasi dapat gagal.\n• Mengetahui tindakan bila jadwal terlewat.\n• Membaca kategori urgensi sebagai konsep komunikasi.",
+      "outline_points": [
+        "Asal jadwal: Nakes menentukan berdasarkan hasil, usia jam, usia gestasi, faktor risiko [S02].",
+        "Pengingat: Bisa terlambat atau tidak muncul; jadwal tetap terlihat di Beranda.",
+        "Bila terlewat: Hubungi nakes; tanda bahaya langsung ke IGD.",
+        "Kategori urgensi: Pantau, periksa ulang, periksa hari ini, tanda bahaya (konsep, NEEDS CLINICAL REVIEW)."
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B08"
+      ],
+      "glossary_terms": [
+        "kontrol",
+        "arahan",
+        "kategori urgensi"
+      ],
+      "legacy_visual_ref": "ILL-08",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-B14",
+      "title": "Memahami Fototerapi",
+      "module": "Bilirubin",
+      "category_id": "BIL-K8",
+      "priority": "P2",
+      "question": "Apa itu fototerapi dan apa yang dapat diharapkan selama perawatan?",
+      "learning_goal": "Pengguna memahami fototerapi sebagai terapi di bawah pengawasan nakes dan tetap mendukung menyusui.",
+      "core_summary": "Fototerapi memakai lampu dengan panjang gelombang tertentu dan intensitas terukur. Dokter memutuskannya berdasarkan TSB, usia jam, dan faktor risiko. Menyusui biasanya dilanjutkan. Menjemur bayi bukan pengganti fototerapi.",
+      "learning_outcomes": "• Menjelaskan fototerapi sebagai terapi cahaya khusus di fasilitas.\n• Menyebut bahwa keputusan dibuat dokter berdasarkan pemeriksaan.\n• Memahami bahwa menyusui biasanya dilanjutkan.\n• Menolak anggapan menjemur bayi sama dengan fototerapi.",
+      "outline_points": [
+        "Apa itu fototerapi: Lampu dengan panjang gelombang 430–490 nm dan intensitas terukur [S01]. Mekanisme penurunan bilirubin: EVIDENCE GAP, sumber perlu ditambahkan.",
+        "Siapa yang memutuskan: Dokter berdasarkan TSB, usia jam, faktor risiko [S02, S01].",
+        "Selama fototerapi: Pemantauan oleh nakes; perlindungan mata dan pengaturan lain mengikuti protokol fasilitas (NEEDS CLINICAL REVIEW).",
+        "Menyusui: Dilanjutkan selama fototerapi [S02, S01]; suplementasi diputuskan per kasus [S05].",
+        "Fototerapi di rumah: Hanya pada kondisi tertentu atas penilaian nakes [S01].",
+        "Bukan menjemur: Sinar matahari tidak dianjurkan sebagai terapi [S02, S04]; PNPK tidak menganjurkan sinar matahari langsung [S01]."
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B09"
+      ],
+      "glossary_terms": [
+        "fototerapi",
+        "panjang gelombang",
+        "suplementasi"
+      ],
+      "legacy_visual_ref": "ILL-09",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-B15",
+      "title": "Merawat dan Memantau Bayi di Rumah (termasuk Mitos dan Fakta)",
+      "module": "Bilirubin",
+      "category_id": "BIL-K9",
+      "priority": "P2",
+      "question": "Apa yang dapat dilakukan orang tua di rumah dan mitos apa yang perlu diluruskan?",
+      "learning_goal": "Pengguna dapat memantau bayi di rumah dengan aman dan mencatatnya.",
+      "core_summary": "Di rumah, orang tua memantau warna kulit di cahaya terang, menyusu, popok, dan perilaku bayi, lalu mencatatnya. Jangan menjemur bayi atau memberi air putih untuk menurunkan kuning. Datang kontrol sesuai jadwal dan segera bertindak bila ada tanda bahaya.",
+      "learning_outcomes": "• Menyebut hal yang dipantau: warna, menyusu, popok, perilaku.\n• Mencatat pengamatan di aplikasi.\n• Menghindari praktik yang tidak dianjurkan.\n• Datang kontrol sesuai jadwal.",
+      "outline_points": [
+        "Yang dipantau: Warna kulit dan mata di cahaya terang [S04]; menyusu; popok; perilaku.",
+        "Mencatat: Catatan membantu saat kontrol.",
+        "Yang tidak dianjurkan: Menjemur bayi [S02, S04]; memberi air putih atau air gula [S02, S01].",
+        "Kunjungan pascanatal: Penilaian kuning termasuk kunjungan hari ke-3 menurut WHO [S06]; jadwal lokal mengikuti nakes."
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04",
+        "S05"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B10"
+      ],
+      "glossary_terms": [
+        "pemantauan",
+        "kunjungan pascanatal"
+      ],
+      "legacy_visual_ref": "ILL-10",
+      "merged_update": "X06 digabung ke bagian Mitos dan Fakta: menjemur bayi dan memberi air putih/air gula bukan cara menurunkan bilirubin. Jangan menambah mitos lokal tanpa riset.",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-C01",
+      "title": "Mengenal Bibir Sumbing dan Celah Langit-Langit",
+      "module": "Cleft Lip & Palate",
+      "category_id": "CLP-K1",
+      "priority": "P1",
+      "question": "Apa itu celah bibir dan celah langit-langit?",
+      "learning_goal": "Pengguna memahami kondisi secara umum dan tahu bahwa perawatan dilakukan tim.",
+      "core_summary": "Celah bibir dan langit-langit terjadi saat bibir atau langit-langit tidak menyatu sempurna pada awal kehamilan. Kondisi ini dapat memengaruhi minum, telinga, bicara, dan gigi. Perawatan dilakukan bertahap oleh tim.",
+      "learning_outcomes": "• Membedakan celah bibir dan celah langit-langit.\n• Memahami bahwa celah terbentuk pada awal kehamilan.\n• Menyebut dampak yang mungkin: minum, telinga, bicara, gigi.\n• Mengetahui bahwa perawatan dilakukan tim.",
+      "outline_points": [
+        "Apa itu celah bibir dan langit-langit: Bibir atau mulut tidak terbentuk sempurna [S14]; bisa terjadi sendiri-sendiri atau bersama [S10].",
+        "Kapan terbentuk: Pada awal kehamilan [S15]. Angka minggu tidak dicantumkan karena sumber berbeda.",
+        "Kondisi bawaan: Bukan akibat perbuatan orang tua; penyebab sebagian besar tidak diketahui [S14].",
+        "Dampak yang mungkin: Minum, infeksi telinga dan pendengaran, gigi, bicara [S14, S11].",
+        "Dirawat oleh tim: Tim interdisiplin dan evaluasi sedini mungkin [S11, S10]."
+      ],
+      "source_ids": [
+        "S10",
+        "S11",
+        "S14",
+        "S15"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-C01"
+      ],
+      "glossary_terms": [
+        "celah bibir",
+        "celah langit-langit (lelangit)",
+        "kondisi bawaan",
+        "tim interdisiplin"
+      ],
+      "legacy_visual_ref": "ILL-11",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-C02",
+      "title": "Jenis-Jenis Celah Bibir dan Langit-Langit",
+      "module": "Cleft Lip & Palate",
+      "category_id": "CLP-K2",
+      "priority": "P1",
+      "question": "Apa perbedaan jenis celah yang dapat terjadi?",
+      "learning_goal": "Pengguna memahami istilah klasifikasi yang dipakai dokter.",
+      "core_summary": "Celah dibedakan menurut sisi (satu atau dua), kelengkapan, dan bagian yang terkena. PNPK juga memakai klasifikasi Veau. Ilustrasi di aplikasi bersifat edukatif; tipe celah bayi diisi dari keterangan dokter.",
+      "learning_outcomes": "• Membedakan unilateral dan bilateral.\n• Membedakan celah komplet dan inkomplet.\n• Mengenal celah langit-langit terisolasi dan submukosa.\n• Memahami bahwa tipe bayi ditentukan dokter.",
+      "outline_points": [
+        "Celah bibir unilateral: Microform, inkomplet, komplet [S10].",
+        "Celah bibir bilateral: Inkomplet, komplet [S10].",
+        "Celah langit-langit: Bersama celah bibir, terisolasi, submukosa [S10].",
+        "Klasifikasi Veau: I–IV [S10], di kotak 'Pelajari lebih lanjut'.",
+        "Tipe bayi Anda: Ditentukan dokter; ada pilihan 'belum tahu'."
+      ],
+      "source_ids": [
+        "S10",
+        "S11",
+        "S14"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-C01"
+      ],
+      "glossary_terms": [
+        "unilateral",
+        "bilateral",
+        "komplet",
+        "inkomplet",
+        "submukosa",
+        "Veau"
+      ],
+      "legacy_visual_ref": "ILL-12",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-C03",
+      "title": "Penyebab dan Faktor Risiko Celah Bibir dan Langit-Langit",
+      "module": "Cleft Lip & Palate",
+      "category_id": "CLP-K3",
+      "priority": "P2",
+      "question": "Apa yang diketahui tentang penyebab dan faktor risiko?",
+      "learning_goal": "Pengguna memahami penyebab secara jujur tanpa rasa bersalah.",
+      "core_summary": "Penyebab sebagian besar celah tidak diketahui dan diduga gabungan faktor genetik dan lingkungan. Beberapa faktor yang diteliti meliputi merokok saat hamil, diabetes sebelum hamil, dan obat epilepsi tertentu. Informasi ini tidak dimaksudkan untuk menyalahkan.",
+      "learning_outcomes": "• Memahami bahwa penyebab sebagian besar kasus tidak diketahui.\n• Menyebut bahwa genetik dan faktor lain berperan.\n• Menyebut beberapa faktor yang diteliti.\n• Mengetahui bahwa konseling genetik dilakukan nakes.",
+      "outline_points": [
+        "Yang sudah diketahui: Penyebab sebagian besar tidak diketahui; gabungan gen dan faktor lain [S14, S15].",
+        "Faktor yang diteliti: Merokok saat hamil, diabetes sebelum hamil, obat epilepsi tertentu [S14].",
+        "Tanpa menyalahkan: Bahasa netral; konseling oleh nakes.",
+        "Data Indonesia: EVIDENCE GAP: PNPK tidak memuat daftar faktor risiko."
+      ],
+      "source_ids": [
+        "S14",
+        "S15"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-C02"
+      ],
+      "glossary_terms": [
+        "genetik",
+        "faktor lingkungan",
+        "konseling genetik"
+      ],
+      "legacy_visual_ref": "—",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-C04",
+      "title": "Mengapa Minum Bisa Sulit dan Pilihan Pemberian ASI",
+      "module": "Cleft Lip & Palate",
+      "category_id": "CLP-K4",
+      "priority": "P1",
+      "question": "Mengapa sebagian bayi dengan celah mengalami kesulitan menyusu?",
+      "learning_goal": "Pengguna memahami penyebab kesulitan minum dan pilihan yang aman.",
+      "core_summary": "Celah bibir terutama mengganggu pelekatan, sedangkan celah langit-langit menyulitkan isapan dan meningkatkan risiko tersedak. Menyusu langsung secara eksklusif sangat menantang pada celah langit-langit, sehingga ASI perah sering menjadi pilihan.",
+      "learning_outcomes": "• Menjelaskan perbedaan kesulitan pada celah bibir dan celah langit-langit.\n• Menyebut pilihan pemberian ASI perah.\n• Mengetahui kapan meminta bantuan tim.",
+      "outline_points": [
+        "Mengapa sulit: Celah bibir: pelekatan; celah langit-langit: isapan dan risiko aspirasi [S10].",
+        "Menyusu langsung: Sangat menantang pada celah langit-langit [S11]; posisi disesuaikan jenis celah [S12].",
+        "ASI perah: Melalui cangkir, sendok, botol, atau spuit [S12].",
+        "Bukti intervensi: Bukti intervensi minum terbatas [S13].",
+        "Bantuan: Hubungi tim sejak awal [S11]."
+      ],
+      "source_ids": [
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-C03"
+      ],
+      "glossary_terms": [
+        "pelekatan",
+        "aspirasi",
+        "ASI perah"
+      ],
+      "legacy_visual_ref": "ILL-20, ILL-13",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-C05",
+      "title": "Botol Khusus, Posisi Minum, dan Memantau Pertumbuhan",
+      "module": "Cleft Lip & Palate",
+      "category_id": "CLP-K4",
+      "priority": "P1",
+      "question": "Bagaimana tim membantu memilih alat, posisi, dan memantau pertumbuhan?",
+      "learning_goal": "Pengguna memahami jenis sistem minum, posisi aman, dan tanda berhenti.",
+      "core_summary": "Bayi dengan celah langit-langit memerlukan sistem minum khusus. Bayi diberi minum dalam posisi tegak. Waktu minum sebaiknya tidak terlalu lama. Bila bayi tersedak berat, sulit bernapas, atau membiru, hentikan dan cari bantuan.",
+      "learning_outcomes": "• Membedakan sistem minum yang dibantu pengasuh dan yang dikendalikan bayi.\n• Menerapkan posisi tegak.\n• Mengenali tanda berhenti dan mencari bantuan.",
+      "outline_points": [
+        "Jenis sistem minum: Dibantu pengasuh (botol ditekan) dan dikendalikan bayi (katup satu arah) [S11]; botol lunak lebih jarang perlu dimodifikasi [S13].",
+        "Posisi: Tegak sekitar 45 derajat atau tegak penuh [S10].",
+        "Lama minum: 30 menit atau kurang [S11].",
+        "Jangan memodifikasi sendiri: Modifikasi dot hanya atas arahan nakes.",
+        "Tanda berhenti: Tersedak, batuk, napas cepat, biru [S10]."
+      ],
+      "source_ids": [
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-C04"
+      ],
+      "glossary_terms": [
+        "katup satu arah",
+        "botol lunak",
+        "aspirasi"
+      ],
+      "legacy_visual_ref": "ILL-13, ILL-14",
+      "merged_update": "C06 digabung: pemantauan minum dan pertumbuhan, pencatatan, serta kapan berdiskusi dengan tim. Hindari target pertumbuhan individual tanpa penilaian klinis.",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-C07",
+      "title": "Mengenal Nasal Stent, NAM, dan Alat Praoperasi Lain",
+      "module": "Cleft Lip & Palate",
+      "category_id": "CLP-K5",
+      "priority": "BLOCKED",
+      "question": "Apa saja jenis alat yang mungkin dibahas oleh tim perawatan?",
+      "learning_goal": "Pengguna membedakan jenis alat dan memahami bahwa tidak semua bayi memerlukannya.",
+      "core_summary": "Istilah nasal stent dipakai untuk alat yang berbeda. Pada NAM, stent hidung menempel pada plat mulut dan dipakai sebelum operasi. Setelah operasi, retainer atau conformer membantu mempertahankan bentuk lubang hidung. Tidak semua bayi memakai alat ini.",
+      "learning_outcomes": "• Membedakan stent hidung pada NAM dan retainer setelah operasi.\n• Menyebut alat praoperasi lain.\n• Memahami tujuan dan cara kerja secara umum.\n• Memahami bahwa pemakaian ditentukan tim.",
+      "outline_points": [
+        "Tiga kelompok alat: NAM dengan stent hidung [S21]; retainer atau conformer setelah operasi [S20, S19]; alat lain seperti plat Hotz dan taping [S10].",
+        "Mengapa dipakai: NAM membentuk jaringan secara bertahap [S21]; retainer membantu mempertahankan bentuk hidung [S20, S19].",
+        "Anatomi alat: Bagian plat, batang, dan ujung hidung; ilustrasi generik.",
+        "Apa kata bukti: NAM efektif jangka pendek-menengah, tetapi banyak studi berisiko bias tinggi [S16]; bukti conformer terbatas [S19].",
+        "Tidak semua bayi: Pemakaian ditentukan tim [S10]."
+      ],
+      "source_ids": [
+        "S10",
+        "S11",
+        "S16",
+        "S19",
+        "S20",
+        "S21"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-C05"
+      ],
+      "glossary_terms": [
+        "nasal stent",
+        "NAM",
+        "retainer",
+        "conformer",
+        "plat Hotz"
+      ],
+      "legacy_visual_ref": "ILL-15",
+      "merged_update": "BATASAN INTERNAL: jangan menulis panduan pemilihan atau penggunaan alat sebagai petunjuk mandiri. Jenis alat (NAM, retainer pascaoperasi, atau keduanya) menunggu keputusan E4 dan protokol fasilitas.",
+      "protocol_gated": true
+    },
+    {
+      "topic_id": "ART-C08",
+      "title": "Gambaran Pemasangan dan Perawatan Harian Nasal Stent",
+      "module": "Cleft Lip & Palate",
+      "category_id": "CLP-K5",
+      "priority": "BLOCKED",
+      "question": "Mengapa perawatan harus mengikuti jenis alat dan protokol fasilitas?",
+      "learning_goal": "Pengguna merawat alat sesuai ajaran tim dan tidak memodifikasinya.",
+      "core_summary": "Perawatan berbeda menurut jenis alat. Untuk retainer setelah operasi, satu rumah sakit menganjurkan mencuci dengan sabun lembut dan air hangat, membilas, mengeringkan, dan tidak memaksa memasang. Untuk NAM, penyesuaian dilakukan klinisi. Isi akhir mengikuti protokol fasilitas mitra.",
+      "learning_outcomes": "• Mengikuti langkah perawatan sesuai jenis alat.\n• Memahami bahwa pemasangan mengikuti ajaran tim.\n• Merawat kulit di sekitar alat.",
+      "outline_points": [
+        "Pilih jenis alat Anda: Konten bercabang: NAM atau retainer.",
+        "Retainer setelah operasi: Cuci dengan sabun lembut dan air hangat, bilas, keringkan, jangan memaksa memasang [S20].",
+        "NAM: Penyesuaian bertahap oleh klinisi [S21]; perawatan kulit di bawah plester [S18].",
+        "Pemasangan: Hanya sesuai ajaran tim; video bukan pengganti pelatihan."
+      ],
+      "source_ids": [
+        "S10",
+        "S18",
+        "S20",
+        "S21"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-C06"
+      ],
+      "glossary_terms": [
+        "plester",
+        "kebersihan alat"
+      ],
+      "legacy_visual_ref": "ILL-16",
+      "merged_update": "BATASAN INTERNAL: jangan menampilkan langkah pemasangan/perawatan harian sebagai petunjuk publik sebelum protokol jenis alat/fasilitas diterima. Batasi pada prinsip umum dan pentingnya edukasi langsung.",
+      "protocol_gated": true
+    },
+    {
+      "topic_id": "ART-C09",
+      "title": "Tanda Iritasi, Luka, dan Masalah Alat",
+      "module": "Cleft Lip & Palate",
+      "category_id": "CLP-K5",
+      "priority": "BLOCKED",
+      "question": "Masalah apa yang perlu dikenali dan dilaporkan kepada tim?",
+      "learning_goal": "Pengguna mengenali iritasi dan masalah alat lalu menghubungi tim pada waktunya.",
+      "core_summary": "Iritasi jaringan dan masalah kulit karena plester adalah kendala yang sering dilaporkan. Alat juga bisa lepas atau hilang. Hubungi tim bila alat tidak dapat dipasang kembali atau kulit terluka.",
+      "learning_outcomes": "• Mengenali iritasi kulit dan jaringan.\n• Mengenali masalah alat (lepas, hilang, tidak dapat dipasang).\n• Mengetahui kapan menghubungi tim dan kapan darurat.",
+      "outline_points": [
+        "Iritasi: Iritasi jaringan adalah komplikasi yang paling sering diperkirakan pada NAM [S17]; masalah kulit karena plester sering dilaporkan orang tua [S18].",
+        "Masalah alat: Alat terlepas oleh lidah [S17]; hilang atau tidak dapat dipasang [S20].",
+        "Kapan menghubungi tim: Luka, perdarahan, alat hilang [S20]. Urgensi tiap tanda ditetapkan klinisi.",
+        "Kontrol: Janji kontrol yang terlewat sering terjadi [S17]; aktifkan pengingat."
+      ],
+      "source_ids": [
+        "S10",
+        "S17",
+        "S18",
+        "S20"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-C07"
+      ],
+      "glossary_terms": [
+        "iritasi",
+        "lecet"
+      ],
+      "legacy_visual_ref": "ILL-17",
+      "merged_update": "BATASAN INTERNAL: jangan menetapkan kategori urgensi atau tindakan mandiri. Tanda, respons, dan jalur kontak harus ditentukan sesuai protokol fasilitas dan review klinisi.",
+      "protocol_gated": true
+    },
+    {
+      "topic_id": "ART-C10",
+      "title": "Evaluasi Awal dan Persiapan Operasi",
+      "module": "Cleft Lip & Palate",
+      "category_id": "CLP-K6",
+      "priority": "P2",
+      "question": "Apa yang biasanya dibahas saat evaluasi awal dan persiapan operasi?",
+      "learning_goal": "Pengguna memahami evaluasi awal dan menyiapkan diri untuk operasi.",
+      "core_summary": "Evaluasi tim sebaiknya dilakukan pada hari atau minggu pertama. Pemeriksaan awal meliputi minum, pertumbuhan, dan pendengaran. Kesiapan operasi dinilai tim, termasuk berat badan.",
+      "learning_outcomes": "• Memahami pentingnya evaluasi tim sedini mungkin.\n• Menyebut pemeriksaan awal seperti pendengaran.\n• Menyiapkan pertanyaan dan dokumen untuk operasi.",
+      "outline_points": [
+        "Evaluasi awal: Dalam beberapa minggu pertama, bila mungkin beberapa hari [S11].",
+        "Pemeriksaan awal: Minum, pertumbuhan, skrining pendengaran [S11, S10].",
+        "Kesiapan operasi: Acuan berat sekitar 5 kg menurut PNPK [S10]; keputusan tim.",
+        "Persiapan: Daftar pertanyaan, dokumen, kebutuhan pascaoperasi."
+      ],
+      "source_ids": [
+        "S10",
+        "S11"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-C08"
+      ],
+      "glossary_terms": [
+        "evaluasi tim",
+        "skrining pendengaran"
+      ],
+      "legacy_visual_ref": "ILL-18",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-C11",
+      "title": "Operasi Bibir dan Operasi Langit-Langit",
+      "module": "Cleft Lip & Palate",
+      "category_id": "CLP-K6",
+      "priority": "P2",
+      "question": "Apa tujuan cheiloplasty dan palatoplasty?",
+      "learning_goal": "Pengguna memahami tujuan dan perkiraan waktu operasi tanpa menjadikannya jadwal pribadi.",
+      "core_summary": "Operasi bibir (cheiloplasty) dan operasi langit-langit (palatoplasty) dilakukan pada usia berbeda. PNPK memberi rentang umum dan sumber lain dapat berbeda. Jadwal tiap anak ditentukan tim.",
+      "learning_outcomes": "• Menjelaskan tujuan cheiloplasty dan palatoplasty.\n• Mengetahui rentang usia dalam pedoman.\n• Memahami bahwa jadwal tiap anak ditentukan tim.",
+      "outline_points": [
+        "Cheiloplasty: Sekitar usia 3 bulan menurut PNPK [S10].",
+        "Palatoplasty: 6 bulan–2 tahun, dapat bertahap [S10]; ABM menyebut perbaikan primer umumnya dalam 18 bulan [S12].",
+        "Perbedaan sumber: Ditampilkan sebagai rentang; bukan jadwal pribadi.",
+        "Tujuan: Memperbaiki bentuk dan fungsi; NEEDS CLINICAL REVIEW untuk detail."
+      ],
+      "source_ids": [
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-C08"
+      ],
+      "glossary_terms": [
+        "cheiloplasty",
+        "palatoplasty",
+        "anestesi"
+      ],
+      "legacy_visual_ref": "ILL-18",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-C12",
+      "title": "Perawatan Setelah Operasi",
+      "module": "Cleft Lip & Palate",
+      "category_id": "CLP-K6",
+      "priority": "BLOCKED",
+      "question": "Mengapa instruksi tim bedah menjadi acuan utama setelah operasi?",
+      "learning_goal": "Pengguna mengikuti instruksi tim dan mengenali tanda yang perlu dilaporkan.",
+      "core_summary": "Instruksi dokter bedah menjadi acuan utama. Menurut ABM, menyusu dapat dilanjutkan segera setelah operasi bibir dan sekitar satu hari setelah operasi langit-langit bila tidak ada komplikasi. Dokter memantau komplikasi seperti luka terbuka, fistula, dan infeksi.",
+      "learning_outcomes": "• Menempatkan instruksi tim sebagai acuan utama.\n• Memahami kapan menyusu dapat dilanjutkan menurut sumber.\n• Mengenali tanda yang perlu dilaporkan.",
+      "outline_points": [
+        "Instruksi tim saya: Kolom khusus untuk instruksi tim.",
+        "Minum setelah operasi: Menyusu setelah operasi bibir segera; sekitar satu hari setelah operasi langit-langit bila tanpa komplikasi [S12].",
+        "Yang dipantau dokter: Dehisensi, fistula, infeksi, nekrosis [S10].",
+        "Retainer: Bila dipasang, ikuti ART-C08 [S20].",
+        "Perawatan di rumah: EVIDENCE GAP: panduan rinci di PNPK tidak tertangkap; perlu protokol bedah."
+      ],
+      "source_ids": [
+        "S10",
+        "S12",
+        "S20"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-C09"
+      ],
+      "glossary_terms": [
+        "dehisensi",
+        "fistula",
+        "infeksi"
+      ],
+      "legacy_visual_ref": "—",
+      "merged_update": "BATASAN INTERNAL: jangan menulis langkah perawatan pascaoperasi di rumah sebagai instruksi final tanpa protokol bedah fasilitas. Fokus pada pentingnya mengikuti instruksi tertulis tim.",
+      "protocol_gated": true
+    },
+    {
+      "topic_id": "ART-C13",
+      "title": "Pemantauan Jangka Panjang: Tumbuh Kembang, Telinga, Bicara, dan Gigi",
+      "module": "Cleft Lip & Palate",
+      "category_id": "CLP-K7",
+      "priority": "P2",
+      "question": "Mengapa pemantauan multidisiplin berlanjut sepanjang tumbuh kembang?",
+      "learning_goal": "Pengguna memahami bahwa perawatan berlanjut dan mendokumentasikan perkembangan.",
+      "core_summary": "Perawatan celah berlanjut hingga remaja, meliputi pendengaran, bicara, gigi, dan ortodonti. Dokumentasi foto perkembangan membantu, asalkan privasi dijaga.",
+      "learning_outcomes": "• Menyebut pemantauan pendengaran, bicara, dan gigi.\n• Memahami rentang waktu menurut pedoman.\n• Mendokumentasikan perkembangan dengan aman.",
+      "outline_points": [
+        "Pendengaran dan bicara: Evaluasi berkala [S11, S10].",
+        "Gigi: Perawatan gigi dalam 6 bulan setelah gigi pertama [S11]; ortodonti [S10].",
+        "Jadwal umum: Rentang menurut PNPK [S10].",
+        "Dokumentasi: Sudut foto baku dan privasi."
+      ],
+      "source_ids": [
+        "S10",
+        "S11",
+        "S14"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-C10"
+      ],
+      "glossary_terms": [
+        "ortodonti",
+        "terapi wicara"
+      ],
+      "legacy_visual_ref": "ILL-18, ILL-19",
+      "merged_update": "X04 dan X05 digabung: pemantauan pendengaran/telinga, bicara, serta kesehatan gigi dan mulut.",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-C14",
+      "title": "Dukungan untuk Orang Tua dan Persiapan Kontrol",
+      "module": "Cleft Lip & Palate",
+      "category_id": "CLP-K7",
+      "priority": "P2",
+      "question": "Bagaimana keluarga dapat mempersiapkan kontrol dan mencari dukungan?",
+      "learning_goal": "Pengguna mengenali sumber dukungan dan siap menghadapi kontrol.",
+      "core_summary": "Penyesuaian keluarga adalah bagian dari perawatan. Tim dapat membantu mengenali sumber dukungan emosional dan finansial. Daftar pertanyaan membantu kontrol lebih bermanfaat.",
+      "learning_outcomes": "• Mengenali kebutuhan dukungan emosional dan finansial.\n• Menyiapkan daftar pertanyaan untuk kontrol.\n• Memahami perjalanan perawatan secara utuh.",
+      "outline_points": [
+        "Penyesuaian keluarga: Dukungan untuk keluarga [S11].",
+        "Sumber dukungan: Emosional dan finansial [S11]; daftar lokal: EVIDENCE GAP.",
+        "Persiapan kontrol: Pertanyaan, catatan, foto.",
+        "Perjalanan perawatan: Ringkasan tautan ke C10–C13."
+      ],
+      "source_ids": [
+        "S11",
+        "S14"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-C10"
+      ],
+      "glossary_terms": [
+        "dukungan psikososial"
+      ],
+      "legacy_visual_ref": "ILL-18",
+      "merged_update": "",
+      "protocol_gated": false
+    },
+    {
+      "topic_id": "ART-X03",
+      "title": "Memerah dan Memberikan ASI Perah",
+      "module": "Shared",
+      "category_id": "SHARED-FEEDING",
+      "priority": "P2",
+      "question": "Bagaimana ASI perah dapat menjadi bagian dari rencana pemberian minum yang disepakati bersama tenaga kesehatan?",
+      "learning_goal": "Pengguna mempertahankan produksi ASI.",
+      "core_summary": "Memerah membantu mempertahankan produksi ASI. ASI perah dapat diberikan melalui cangkir, sendok, botol, atau spuit sesuai arahan nakes.",
+      "learning_outcomes": "• Memahami pentingnya memerah.\n• Mengenal pilihan cara memberi ASI perah.",
+      "outline_points": [
+        "Mengapa memerah: Mempertahankan produksi saat menyusu terhenti [S05].",
+        "Cara memberi: Cangkir, sendok, botol, spuit [S12]."
+      ],
+      "source_ids": [
+        "S05",
+        "S12",
+        "S13"
+      ],
+      "paired_video_topic_ids": [
+        "VTOP-B04",
+        "VTOP-C03"
+      ],
+      "glossary_terms": [
+        "memerah",
+        "ASI perah"
+      ],
+      "legacy_visual_ref": "ILL-10",
+      "merged_update": "",
+      "protocol_gated": false
+    }
+  ],
+  "videos": [
+    {
+      "video_topic_id": "VTOP-B01",
+      "title": "Perjalanan Bilirubin: Dari Sel Darah Merah hingga Keluar dari Tubuh",
+      "module": "Bilirubin",
+      "covers_articles": [
+        "ART-B01",
+        "ART-B02"
+      ],
+      "priority_concept": "P2",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S07",
+        "S08",
+        "S09",
+        "S31"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Pembuka: dari sel darah merah",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Bilirubin adalah zat kuning-jingga yang terbentuk ketika komponen heme dari sel darah merah dipecah.",
+          "visual_direction": "Di dalam pembuluh darah 3D, sel darah merah bergerak mengalir. Satu sel divisualisasikan mengalami siklus pemecahan secara simbolik; partikel heme berwarna kuning-jingga muncul sebagai representasi bilirubin.",
+          "camera_and_motion": "Kamera macro tracking mengikuti sel darah merah, lalu orbit kecil saat partikel muncul.",
+          "voiceover_seed": "Bilirubin adalah zat kuning-jingga yang terbentuk ketika komponen heme dari sel darah merah dipecah.",
+          "onscreen_text": "Bilirubin berasal dari pemecahan heme.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Menuju hati",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "Bilirubin dibawa oleh darah menuju hati untuk diproses.",
+          "visual_direction": "Partikel bilirubin bergerak mengikuti aliran darah menuju organ hati yang ditampilkan sebagai model anatomi bersih.",
+          "camera_and_motion": "Kamera mengikuti partikel melalui transisi pembuluh darah menuju wide shot organ hati.",
+          "voiceover_seed": "Bilirubin dibawa oleh darah menuju hati untuk diproses.",
+          "onscreen_text": "Bilirubin dibawa ke hati.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Proses pengolahan",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "Hati mengolah bilirubin melalui proses yang disebut konjugasi, sehingga lebih mudah dikeluarkan.",
+          "visual_direction": "Di dalam visualisasi hati, partikel bilirubin ditangkap dan diperlihatkan melalui proses konjugasi secara sederhana, tanpa detail biokimia yang berlebihan.",
+          "camera_and_motion": "Dolly-in ke model hepatosit 3D; partikel berubah menjadi bentuk yang diberi label “telah dikonjugasikan”.",
+          "voiceover_seed": "Hati mengolah bilirubin melalui proses yang disebut konjugasi, sehingga lebih mudah dikeluarkan.",
+          "onscreen_text": "Hati membantu mengolah bilirubin.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Keluar melalui empedu dan usus",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Bilirubin yang telah diproses dialirkan bersama empedu ke usus dan dikeluarkan bersama feses.",
+          "visual_direction": "Partikel bergerak dari hati melalui saluran empedu menuju usus, lalu divisualisasikan keluar bersama feses.",
+          "camera_and_motion": "Kamera tracking mengikuti alur organ; transisi halus dari hati ke usus.",
+          "voiceover_seed": "Bilirubin yang telah diproses dialirkan bersama empedu ke usus dan dikeluarkan bersama feses.",
+          "onscreen_text": "Dikeluarkan melalui empedu dan usus.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Ketika terjadi penumpukan",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Jika bilirubin terbentuk lebih banyak daripada yang dapat diolah dan dikeluarkan, kadarnya dapat meningkat. Warna kulit saja tidak dapat menentukan kadarnya.",
+          "visual_direction": "Visual alur menjadi lebih lambat; partikel yang menumpuk digambarkan sebagai konsep, kemudian transisi ke bayi dengan ilustrasi warna kulit yang tidak dipakai untuk menilai kadar.",
+          "camera_and_motion": "Pull-back dari visual metabolisme ke medium shot keluarga dan bayi; hindari dramatisasi berlebihan.",
+          "voiceover_seed": "Jika bilirubin terbentuk lebih banyak daripada yang dapat diolah dan dikeluarkan, kadarnya dapat meningkat. Warna kulit saja tidak dapat menentukan kadarnya.",
+          "onscreen_text": "Penumpukan bilirubin dapat menyebabkan ikterus.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Bilirubin terutama terbentuk dari proses apa?",
+          "options": [
+            "Pemecahan sel darah merah",
+            "Pencernaan ASI",
+            "Paparan sinar matahari"
+          ],
+          "correct_option": "A",
+          "feedback_correct": "Tepat sekali! Bilirubin terbentuk dari pemecahan komponen heme pada sel darah merah.",
+          "feedback_wrong": "Belum tepat. Bilirubin berasal dari pemecahan komponen heme pada sel darah merah.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Organ apa yang berperan mengolah bilirubin?",
+          "options": [
+            "Paru-paru",
+            "Hati",
+            "Ginjal"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Hati membantu mengolah bilirubin agar dapat dikeluarkan.",
+          "feedback_wrong": "Belum tepat. Hati memiliki peran penting dalam pengolahan bilirubin.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-B02",
+      "title": "Kapan Bayi Kuning Perlu Diperiksa?",
+      "module": "Bilirubin",
+      "covers_articles": [
+        "ART-B03",
+        "ART-B06"
+      ],
+      "priority_concept": "P1",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S06",
+        "S07"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Bayi baru lahir",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Pada masa awal kehidupan, sebagian bayi mengalami perubahan warna kulit dan mata yang dikenal sebagai ikterus neonatal.",
+          "visual_direction": "Adegan ruang perawatan bayi yang hangat. Bayi baru lahir beristirahat dalam pengawasan orang tua dan tenaga kesehatan.",
+          "camera_and_motion": "Wide establishing shot lalu dolly-in perlahan ke bayi.",
+          "voiceover_seed": "Pada masa awal kehidupan, sebagian bayi mengalami perubahan warna kulit dan mata yang dikenal sebagai ikterus neonatal.",
+          "onscreen_text": "Mengenal ikterus neonatal.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Mengapa warna kuning terlihat",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "Bilirubin yang meningkat dapat membuat kulit dan bagian putih mata tampak kekuningan. Tampilan warna tidak menunjukkan kadar secara pasti.",
+          "visual_direction": "Visual edukatif memperlihatkan bilirubin meningkat secara konseptual, lalu warna kekuningan pada kulit dan sklera digambarkan secara ilustratif, bukan sebagai alat ukur.",
+          "camera_and_motion": "Rack focus dari ilustrasi aliran bilirubin menuju wajah bayi; pencahayaan netral.",
+          "voiceover_seed": "Bilirubin yang meningkat dapat membuat kulit dan bagian putih mata tampak kekuningan. Tampilan warna tidak menunjukkan kadar secara pasti.",
+          "onscreen_text": "Kulit dan sklera dapat tampak kekuningan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Kuning yang perlu dinilai",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "Kuning yang terlihat dalam 24 jam pertama perlu segera dinilai oleh tenaga kesehatan.",
+          "visual_direction": "Timeline kehidupan bayi muncul sebagai elemen grafis 3D; penanda sebelum 24 jam menjadi fokus, kemudian visual tenaga kesehatan melakukan evaluasi.",
+          "camera_and_motion": "Kamera mengikuti penanda waktu ke titik 24 jam; cut ke ruang pemeriksaan.",
+          "voiceover_seed": "Kuning yang terlihat dalam 24 jam pertama perlu segera dinilai oleh tenaga kesehatan.",
+          "onscreen_text": "Kuning sebelum 24 jam perlu segera diperiksa.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Perbedaan pola dan evaluasi",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Waktu munculnya kuning, usia bayi, faktor risiko, dan hasil pemeriksaan perlu dinilai bersama.",
+          "visual_direction": "Dua ilustrasi waktu menunjukkan pola yang berbeda secara konseptual, tanpa menyebut satu pola otomatis aman.",
+          "camera_and_motion": "Split composition berubah menjadi satu frame; kamera bergerak menuju tenaga kesehatan yang meninjau kondisi bayi.",
+          "voiceover_seed": "Waktu munculnya kuning, usia bayi, faktor risiko, dan hasil pemeriksaan perlu dinilai bersama.",
+          "onscreen_text": "Penilaian tidak hanya berdasarkan tampilan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Pesan utama",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Jika Bunda melihat bayi tampak kuning, sampaikan kepada tenaga kesehatan. Jangan menilai kadar hanya dari foto atau warna kulit.",
+          "visual_direction": "Orang tua berbicara dengan tenaga kesehatan dan menerima penjelasan mengenai pemeriksaan yang sesuai.",
+          "camera_and_motion": "Medium two-shot, camera pull-back ke ruang perawatan.",
+          "voiceover_seed": "Jika Bunda melihat bayi tampak kuning, sampaikan kepada tenaga kesehatan. Jangan menilai kadar hanya dari foto atau warna kulit.",
+          "onscreen_text": "Amati, sampaikan, dan periksakan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Bayi tampak kuning sebelum berusia 24 jam. Apa yang sebaiknya dilakukan?",
+          "options": [
+            "Menunggu kontrol berikutnya",
+            "Segera mencari evaluasi tenaga kesehatan",
+            "Mengulang foto beberapa kali"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Kuning dalam 24 jam pertama memerlukan evaluasi segera.",
+          "feedback_wrong": "Belum tepat. Jangan menunggu; bayi perlu segera dinilai tenaga kesehatan.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Apakah warna kulit dapat menentukan kadar bilirubin?",
+          "options": [
+            "Ya, cukup dilihat",
+            "Tidak, perlu pemeriksaan yang sesuai",
+            "Bisa dipastikan dari foto ponsel"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Pengamatan visual tidak dapat menentukan kadar bilirubin.",
+          "feedback_wrong": "Belum tepat. Kadar bilirubin perlu ditentukan melalui pemeriksaan yang sesuai.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-B03",
+      "title": "Penyebab dan Faktor Risiko Bayi Kuning",
+      "module": "Bilirubin",
+      "covers_articles": [
+        "ART-B04"
+      ],
+      "priority_concept": "P2",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S02",
+        "S05",
+        "S07",
+        "S09"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Pembuka: tidak semua bayi sama",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Penyebab dan faktor risiko bayi kuning dapat berbeda. Karena itu, setiap bayi perlu dinilai berdasarkan kondisinya.",
+          "visual_direction": "Dua bayi baru lahir ditampilkan dalam konteks perawatan berbeda; narator menekankan bahwa kondisi setiap bayi perlu dinilai individual.",
+          "camera_and_motion": "Wide shot ruang perawatan dengan camera pan antarboks bayi.",
+          "voiceover_seed": "Penyebab dan faktor risiko bayi kuning dapat berbeda. Karena itu, setiap bayi perlu dinilai berdasarkan kondisinya.",
+          "onscreen_text": "Faktor risiko setiap bayi dapat berbeda.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Usia gestasi dan kondisi lahir",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "Kelahiran prematur merupakan salah satu faktor yang dapat meningkatkan perhatian terhadap risiko ikterus.",
+          "visual_direction": "Kalender kehamilan ilustratif dan suasana persalinan ditampilkan, lalu fokus pada bayi yang lahir lebih awal.",
+          "camera_and_motion": "Camera track dari kalender menuju ruang neonatal, tanpa menampilkan angka risiko yang tidak disahkan.",
+          "voiceover_seed": "Kelahiran prematur merupakan salah satu faktor yang dapat meningkatkan perhatian terhadap risiko ikterus.",
+          "onscreen_text": "Kelahiran prematur perlu diperhatikan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Faktor darah dan kondisi medis",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "Perbedaan golongan darah ibu dan bayi serta kondisi medis tertentu dapat berperan. Riwayat perlu disampaikan kepada tenaga kesehatan.",
+          "visual_direction": "Visual diagram sederhana memperlihatkan dua tipe sel darah berbeda dan interaksi imunologis simbolik; bukan dramatisasi kerusakan.",
+          "camera_and_motion": "Macro shot diagram, lalu tilt ke tenaga kesehatan yang memeriksa riwayat.",
+          "voiceover_seed": "Perbedaan golongan darah ibu dan bayi serta kondisi medis tertentu dapat berperan. Riwayat perlu disampaikan kepada tenaga kesehatan.",
+          "onscreen_text": "Riwayat ibu dan bayi penting.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Riwayat dan pengamatan",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Catat informasi yang diketahui. Jika ada hal yang tidak diketahui, sampaikan apa adanya.",
+          "visual_direction": "Orang tua menyampaikan informasi kelahiran, menyusu, dan kondisi bayi kepada petugas.",
+          "camera_and_motion": "Over-the-shoulder shot catatan KIA; rack focus ke percakapan.",
+          "voiceover_seed": "Catat informasi yang diketahui. Jika ada hal yang tidak diketahui, sampaikan apa adanya.",
+          "onscreen_text": "Sampaikan riwayat yang diketahui.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Pesan utama",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Faktor risiko bukan diagnosis. Penilaian dan pemeriksaan ditentukan sesuai kondisi bayi.",
+          "visual_direction": "Tenaga kesehatan menyusun penilaian individual dan berdiskusi dengan keluarga.",
+          "camera_and_motion": "Slow dolly-out memperlihatkan keluarga dan petugas dalam satu frame.",
+          "voiceover_seed": "Faktor risiko bukan diagnosis. Penilaian dan pemeriksaan ditentukan sesuai kondisi bayi.",
+          "onscreen_text": "Faktor risiko bukan diagnosis.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Manakah yang dapat menjadi faktor risiko bayi kuning?",
+          "options": [
+            "Lahir prematur",
+            "Warna pakaian bayi",
+            "Waktu mandi"
+          ],
+          "correct_option": "A",
+          "feedback_correct": "Tepat sekali! Usia gestasi lebih rendah dapat memengaruhi risiko dan pemantauan.",
+          "feedback_wrong": "Belum tepat. Faktor risiko berkaitan dengan kondisi klinis bayi.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Apa yang dilakukan jika riwayat keluarga tidak diketahui?",
+          "options": [
+            "Anggap tidak ada risiko",
+            "Sampaikan bahwa informasinya belum diketahui",
+            "Mengisi jawaban acak"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Tidak tahu bukan berarti tidak ada; sampaikan apa yang diketahui.",
+          "feedback_wrong": "Belum tepat. Sampaikan ketidakpastian kepada tenaga kesehatan.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-B04",
+      "title": "Menyusu, Asupan, dan Popok Bayi",
+      "module": "Bilirubin",
+      "covers_articles": [
+        "ART-B05",
+        "ART-X03"
+      ],
+      "priority_concept": "P1",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S05",
+        "S12"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Momen menyusu",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Asupan yang cukup penting untuk bayi baru lahir. Mengamati pola menyusu dapat membantu orang tua berdiskusi dengan tenaga kesehatan.",
+          "visual_direction": "Orang tua menggendong bayi dan memulai proses menyusu dalam suasana tenang.",
+          "camera_and_motion": "Medium shot, kamera bergerak lembut mengikuti posisi bayi dan pengasuh.",
+          "voiceover_seed": "Asupan yang cukup penting untuk bayi baru lahir. Mengamati pola menyusu dapat membantu orang tua berdiskusi dengan tenaga kesehatan.",
+          "onscreen_text": "Perhatikan pola menyusu.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Mengamati proses minum",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "Perhatikan apakah bayi tampak dapat menyusu atau minum dengan baik, dan apakah ada kesulitan yang berulang.",
+          "visual_direction": "Close-up visual bayi menyusu atau menerima ASI perah dengan cara yang disepakati keluarga bersama tenaga kesehatan; tidak mendemonstrasikan teknik khusus tanpa konteks.",
+          "camera_and_motion": "Rack focus dari wajah bayi ke gerakan pengasuh, natural motion.",
+          "voiceover_seed": "Perhatikan apakah bayi tampak dapat menyusu atau minum dengan baik, dan apakah ada kesulitan yang berulang.",
+          "onscreen_text": "Catat bila bayi sulit minum.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Catatan popok",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "Catatan popok dan pola menyusu memberikan informasi tambahan saat konsultasi.",
+          "visual_direction": "Kalender harian dengan ikon grafis popok yang terisi sebagai catatan, bukan emoji; orang tua mencatat waktu dan jumlah sesuai anjuran petugas.",
+          "camera_and_motion": "Top-down shot buku catatan, camera slide sepanjang garis waktu.",
+          "voiceover_seed": "Catatan popok dan pola menyusu memberikan informasi tambahan saat konsultasi.",
+          "onscreen_text": "Catatan menyusu dan popok membantu.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "ASI perah sebagai opsi",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Dalam kondisi tertentu, ASI perah dapat menjadi bagian dari rencana pemberian minum yang disepakati dengan tenaga kesehatan.",
+          "visual_direction": "Visual alat pompa dan wadah penyimpanan ASI yang bersih sebagai ilustrasi umum; label mengingatkan ikuti pedoman penyimpanan dan anjuran petugas.",
+          "camera_and_motion": "Close-up cinematic pada proses persiapan wadah, lalu pan ke keluarga.",
+          "voiceover_seed": "Dalam kondisi tertentu, ASI perah dapat menjadi bagian dari rencana pemberian minum yang disepakati dengan tenaga kesehatan.",
+          "onscreen_text": "ASI perah dapat menjadi bagian dari rencana.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Diskusi dengan tim",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Jika bayi sulit menyusu, asupan tampak kurang, atau Bunda khawatir, mintalah pendampingan tenaga kesehatan.",
+          "visual_direction": "Orang tua menunjukkan catatan kepada bidan atau konselor laktasi.",
+          "camera_and_motion": "Two-shot, kamera over-the-shoulder pada catatan dan percakapan.",
+          "voiceover_seed": "Jika bayi sulit menyusu, asupan tampak kurang, atau Bunda khawatir, mintalah pendampingan tenaga kesehatan.",
+          "onscreen_text": "Diskusikan kesulitan menyusu.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Catatan apa yang membantu saat konsultasi tentang asupan?",
+          "options": [
+            "Pola menyusu dan popok",
+            "Warna baju bayi",
+            "Jumlah foto"
+          ],
+          "correct_option": "A",
+          "feedback_correct": "Tepat sekali! Catatan menyusu dan popok membantu percakapan dengan tenaga kesehatan.",
+          "feedback_wrong": "Belum tepat. Catat pola menyusu, popok, dan perubahan kondisi bayi.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Jika menyusu langsung sulit, apa langkah yang tepat?",
+          "options": [
+            "Mengganti metode sendiri",
+            "Mendiskusikan pilihan dengan tenaga kesehatan",
+            "Menghentikan semua pemberian minum"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Pilihan pemberian minum disesuaikan dengan kondisi bayi bersama tim.",
+          "feedback_wrong": "Belum tepat. Mintalah pendampingan tenaga kesehatan atau konselor laktasi.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-B05",
+      "title": "Mengenali Tanda Bahaya pada Bayi Kuning",
+      "module": "Bilirubin",
+      "covers_articles": [
+        "ART-B07"
+      ],
+      "priority_concept": "P1",
+      "duration": "2–3 menit",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S06"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Kenali perubahan kondisi",
+          "estimated_timecode": "00:00–00:36",
+          "source_key_point": "Ada tanda pada bayi kuning yang tidak boleh diabaikan, terutama bila bayi tampak sangat lemas atau tidak mau menyusu.",
+          "visual_direction": "Bayi bersama orang tua; perubahan perilaku bayi ditampilkan secara hati-hati, fokus pada kondisi lemas dan kesulitan menyusu.",
+          "camera_and_motion": "Dolly-in dari ruang keluarga menuju ekspresi bayi dan perhatian orang tua.",
+          "voiceover_seed": "Ada tanda pada bayi kuning yang tidak boleh diabaikan, terutama bila bayi tampak sangat lemas atau tidak mau menyusu.",
+          "onscreen_text": "Kenali tanda bahaya.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Tanda neurologis dan kondisi umum",
+          "estimated_timecode": "00:36–01:12",
+          "source_key_point": "Tanda seperti tubuh sangat lemas, tangis tidak biasa, tubuh kaku atau melengkung, gangguan napas, demam, suhu rendah, atau kejang memerlukan pertolongan segera.",
+          "visual_direction": "Ilustrasi 3D medis non-grafis memperlihatkan tanda yang perlu diwaspadai: lemah, tangis lemah/melengking, kaku atau melengkung, kesadaran berubah, kejang, gangguan napas, suhu tidak normal.",
+          "camera_and_motion": "Potongan close-up ilustrasi simbolik dengan transisi bersih; hindari adegan penderitaan atau efek menakutkan.",
+          "voiceover_seed": "Tanda seperti tubuh sangat lemas, tangis tidak biasa, tubuh kaku atau melengkung, gangguan napas, demam, suhu rendah, atau kejang memerlukan pertolongan segera.",
+          "onscreen_text": "Tanda bahaya membutuhkan pertolongan segera.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Kuning dalam 24 jam pertama",
+          "estimated_timecode": "01:12–01:48",
+          "source_key_point": "Jika bayi tampak kuning sebelum berusia 24 jam, segera cari evaluasi tenaga kesehatan.",
+          "visual_direction": "Timeline 0–24 jam bergerak dan menyoroti periode awal; tenaga kesehatan melakukan evaluasi.",
+          "camera_and_motion": "Tracking mengikuti indikator timeline yang meluncur menuju 24 jam.",
+          "voiceover_seed": "Jika bayi tampak kuning sebelum berusia 24 jam, segera cari evaluasi tenaga kesehatan.",
+          "onscreen_text": "Kuning sebelum 24 jam: segera diperiksa.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Jangan menunggu aplikasi",
+          "estimated_timecode": "01:48–02:24",
+          "source_key_point": "Jangan menunggu hasil foto atau skrining aplikasi ketika ada tanda bahaya. Aplikasi bukan pengganti pemeriksaan.",
+          "visual_direction": "Orang tua terlihat hendak membuka telepon, lalu mengalihkan fokus ke menghubungi fasilitas/tenaga kesehatan.",
+          "camera_and_motion": "Camera push-in pada ponsel lalu rack focus ke bayi dan petugas; ponsel tidak menampilkan hasil diagnosis.",
+          "voiceover_seed": "Jangan menunggu hasil foto atau skrining aplikasi ketika ada tanda bahaya. Aplikasi bukan pengganti pemeriksaan.",
+          "onscreen_text": "Jangan menunggu hasil aplikasi.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Bersiap mencari pertolongan",
+          "estimated_timecode": "02:24–03:00",
+          "source_key_point": "Bawa Buku KIA dan informasi waktu lahir, pemeriksaan, pola menyusu, serta catatan popok.",
+          "visual_direction": "Keluarga menyiapkan Buku KIA dan catatan kelahiran, lalu berdiskusi dengan tenaga kesehatan.",
+          "camera_and_motion": "Montage singkat barang penting, kemudian pull-back keluarga menuju bantuan.",
+          "voiceover_seed": "Bawa Buku KIA dan informasi waktu lahir, pemeriksaan, pola menyusu, serta catatan popok.",
+          "onscreen_text": "Segera cari pertolongan; bawa catatan bayi.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Bayi sangat lemas dan tidak mau menyusu. Apa yang sebaiknya dilakukan?",
+          "options": [
+            "Menunggu",
+            "Segera mencari pertolongan medis",
+            "Mengulang foto skrining"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Sangat lemas dan tidak mau menyusu termasuk tanda bahaya.",
+          "feedback_wrong": "Belum tepat. Jangan menunda dengan menunggu atau mengulang foto aplikasi.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Bila bayi tampak kuning sebelum 24 jam, bolehkah menunggu hasil aplikasi?",
+          "options": [
+            "Boleh",
+            "Tidak, perlu evaluasi segera",
+            "Tunggu besok"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Jangan menunggu hasil foto aplikasi jika bayi perlu evaluasi segera.",
+          "feedback_wrong": "Belum tepat. Prioritaskan evaluasi tenaga kesehatan.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-B06",
+      "title": "Bagaimana TcB dan TSB Memeriksa Bilirubin?",
+      "module": "Bilirubin",
+      "covers_articles": [
+        "ART-B08"
+      ],
+      "priority_concept": "P1",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Pertanyaan tentang pemeriksaan",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Ada pemeriksaan yang membantu tenaga kesehatan menilai kadar bilirubin. Dua istilah yang sering dijumpai adalah TcB dan TSB.",
+          "visual_direction": "Orang tua mendengar istilah TcB dan TSB saat konsultasi.",
+          "camera_and_motion": "Medium shot percakapan; kamera berpindah fokus dari orang tua ke petugas.",
+          "voiceover_seed": "Ada pemeriksaan yang membantu tenaga kesehatan menilai kadar bilirubin. Dua istilah yang sering dijumpai adalah TcB dan TSB.",
+          "onscreen_text": "Mengenal TcB dan TSB.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "TcB melalui kulit",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "TcB memperkirakan kadar bilirubin melalui kulit menggunakan alat khusus.",
+          "visual_direction": "Alat bilirubin transkutan ditunjukkan secara generik di dekat kulit bayi, dilakukan oleh petugas; tidak menampilkan prosedur detail yang salah.",
+          "camera_and_motion": "Macro shot alat dan titik kontak, tilt ke pembacaan alat tanpa angka spesifik.",
+          "voiceover_seed": "TcB memperkirakan kadar bilirubin melalui kulit menggunakan alat khusus.",
+          "onscreen_text": "TcB: perkiraan melalui kulit.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "TSB melalui darah",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "TSB mengukur bilirubin dari sampel darah dan digunakan saat pemeriksaan serum diperlukan.",
+          "visual_direction": "Ilustrasi tabung sampel darah dan laboratorium, tanpa adegan jarum dekat atau detail invasif.",
+          "camera_and_motion": "Tracking dari petugas ke sampel lalu ke alat laboratorium.",
+          "voiceover_seed": "TSB mengukur bilirubin dari sampel darah dan digunakan saat pemeriksaan serum diperlukan.",
+          "onscreen_text": "TSB: pemeriksaan sampel darah.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Mengapa hasil dapat ditindaklanjuti",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Pemilihan pemeriksaan dan tindak lanjut mempertimbangkan usia bayi, hasil, faktor risiko, dan penilaian klinis.",
+          "visual_direction": "Petugas meninjau hasil bersama usia bayi dan kondisi klinis pada layar konsultasi tanpa menampilkan ambang spesifik yang tidak dipetakan.",
+          "camera_and_motion": "Over-the-shoulder pada hasil yang disamarkan, rack focus ke keluarga.",
+          "voiceover_seed": "Pemilihan pemeriksaan dan tindak lanjut mempertimbangkan usia bayi, hasil, faktor risiko, dan penilaian klinis.",
+          "onscreen_text": "Hasil dinilai bersama kondisi bayi.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Pesan penutup",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Bunda dapat meminta tenaga kesehatan menjelaskan tujuan pemeriksaan dan apa langkah berikutnya.",
+          "visual_direction": "Orang tua mengajukan pertanyaan dan mendapat penjelasan sederhana dari petugas.",
+          "camera_and_motion": "Slow pull-back dari konsultasi.",
+          "voiceover_seed": "Bunda dapat meminta tenaga kesehatan menjelaskan tujuan pemeriksaan dan apa langkah berikutnya.",
+          "onscreen_text": "Tanyakan arti hasil kepada tenaga kesehatan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "TcB dilakukan dengan cara apa?",
+          "options": [
+            "Melalui kulit dengan alat khusus",
+            "Dari sampel darah",
+            "Dari foto selfie"
+          ],
+          "correct_option": "A",
+          "feedback_correct": "Tepat sekali! TcB memperkirakan bilirubin melalui kulit dengan alat khusus.",
+          "feedback_wrong": "Belum tepat. Sampel darah digunakan pada TSB.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "TSB merujuk pada pemeriksaan apa?",
+          "options": [
+            "Warna pakaian",
+            "Bilirubin dari sampel darah",
+            "Berat badan"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! TSB merupakan pemeriksaan bilirubin dari sampel darah.",
+          "feedback_wrong": "Belum tepat. TSB menggunakan sampel darah.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-B07",
+      "title": "Skrining Kamera Smartphone: Dua Foto, Satu Batas Penting",
+      "module": "Bilirubin",
+      "covers_articles": [
+        "ART-B09",
+        "ART-B10"
+      ],
+      "priority_concept": "P1",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S22",
+        "S23",
+        "S27",
+        "S29"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Kamera smartphone bukan alat diagnosis",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Teknologi smartphone sedang diteliti untuk membantu skrining, tetapi foto tidak dapat menggantikan pemeriksaan bilirubin klinis.",
+          "visual_direction": "Smartphone terlihat digunakan untuk mengambil foto dalam konteks penelitian/edukasi; layar memperlihatkan citra, bukan angka diagnosis.",
+          "camera_and_motion": "Dolly-in ke kamera, lalu transisi ke citra pada layar.",
+          "voiceover_seed": "Teknologi smartphone sedang diteliti untuk membantu skrining, tetapi foto tidak dapat menggantikan pemeriksaan bilirubin klinis.",
+          "onscreen_text": "Skrining kamera memiliki batas.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Dua kondisi pencahayaan",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "Pencahayaan ruangan dapat memengaruhi tampilan warna foto. Dalam alur penelitian, citra dengan dan tanpa flash dapat dibandingkan.",
+          "visual_direction": "Dua frame citra ditampilkan: flash-off dan flash-on, dengan lingkungan pencahayaan berbeda.",
+          "camera_and_motion": "Split-screen bertransisi; kamera berpindah antara dua kondisi pencahayaan.",
+          "voiceover_seed": "Pencahayaan ruangan dapat memengaruhi tampilan warna foto. Dalam alur penelitian, citra dengan dan tanpa flash dapat dibandingkan.",
+          "onscreen_text": "Flash-off dan flash-on.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Pengolahan citra",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "Sistem pengolahan citra berupaya mengurangi pengaruh pencahayaan sebelum karakteristik warna dianalisis.",
+          "visual_direction": "Visual abstrak menunjukkan koreksi pencahayaan dan ekstraksi karakteristik warna, tidak mengeluarkan kadar bilirubin palsu.",
+          "camera_and_motion": "Camera orbit mengitari layer citra dan grafik warna yang bergerak.",
+          "voiceover_seed": "Sistem pengolahan citra berupaya mengurangi pengaruh pencahayaan sebelum karakteristik warna dianalisis.",
+          "onscreen_text": "Citra diproses; bukan diagnosis otomatis.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Baseline individual",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Perbandingan individual dari waktu ke waktu adalah pendekatan penelitian. Ini bukan pengukuran kadar bilirubin yang telah tervalidasi untuk aplikasi ini.",
+          "visual_direction": "Dua catatan pengukuran ilustratif dengan tanggal berbeda dibandingkan sebagai perubahan karakteristik warna, tanpa menampilkan angka klinis.",
+          "camera_and_motion": "Tracking sepanjang timeline; transisi dua citra ke visual perbandingan.",
+          "voiceover_seed": "Perbandingan individual dari waktu ke waktu adalah pendekatan penelitian. Ini bukan pengukuran kadar bilirubin yang telah tervalidasi untuk aplikasi ini.",
+          "onscreen_text": "Baseline adalah pembanding, bukan kadar.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Pesan batasan",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Jangan menggunakan foto untuk memutuskan bayi aman atau menunda pertolongan. Ikuti pemeriksaan dan arahan tenaga kesehatan.",
+          "visual_direction": "Orang tua melihat hasil pemeriksaan klinis bersama tenaga kesehatan.",
+          "camera_and_motion": "Pull-back dari layar smartphone ke konsultasi.",
+          "voiceover_seed": "Jangan menggunakan foto untuk memutuskan bayi aman atau menunda pertolongan. Ikuti pemeriksaan dan arahan tenaga kesehatan.",
+          "onscreen_text": "Foto tidak menggantikan pemeriksaan klinis.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Apakah foto smartphone otomatis menjadi diagnosis bilirubin?",
+          "options": [
+            "Ya",
+            "Tidak",
+            "Jika flash aktif"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Foto smartphone tidak otomatis menjadi diagnosis atau pengukuran klinis.",
+          "feedback_wrong": "Belum tepat. Skrining citra memiliki batas dan tidak menggantikan pemeriksaan klinis.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Apa arti baseline warna?",
+          "options": [
+            "Kadar bilirubin",
+            "Pembanding karakteristik warna dari sesi sebelumnya",
+            "Diagnosis bayi"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Baseline warna adalah pembanding, bukan kadar bilirubin.",
+          "feedback_wrong": "Belum tepat. Baseline tidak boleh ditafsirkan sebagai hasil pemeriksaan bilirubin.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-B08",
+      "title": "Memahami Rapor dan Menyiapkan Kontrol",
+      "module": "Bilirubin",
+      "covers_articles": [
+        "ART-B12",
+        "ART-B13"
+      ],
+      "priority_concept": "P1",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Menerima rapor",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Rapor membantu menyimpan informasi pemeriksaan, tetapi perlu dibaca bersama penjelasan tenaga kesehatan.",
+          "visual_direction": "Orang tua menerima ringkasan pemeriksaan bayi.",
+          "camera_and_motion": "Medium shot, camera tilt ke dokumen/layar.",
+          "voiceover_seed": "Rapor membantu menyimpan informasi pemeriksaan, tetapi perlu dibaca bersama penjelasan tenaga kesehatan.",
+          "onscreen_text": "Memahami rapor bayi.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Bagian-bagian rapor",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "Perhatikan tanggal, usia bayi saat pemeriksaan, metode yang digunakan, dan catatan tindak lanjut.",
+          "visual_direction": "Elemen seperti tanggal, metode pemeriksaan, hasil, usia bayi, dan catatan dipisahkan secara grafis; tidak menampilkan angka ambang fiktif.",
+          "camera_and_motion": "Camera slide melewati bagian dokumen, setiap elemen muncul sesuai urutan.",
+          "voiceover_seed": "Perhatikan tanggal, usia bayi saat pemeriksaan, metode yang digunakan, dan catatan tindak lanjut.",
+          "onscreen_text": "Periksa tanggal, usia, dan metode.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Jangan menafsirkan sendiri",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "Makna hasil tidak ditentukan dari satu angka saja. Tenaga kesehatan menilainya sesuai usia dan kondisi bayi.",
+          "visual_direction": "Nilai pemeriksaan berada di layar, tenaga kesehatan mengaitkannya dengan usia dalam jam dan kondisi klinis.",
+          "camera_and_motion": "Over-the-shoulder, lalu focus pull ke diskusi.",
+          "voiceover_seed": "Makna hasil tidak ditentukan dari satu angka saja. Tenaga kesehatan menilainya sesuai usia dan kondisi bayi.",
+          "onscreen_text": "Hasil perlu konteks klinis.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Menyiapkan kontrol",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Siapkan Buku KIA, hasil pemeriksaan, catatan bayi, dan pertanyaan yang ingin Bunda sampaikan.",
+          "visual_direction": "Kalender kontrol, Buku KIA, daftar pertanyaan, dan catatan menyusu/popok ditata.",
+          "camera_and_motion": "Top-down dolly sepanjang meja persiapan, objek bergerak alami.",
+          "voiceover_seed": "Siapkan Buku KIA, hasil pemeriksaan, catatan bayi, dan pertanyaan yang ingin Bunda sampaikan.",
+          "onscreen_text": "Siapkan dokumen dan pertanyaan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Tindak lanjut",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Ikuti jadwal kontrol dan arahan yang diberikan. Hubungi fasilitas bila kondisi bayi berubah atau muncul tanda bahaya.",
+          "visual_direction": "Keluarga bertemu petugas untuk membahas langkah berikutnya.",
+          "camera_and_motion": "Wide shot ruang konsultasi; kamera pull-back.",
+          "voiceover_seed": "Ikuti jadwal kontrol dan arahan yang diberikan. Hubungi fasilitas bila kondisi bayi berubah atau muncul tanda bahaya.",
+          "onscreen_text": "Ikuti rencana tindak lanjut.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Status sesi aplikasi menunjukkan apa?",
+          "options": [
+            "Diagnosis akhir",
+            "Keadaan proses pengambilan data",
+            "Kadar bilirubin pasti"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Status sesi menjelaskan proses data, bukan diagnosis.",
+          "feedback_wrong": "Belum tepat. Status sesi tidak sama dengan hasil pemeriksaan klinis.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Siapa yang menjelaskan hasil klinis dan tindak lanjut?",
+          "options": [
+            "Tenaga kesehatan",
+            "Pengguna sendiri",
+            "Komentar media sosial"
+          ],
+          "correct_option": "A",
+          "feedback_correct": "Tepat sekali! Hasil dibaca dalam konteks klinis oleh tenaga kesehatan.",
+          "feedback_wrong": "Belum tepat. Tanyakan hasil dan langkah berikutnya kepada tim.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-B09",
+      "title": "Mengenal Fototerapi",
+      "module": "Bilirubin",
+      "covers_articles": [
+        "ART-B14"
+      ],
+      "priority_concept": "P2",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Mengenal cahaya terapi",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Fototerapi adalah salah satu penanganan medis untuk menurunkan bilirubin pada bayi yang memenuhi indikasi.",
+          "visual_direction": "Ruang perawatan neonatal dengan alat fototerapi yang terlihat dari jarak aman; petugas mengawasi bayi.",
+          "camera_and_motion": "Wide shot dengan gerakan kamera perlahan mengitari ruang.",
+          "voiceover_seed": "Fototerapi adalah salah satu penanganan medis untuk menurunkan bilirubin pada bayi yang memenuhi indikasi.",
+          "onscreen_text": "Mengenal fototerapi.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Bagaimana cahaya bekerja",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "Cahaya pada fototerapi membantu mengubah bilirubin menjadi bentuk yang lebih mudah dikeluarkan tubuh.",
+          "visual_direction": "Animasi 3D molekul bilirubin menyerap cahaya dan berubah menjadi bentuk yang lebih mudah dikeluarkan, secara konseptual.",
+          "camera_and_motion": "Macro orbit mengitari molekul dan perubahan bentuk simbolik.",
+          "voiceover_seed": "Cahaya pada fototerapi membantu mengubah bilirubin menjadi bentuk yang lebih mudah dikeluarkan tubuh.",
+          "onscreen_text": "Cahaya membantu perubahan bilirubin.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Perawatan dipantau",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "Selama fototerapi, kondisi bayi dan respons perawatan dipantau oleh tenaga kesehatan.",
+          "visual_direction": "Petugas memeriksa kondisi bayi dan alat; perlindungan mata bila digunakan sesuai protokol.",
+          "camera_and_motion": "Tracking shot petugas melakukan observasi dari jarak wajar; tidak memberi tutorial pemasangan.",
+          "voiceover_seed": "Selama fototerapi, kondisi bayi dan respons perawatan dipantau oleh tenaga kesehatan.",
+          "onscreen_text": "Fototerapi perlu pemantauan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Peran orang tua",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Bunda dapat bertanya tentang tujuan terapi, pemantauan, dan cara tetap mendukung kebutuhan bayi.",
+          "visual_direction": "Orang tua berdiskusi dengan petugas tentang menyusu, kontak, dan pertanyaan selama perawatan sesuai aturan fasilitas.",
+          "camera_and_motion": "Two-shot keluarga dan petugas; rack focus pada penjelasan.",
+          "voiceover_seed": "Bunda dapat bertanya tentang tujuan terapi, pemantauan, dan cara tetap mendukung kebutuhan bayi.",
+          "onscreen_text": "Bunda dapat bertanya dan mendampingi.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Bukan sinar matahari",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Menjemur bayi bukan pengganti fototerapi medis. Ikuti rekomendasi tenaga kesehatan.",
+          "visual_direction": "Kontras visual antara alat terapi medis terkontrol dan matahari di luar jendela; matahari diberi tanda bukan pengganti terapi.",
+          "camera_and_motion": "Camera pan dari jendela ke alat fototerapi; hindari kesan terapi alternatif.",
+          "voiceover_seed": "Menjemur bayi bukan pengganti fototerapi medis. Ikuti rekomendasi tenaga kesehatan.",
+          "onscreen_text": "Jangan mengganti terapi dengan menjemur.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Siapa yang menentukan kebutuhan fototerapi?",
+          "options": [
+            "Orang tua dari warna kulit",
+            "Tenaga kesehatan berdasarkan penilaian klinis",
+            "Aplikasi dari satu foto"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Fototerapi diputuskan berdasarkan kadar bilirubin dan konteks klinis.",
+          "feedback_wrong": "Belum tepat. Jangan menentukan terapi dari warna kulit atau foto saja.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Apakah menjemur bayi menggantikan fototerapi?",
+          "options": [
+            "Ya",
+            "Tidak",
+            "Jika cuaca cerah"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Menjemur bayi bukan pengganti terapi yang direkomendasikan.",
+          "feedback_wrong": "Belum tepat. Ikuti rencana penanganan dari tenaga kesehatan.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-B10",
+      "title": "Merawat Bayi di Rumah: Pemantauan dan Mitos",
+      "module": "Bilirubin",
+      "covers_articles": [
+        "ART-B15"
+      ],
+      "priority_concept": "P2",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S04",
+        "S05"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Rutinitas di rumah",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Setelah pulang, orang tua tetap perlu memperhatikan asupan, kondisi umum, dan jadwal tindak lanjut bayi.",
+          "visual_direction": "Keluarga melakukan rutinitas perawatan bayi: menyusui, mengganti popok, dan menggendong.",
+          "camera_and_motion": "Montage cinematic lembut, kamera handheld stabil mengikuti rutinitas.",
+          "voiceover_seed": "Setelah pulang, orang tua tetap perlu memperhatikan asupan, kondisi umum, dan jadwal tindak lanjut bayi.",
+          "onscreen_text": "Merawat dan memantau di rumah.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Catat perubahan",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "Catatan sederhana membantu Bunda menyampaikan perubahan saat kontrol.",
+          "visual_direction": "Buku KIA atau catatan ponsel digunakan untuk mencatat pola menyusu, popok, dan jadwal.",
+          "camera_and_motion": "Top-down camera move di atas jurnal, close-up tulisan.",
+          "voiceover_seed": "Catatan sederhana membantu Bunda menyampaikan perubahan saat kontrol.",
+          "onscreen_text": "Catat hal yang penting.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Mitos dan fakta",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "Jangan menjemur bayi atau memberi air putih/air gula untuk menurunkan bilirubin. Ikuti panduan menyusu dan arahan medis.",
+          "visual_direction": "Visual dua adegan: sinar matahari langsung dan pemberian air putih diberi tanda silang; kemudian tenaga kesehatan memberi edukasi.",
+          "camera_and_motion": "Cut dari simbol larangan ke konsultasi, motion graphics yang jelas.",
+          "voiceover_seed": "Jangan menjemur bayi atau memberi air putih/air gula untuk menurunkan bilirubin. Ikuti panduan menyusu dan arahan medis.",
+          "onscreen_text": "Menjemur dan air putih bukan terapi.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Mengenali kapan perlu bantuan",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Bila bayi sulit menyusu, tampak sangat lemas, atau menunjukkan tanda bahaya, segera cari pertolongan.",
+          "visual_direction": "Orang tua mengamati bayi dan menghubungi layanan kesehatan ketika ada perubahan atau tanda bahaya.",
+          "camera_and_motion": "Push-in ke telepon yang sedang digunakan untuk menghubungi petugas, tanpa nomor fiktif.",
+          "voiceover_seed": "Bila bayi sulit menyusu, tampak sangat lemas, atau menunjukkan tanda bahaya, segera cari pertolongan.",
+          "onscreen_text": "Jangan menunda bila ada tanda bahaya.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Penutup",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Perawatan di rumah berjalan bersama pemantauan dan tindak lanjut tenaga kesehatan.",
+          "visual_direction": "Keluarga membawa Buku KIA saat kontrol dan berbicara dengan petugas.",
+          "camera_and_motion": "Pull-back menuju suasana ruang konsultasi hangat.",
+          "voiceover_seed": "Perawatan di rumah berjalan bersama pemantauan dan tindak lanjut tenaga kesehatan.",
+          "onscreen_text": "Perawatan rumah tetap perlu tindak lanjut.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Apa yang sebaiknya dicatat di rumah?",
+          "options": [
+            "Pola menyusu, popok, dan perubahan kondisi",
+            "Warna baju",
+            "Jumlah selfie"
+          ],
+          "correct_option": "A",
+          "feedback_correct": "Tepat sekali! Catatan membantu komunikasi saat kontrol.",
+          "feedback_wrong": "Belum tepat. Catat hal yang berkaitan dengan kondisi bayi dan asupan.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Apakah air putih atau air gula diberikan untuk menurunkan bilirubin?",
+          "options": [
+            "Ya",
+            "Tidak",
+            "Hanya malam hari"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Air putih atau air gula bukan cara menurunkan bilirubin.",
+          "feedback_wrong": "Belum tepat. Jangan gunakan air putih/air gula sebagai terapi.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-C01",
+      "title": "Mengenal Bibir Sumbing dan Jenis-Jenis Celah",
+      "module": "Cleft",
+      "covers_articles": [
+        "ART-C01",
+        "ART-C02"
+      ],
+      "priority_concept": "P1",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S10",
+        "S11",
+        "S14",
+        "S15"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Pembuka anatomi wajah",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Celah bibir dan celah langit-langit adalah kondisi bawaan ketika struktur bibir atau langit-langit tidak menyatu sepenuhnya selama perkembangan janin.",
+          "visual_direction": "Model 3D wajah bayi tampak depan, kemudian lapisan anatomi bibir dan langit-langit divisualisasikan dengan lembut.",
+          "camera_and_motion": "Wide-to-close orbit di sekitar model wajah; lighting lembut dan bersih.",
+          "voiceover_seed": "Celah bibir dan celah langit-langit adalah kondisi bawaan ketika struktur bibir atau langit-langit tidak menyatu sepenuhnya selama perkembangan janin.",
+          "onscreen_text": "Mengenal celah bibir dan langit-langit.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Memahami struktur",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "Celah dapat melibatkan bibir, langit-langit, atau keduanya.",
+          "visual_direction": "Model membandingkan struktur wajah dan rongga mulut yang utuh dengan ilustrasi celah, secara anatomi non-grafis.",
+          "camera_and_motion": "Camera split comparison lalu dolly ke bagian bibir dan langit-langit.",
+          "voiceover_seed": "Celah dapat melibatkan bibir, langit-langit, atau keduanya.",
+          "onscreen_text": "Celah dapat mengenai bibir, langit-langit, atau keduanya.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Dampak yang mungkin",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "Kondisi ini dapat memengaruhi proses minum, pendengaran, bicara, dan kesehatan gigi, bergantung pada jenis celah.",
+          "visual_direction": "Animasi jalur minum dan rongga mulut menunjukkan mengapa sebagian bayi dapat mengalami kesulitan minum; tidak semua bayi sama.",
+          "camera_and_motion": "Camera path mengikuti aliran minum simbolik, lalu cut ke bayi menyusu dengan pendampingan.",
+          "voiceover_seed": "Kondisi ini dapat memengaruhi proses minum, pendengaran, bicara, dan kesehatan gigi, bergantung pada jenis celah.",
+          "onscreen_text": "Dampak berbeda pada setiap bayi.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Tim multidisiplin",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Perawatan biasanya melibatkan lebih dari satu profesi dan berlangsung mengikuti kebutuhan anak.",
+          "visual_direction": "Dokter anak, bedah plastik, dokter gigi, THT, dan tenaga terkait ditampilkan bekerja sebagai tim.",
+          "camera_and_motion": "Orbit kamera di meja diskusi tim, cut ke konsultasi keluarga.",
+          "voiceover_seed": "Perawatan biasanya melibatkan lebih dari satu profesi dan berlangsung mengikuti kebutuhan anak.",
+          "onscreen_text": "Perawatan melibatkan tim.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Pesan optimis dan realistis",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Informasi yang tepat membantu keluarga memahami pilihan perawatan dan berdiskusi dengan tim.",
+          "visual_direction": "Orang tua menerima penjelasan dan rencana dari tim, bayi berada dalam pelukan.",
+          "camera_and_motion": "Slow pull-back dengan komposisi hangat, tanpa menyiratkan hasil yang sama untuk semua.",
+          "voiceover_seed": "Informasi yang tepat membantu keluarga memahami pilihan perawatan dan berdiskusi dengan tim.",
+          "onscreen_text": "Keluarga tidak harus menjalani ini sendiri.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Celah langit-langit terjadi pada bagian mana?",
+          "options": [
+            "Atap rongga mulut",
+            "Daun telinga",
+            "Telapak kaki"
+          ],
+          "correct_option": "A",
+          "feedback_correct": "Tepat sekali! Langit-langit adalah bagian atas rongga mulut.",
+          "feedback_wrong": "Belum tepat. Cleft palate adalah celah pada atap rongga mulut.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Apakah semua anak memiliki jenis celah dan kebutuhan sama?",
+          "options": [
+            "Ya",
+            "Tidak",
+            "Hanya jika terlihat dari luar"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Jenis celah dan kebutuhan perawatan berbeda antar-anak.",
+          "feedback_wrong": "Belum tepat. Kebutuhan anak dinilai secara individual.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-C02",
+      "title": "Penyebab dan Faktor Risiko Celah Bibir dan Langit-Langit",
+      "module": "Cleft",
+      "covers_articles": [
+        "ART-C03"
+      ],
+      "priority_concept": "P2",
+      "duration": "2–3 menit",
+      "source_ids": [
+        "S14",
+        "S15"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Pembuka variasi anatomi",
+          "estimated_timecode": "00:00–00:36",
+          "source_key_point": "Celah bibir dan langit-langit memiliki beberapa bentuk dan lokasi.",
+          "visual_direction": "Model 3D wajah menampilkan beberapa variasi celah secara terpisah dalam model medis netral.",
+          "camera_and_motion": "Camera orbit ringan di atas susunan model anatomi.",
+          "voiceover_seed": "Celah bibir dan langit-langit memiliki beberapa bentuk dan lokasi.",
+          "onscreen_text": "Jenis celah dapat berbeda.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Celah unilateral dan bilateral",
+          "estimated_timecode": "00:36–01:12",
+          "source_key_point": "Celah unilateral melibatkan satu sisi bibir, sedangkan bilateral melibatkan kedua sisi.",
+          "visual_direction": "Dua model memperlihatkan celah pada satu sisi dan dua sisi bibir.",
+          "camera_and_motion": "Split-screen berubah dengan camera dolly ke masing-masing sisi.",
+          "voiceover_seed": "Celah unilateral melibatkan satu sisi bibir, sedangkan bilateral melibatkan kedua sisi.",
+          "onscreen_text": "Unilateral: satu sisi. Bilateral: dua sisi.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Celah langit-langit",
+          "estimated_timecode": "01:12–01:48",
+          "source_key_point": "Celah langit-langit berada pada bagian atap rongga mulut dan tidak selalu terlihat dari luar.",
+          "visual_direction": "Model rongga mulut berputar perlahan untuk memperlihatkan celah di langit-langit.",
+          "camera_and_motion": "Camera tilt dari tampak depan ke tampak dalam rongga mulut.",
+          "voiceover_seed": "Celah langit-langit berada pada bagian atap rongga mulut dan tidak selalu terlihat dari luar.",
+          "onscreen_text": "Celah langit-langit dapat tidak tampak dari luar.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Kombinasi celah",
+          "estimated_timecode": "01:48–02:24",
+          "source_key_point": "Sebagian anak memiliki celah bibir dan langit-langit secara bersamaan.",
+          "visual_direction": "Model memperlihatkan celah bibir bersama celah langit-langit.",
+          "camera_and_motion": "Transition morph antara model bibir dan langit-langit; gunakan anatomi akurat.",
+          "voiceover_seed": "Sebagian anak memiliki celah bibir dan langit-langit secara bersamaan.",
+          "onscreen_text": "Celah dapat terjadi bersamaan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Penilaian tim",
+          "estimated_timecode": "02:24–03:00",
+          "source_key_point": "Klasifikasi kondisi bayi ditentukan melalui pemeriksaan tenaga kesehatan, bukan dari gambar umum.",
+          "visual_direction": "Petugas meninjau anatomi dan menjelaskan kondisi spesifik kepada keluarga.",
+          "camera_and_motion": "Over-the-shoulder ke model anatomi dan diskusi.",
+          "voiceover_seed": "Klasifikasi kondisi bayi ditentukan melalui pemeriksaan tenaga kesehatan, bukan dari gambar umum.",
+          "onscreen_text": "Pastikan jenis celah melalui pemeriksaan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Apakah celah selalu disebabkan oleh kesalahan orang tua?",
+          "options": [
+            "Ya",
+            "Tidak",
+            "Pasti satu faktor"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Faktor genetik dan lingkungan dapat berperan; sering tidak ada satu penyebab tunggal.",
+          "feedback_wrong": "Belum tepat. Hindari menyalahkan orang tua; penyebab dapat multifaktorial.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Apa fungsi informasi faktor risiko?",
+          "options": [
+            "Memastikan penyebab",
+            "Membantu evaluasi dan diskusi dengan tim",
+            "Menentukan terapi sendiri"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Faktor risiko membantu percakapan, bukan memastikan penyebab individual.",
+          "feedback_wrong": "Belum tepat. Gunakan informasi ini saat berdiskusi dengan tenaga kesehatan.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-C03",
+      "title": "Mengapa Menyusu Dapat Lebih Menantang?",
+      "module": "Cleft",
+      "covers_articles": [
+        "ART-C04",
+        "ART-X03"
+      ],
+      "priority_concept": "P1",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Memulai dengan empati",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Celah bibir dan langit-langit terbentuk selama perkembangan janin dan biasanya berkaitan dengan banyak faktor.",
+          "visual_direction": "Orang tua memegang bayi; narasi menegaskan bahwa kondisi bukan kesalahan sederhana orang tua.",
+          "camera_and_motion": "Medium two-shot, soft dolly-in.",
+          "voiceover_seed": "Celah bibir dan langit-langit terbentuk selama perkembangan janin dan biasanya berkaitan dengan banyak faktor.",
+          "onscreen_text": "Bukan kesalahan sederhana orang tua.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Perkembangan wajah janin",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "Struktur wajah berkembang dan menyatu pada masa awal kehamilan. Gangguan proses ini dapat berkontribusi pada terbentuknya celah.",
+          "visual_direction": "Animasi perkembangan wajah 3D yang edukatif memperlihatkan bagian-bagian wajah tumbuh dan menyatu.",
+          "camera_and_motion": "Macro cinematic time-lapse dari struktur wajah embrio yang disederhanakan secara ilmiah.",
+          "voiceover_seed": "Struktur wajah berkembang dan menyatu pada masa awal kehamilan. Gangguan proses ini dapat berkontribusi pada terbentuknya celah.",
+          "onscreen_text": "Terjadi pada masa perkembangan janin.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Faktor yang berkaitan",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "Faktor genetik dan beberapa faktor lingkungan dapat berkaitan dengan risiko; penyebab pada satu bayi sering tidak dapat ditentukan hanya dari satu faktor.",
+          "visual_direction": "Visual ikon medis non-emoji untuk faktor genetik dan lingkungan, tanpa menunjuk satu penyebab pasti pada seorang bayi.",
+          "camera_and_motion": "Camera glide melintasi node faktor; hindari visual menyalahkan ibu.",
+          "voiceover_seed": "Faktor genetik dan beberapa faktor lingkungan dapat berkaitan dengan risiko; penyebab pada satu bayi sering tidak dapat ditentukan hanya dari satu faktor.",
+          "onscreen_text": "Genetik dan lingkungan dapat berperan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Tidak menyalahkan keluarga",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Informasi faktor risiko bukan dasar untuk menyalahkan ibu atau keluarga.",
+          "visual_direction": "Orang tua berbincang dengan tenaga kesehatan dan mendapat dukungan.",
+          "camera_and_motion": "Close-up ekspresi, rack focus dari orang tua ke petugas.",
+          "voiceover_seed": "Informasi faktor risiko bukan dasar untuk menyalahkan ibu atau keluarga.",
+          "onscreen_text": "Tidak perlu menyalahkan diri.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Pesan penutup",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Fokus keluarga adalah memahami kondisi bayi dan mendapatkan perawatan yang sesuai.",
+          "visual_direction": "Tim menjelaskan tindak lanjut dan dukungan yang tersedia.",
+          "camera_and_motion": "Pull-back dari keluarga dan petugas.",
+          "voiceover_seed": "Fokus keluarga adalah memahami kondisi bayi dan mendapatkan perawatan yang sesuai.",
+          "onscreen_text": "Fokus pada dukungan dan perawatan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Mengapa sebagian bayi dengan celah langit-langit sulit menyusu?",
+          "options": [
+            "Sulit membentuk tekanan isap efektif",
+            "Tidak membutuhkan ASI",
+            "Semua mengalami masalah menelan"
+          ],
+          "correct_option": "A",
+          "feedback_correct": "Tepat sekali! Celah dapat memengaruhi kemampuan membentuk tekanan isap.",
+          "feedback_wrong": "Belum tepat. Kesulitan dapat terkait struktur langit-langit dan koordinasi minum.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Jika menyusu langsung sulit, apa yang tepat dilakukan?",
+          "options": [
+            "Menghentikan minum",
+            "Meminta bantuan tim memilih rencana minum",
+            "Mengikuti video tanpa konsultasi"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Rencana pemberian minum disesuaikan bersama tim.",
+          "feedback_wrong": "Belum tepat. Diskusikan pilihan dengan tenaga kesehatan atau konselor laktasi.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-C04",
+      "title": "Alat Bantu Minum, Posisi, dan Pemantauan Pertumbuhan",
+      "module": "Cleft",
+      "covers_articles": [
+        "ART-C05"
+      ],
+      "priority_concept": "P1",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Mengapa minum menantang",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Sebagian bayi dengan celah, terutama yang melibatkan langit-langit, dapat kesulitan membentuk hisapan yang efektif.",
+          "visual_direction": "Model 3D rongga mulut menunjukkan bagaimana celah pada langit-langit dapat memengaruhi pembentukan tekanan saat menyusu.",
+          "camera_and_motion": "Camera macro masuk ke model anatomi, lalu kembali ke bayi.",
+          "voiceover_seed": "Sebagian bayi dengan celah, terutama yang melibatkan langit-langit, dapat kesulitan membentuk hisapan yang efektif.",
+          "onscreen_text": "Sebagian bayi membutuhkan dukungan minum.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Tanda yang perlu diamati",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "Perhatikan apakah bayi cepat lelah, sulit minum, atau asupannya tampak belum mencukupi.",
+          "visual_direction": "Bayi dan pengasuh saat minum; ditampilkan jeda, kelelahan, atau kesulitan koordinasi secara umum, bukan instruksi diagnosis.",
+          "camera_and_motion": "Tracking shot dari botol/alat yang sesuai ke wajah bayi.",
+          "voiceover_seed": "Perhatikan apakah bayi cepat lelah, sulit minum, atau asupannya tampak belum mencukupi.",
+          "onscreen_text": "Amati kenyamanan dan kecukupan minum.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Pilihan dukungan",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "Pilihan metode dan alat minum disesuaikan dengan kondisi bayi bersama tim yang memahami celah.",
+          "visual_direction": "Berbagai alat bantu minum generik ditampilkan tanpa merek dan tanpa demonstrasi teknis.",
+          "camera_and_motion": "Camera orbit pada pilihan alat, lalu transisi ke edukator yang menjelaskan.",
+          "voiceover_seed": "Pilihan metode dan alat minum disesuaikan dengan kondisi bayi bersama tim yang memahami celah.",
+          "onscreen_text": "Pilihan alat harus individual.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Pendampingan posisi",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Posisi dan cara memberi minum sebaiknya dipelajari langsung sesuai kebutuhan bayi.",
+          "visual_direction": "Tenaga kesehatan menunjukkan posisi minum kepada orang tua pada sesi edukasi, tanpa instruksi universal.",
+          "camera_and_motion": "Over-the-shoulder memperlihatkan sesi pendampingan; kamera stabil.",
+          "voiceover_seed": "Posisi dan cara memberi minum sebaiknya dipelajari langsung sesuai kebutuhan bayi.",
+          "onscreen_text": "Minta demonstrasi dari tenaga terlatih.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Tindak lanjut pertumbuhan",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Pemantauan asupan dan pertumbuhan membantu tim menilai apakah rencana pemberian minum perlu disesuaikan.",
+          "visual_direction": "Grafik pertumbuhan abstrak dan catatan minum dibahas bersama tim.",
+          "camera_and_motion": "Tilt dari catatan ke keluarga dan petugas.",
+          "voiceover_seed": "Pemantauan asupan dan pertumbuhan membantu tim menilai apakah rencana pemberian minum perlu disesuaikan.",
+          "onscreen_text": "Pantau bersama tim.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Apakah satu jenis botol cocok untuk semua bayi dengan celah?",
+          "options": [
+            "Ya",
+            "Tidak",
+            "Hanya berdasarkan usia"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Alat bantu dipilih berdasarkan kebutuhan bayi.",
+          "feedback_wrong": "Belum tepat. Alat dan posisi minum perlu disesuaikan dengan evaluasi tim.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Siapa yang membantu mengatur posisi dan alat minum?",
+          "options": [
+            "Tim kesehatan",
+            "Komentar media sosial",
+            "Pengguna tanpa evaluasi"
+          ],
+          "correct_option": "A",
+          "feedback_correct": "Tepat sekali! Tim dapat mengajari dan mengevaluasi pemberian minum.",
+          "feedback_wrong": "Belum tepat. Minta demonstrasi dari tim yang merawat bayi.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-C05",
+      "title": "Mengenal Nasal Stent, NAM, dan Alat Praoperasi",
+      "module": "Cleft",
+      "covers_articles": [
+        "ART-C07"
+      ],
+      "priority_concept": "BLOCKED — E4",
+      "duration": "2–3 menit",
+      "source_ids": [
+        "S10",
+        "S11",
+        "S16",
+        "S19",
+        "S20",
+        "S21"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Istilah yang mirip, alat berbeda",
+          "estimated_timecode": "00:00–00:36",
+          "source_key_point": "Istilah nasal stent dapat merujuk pada alat yang berbeda. NAM dan retainer pascaoperasi tidak selalu memiliki tujuan yang sama.",
+          "visual_direction": "Tiga model alat ditampilkan dalam kotak display klinis: NAM dengan stent, retainer/conformer pascaoperasi, serta plat/alat lain secara generik.",
+          "camera_and_motion": "Slow orbit mengitari model alat dengan label terpisah; hindari shot penggunaan pada bayi.",
+          "voiceover_seed": "Istilah nasal stent dapat merujuk pada alat yang berbeda. NAM dan retainer pascaoperasi tidak selalu memiliki tujuan yang sama.",
+          "onscreen_text": "Kenali jenis alat dan tujuannya.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "NAM secara umum",
+          "estimated_timecode": "00:36–01:12",
+          "source_key_point": "Pada NAM, komponen hidung merupakan bagian dari pendekatan praoperasi yang direncanakan oleh tim.",
+          "visual_direction": "Model konsep memperlihatkan plat mulut dan komponen hidung sebagai satu sistem NAM, tanpa instruksi pemasangan.",
+          "camera_and_motion": "Camera orbit pada model alat di meja klinis; tidak ada tangan melakukan langkah prosedural.",
+          "voiceover_seed": "Pada NAM, komponen hidung merupakan bagian dari pendekatan praoperasi yang direncanakan oleh tim.",
+          "onscreen_text": "NAM adalah pendekatan praoperasi.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Retainer setelah operasi",
+          "estimated_timecode": "01:12–01:48",
+          "source_key_point": "Retainer atau conformer dapat digunakan dalam konteks setelah operasi, sesuai keputusan tim.",
+          "visual_direction": "Model retainer hidung generik ditampilkan terpisah dari NAM.",
+          "camera_and_motion": "Dolly-in ke retainer dan transition wipe ke kalender perawatan pascaoperasi.",
+          "voiceover_seed": "Retainer atau conformer dapat digunakan dalam konteks setelah operasi, sesuai keputusan tim.",
+          "onscreen_text": "Retainer dapat memiliki konteks berbeda.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Tidak semua bayi membutuhkan alat yang sama",
+          "estimated_timecode": "01:48–02:24",
+          "source_key_point": "Jenis alat dan kebutuhan penggunaannya ditentukan oleh kondisi bayi serta protokol fasilitas.",
+          "visual_direction": "Tiga kartu anatomi/riwayat berbeda berganti, menunjukkan kebutuhan individual.",
+          "camera_and_motion": "Camera pan antarprofil ilustratif, kemudian stop pada tim multidisiplin.",
+          "voiceover_seed": "Jenis alat dan kebutuhan penggunaannya ditentukan oleh kondisi bayi serta protokol fasilitas.",
+          "onscreen_text": "Tidak semua bayi memakai alat yang sama.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Pertanyaan untuk tim",
+          "estimated_timecode": "02:24–03:00",
+          "source_key_point": "Pastikan nama alat, tujuan, jadwal evaluasi, dan instruksi tertulis dari tim yang merawat.",
+          "visual_direction": "Orang tua menyiapkan pertanyaan “alat apa ini?”, “apa tujuannya?”, “siapa yang mengajarkan perawatan?”.",
+          "camera_and_motion": "Close-up daftar pertanyaan tertulis, lalu medium shot konsultasi.",
+          "voiceover_seed": "Pastikan nama alat, tujuan, jadwal evaluasi, dan instruksi tertulis dari tim yang merawat.",
+          "onscreen_text": "Tanyakan nama, tujuan, dan instruksi alat.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Apakah NAM dan retainer pascaoperasi selalu sama?",
+          "options": [
+            "Ya",
+            "Tidak",
+            "Bisa saling menggantikan"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Jenis dan tujuan alat dapat berbeda.",
+          "feedback_wrong": "Belum tepat. Pastikan nama dan tujuan alat dari tim.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Apa yang dilakukan sebelum merawat atau menyesuaikan alat?",
+          "options": [
+            "Ikuti video umum",
+            "Pastikan jenis alat dan instruksi tim",
+            "Mencoba sendiri"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Perawatan mengikuti perangkat dan protokol fasilitas.",
+          "feedback_wrong": "Belum tepat. Jangan menebak; tanyakan instruksi khusus kepada tim.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": true
+    },
+    {
+      "video_topic_id": "VTOP-C06",
+      "title": "Memahami Perawatan Nasal Stent sesuai Jenis Alat",
+      "module": "Cleft",
+      "covers_articles": [
+        "ART-C08"
+      ],
+      "priority_concept": "BLOCKED — E4",
+      "duration": "2–3 menit",
+      "source_ids": [
+        "S10",
+        "S18",
+        "S20",
+        "S21"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Perawatan tergantung jenis alat",
+          "estimated_timecode": "00:00–00:36",
+          "source_key_point": "Perawatan harian tidak dapat disamaratakan karena jenis alat dan instruksi fasilitas dapat berbeda.",
+          "visual_direction": "Berbagai tipe perangkat ditampilkan sebagai ilustrasi di meja klinis, dengan label bahwa protokol berbeda.",
+          "camera_and_motion": "Camera glide melewati perangkat, bukan menampilkan tangan melakukan prosedur.",
+          "voiceover_seed": "Perawatan harian tidak dapat disamaratakan karena jenis alat dan instruksi fasilitas dapat berbeda.",
+          "onscreen_text": "Perawatan mengikuti jenis alat.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Instruksi dari fasilitas",
+          "estimated_timecode": "00:36–01:12",
+          "source_key_point": "Orang tua perlu mendapat demonstrasi dan instruksi tertulis dari tim yang memasang atau memantau alat.",
+          "visual_direction": "Tenaga kesehatan memberikan lembar instruksi khusus kepada orang tua.",
+          "camera_and_motion": "Over-the-shoulder pada dokumen generik tanpa langkah spesifik.",
+          "voiceover_seed": "Orang tua perlu mendapat demonstrasi dan instruksi tertulis dari tim yang memasang atau memantau alat.",
+          "onscreen_text": "Minta demonstrasi dan instruksi tertulis.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Jangan meniru panduan umum",
+          "estimated_timecode": "01:12–01:48",
+          "source_key_point": "Jangan mengubah cara perawatan hanya berdasarkan video umum atau pengalaman keluarga lain.",
+          "visual_direction": "Ponsel dengan video generik disisihkan; fokus beralih ke petugas yang mengenal alat bayi.",
+          "camera_and_motion": "Rack focus dari layar ponsel ke petugas; kamera dolly-in.",
+          "voiceover_seed": "Jangan mengubah cara perawatan hanya berdasarkan video umum atau pengalaman keluarga lain.",
+          "onscreen_text": "Jangan menebak cara perawatan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Bila instruksi belum jelas",
+          "estimated_timecode": "01:48–02:24",
+          "source_key_point": "Jika ada bagian yang belum jelas, tanyakan sebelum mencoba melakukan perawatan sendiri.",
+          "visual_direction": "Orang tua menandai bagian instruksi yang belum dimengerti dan bertanya ke klinik.",
+          "camera_and_motion": "Close-up pertanyaan, lalu cut ke percakapan.",
+          "voiceover_seed": "Jika ada bagian yang belum jelas, tanyakan sebelum mencoba melakukan perawatan sendiri.",
+          "onscreen_text": "Tanyakan bila belum jelas.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Penutup",
+          "estimated_timecode": "02:24–03:00",
+          "source_key_point": "Gunakan panduan khusus dari tim yang mengetahui jenis alat dan kondisi bayi.",
+          "visual_direction": "Tim dan keluarga meninjau kembali kontak klinik dan jadwal kontrol.",
+          "camera_and_motion": "Wide shot konsultasi dengan gentle pull-back.",
+          "voiceover_seed": "Gunakan panduan khusus dari tim yang mengetahui jenis alat dan kondisi bayi.",
+          "onscreen_text": "Ikuti panduan tim perawatan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Apakah cara perawatan semua nasal stent sama?",
+          "options": [
+            "Ya",
+            "Tidak",
+            "Hanya beda warna"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Perawatan bergantung pada jenis alat dan protokol fasilitas.",
+          "feedback_wrong": "Belum tepat. Jangan menggunakan satu prosedur untuk semua alat.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Jika instruksi belum jelas, apa yang tepat dilakukan?",
+          "options": [
+            "Mengubah cara sendiri",
+            "Menghubungi tim",
+            "Mengabaikan alat"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Hubungi tim sebelum mencoba cara baru.",
+          "feedback_wrong": "Belum tepat. Jangan memodifikasi atau mencoba prosedur yang belum diajarkan.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": true
+    },
+    {
+      "video_topic_id": "VTOP-C07",
+      "title": "Mengenali Iritasi dan Masalah pada Alat",
+      "module": "Cleft",
+      "covers_articles": [
+        "ART-C09"
+      ],
+      "priority_concept": "BLOCKED — E4",
+      "duration": "2–3 menit",
+      "source_ids": [
+        "S10",
+        "S17",
+        "S18",
+        "S20"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Mengamati area sekitar alat",
+          "estimated_timecode": "00:00–00:36",
+          "source_key_point": "Kulit di sekitar perangkat perlu diamati sesuai arahan tim karena dapat terjadi iritasi atau luka.",
+          "visual_direction": "Ilustrasi hidung bayi dan perangkat generik menunjukkan area kulit yang perlu diamati, tanpa prosedur menyentuh alat.",
+          "camera_and_motion": "Close-up ilustrasi anatomi, camera move lembut.",
+          "voiceover_seed": "Kulit di sekitar perangkat perlu diamati sesuai arahan tim karena dapat terjadi iritasi atau luka.",
+          "onscreen_text": "Amati perubahan di sekitar alat.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Perubahan yang perlu disampaikan",
+          "estimated_timecode": "00:36–01:12",
+          "source_key_point": "Sampaikan kepada tim jika terlihat kemerahan, lecet, luka, perdarahan, atau alat tampak bermasalah.",
+          "visual_direction": "Ilustrasi perubahan kemerahan, lecet, atau luka ditampilkan secara non-grafis.",
+          "camera_and_motion": "Rack focus dari kulit normal ilustratif ke area tanda iritasi.",
+          "voiceover_seed": "Sampaikan kepada tim jika terlihat kemerahan, lecet, luka, perdarahan, atau alat tampak bermasalah.",
+          "onscreen_text": "Laporkan kemerahan, lecet, atau luka.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Jangan memodifikasi sendiri",
+          "estimated_timecode": "01:12–01:48",
+          "source_key_point": "Jangan memaksa, memotong, merekatkan ulang, atau menyesuaikan alat tanpa instruksi tim.",
+          "visual_direction": "Tangan orang tua berhenti sebelum mengubah posisi alat; visual beralih ke petugas.",
+          "camera_and_motion": "Close-up tangan berhenti, quick focus shift ke petugas.",
+          "voiceover_seed": "Jangan memaksa, memotong, merekatkan ulang, atau menyesuaikan alat tanpa instruksi tim.",
+          "onscreen_text": "Jangan ubah alat sendiri.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Hubungi tim",
+          "estimated_timecode": "01:48–02:24",
+          "source_key_point": "Gunakan jalur kontak yang sudah diberikan oleh fasilitas dan jelaskan perubahan yang terlihat.",
+          "visual_direction": "Orang tua menghubungi fasilitas perawatan melalui kanal yang sudah diberikan.",
+          "camera_and_motion": "Medium shot telepon; tidak tampilkan nomor fiktif.",
+          "voiceover_seed": "Gunakan jalur kontak yang sudah diberikan oleh fasilitas dan jelaskan perubahan yang terlihat.",
+          "onscreen_text": "Hubungi fasilitas yang merawat.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Catat perubahan",
+          "estimated_timecode": "02:24–03:00",
+          "source_key_point": "Catatan membantu tim memahami kapan perubahan mulai terlihat dan bagaimana kondisinya berkembang.",
+          "visual_direction": "Orang tua menulis waktu dan perubahan untuk disampaikan ketika berkonsultasi.",
+          "camera_and_motion": "Top-down shot catatan dengan tanggal dan pengingat kontrol.",
+          "voiceover_seed": "Catatan membantu tim memahami kapan perubahan mulai terlihat dan bagaimana kondisinya berkembang.",
+          "onscreen_text": "Catat kapan perubahan terlihat.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Apa yang perlu dilaporkan kepada tim?",
+          "options": [
+            "Kemerahan, lecet, luka, atau masalah alat",
+            "Warna baju bayi",
+            "Jam tidur orang tua"
+          ],
+          "correct_option": "A",
+          "feedback_correct": "Tepat sekali! Perubahan kulit dan masalah perangkat perlu diinformasikan.",
+          "feedback_wrong": "Belum tepat. Catat perubahan dan hubungi tim sesuai instruksi.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Jika alat terlepas dan tidak dapat digunakan sesuai instruksi?",
+          "options": [
+            "Memaksa memasang",
+            "Memodifikasi alat",
+            "Menghubungi tim"
+          ],
+          "correct_option": "C",
+          "feedback_correct": "Tepat sekali! Jangan memaksa atau mengubah alat; hubungi tim perawatan.",
+          "feedback_wrong": "Belum tepat. Jangan memaksa atau memodifikasi perangkat.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": true
+    },
+    {
+      "video_topic_id": "VTOP-C08",
+      "title": "Perjalanan Evaluasi dan Operasi",
+      "module": "Cleft",
+      "covers_articles": [
+        "ART-C10",
+        "ART-C11"
+      ],
+      "priority_concept": "P2",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Pertemuan evaluasi",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Evaluasi awal membantu tim memahami kondisi bayi, kebutuhan keluarga, dan rencana perawatan.",
+          "visual_direction": "Keluarga hadir di ruang konsultasi dengan tim multidisiplin.",
+          "camera_and_motion": "Wide establishing shot, pan perlahan antarprofesi.",
+          "voiceover_seed": "Evaluasi awal membantu tim memahami kondisi bayi, kebutuhan keluarga, dan rencana perawatan.",
+          "onscreen_text": "Evaluasi disusun untuk setiap anak.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Pemeriksaan dan kesiapan",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "Tim dapat mempertimbangkan kesehatan umum, pertumbuhan, nutrisi, dan kondisi celah saat merencanakan tindakan.",
+          "visual_direction": "Visual dokumen pertumbuhan, pemeriksaan kesehatan, dan catatan minum sebagai elemen diskusi.",
+          "camera_and_motion": "Camera glide melintasi catatan dan model anatomi.",
+          "voiceover_seed": "Tim dapat mempertimbangkan kesehatan umum, pertumbuhan, nutrisi, dan kondisi celah saat merencanakan tindakan.",
+          "onscreen_text": "Kesiapan dinilai secara menyeluruh.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Cheiloplasty dan palatoplasty",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "Cheiloplasty adalah operasi perbaikan bibir; palatoplasty adalah operasi perbaikan langit-langit.",
+          "visual_direction": "Animasi model anatomi menunjukkan lokasi perbaikan bibir dan langit-langit dengan garis ilustratif, tanpa detail bedah.",
+          "camera_and_motion": "Model 3D berputar; kamera close-up pada dua lokasi anatomi.",
+          "voiceover_seed": "Cheiloplasty adalah operasi perbaikan bibir; palatoplasty adalah operasi perbaikan langit-langit.",
+          "onscreen_text": "Dua tindakan, tujuan anatomi berbeda.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Rencana individual",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Waktu, urutan, dan kebutuhan tindakan ditentukan oleh tim berdasarkan kondisi anak.",
+          "visual_direction": "Kalender tanpa tanggal spesifik memperlihatkan rencana yang disesuaikan setiap anak.",
+          "camera_and_motion": "Camera tilt ke kalender kosong dan kembali ke tim.",
+          "voiceover_seed": "Waktu, urutan, dan kebutuhan tindakan ditentukan oleh tim berdasarkan kondisi anak.",
+          "onscreen_text": "Rencana tidak sama untuk semua anak.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Persiapan bertanya",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Bunda berhak memahami tujuan tindakan dan meminta penjelasan mengenai persiapan serta perawatan setelahnya.",
+          "visual_direction": "Orang tua mencatat pertanyaan tentang tujuan tindakan, persiapan, risiko, dan tindak lanjut.",
+          "camera_and_motion": "Close-up notes then two-shot dengan dokter.",
+          "voiceover_seed": "Bunda berhak memahami tujuan tindakan dan meminta penjelasan mengenai persiapan serta perawatan setelahnya.",
+          "onscreen_text": "Siapkan pertanyaan sebelum tindakan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Apa tujuan evaluasi awal?",
+          "options": [
+            "Menentukan kebutuhan dan rencana individual",
+            "Menetapkan tanggal operasi yang sama",
+            "Mengganti pemeriksaan lanjutan"
+          ],
+          "correct_option": "A",
+          "feedback_correct": "Tepat sekali! Evaluasi membantu tim memahami kebutuhan setiap bayi.",
+          "feedback_wrong": "Belum tepat. Rencana disusun dari pemeriksaan dan kondisi individual.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Apakah jadwal operasi sama untuk semua anak?",
+          "options": [
+            "Ya",
+            "Tidak",
+            "Selalu usia sama persis"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Jadwal ditentukan oleh tim berdasarkan kondisi dan kesiapan anak.",
+          "feedback_wrong": "Belum tepat. Rentang pedoman bukan jadwal pribadi.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    },
+    {
+      "video_topic_id": "VTOP-C09",
+      "title": "Setelah Operasi: Mengikuti Arahan Tim",
+      "module": "Cleft",
+      "covers_articles": [
+        "ART-C12"
+      ],
+      "priority_concept": "BLOCKED — GAP-04",
+      "duration": "2–3 menit",
+      "source_ids": [
+        "S10",
+        "S12",
+        "S20"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Pulang setelah operasi",
+          "estimated_timecode": "00:00–00:36",
+          "source_key_point": "Setelah operasi, orang tua menerima rencana perawatan khusus dari tim bedah.",
+          "visual_direction": "Keluarga menerima dokumen pulang dari tim bedah.",
+          "camera_and_motion": "Medium shot, kamera mengikuti proses serah terima dokumen.",
+          "voiceover_seed": "Setelah operasi, orang tua menerima rencana perawatan khusus dari tim bedah.",
+          "onscreen_text": "Ikuti rencana pulang dari tim.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Instruksi berbeda tiap pasien",
+          "estimated_timecode": "00:36–01:12",
+          "source_key_point": "Instruksi obat, pemberian minum, perawatan luka, dan kontrol dapat berbeda sesuai tindakan dan kondisi anak.",
+          "visual_direction": "Dokumen generik ditampilkan dengan bagian obat, makan/minum, luka, dan jadwal kontrol diberi label “sesuai instruksi tim”, tanpa detail dosis atau langkah.",
+          "camera_and_motion": "Camera track sepanjang dokumen, tidak menampilkan instruksi spesifik.",
+          "voiceover_seed": "Instruksi obat, pemberian minum, perawatan luka, dan kontrol dapat berbeda sesuai tindakan dan kondisi anak.",
+          "onscreen_text": "Instruksi bersifat individual.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Jangan memakai tutorial umum",
+          "estimated_timecode": "01:12–01:48",
+          "source_key_point": "Jangan mengganti instruksi dokter bedah dengan tutorial umum atau pengalaman orang lain.",
+          "visual_direction": "Ponsel menampilkan video umum yang ditutup; keluarga mengacu pada lembar instruksi fasilitas.",
+          "camera_and_motion": "Rack focus dari ponsel ke dokumen resmi.",
+          "voiceover_seed": "Jangan mengganti instruksi dokter bedah dengan tutorial umum atau pengalaman orang lain.",
+          "onscreen_text": "Instruksi tim menjadi acuan.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Jika ada masalah atau bingung",
+          "estimated_timecode": "01:48–02:24",
+          "source_key_point": "Jika instruksi belum jelas atau kondisi anak berubah, hubungi tim yang merawat sesuai jalur yang diberikan.",
+          "visual_direction": "Orang tua membaca informasi kontak fasilitas dan menyiapkan pertanyaan.",
+          "camera_and_motion": "Close-up kontak fasilitas tanpa nomor fiktif; dolly-in pada keluarga.",
+          "voiceover_seed": "Jika instruksi belum jelas atau kondisi anak berubah, hubungi tim yang merawat sesuai jalur yang diberikan.",
+          "onscreen_text": "Hubungi tim bila belum jelas.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Penutup",
+          "estimated_timecode": "02:24–03:00",
+          "source_key_point": "Simpan instruksi tertulis dan ikuti jadwal tindak lanjut dari tim bedah.",
+          "visual_direction": "Keluarga menjalani kontrol sesuai jadwal yang diberikan.",
+          "camera_and_motion": "Pull-back dari kalender menuju keluarga.",
+          "voiceover_seed": "Simpan instruksi tertulis dan ikuti jadwal tindak lanjut dari tim bedah.",
+          "onscreen_text": "Simpan instruksi dan ikuti kontrol.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Apa acuan utama perawatan setelah operasi?",
+          "options": [
+            "Video umum",
+            "Instruksi dokter bedah dan protokol fasilitas",
+            "Pengalaman keluarga lain"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Instruksi tim bedah menjadi acuan utama.",
+          "feedback_wrong": "Belum tepat. Ikuti rencana individual dari tim bedah.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Jika instruksi pulang belum dipahami?",
+          "options": [
+            "Menebak sendiri",
+            "Meminta tim menjelaskan ulang",
+            "Menunggu masalah"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Minta penjelasan ulang sebelum pulang.",
+          "feedback_wrong": "Belum tepat. Pastikan seluruh instruksi dipahami dan kontak bantuan tersedia.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": true
+    },
+    {
+      "video_topic_id": "VTOP-C10",
+      "title": "Perawatan Jangka Panjang dan Dukungan Keluarga",
+      "module": "Cleft",
+      "covers_articles": [
+        "ART-C13",
+        "ART-C14"
+      ],
+      "priority_concept": "P2",
+      "duration": "3–4 menit",
+      "source_ids": [
+        "S10",
+        "S11",
+        "S14"
+      ],
+      "storyboard": [
+        {
+          "internal_shot": 1,
+          "purpose": "Perjalanan tumbuh kembang",
+          "estimated_timecode": "00:00–00:42",
+          "source_key_point": "Perawatan celah tidak selalu selesai dalam satu tahap; kebutuhan anak dapat berubah seiring pertumbuhan.",
+          "visual_direction": "Anak digambarkan bertumbuh melalui beberapa tahap usia dengan perubahan lingkungan.",
+          "camera_and_motion": "Cinematic time-lapse antarusia, kamera tracking mengikuti anak.",
+          "voiceover_seed": "Perawatan celah tidak selalu selesai dalam satu tahap; kebutuhan anak dapat berubah seiring pertumbuhan.",
+          "onscreen_text": "Pemantauan berlanjut seiring tumbuh.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 2,
+          "purpose": "Pendengaran dan telinga",
+          "estimated_timecode": "00:42–01:24",
+          "source_key_point": "Pemantauan pendengaran dan telinga merupakan bagian dari perhatian jangka panjang pada sebagian anak.",
+          "visual_direction": "Ilustrasi telinga dan jalur pendengaran muncul, lalu anak menjalani evaluasi bersama tenaga terkait.",
+          "camera_and_motion": "Camera macro pada model telinga, transition ke ruang konsultasi.",
+          "voiceover_seed": "Pemantauan pendengaran dan telinga merupakan bagian dari perhatian jangka panjang pada sebagian anak.",
+          "onscreen_text": "Perhatikan pendengaran dan telinga.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 3,
+          "purpose": "Bicara dan komunikasi",
+          "estimated_timecode": "01:24–02:06",
+          "source_key_point": "Perkembangan bicara dan komunikasi perlu dipantau dan didukung sesuai kebutuhan anak.",
+          "visual_direction": "Anak berinteraksi dan berbicara dengan keluarga, dilengkapi ilustrasi dukungan terapi wicara.",
+          "camera_and_motion": "Tracking shot mengikuti interaksi anak, cut ke sesi edukasi.",
+          "voiceover_seed": "Perkembangan bicara dan komunikasi perlu dipantau dan didukung sesuai kebutuhan anak.",
+          "onscreen_text": "Dukung bicara dan komunikasi.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 4,
+          "purpose": "Gigi dan kesehatan mulut",
+          "estimated_timecode": "02:06–02:48",
+          "source_key_point": "Perawatan gigi dan kesehatan mulut menjadi bagian dari pemantauan tumbuh kembang.",
+          "visual_direction": "Anak menjalani pemeriksaan gigi dalam suasana ramah.",
+          "camera_and_motion": "Camera dolly-in pada model gigi dan kursi pemeriksaan, tanpa detail klinis.",
+          "voiceover_seed": "Perawatan gigi dan kesehatan mulut menjadi bagian dari pemantauan tumbuh kembang.",
+          "onscreen_text": "Perhatikan kesehatan gigi dan mulut.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        },
+        {
+          "internal_shot": 5,
+          "purpose": "Dukungan keluarga dan kontrol",
+          "estimated_timecode": "02:48–03:30",
+          "source_key_point": "Simpan catatan dan ikuti rencana tim multidisiplin. Dukungan keluarga juga bagian penting dari perjalanan perawatan.",
+          "visual_direction": "Orang tua menyiapkan catatan perkembangan, daftar pertanyaan, dan jadwal tim.",
+          "camera_and_motion": "Montage catatan, kalender, tim; final pull-back.",
+          "voiceover_seed": "Simpan catatan dan ikuti rencana tim multidisiplin. Dukungan keluarga juga bagian penting dari perjalanan perawatan.",
+          "onscreen_text": "Pantau bersama tim dan keluarga.",
+          "sound_design": "Narasi utama jelas di depan; musik latar instrumental sangat lembut dan tidak menutupi suara; efek suara hanya jika membantu konteks.",
+          "transition": "Match cut atau cinematic dissolve yang menghubungkan gerak/objek dari shot sebelumnya."
+        }
+      ],
+      "interactive_quiz_checkpoints": [
+        {
+          "checkpoint": 1,
+          "approximate_position": "setelah shot 2",
+          "question": "Apakah pemantauan berhenti setelah satu operasi?",
+          "options": [
+            "Ya",
+            "Tidak",
+            "Saat anak sekolah"
+          ],
+          "correct_option": "B",
+          "feedback_correct": "Tepat sekali! Tumbuh kembang, pendengaran, bicara, dan gigi dapat dipantau berkelanjutan.",
+          "feedback_wrong": "Belum tepat. Kebutuhan anak berubah seiring pertumbuhan.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        },
+        {
+          "checkpoint": 2,
+          "approximate_position": "setelah shot 4",
+          "question": "Apa yang membantu keluarga saat kontrol?",
+          "options": [
+            "Catatan perkembangan dan pertanyaan",
+            "Mengingat sebagian",
+            "Melewatkan kontrol"
+          ],
+          "correct_option": "A",
+          "feedback_correct": "Tepat sekali! Catatan membantu tim menilai perkembangan dan rencana tindak lanjut.",
+          "feedback_wrong": "Belum tepat. Siapkan catatan dan ikuti jadwal kontrol.",
+          "max_stars": 2,
+          "scoring": "2 bintang pada percobaan pertama; 1 bintang bila benar setelah mencoba kembali; 0 jika tidak benar. Sesuaikan jika tim memilih aturan berbeda."
+        }
+      ],
+      "protocol_gated": false
+    }
+  ]
+}
