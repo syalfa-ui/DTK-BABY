@@ -1,0 +1,164 @@
+{
+ "video_topic_id": "VTOP-C04",
+ "title": "Alat Bantu Minum, Posisi, dan Pemantauan Pertumbuhan",
+ "module": "Cleft",
+ "duration_ms": 33250,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-C04/VTOP-C04.mp4",
+ "poster_file": "assets/education/videos/VTOP-C04/VTOP-C04.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-C04/VTOP-C04.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-C04.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-C04",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Mengapa minum menantang",
+   "start_ms": 0,
+   "end_ms": 8299,
+   "narration_start_ms": 2179,
+   "narration_end_ms": 8000,
+   "narration": "Sebagian bayi dengan celah, terutama yang melibatkan langit-langit, dapat kesulitan membentuk hisapan yang efektif.",
+   "onscreen_text": "Sebagian bayi membutuhkan dukungan minum.",
+   "visual_direction": "Model 3D rongga mulut menunjukkan bagaimana celah pada langit-langit dapat memengaruhi pembentukan tekanan saat menyusu.",
+   "camera": "Camera macro masuk ke model anatomi, lalu kembali ke bayi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Tanda yang perlu diamati",
+   "start_ms": 8299,
+   "end_ms": 13760,
+   "narration_start_ms": 8600,
+   "narration_end_ms": 13340,
+   "narration": "Perhatikan apakah bayi cepat lelah, sulit minum, atau asupannya tampak belum mencukupi.",
+   "onscreen_text": "Amati kenyamanan dan kecukupan minum.",
+   "visual_direction": "Bayi dan pengasuh saat minum; ditampilkan jeda, kelelahan, atau kesulitan koordinasi secara umum, bukan instruksi diagnosis.",
+   "camera": "Tracking shot dari botol/alat yang sesuai ke wajah bayi.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Pilihan dukungan",
+   "start_ms": 13760,
+   "end_ms": 19639,
+   "narration_start_ms": 14060,
+   "narration_end_ms": 19200,
+   "narration": "Pilihan metode dan alat minum disesuaikan dengan kondisi bayi bersama tim yang memahami celah.",
+   "onscreen_text": "Pilihan alat harus individual.",
+   "visual_direction": "Berbagai alat bantu minum generik ditampilkan tanpa merek dan tanpa demonstrasi teknis.",
+   "camera": "Camera orbit pada pilihan alat, lalu transisi ke edukator yang menjelaskan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Pendampingan posisi",
+   "start_ms": 19639,
+   "end_ms": 24540,
+   "narration_start_ms": 19939,
+   "narration_end_ms": 24040,
+   "narration": "Posisi dan cara memberi minum sebaiknya dipelajari langsung sesuai kebutuhan bayi.",
+   "onscreen_text": "Minta demonstrasi dari tenaga terlatih.",
+   "visual_direction": "Tenaga kesehatan menunjukkan posisi minum kepada orang tua pada sesi edukasi, tanpa instruksi universal.",
+   "camera": "Over-the-shoulder memperlihatkan sesi pendampingan; kamera stabil.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Tindak lanjut pertumbuhan",
+   "start_ms": 24540,
+   "end_ms": 33250,
+   "narration_start_ms": 24840,
+   "narration_end_ms": 30080,
+   "narration": "Pemantauan asupan dan pertumbuhan membantu tim menilai apakah rencana pemberian minum perlu disesuaikan.",
+   "onscreen_text": "Pantau bersama tim.",
+   "visual_direction": "Grafik pertumbuhan abstrak dan catatan minum dibahas bersama tim.",
+   "camera": "Tilt dari catatan ke keluarga dan petugas.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-C04-Q1",
+   "video_topic_id": "VTOP-C04",
+   "after_shot": 2,
+   "question": "Apakah satu jenis botol cocok untuk semua bayi dengan celah?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ya"
+    },
+    {
+     "id": "b",
+     "text": "Tidak"
+    },
+    {
+     "id": "c",
+     "text": "Hanya berdasarkan usia"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Alat bantu dipilih berdasarkan kebutuhan bayi.",
+   "feedback_incorrect": "Belum tepat. Alat dan posisi minum perlu disesuaikan dengan evaluasi tim.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+   ],
+   "timestamp_ms": 13660
+  },
+  {
+   "quiz_id": "VTOP-C04-Q2",
+   "video_topic_id": "VTOP-C04",
+   "after_shot": 4,
+   "question": "Siapa yang membantu mengatur posisi dan alat minum?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tim kesehatan"
+    },
+    {
+     "id": "b",
+     "text": "Komentar media sosial"
+    },
+    {
+     "id": "c",
+     "text": "Pengguna tanpa evaluasi"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_correct": "Tepat sekali! Tim dapat mengajari dan mengevaluasi pemberian minum.",
+   "feedback_incorrect": "Belum tepat. Minta demonstrasi dari tim yang merawat bayi.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+   ],
+   "timestamp_ms": 24390
+  }
+ ],
+ "cues": 10,
+ "narration_package": "content/videos/narration/VTOP-C04/"
+}

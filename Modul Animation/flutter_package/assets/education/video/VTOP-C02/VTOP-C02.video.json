@@ -1,0 +1,160 @@
+{
+ "video_topic_id": "VTOP-C02",
+ "title": "Penyebab dan Faktor Risiko Celah Bibir dan Langit-Langit",
+ "module": "Cleft",
+ "duration_ms": 37300,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-C02/VTOP-C02.mp4",
+ "poster_file": "assets/education/videos/VTOP-C02/VTOP-C02.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-C02/VTOP-C02.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-C02.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-C02",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Penyebabnya kompleks",
+   "start_ms": 0,
+   "end_ms": 7860,
+   "narration_start_ms": 1960,
+   "narration_end_ms": 7380,
+   "narration": "Celah bibir dan langit-langit terbentuk selama perkembangan janin dan biasanya berkaitan dengan banyak faktor.",
+   "onscreen_text": "Penyebabnya kompleks, bukan kesalahan orang tua.",
+   "visual_direction": "Orang tua memegang bayi dengan tenang; narasi menegaskan bahwa celah berkaitan dengan banyak faktor dan bukan kesalahan orang tua.",
+   "camera": "Medium two-shot, soft dolly-in.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Perkembangan wajah janin",
+   "start_ms": 7860,
+   "end_ms": 15840,
+   "narration_start_ms": 8160,
+   "narration_end_ms": 15480,
+   "narration": "Struktur wajah berkembang dan menyatu pada masa awal kehamilan. Gangguan proses ini dapat berkontribusi pada terbentuknya celah.",
+   "onscreen_text": "Terbentuk pada masa awal kehamilan.",
+   "visual_direction": "Animasi perkembangan wajah 3D yang edukatif memperlihatkan bagian-bagian wajah tumbuh dan menyatu.",
+   "camera": "Macro cinematic time-lapse dari struktur wajah embrio yang disederhanakan secara ilmiah.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Faktor yang berkaitan",
+   "start_ms": 15840,
+   "end_ms": 24619,
+   "narration_start_ms": 16140,
+   "narration_end_ms": 24139,
+   "narration": "Faktor genetik dan beberapa faktor lingkungan dapat berkaitan dengan risiko; penyebab pada satu bayi sering tidak dapat ditentukan hanya dari satu faktor.",
+   "onscreen_text": "Genetik dan lingkungan dapat berperan.",
+   "visual_direction": "Visual ikon medis non-emoji untuk faktor genetik dan lingkungan, tanpa menunjuk satu penyebab pasti pada seorang bayi.",
+   "camera": "Camera glide melintasi node faktor; hindari visual menyalahkan ibu.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "Tidak menyalahkan keluarga",
+   "start_ms": 24619,
+   "end_ms": 29400,
+   "narration_start_ms": 24919,
+   "narration_end_ms": 28919,
+   "narration": "Informasi faktor risiko bukan dasar untuk menyalahkan ibu atau keluarga.",
+   "onscreen_text": "Tidak perlu menyalahkan diri.",
+   "visual_direction": "Orang tua berbincang dengan tenaga kesehatan dan mendapat dukungan.",
+   "camera": "Close-up ekspresi, rack focus dari orang tua ke petugas.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Pesan penutup",
+   "start_ms": 29400,
+   "end_ms": 37300,
+   "narration_start_ms": 29700,
+   "narration_end_ms": 34160,
+   "narration": "Fokus keluarga adalah memahami kondisi bayi dan mendapatkan perawatan yang sesuai.",
+   "onscreen_text": "Fokus pada dukungan dan perawatan.",
+   "visual_direction": "Tim menjelaskan tindak lanjut dan dukungan yang tersedia.",
+   "camera": "Pull-back dari keluarga dan petugas.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-C02-Q1",
+   "video_topic_id": "VTOP-C02",
+   "after_shot": 3,
+   "question": "Apakah celah selalu disebabkan oleh kesalahan orang tua?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ya"
+    },
+    {
+     "id": "b",
+     "text": "Tidak"
+    },
+    {
+     "id": "c",
+     "text": "Pasti satu faktor"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Faktor genetik dan lingkungan dapat berperan; sering tidak ada satu penyebab tunggal.",
+   "feedback_incorrect": "Belum tepat. Hindari menyalahkan orang tua; penyebab dapat multifaktorial.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S14",
+    "S15"
+   ],
+   "timestamp_ms": 24490
+  },
+  {
+   "quiz_id": "VTOP-C02-Q2",
+   "video_topic_id": "VTOP-C02",
+   "after_shot": 4,
+   "question": "Apa fungsi informasi faktor risiko?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Memastikan penyebab"
+    },
+    {
+     "id": "b",
+     "text": "Membantu evaluasi dan diskusi dengan tim"
+    },
+    {
+     "id": "c",
+     "text": "Menentukan terapi sendiri"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Faktor risiko membantu percakapan, bukan memastikan penyebab individual.",
+   "feedback_incorrect": "Belum tepat. Gunakan informasi ini saat berdiskusi dengan tenaga kesehatan.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S14",
+    "S15"
+   ],
+   "timestamp_ms": 29270
+  }
+ ],
+ "cues": 10,
+ "narration_package": "content/videos/narration/VTOP-C02/"
+}

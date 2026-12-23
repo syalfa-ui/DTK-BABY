@@ -1,0 +1,164 @@
+{
+ "video_topic_id": "VTOP-C03",
+ "title": "Mengapa Menyusu Dapat Lebih Menantang?",
+ "module": "Cleft",
+ "duration_ms": 45490,
+ "fps": 24,
+ "width": 720,
+ "height": 1280,
+ "video_file": "assets/education/videos/VTOP-C03/VTOP-C03.mp4",
+ "poster_file": "assets/education/videos/VTOP-C03/VTOP-C03.poster.jpg",
+ "subtitle_file": "assets/education/videos/VTOP-C03/VTOP-C03.vtt",
+ "subtitle_file_srt": "content/videos/subtitles/VTOP-C03.srt",
+ "narration_offset_ms": 1400,
+ "narration_id": "VTOP-C03",
+ "voice_profile": "BUMILIY-VOICE-VIDEO-B",
+ "ai_voice_label": "Suara narasi dibuat dengan AI (VoxCPM2).",
+ "shots": [
+  {
+   "index": 1,
+   "purpose": "Menyusu bukan soal kesalahan",
+   "start_ms": 0,
+   "end_ms": 8659,
+   "narration_start_ms": 2219,
+   "narration_end_ms": 8220,
+   "narration": "Bayi dengan celah dapat mengalami kesulitan saat menyusu. Hal ini bukan karena Bunda melakukan kesalahan.",
+   "onscreen_text": "Kesulitan menyusu bukan kesalahan Bunda.",
+   "visual_direction": "Bunda menggendong bayi dengan celah dalam suasana tenang; ekspresi lembut, bayi dibungkus selimut.",
+   "camera": "Medium two-shot, soft dolly-in.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 2,
+   "purpose": "Mengapa minum bisa sulit",
+   "start_ms": 8659,
+   "end_ms": 16939,
+   "narration_start_ms": 8959,
+   "narration_end_ms": 16460,
+   "narration": "Celah bibir terutama memengaruhi pelekatan. Celah langit-langit menyulitkan bayi mengisap dan meningkatkan risiko susu masuk ke saluran napas.",
+   "onscreen_text": "Bibir: pelekatan. Langit-langit: isapan.",
+   "visual_direction": "Model 3D rongga mulut yang disederhanakan: bibir memengaruhi pelekatan; celah langit-langit memengaruhi isapan dan arah aliran susu, tanpa detail grafis.",
+   "camera": "Macro orbit masuk ke model rongga mulut, label muncul bertahap.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 3,
+   "purpose": "Cara minum khusus",
+   "start_ms": 16939,
+   "end_ms": 24560,
+   "narration_start_ms": 17240,
+   "narration_end_ms": 24080,
+   "narration": "Pada celah langit-langit, menyusu langsung secara eksklusif sangat menantang, sehingga bayi biasanya memerlukan cara minum khusus.",
+   "onscreen_text": "Cara minum khusus sering diperlukan.",
+   "visual_direction": "Pilihan sistem minum generik (botol yang dapat ditekan, dot dengan katup) tampil tanpa merek dan tanpa demonstrasi teknis.",
+   "camera": "Camera glide melintasi pilihan alat.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 4,
+   "purpose": "ASI perah dan alat bantu",
+   "start_ms": 24560,
+   "end_ms": 34000,
+   "narration_start_ms": 24860,
+   "narration_end_ms": 33640,
+   "narration": "Bila menyusu langsung belum cukup, ASI perah dapat diberikan dengan cangkir, sendok, botol, atau alat suntik tanpa jarum, sesuai arahan tenaga kesehatan.",
+   "onscreen_text": "ASI perah: cangkir, sendok, botol, atau spuit.",
+   "visual_direction": "ASI perah dalam wadah bersih, lalu cangkir, sendok, botol, dan alat suntik tanpa jarum ditata berdampingan; tenaga kesehatan menjelaskan.",
+   "camera": "Tracking pada susunan alat, rack focus ke tenaga kesehatan.",
+   "transition": "dissolve"
+  },
+  {
+   "index": 5,
+   "purpose": "Minta bantuan tim sejak awal",
+   "start_ms": 34000,
+   "end_ms": 45490,
+   "narration_start_ms": 34300,
+   "narration_end_ms": 42339,
+   "narration": "Hubungi tim sejak hari-hari pertama. Bila bayi tersedak, sulit bernapas, atau tampak membiru, hentikan minum dan segera cari pertolongan.",
+   "onscreen_text": "Minta bantuan tim sejak hari-hari pertama.",
+   "visual_direction": "Keluarga berkonsultasi dengan tim; ikon tanda berhenti (tersedak, sulit bernapas, membiru) tampil jelas tanpa dramatisasi.",
+   "camera": "Pull-back dari keluarga ke ruang konsultasi.",
+   "transition": "fade_out"
+  }
+ ],
+ "quiz_checkpoints": [
+  {
+   "quiz_id": "VTOP-C03-Q1",
+   "video_topic_id": "VTOP-C03",
+   "after_shot": 2,
+   "question": "Mengapa sebagian bayi dengan celah langit-langit sulit menyusu?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sulit membentuk tekanan isap efektif"
+    },
+    {
+     "id": "b",
+     "text": "Tidak membutuhkan ASI"
+    },
+    {
+     "id": "c",
+     "text": "Semua mengalami masalah menelan"
+    }
+   ],
+   "correct_option_id": "a",
+   "explanation_correct": "Tepat sekali! Celah dapat memengaruhi kemampuan membentuk tekanan isap.",
+   "feedback_incorrect": "Belum tepat. Kesulitan dapat terkait struktur langit-langit dan koordinasi minum.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+   ],
+   "timestamp_ms": 16810
+  },
+  {
+   "quiz_id": "VTOP-C03-Q2",
+   "video_topic_id": "VTOP-C03",
+   "after_shot": 4,
+   "question": "Jika menyusu langsung sulit, apa yang tepat dilakukan?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menghentikan minum"
+    },
+    {
+     "id": "b",
+     "text": "Meminta bantuan tim memilih rencana minum"
+    },
+    {
+     "id": "c",
+     "text": "Mengikuti video tanpa konsultasi"
+    }
+   ],
+   "correct_option_id": "b",
+   "explanation_correct": "Tepat sekali! Rencana pemberian minum disesuaikan bersama tim.",
+   "feedback_incorrect": "Belum tepat. Diskusikan pilihan dengan tenaga kesehatan atau konselor laktasi.",
+   "retry_policy": "retry_once_then_show_answer",
+   "star_rule": {
+    "first_try": 2,
+    "after_retry": 1,
+    "not_answered": 0
+   },
+   "max_stars": 2,
+   "resume_policy": "resume_after_feedback",
+   "source_ids": [
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+   ],
+   "timestamp_ms": 33900
+  }
+ ],
+ "cues": 11,
+ "narration_package": "content/videos/narration/VTOP-C03/"
+}
