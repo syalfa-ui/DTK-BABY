@@ -1,0 +1,252 @@
+{
+ "article_id": "ART-C13",
+ "legacy_ids": [
+  "ART-X04",
+  "ART-X05"
+ ],
+ "module": "Cleft Lip & Palate",
+ "category_id": "CLP-K7",
+ "priority": "P2",
+ "title": "Pemantauan Jangka Panjang: Tumbuh Kembang, Telinga, Bicara, dan Gigi",
+ "alt_title": "Perawatan yang berlanjut sampai anak besar",
+ "deck": "Perawatan celah tidak selesai setelah operasi pertama. Tim akan terus memantau pertumbuhan, pendengaran, bicara, dan gigi anak sampai usia remaja. Artikel ini menjelaskan apa saja yang dipantau dan bagaimana Bunda dapat mencatat perkembangannya.",
+ "paired_video_topic_ids": [
+  "VTOP-C10"
+ ],
+ "related": [
+  "ART-C11",
+  "ART-C14",
+  "ART-C10",
+  "ART-C05",
+  "VTOP-C10"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "read_minutes": 2,
+ "word_count": 365,
+ "hero": {
+  "asset_id": "PHOTO-001",
+  "file": "PHOTO_EDITORIAL/PHOTO-001_newborn_swaddled_parent.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-C13",
+  "file": "ARTICLE_THUMBNAILS/ART-C13.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Setelah operasi bibir dan langit-langit, banyak orang tua bertanya: apakah perawatannya sudah selesai? Jawabannya, perawatan celah biasanya berlanjut sepanjang masa tumbuh kembang anak. PNPK Kementerian Kesehatan mencakup perawatan sejak masa kehamilan sampai usia remaja, dan standar perawatan tim celah ACPA mencakup individu sejak lahir sampai dewasa.",
+   "source_ids": [
+    "S10",
+    "S11"
+   ]
+  },
+  {
+   "type": "lead",
+   "text": "Artikel ini menjelaskan apa saja yang biasanya dipantau dan bagaimana Bunda dapat membantu.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Pertumbuhan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Sejak bayi, tim memantau pertumbuhan anak dengan mengukur berat badan, panjang atau tinggi badan, dan perbandingan keduanya. Penilaian pertumbuhan dilakukan oleh tim, bukan dengan membandingkan sendiri dengan anak lain.",
+   "source_ids": [
+    "S11"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Telinga, pendengaran, dan bicara"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pendengaran anak dengan celah dievaluasi secara berkala oleh tim. Bila skrining pendengaran saat bayi belum lolos, evaluasi audiologi lengkap sebaiknya dilakukan sebelum bayi berusia 3 bulan.",
+   "source_ids": [
+    "S10",
+    "S11"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Perkembangan bicara juga dievaluasi sesuai jadwal. Bila diperlukan, anak dapat dirujuk ke terapis wicara. Bunda dapat membantu dengan memperhatikan bagaimana anak mendengar dan mulai bersuara atau berbicara, lalu menyampaikannya saat kontrol.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Gigi dan mulut"
+  },
+  {
+   "type": "paragraph",
+   "text": "Perawatan gigi adalah bagian dari perawatan jangka panjang. ACPA menganjurkan perawatan gigi dimulai dalam 6 bulan setelah gigi pertama tumbuh. Seiring pertumbuhan, sebagian anak juga memerlukan perawatan ortodonti untuk mengatur susunan gigi dan rahang.",
+   "source_ids": [
+    "S11",
+    "S10"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Bunda dapat menanyakan kepada tim kapan kunjungan gigi pertama sebaiknya dilakukan dan bagaimana merawat gigi dan mulut anak sehari-hari.",
+   "source_ids": []
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-CLP-005",
+   "file": "MEDICAL_FIGURES/PNG/FIG-CLP-005.png",
+   "alt": "Lima ikon tenaga kesehatan dalam tim celah: bedah plastik, dokter anak, dokter gigi, THT dan pendengaran, serta terapi bicara",
+   "caption": "Pemantauan jangka panjang melibatkan berbagai profesi. Keterlibatan setiap profesi menyesuaikan kebutuhan dan tahap perawatan anak.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Jadwal pemantauan"
+  },
+  {
+   "type": "paragraph",
+   "text": "PNPK memuat jadwal evaluasi pendengaran, bicara, dan gigi untuk anak dengan celah. Jadwal untuk setiap anak dapat berbeda, tergantung jenis celah, operasi yang sudah dijalani, dan perkembangan anak. Tim akan menyampaikan kapan anak perlu kembali dan pemeriksaan apa yang direncanakan.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Simpan jadwal tersebut di Buku KIA atau aplikasi, dan bawa catatan perkembangan anak setiap kali kontrol.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mendokumentasikan perkembangan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Foto dapat membantu Bunda dan tim melihat perkembangan anak dari waktu ke waktu, misalnya sebelum dan sesudah operasi. Bila Bunda ingin mendokumentasikan, ambil foto dengan sudut dan pencahayaan yang kurang lebih sama setiap kali, agar mudah dibandingkan.",
+   "source_ids": []
+  },
+  {
+   "type": "paragraph",
+   "text": "Foto anak adalah data pribadi. Simpan foto dengan aman, dan bagikan hanya kepada tim atau orang yang Bunda percayai. Foto di aplikasi tidak dipakai untuk menilai hasil operasi atau menentukan perawatan.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Penutup"
+  },
+  {
+   "type": "paragraph",
+   "text": "Perawatan celah adalah perjalanan panjang yang dijalani bersama tim. Dengan mengikuti jadwal pemantauan dan mencatat perkembangan anak, Bunda membantu tim memberikan perawatan yang tepat pada setiap tahap. Dukungan bagi keluarga selama perjalanan ini dibahas dalam artikel \"Dukungan untuk Orang Tua dan Persiapan Kontrol\".",
+   "source_ids": []
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Cleft lip (celah bibir)",
+   "definition": "Celah atau bukaan pada bibir atas yang terjadi ketika bagian wajah tidak menyatu sepenuhnya selama perkembangan janin.",
+   "glossary_id": "GLS-CLP-01"
+  },
+  {
+   "term": "Cleft palate (celah langit-langit)",
+   "definition": "Celah pada atap rongga mulut yang terjadi ketika bagian langit-langit tidak menyatu sepenuhnya selama perkembangan janin.",
+   "glossary_id": "GLS-CLP-02"
+  },
+  {
+   "term": "Palatoplasty",
+   "definition": "Istilah medis untuk operasi perbaikan celah langit-langit.",
+   "glossary_id": "GLS-CLP-09"
+  },
+  {
+   "term": "Audiologi",
+   "definition": "Bidang yang memeriksa dan menangani pendengaran. Pemeriksaan audiologi dilakukan oleh tenaga kesehatan terlatih.",
+   "glossary_id": null
+  },
+  {
+   "term": "Terapi wicara",
+   "definition": "Terapi oleh terapis wicara untuk membantu perkembangan bicara dan bahasa anak.",
+   "glossary_id": null
+  },
+  {
+   "term": "Ortodonti",
+   "definition": "Perawatan gigi untuk mengatur susunan gigi dan rahang, dilakukan oleh dokter gigi spesialis ortodonti.",
+   "glossary_id": null
+  },
+  {
+   "term": "Evaluasi berkala",
+   "definition": "Pemeriksaan yang dilakukan secara teratur sesuai jadwal yang ditentukan tim.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S10",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Bibir Sumbing dan Lelangit, KMK HK.01.07/Menkes/321/2019",
+   "year": "2019",
+   "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3212019",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor, judul, tanggal penetapan, dan status berlaku terlihat pada JDIH Kemenkes.",
+   "role": "primer"
+  },
+  {
+   "id": "S11",
+   "author": "ACPA",
+   "title": "Parameters of Care for Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or Other Craniofacial Conditions",
+   "year": "2024 update, v2.0 uploaded 2026",
+   "url": "https://acpacares.org/wp-content/uploads/2026/11/2024-ACPA_ParametersOfCare_Final-v2.0-2026.pdf",
+   "verification_status": "PARTIALLY VERIFIED (bagian bedah belum dibaca)",
+   "use_note": "Standar organisasi profesi; cek versi dan isi spesifik.",
+   "role": "pendukung"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Telinga, pendengaran, dan bicara",
+    "note": "Blueprint menyebut bahwa anak dengan celah lebih sering mengalami infeksi telinga dan gangguan pendengaran. Klaim ini hanya bersumber dari S14 (REQUIRES UPDATE) dan karena itu tidak ditulis di teks publik. Jadwal usia evaluasi bicara dan pendengaran menurut PNPK belum dipetakan secara rinci, sehingga tidak dicantumkan.",
+    "source_ids": [
+     "S10",
+     "S14"
+    ]
+   },
+   {
+    "section": "Mendokumentasikan perkembangan",
+    "note": "Anjuran sudut foto baku dan privasi berasal dari outline blueprint, bukan dari sumber klinis. S29 (UU Pelindungan Data Pribadi) dapat dipakai sebagai rujukan privasi bila ditambahkan ke daftar sumber ART-C13.",
+    "source_ids": []
+   }
+  ],
+  "questions": [
+   "Klaim risiko infeksi telinga dan gangguan pendengaran (S14) tidak ditampilkan. Perlukah sumber pengganti agar orang tua memahami alasan pemantauan pendengaran?",
+   "Perlukah jadwal usia evaluasi pendengaran, bicara, dan gigi dari PNPK dicantumkan? Bila ya, mohon rincian dari dokumen asli.",
+   "Anjuran perawatan gigi \"dalam 6 bulan setelah gigi pertama tumbuh\" (ACPA) — apakah sesuai dengan praktik di Indonesia?",
+   "Apakah anjuran mendokumentasikan foto perkembangan aman dan perlu? Apakah aplikasi memiliki fitur penyimpanan foto perkembangan?",
+   "Peninjau yang disarankan: dokter THT/audiolog, terapis wicara, dokter gigi anak/ortodontis."
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S10",
+   "S11",
+   "S14"
+  ],
+  "blueprint_sources_not_cited": [
+   "S14"
+  ]
+ }
+}

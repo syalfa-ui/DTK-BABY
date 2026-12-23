@@ -1,0 +1,316 @@
+{
+ "article_id": "ART-C04",
+ "legacy_ids": [],
+ "module": "Cleft Lip & Palate",
+ "category_id": "CLP-K4",
+ "priority": "P1",
+ "title": "Mengapa Minum Bisa Sulit dan Pilihan Pemberian ASI",
+ "alt_title": "Bayi saya sulit menyusu. Apa yang bisa dilakukan?",
+ "deck": "Bayi dengan celah sering memerlukan cara minum yang berbeda, terutama bila celahnya mengenai langit-langit. Artikel ini menjelaskan mengapa minum bisa sulit, pilihan untuk tetap memberikan ASI, dan kapan meminta bantuan tim.",
+ "paired_video_topic_ids": [
+  "VTOP-C03"
+ ],
+ "related": [
+  "ART-C05",
+  "ART-X03",
+  "ART-C01",
+  "ART-C10",
+  "VTOP-C03"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "read_minutes": 3,
+ "word_count": 447,
+ "hero": {
+  "asset_id": "PHOTO-001",
+  "file": "PHOTO_EDITORIAL/PHOTO-001_newborn_swaddled_parent.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-C04",
+  "file": "ARTICLE_THUMBNAILS/ART-C04.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Bagi banyak ibu, menyusui adalah salah satu hal yang paling dinantikan setelah bayi lahir. Bila bayi memiliki celah, menyusu mungkin tidak berjalan seperti yang dibayangkan. Hal ini bukan karena Bunda melakukan sesuatu yang salah. Bentuk celah dapat memengaruhi cara bayi melekat dan mengisap.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "lead",
+   "text": "Kabar baiknya, ada beberapa pilihan agar bayi tetap mendapat ASI dan minum dengan aman. Tim yang merawat bayi dapat membantu Bunda memilih cara yang paling sesuai sejak hari-hari pertama.",
+   "source_ids": [
+    "S11"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mengapa minum bisa sulit"
+  },
+  {
+   "type": "paragraph",
+   "text": "Kesulitan minum bergantung pada jenis celah:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Celah bibir terutama memengaruhi pelekatan, yaitu cara mulut bayi menempel pada payudara.",
+    "Celah langit-langit menyulitkan bayi mengisap. Celah langit-langit juga meningkatkan risiko susu masuk ke saluran napas, yang disebut aspirasi."
+   ],
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Karena itu, kebutuhan setiap bayi berbeda. Posisi menyusui disesuaikan dengan jenis celah, dan bayi dengan celah langit-langit biasanya memerlukan sistem minum khusus.",
+   "source_ids": [
+    "S12",
+    "S11"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Menyusu langsung"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pada bayi dengan celah langit-langit, menyusu langsung secara eksklusif sangat menantang. Ini bukan berarti Bunda tidak dapat memberikan ASI. Bunda tetap dapat mendekap bayi, menyusukan bila memungkinkan, dan memberikan ASI dengan cara lain.",
+   "source_ids": [
+    "S11"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Posisi menyusui perlu disesuaikan dengan jenis celah bayi. Untuk bayi dengan celah langit-langit, posisi setengah tegak lebih dianjurkan. Konselor laktasi atau tim celah dapat membantu Bunda menemukan posisi yang sesuai dengan bayi.",
+   "source_ids": [
+    "S12"
+   ]
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-CLP-004",
+   "file": "MEDICAL_FIGURES/PNG/FIG-CLP-004.png",
+   "alt": "Dua ikon: botol dengan sistem khusus, serta pengasuh yang mendukung posisi minum bayi",
+   "caption": "Pilihan alat dan posisi minum disesuaikan dengan kebutuhan bayi dan arahan tim klinis. Ilustrasi umum, bukan petunjuk teknik pemberian minum.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Memberikan ASI perah"
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila menyusu langsung belum cukup, ASI perah lebih diutamakan daripada susu formula. ASI perah dapat diberikan melalui beberapa cara:",
+   "source_ids": [
+    "S12"
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    "Cangkir kecil.",
+    "Sendok.",
+    "Botol, termasuk botol khusus bila diperlukan.",
+    "Spuit (alat suntik tanpa jarum)."
+   ],
+   "source_ids": []
+  },
+  {
+   "type": "paragraph",
+   "text": "Cara yang dipilih sebaiknya disepakati bersama tenaga kesehatan, karena setiap cara memerlukan teknik yang aman untuk bayi dengan celah. Memerah secara teratur juga membantu mempertahankan produksi ASI. Peran ASI perah dalam rencana pemberian minum dijelaskan di artikel \"Memerah dan Memberikan ASI Perah\".",
+   "source_ids": [
+    "S05"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila bayi memerlukan botol khusus, artikel \"Botol Khusus, Posisi Minum, dan Memantau Pertumbuhan\" menjelaskan jenis-jenisnya.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Yang perlu diketahui tentang bukti"
+  },
+  {
+   "type": "paragraph",
+   "text": "Penelitian tentang cara terbaik memberi minum bayi dengan celah masih terbatas. Tinjauan Cochrane terhadap lima uji klinis dengan 292 bayi tidak menemukan perbedaan bermakna antara jenis-jenis botol pada luaran utama, dan belum ada penelitian yang menilai pengaruh nasihat atau dukungan kepada ibu. Artinya, tidak ada satu cara yang pasti paling baik untuk semua bayi. Pilihan cara minum perlu disesuaikan dengan bayi dan dipantau bersama tim.",
+   "source_ids": [
+    "S13"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Pedoman ABM juga tidak menganjurkan pemakaian obturator, yaitu plat penutup langit-langit, untuk membantu menyusu.",
+   "source_ids": [
+    "S12"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Kapan meminta bantuan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Hubungi tim sejak awal, idealnya dalam hari-hari pertama setelah lahir. Evaluasi pertama oleh tim celah sebaiknya dilakukan dalam beberapa minggu pertama, dan bila memungkinkan dalam beberapa hari pertama.",
+   "source_ids": [
+    "S11"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Hubungi tim juga bila bayi tampak belum cukup minum, misalnya popok basahnya berkurang atau berat badannya tidak bertambah. Tim akan membantu memantau berat dan kecukupan cairan bayi.",
+   "source_ids": [
+    "S12"
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Bila bayi tersedak, batuk terus, napasnya cepat, atau menolak minum, hentikan pemberian minum sejenak dan hubungi tim. Bila bayi tampak membiru atau sulit bernapas, segera cari pertolongan darurat.",
+   "source_ids": [
+    "S10"
+   ],
+   "title": "Hentikan minum dan cari bantuan"
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Cleft lip (celah bibir)",
+   "definition": "Celah atau bukaan pada bibir atas yang terjadi ketika bagian wajah tidak menyatu sepenuhnya selama perkembangan janin.",
+   "glossary_id": "GLS-CLP-01"
+  },
+  {
+   "term": "Cleft palate (celah langit-langit)",
+   "definition": "Celah pada atap rongga mulut yang terjadi ketika bagian langit-langit tidak menyatu sepenuhnya selama perkembangan janin.",
+   "glossary_id": "GLS-CLP-02"
+  },
+  {
+   "term": "Aspirasi",
+   "definition": "Masuknya cairan, makanan, atau benda asing ke saluran napas.",
+   "glossary_id": "GLS-CLP-10"
+  },
+  {
+   "term": "ASI perah",
+   "definition": "Air susu ibu yang dikeluarkan dari payudara dengan tangan atau pompa untuk diberikan kepada bayi kemudian.",
+   "glossary_id": "GLS-SH-01"
+  },
+  {
+   "term": "Pelekatan",
+   "definition": "Cara mulut bayi menempel pada payudara atau dot saat minum.",
+   "glossary_id": null
+  },
+  {
+   "term": "Isapan",
+   "definition": "Gerakan mulut bayi untuk menarik susu dari payudara atau dot.",
+   "glossary_id": null
+  },
+  {
+   "term": "Spuit",
+   "definition": "Alat suntik tanpa jarum yang dapat dipakai untuk memberikan ASI perah sedikit demi sedikit sesuai arahan tenaga kesehatan.",
+   "glossary_id": null
+  },
+  {
+   "term": "Obturator",
+   "definition": "Plat yang dipasang di langit-langit untuk menutup celah. ABM tidak menganjurkan alat ini untuk membantu menyusu.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S10",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Bibir Sumbing dan Lelangit, KMK HK.01.07/Menkes/321/2019",
+   "year": "2019",
+   "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3212019",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor, judul, tanggal penetapan, dan status berlaku terlihat pada JDIH Kemenkes.",
+   "role": "primer"
+  },
+  {
+   "id": "S11",
+   "author": "ACPA",
+   "title": "Parameters of Care for Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or Other Craniofacial Conditions",
+   "year": "2024 update, v2.0 uploaded 2026",
+   "url": "https://acpacares.org/wp-content/uploads/2026/11/2024-ACPA_ParametersOfCare_Final-v2.0-2026.pdf",
+   "verification_status": "PARTIALLY VERIFIED (bagian bedah belum dibaca)",
+   "use_note": "Standar organisasi profesi; cek versi dan isi spesifik.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S12",
+   "author": "Boyce JO et al.; Academy of Breastfeeding Medicine",
+   "title": "ABM Clinical Protocol #17: Guidelines for Breastfeeding Infants with Cleft Lip, Cleft Palate, or Cleft Lip and Palate—Revised 2019",
+   "year": "2019",
+   "url": "https://doi.org/10.1089/bfm.2019.29132.job",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Protokol klinis; adaptasi individual tetap melalui tim.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S05",
+   "author": "CDC",
+   "title": "Jaundice and Breastfeeding",
+   "year": "Reviewed 8 Dec 2025",
+   "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/jaundice.html",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Keputusan suplementasi bersifat case-by-case oleh provider.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S13",
+   "author": "Bessell A et al.",
+   "title": "Feeding interventions for growth and development in infants with cleft lip, cleft palate or cleft lip and palate",
+   "year": "2011",
+   "url": "https://doi.org/10.1002/14651858.CD003315.pub3",
+   "verification_status": "PARTIALLY VERIFIED (versi terbaru 16 Feb 2011)",
+   "use_note": "Cochrane review; baca batasan bukti sebelum klaim efektivitas.",
+   "role": "pendukung"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Mengapa minum bisa sulit",
+    "note": "Mekanisme mengapa celah langit-langit menyulitkan isapan (misalnya tekanan di dalam mulut sulit terbentuk) tidak dijelaskan karena belum dipetakan ke kalimat sumber. Simpulan bahwa bayi dengan celah bibir saja sering masih dapat menyusu langsung juga tidak ditulis sebelum dikonfirmasi.",
+    "source_ids": [
+     "S10",
+     "S11",
+     "S12"
+    ]
+   }
+  ],
+  "questions": [
+   "Perlukah artikel menjelaskan mekanisme kesulitan mengisap pada celah langit-langit? Bila ya, mohon sumbernya.",
+   "Perlukah artikel menyatakan bahwa bayi dengan celah bibir saja sering masih dapat menyusu langsung? Saat ini tidak ditulis karena belum dikonfirmasi.",
+   "Apakah spuit tepat disebut sebagai pilihan kepada orang tua tanpa petunjuk teknik? Cara aman memakai cangkir, sendok, atau spuit tidak dijelaskan dan diserahkan kepada nakes.",
+   "Contoh tanda belum cukup minum (\"popok basah berkurang, berat tidak bertambah\") disederhanakan dari S12 (hidrasi dan berat dipantau). Mohon konfirmasi.",
+   "Peninjau yang disarankan: konselor laktasi dan tim celah.",
+   "S05 dipakai untuk memerah dan mempertahankan produksi, tetapi tidak tercantum di daftar sumber blueprint ART-C04 (S10–S13). Apakah dapat ditambahkan?"
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S10",
+   "S11",
+   "S12",
+   "S13"
+  ],
+  "blueprint_sources_not_cited": []
+ }
+}

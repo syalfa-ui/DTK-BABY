@@ -1,0 +1,189 @@
+{
+ "article_id": "ART-C08",
+ "legacy_ids": [],
+ "module": "Cleft Lip & Palate",
+ "category_id": "CLP-K5",
+ "priority": "BLOCKED",
+ "title": "Gambaran Pemasangan dan Perawatan Harian Nasal Stent",
+ "alt_title": "Merawat nasal stent setiap hari",
+ "deck": "Perawatan nasal stent berbeda menurut jenis alatnya. Artikel ini menjelaskan prinsip umumnya dan mengapa pemasangan serta perawatan harian selalu mengikuti ajaran langsung dan petunjuk tertulis dari tim.",
+ "paired_video_topic_ids": [
+  "VTOP-C06"
+ ],
+ "related": [
+  "ART-C07",
+  "ART-C09",
+  "ART-C12",
+  "VTOP-C06"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "origin": "drafted_from_source_pack_v1.0",
+ "read_minutes": 2,
+ "word_count": 221,
+ "hero": {
+  "asset_id": "PHOTO-002",
+  "file": "PHOTO_EDITORIAL/PHOTO-002_healthcare_worker_newborn.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-C08",
+  "file": "ARTICLE_THUMBNAILS/ART-C08.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Mengapa perawatan nasal stent harus mengikuti jenis alat dan petunjuk fasilitas? Karena alat yang disebut nasal stent bisa berbeda-beda, dan cara merawatnya pun berbeda. Petunjuk tertulis dari tim yang merawat bayi adalah acuan utama Bunda.",
+   "source_ids": [
+    "S20",
+    "S21"
+   ]
+  },
+  {
+   "type": "lead",
+   "text": "Artikel ini merangkum prinsip umum perawatan. Artikel ini tidak menggantikan latihan langsung bersama tim, dan video tentang topik ini juga bukan pengganti pelatihan.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Kenali dulu jenis alatnya"
+  },
+  {
+   "type": "paragraph",
+   "text": "Sebelum membahas perawatan, pastikan Bunda tahu jenis alat yang dipakai bayi. Apakah alat itu NAM yang dipakai sebelum operasi, atau retainer hidung yang dipakai setelah operasi bibir? Tanyakan kepada tim bila belum jelas, karena perawatannya berbeda.",
+   "source_ids": [
+    "S20",
+    "S21"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Retainer setelah operasi"
+  },
+  {
+   "type": "paragraph",
+   "text": "Sebagai gambaran, satu rumah sakit anak menjelaskan bahwa retainer dibersihkan dengan sabun lembut dan air hangat, lalu dibilas dan dikeringkan. Retainer juga tidak boleh dipaksa saat dipasang. Cara di fasilitas Bunda bisa berbeda. Ikuti petunjuk tertulis yang diberikan tim.",
+   "source_ids": [
+    "S20"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "NAM sebelum operasi"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pada NAM, penyesuaian alat dilakukan bertahap oleh klinisi saat kontrol. Orang tua yang bayinya memakai NAM juga melaporkan bahwa kulit di bawah plester perlu diperhatikan. Tanyakan kepada tim cara menjaga kulit di sekitar plester dan alat.",
+   "source_ids": [
+    "S21",
+    "S18"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Pemasangan hanya sesuai ajaran tim"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pemasangan dan pelepasan alat hanya dilakukan sesuai cara yang diajarkan langsung oleh tim. Jangan mengubah bentuk alat, memotong, atau menyesuaikannya sendiri. Bila alat terasa tidak pas atau sulit dipasang, hentikan dan hubungi tim.",
+   "source_ids": []
+  },
+  {
+   "type": "callout",
+   "text": "Mintalah petunjuk tertulis tentang cara membersihkan alat, cara memasang, berapa lama dipakai, dan nomor yang dihubungi bila ada masalah.",
+   "source_ids": [],
+   "title": "Siapkan sebelum pulang"
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Retainer hidung",
+   "definition": "Penyangga lubang hidung yang dapat dipakai setelah operasi bibir.",
+   "glossary_id": null
+  },
+  {
+   "term": "NAM (nasoalveolar molding)",
+   "definition": "Alat sebelum operasi yang disesuaikan bertahap oleh klinisi.",
+   "glossary_id": null
+  },
+  {
+   "term": "Plester",
+   "definition": "Perekat khusus yang dapat dipakai untuk menahan alat; kulit di bawahnya perlu diperhatikan.",
+   "glossary_id": null
+  },
+  {
+   "term": "Kebersihan alat",
+   "definition": "Cara membersihkan alat sesuai petunjuk tim dan jenis alat.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S20",
+   "author": "AboutKidsHealth, SickKids",
+   "title": "Nasal stent after cleft lip surgery: Caring for your child at home",
+   "year": "Patient information",
+   "url": "https://www.aboutkidshealth.ca/nasal-stent-after-cleft-lip-surgery-caring-for-your-child-at-home",
+   "verification_status": "PARTIALLY VERIFIED (protokol satu rumah sakit)",
+   "use_note": "Perawatan harus mengikuti jenis alat dan fasilitas.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S21",
+   "author": "Children’s Hospital of Philadelphia",
+   "title": "Nasoalveolar Molding (NAM)",
+   "year": "Patient information",
+   "url": "https://www.chop.edu/treatments/nasoalveolar-molding",
+   "verification_status": "PARTIALLY VERIFIED (cuplikan)",
+   "use_note": "Sumber pengantar NAM.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S18",
+   "author": "Naruse M et al.",
+   "title": "Survey of Parents Regarding Treatment with Presurgical Naso-Alveolar Molding",
+   "year": "2019",
+   "url": "https://doi.org/10.11411/jspd.57.1_37",
+   "verification_status": "PARTIALLY VERIFIED (abstrak)",
+   "use_note": "Survei pengalaman orang tua, bukan protokol.",
+   "role": "pendukung"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": null,
+    "note": "ART-C08 berstatus protocol-gated. Atas keputusan PIC (22 Desember 2026) artikel ditulis untuk kelengkapan konten dan audio, tetap tidak dipublikasikan sampai protokol jenis alat dan fasilitas diterima serta direview klinisi. Langkah pemasangan tidak ditulis; contoh pembersihan retainer berasal dari satu sumber rumah sakit (S20) dan ditandai sebagai contoh, bukan protokol.",
+    "source_ids": []
+   }
+  ],
+  "questions": [
+   "Status protocol-gated: protokol jenis alat dan fasilitas mitra belum diterima. Apakah contoh pembersihan retainer dari S20 boleh tetap ditampilkan sebagai contoh, atau dihapus sampai protokol lokal tersedia?",
+   "Apakah frasa \"hentikan dan hubungi tim\" bila alat sulit dipasang sesuai protokol fasilitas?",
+   "Perawatan kulit di bawah plester: apa petunjuk fasilitas mitra yang akan dipakai (S18 hanya survei pengalaman orang tua)?",
+   "Peninjau yang disarankan: tim celah, perawat, ortodonti/prostodonti."
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S10",
+   "S18",
+   "S20",
+   "S21"
+  ],
+  "blueprint_sources_not_cited": [
+   "S10"
+  ]
+ }
+}

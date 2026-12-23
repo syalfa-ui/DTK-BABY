@@ -1,0 +1,252 @@
+{
+ "article_id": "ART-C11",
+ "legacy_ids": [],
+ "module": "Cleft Lip & Palate",
+ "category_id": "CLP-K6",
+ "priority": "P2",
+ "title": "Operasi Bibir dan Operasi Langit-Langit",
+ "alt_title": "Mengenal cheiloplasty dan palatoplasty",
+ "deck": "Celah bibir dan celah langit-langit biasanya diperbaiki melalui operasi yang dilakukan pada usia berbeda. Artikel ini menjelaskan tujuan kedua operasi tersebut dan rentang usia yang tercantum dalam pedoman, tanpa menjadikannya jadwal pribadi bayi.",
+ "paired_video_topic_ids": [
+  "VTOP-C08"
+ ],
+ "related": [
+  "ART-C10",
+  "ART-C13",
+  "ART-C14",
+  "ART-C04",
+  "VTOP-C08"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "read_minutes": 2,
+ "word_count": 379,
+ "hero": {
+  "asset_id": "PHOTO-002",
+  "file": "PHOTO_EDITORIAL/PHOTO-002_healthcare_worker_newborn.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-C11",
+  "file": "ARTICLE_THUMBNAILS/ART-C11.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Operasi adalah bagian penting dari perawatan celah bibir dan langit-langit. Dua operasi yang paling sering dibicarakan adalah cheiloplasty, yaitu operasi perbaikan celah bibir, dan palatoplasty, yaitu operasi perbaikan celah langit-langit. Kedua operasi ini biasanya dilakukan pada usia yang berbeda, dan waktunya ditentukan oleh tim berdasarkan kondisi masing-masing anak.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "lead",
+   "text": "Artikel ini membantu Bunda memahami tujuan setiap operasi dan rentang usia yang tercantum dalam pedoman. Rentang ini bukan jadwal pribadi bayi Bunda.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cheiloplasty: operasi bibir"
+  },
+  {
+   "type": "paragraph",
+   "text": "Cheiloplasty adalah operasi untuk memperbaiki celah pada bibir. Menurut PNPK Kementerian Kesehatan, operasi bibir umumnya dilakukan sekitar usia 3 bulan, dengan acuan berat badan sekitar 5 kg. Acuan ini membantu tim menilai kesiapan bayi, bersama pertimbangan kesehatan bayi secara keseluruhan.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Palatoplasty: operasi langit-langit"
+  },
+  {
+   "type": "paragraph",
+   "text": "Palatoplasty adalah operasi untuk memperbaiki celah pada langit-langit. Menurut PNPK, operasi langit-langit dilakukan pada rentang usia 6 bulan sampai 2 tahun dan dapat dilakukan secara bertahap. Protokol menyusui dari Academy of Breastfeeding Medicine (ABM) menyebut bahwa perbaikan primer celah langit-langit umumnya dilakukan dalam 18 bulan pertama.",
+   "source_ids": [
+    "S10",
+    "S12"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mengapa sumber menyebut usia yang berbeda"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pedoman dan pusat layanan dapat menyebut waktu operasi yang sedikit berbeda, seperti terlihat pada PNPK dan ABM di atas. Karena itu, aplikasi ini menampilkan waktu operasi sebagai rentang umum, bukan tanggal pasti. Waktu operasi bayi Bunda ditentukan oleh tim berdasarkan jenis celah, pertumbuhan, dan kesehatan bayi.",
+   "source_ids": [
+    "S10",
+    "S12"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila tim menyarankan waktu yang berbeda dari rentang di atas, hal itu bisa saja sesuai dengan kondisi bayi. Bunda dapat menanyakan alasannya kepada tim.",
+   "source_ids": []
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-CLP-005",
+   "file": "MEDICAL_FIGURES/PNG/FIG-CLP-005.png",
+   "alt": "Lima ikon tenaga kesehatan dalam tim celah: bedah plastik, dokter anak, dokter gigi, THT dan pendengaran, serta terapi bicara",
+   "caption": "Operasi adalah bagian dari perawatan tim. Keterlibatan setiap profesi menyesuaikan kebutuhan dan tahap perawatan anak.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Tujuan operasi"
+  },
+  {
+   "type": "paragraph",
+   "text": "Secara umum, operasi bertujuan memperbaiki bentuk dan fungsi bagian yang terkena celah. Rincian tujuan, teknik, dan hasil yang diharapkan berbeda untuk setiap anak, dan sebaiknya dijelaskan langsung oleh dokter bedah yang akan melakukan operasi.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Menyiapkan diri menjelang operasi"
+  },
+  {
+   "type": "paragraph",
+   "text": "Menjelang operasi, wajar bila Bunda merasa cemas. Berbicara dengan tim dapat membantu. Beberapa pertanyaan yang dapat diajukan:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Operasi apa yang akan dilakukan, dan apa tujuannya untuk bayi saya?",
+    "Berapa lama bayi perlu dirawat di rumah sakit?",
+    "Bagaimana bayi akan diberi minum sebelum dan sesudah operasi?",
+    "Apa yang perlu kami perhatikan setelah pulang, dan siapa yang dapat kami hubungi?",
+    "Apakah akan ada operasi atau tindakan lanjutan di kemudian hari?"
+   ],
+   "source_ids": []
+  },
+  {
+   "type": "paragraph",
+   "text": "Petunjuk perawatan setelah operasi berbeda antarfasilitas. Ikuti petunjuk tertulis dari tim dan fasilitas yang melakukan operasi. Bila petunjuk belum jelas, tanyakan sebelum bayi pulang.",
+   "source_ids": []
+  },
+  {
+   "type": "callout",
+   "text": "Setelah operasi, hubungi tim atau fasilitas kesehatan bila Bunda khawatir tentang kondisi bayi atau luka operasinya. Bila bayi tampak membiru atau sulit bernapas, segera cari pertolongan darurat.",
+   "source_ids": [
+    "S10"
+   ],
+   "title": "Hubungi tim bila ada yang mengkhawatirkan"
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Cheiloplasty",
+   "definition": "Istilah medis untuk operasi perbaikan celah bibir.",
+   "glossary_id": "GLS-CLP-08"
+  },
+  {
+   "term": "Palatoplasty",
+   "definition": "Istilah medis untuk operasi perbaikan celah langit-langit.",
+   "glossary_id": "GLS-CLP-09"
+  },
+  {
+   "term": "Cleft lip (celah bibir)",
+   "definition": "Celah atau bukaan pada bibir atas yang terjadi ketika bagian wajah tidak menyatu sepenuhnya selama perkembangan janin.",
+   "glossary_id": "GLS-CLP-01"
+  },
+  {
+   "term": "Cleft palate (celah langit-langit)",
+   "definition": "Celah pada atap rongga mulut yang terjadi ketika bagian langit-langit tidak menyatu sepenuhnya selama perkembangan janin.",
+   "glossary_id": "GLS-CLP-02"
+  },
+  {
+   "term": "Anestesi",
+   "definition": "Obat dan tindakan yang membuat bayi tertidur dan tidak merasakan sakit selama operasi. Anestesi diberikan dan dipantau oleh dokter anestesi.",
+   "glossary_id": null
+  },
+  {
+   "term": "Operasi primer",
+   "definition": "Operasi pertama untuk memperbaiki celah.",
+   "glossary_id": null
+  },
+  {
+   "term": "Bertahap",
+   "definition": "Dilakukan dalam lebih dari satu kali operasi atau tindakan, sesuai rencana tim.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S10",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Bibir Sumbing dan Lelangit, KMK HK.01.07/Menkes/321/2019",
+   "year": "2019",
+   "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3212019",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor, judul, tanggal penetapan, dan status berlaku terlihat pada JDIH Kemenkes.",
+   "role": "primer"
+  },
+  {
+   "id": "S12",
+   "author": "Boyce JO et al.; Academy of Breastfeeding Medicine",
+   "title": "ABM Clinical Protocol #17: Guidelines for Breastfeeding Infants with Cleft Lip, Cleft Palate, or Cleft Lip and Palate—Revised 2019",
+   "year": "2019",
+   "url": "https://doi.org/10.1089/bfm.2019.29132.job",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Protokol klinis; adaptasi individual tetap melalui tim.",
+   "role": "pendukung"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Mengapa sumber menyebut usia yang berbeda",
+    "note": "GAP-10: bagian bedah ACPA Parameters of Care (S11) belum dibaca, sehingga perbandingan waktu operasi dengan ACPA belum lengkap. S11 tidak dipakai untuk klaim waktu operasi. Rentang PNPK (sekitar 3 bulan dan sekitar 5 kg untuk bibir; 6 bulan–2 tahun untuk langit-langit) dan ABM (dalam 18 bulan) perlu dikonfirmasi oleh dokter bedah.",
+    "source_ids": [
+     "S10",
+     "S11",
+     "S12"
+    ]
+   },
+   {
+    "section": "Tujuan operasi",
+    "note": "NEEDS CLINICAL REVIEW: tujuan operasi (misalnya kaitan palatoplasty dengan fungsi bicara dan minum) belum dipetakan ke sumber, sehingga hanya ditulis secara umum.",
+    "source_ids": []
+   },
+   {
+    "section": "Menyiapkan diri menjelang operasi",
+    "note": "Perawatan pascaoperasi di rumah (ART-C12) berstatus BLOCKED / NEEDS CLINICAL PROTOCOL (GAP-04). ABM menyebut menyusu dapat dilanjutkan segera setelah operasi bibir dan sekitar satu hari setelah operasi langit-langit bila tidak ada komplikasi luka; informasi ini sengaja tidak ditampilkan di teks publik sampai protokol fasilitas tersedia. Mohon putuskan apakah informasi ini boleh ditampilkan.",
+    "source_ids": [
+     "S12"
+    ]
+   }
+  ],
+  "questions": [
+   "Apakah rentang usia PNPK (bibir sekitar 3 bulan dan sekitar 5 kg; langit-langit 6 bulan–2 tahun, dapat bertahap) dan ABM (dalam 18 bulan) tepat ditampilkan seperti ini?",
+   "GAP-10: perlukah membaca bagian bedah ACPA sebelum artikel terbit?",
+   "Tujuan operasi hanya ditulis umum. Perlukah ditambahkan tujuan spesifik (misalnya bicara, minum, penampilan) dengan sumber?",
+   "Informasi ABM tentang menyusu setelah operasi tidak ditampilkan karena C12 BLOCKED. Setuju?",
+   "Apakah definisi anestesi dan \"operasi primer\" di bagian istilah sudah tepat?",
+   "Callout pascaoperasi: apakah tanda yang disebut sudah cukup, atau perlu daftar tanda bahaya pascaoperasi dari protokol fasilitas?"
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S10",
+   "S11",
+   "S12"
+  ],
+  "blueprint_sources_not_cited": [
+   "S11"
+  ]
+ }
+}

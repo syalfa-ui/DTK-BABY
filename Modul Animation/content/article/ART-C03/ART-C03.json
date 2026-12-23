@@ -1,0 +1,248 @@
+{
+ "article_id": "ART-C03",
+ "legacy_ids": [],
+ "module": "Cleft Lip & Palate",
+ "category_id": "CLP-K3",
+ "priority": "P2",
+ "title": "Penyebab dan Faktor Risiko Celah Bibir dan Langit-Langit",
+ "alt_title": "Mengapa ini terjadi pada bayi saya?",
+ "deck": "Pertanyaan tentang penyebab sering muncul setelah orang tua mengetahui bayinya memiliki celah. Artikel ini menjelaskan apa yang sudah dan belum diketahui, dengan jujur dan tanpa menyalahkan siapa pun.",
+ "paired_video_topic_ids": [
+  "VTOP-C02"
+ ],
+ "related": [
+  "ART-C01",
+  "ART-C14",
+  "ART-C10",
+  "ART-C02",
+  "VTOP-C02"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "read_minutes": 2,
+ "word_count": 363,
+ "hero": {
+  "asset_id": "PHOTO-001",
+  "file": "PHOTO_EDITORIAL/PHOTO-001_newborn_swaddled_parent.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-C03",
+  "file": "ARTICLE_THUMBNAILS/ART-C03.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "\"Apa yang salah?\" atau \"Apakah ini karena saya?\" adalah pertanyaan yang sering muncul di benak orang tua. Pertanyaan itu wajar, dan Bunda berhak mendapat jawaban yang jujur. Jawaban singkatnya: penyebab celah bibir dan langit-langit bersifat kompleks, dan pada banyak bayi penyebab pastinya belum dapat ditentukan.",
+   "source_ids": [
+    "S15"
+   ]
+  },
+  {
+   "type": "lead",
+   "text": "Artikel ini menjelaskan apa yang sudah diketahui para peneliti, apa yang belum, dan ke mana Bunda dapat bertanya bila ingin tahu lebih banyak.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Yang sudah diketahui"
+  },
+  {
+   "type": "paragraph",
+   "text": "Celah bibir dan langit-langit adalah kelainan bawaan dengan penyebab yang kompleks. Artinya, biasanya tidak ada satu penyebab tunggal. Para peneliti menemukan bahwa faktor genetik dan faktor lingkungan sama-sama berperan, dan keduanya dapat saling memengaruhi.",
+   "source_ids": [
+    "S15"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Peneliti juga membedakan dua kelompok. Pada sebagian anak, celah terjadi bersama kelainan lain sebagai bagian dari suatu sindrom (sindromik). Pada sebagian lainnya, celah terjadi tanpa kelainan lain (nonsindromik). Penyebab celah nonsindromik masih belum banyak dipahami.",
+   "source_ids": [
+    "S15"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Yang belum diketahui"
+  },
+  {
+   "type": "paragraph",
+   "text": "Walaupun penelitian terus berkembang, sebagian besar pertanyaan tentang penyebab pada satu bayi tertentu belum dapat dijawab dengan pasti. Peran berbagai faktor lingkungan selama kehamilan masih terus diteliti.",
+   "source_ids": [
+    "S15"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Untuk Indonesia, pedoman nasional (PNPK) yang dipakai tim celah tidak memuat daftar faktor risiko. Karena itu, aplikasi ini sengaja tidak menampilkan daftar faktor risiko sampai sumber yang mutakhir dan sesuai telah ditinjau oleh tim klinis.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Tanpa menyalahkan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Mencari penyebab berbeda dengan mencari siapa yang salah. Karena penyebabnya kompleks dan sering tidak dapat dipastikan, tidak ada gunanya menyalahkan diri sendiri atau orang lain. Yang lebih membantu adalah fokus pada perawatan bayi bersama tim, serta mendapatkan dukungan bagi Bunda dan keluarga.",
+   "source_ids": [
+    "S15",
+    "S11"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila Bunda mendengar penjelasan dari keluarga atau lingkungan yang membuat Bunda merasa bersalah, Bunda dapat menanyakannya langsung kepada tenaga kesehatan.",
+   "source_ids": []
+  },
+  {
+   "type": "callout",
+   "text": "Perasaan sedih, cemas, atau bingung setelah mengetahui bayi memiliki celah adalah hal yang wajar. Dukungan untuk keluarga merupakan bagian dari perawatan celah. Artikel \"Dukungan untuk Orang Tua dan Persiapan Kontrol\" membahas apa saja yang dapat membantu.",
+   "source_ids": [
+    "S11"
+   ],
+   "title": "Bunda tidak sendirian"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Bertanya kepada tenaga kesehatan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila Bunda ingin tahu lebih banyak tentang kemungkinan penyebab pada bayi, atau tentang peluang terjadinya celah pada kehamilan berikutnya, bicarakan dengan dokter atau tim yang merawat bayi. Bila diperlukan, mereka dapat merujuk Bunda untuk konseling genetik.",
+   "source_ids": []
+  },
+  {
+   "type": "paragraph",
+   "text": "Pertanyaan yang dapat Bunda ajukan:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Apakah celah pada bayi termasuk sindromik atau nonsindromik?",
+    "Apakah ada pemeriksaan yang disarankan untuk bayi atau keluarga?",
+    "Apa yang perlu kami ketahui untuk kehamilan berikutnya?"
+   ],
+   "source_ids": []
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-CLP-001",
+   "file": "MEDICAL_FIGURES/PNG/FIG-CLP-001.png",
+   "alt": "Enam diagram skematik mulut bayi dengan berbagai jenis celah",
+   "caption": "Jenis celah dapat berbeda dari satu bayi ke bayi lain. Diagram skematik untuk edukasi; tidak menunjukkan penyebab celah.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Cleft lip (celah bibir)",
+   "definition": "Celah atau bukaan pada bibir atas yang terjadi ketika bagian wajah tidak menyatu sepenuhnya selama perkembangan janin.",
+   "glossary_id": "GLS-CLP-01"
+  },
+  {
+   "term": "Cleft palate (celah langit-langit)",
+   "definition": "Celah pada atap rongga mulut yang terjadi ketika bagian langit-langit tidak menyatu sepenuhnya selama perkembangan janin.",
+   "glossary_id": "GLS-CLP-02"
+  },
+  {
+   "term": "Genetik",
+   "definition": "Berkaitan dengan gen, yaitu bagian di dalam sel yang membawa sifat dan diturunkan dari orang tua kepada anak.",
+   "glossary_id": null
+  },
+  {
+   "term": "Faktor lingkungan",
+   "definition": "Hal-hal di luar gen yang dapat memengaruhi perkembangan janin selama kehamilan.",
+   "glossary_id": null
+  },
+  {
+   "term": "Sindromik",
+   "definition": "Celah yang terjadi bersama kelainan atau tanda lain sebagai bagian dari suatu sindrom.",
+   "glossary_id": null
+  },
+  {
+   "term": "Nonsindromik",
+   "definition": "Celah yang terjadi tanpa kelainan atau sindrom lain yang menyertai.",
+   "glossary_id": null
+  },
+  {
+   "term": "Konseling genetik",
+   "definition": "Percakapan dengan tenaga kesehatan terlatih tentang kemungkinan penyebab genetik, peluang terjadi kembali, dan pilihan pemeriksaan.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S15",
+   "author": "Dixon MJ et al.",
+   "title": "Cleft lip and palate: understanding genetic and environmental influences. Nature Reviews Genetics 12(3):167–178",
+   "year": "2011",
+   "url": "https://doi.org/10.1038/nrg2933",
+   "verification_status": "PARTIALLY VERIFIED (abstrak)",
+   "use_note": "Review ilmiah; hindari menyalahkan orang tua.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S10",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Bibir Sumbing dan Lelangit, KMK HK.01.07/Menkes/321/2019",
+   "year": "2019",
+   "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3212019",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor, judul, tanggal penetapan, dan status berlaku terlihat pada JDIH Kemenkes.",
+   "role": "primer"
+  },
+  {
+   "id": "S11",
+   "author": "ACPA",
+   "title": "Parameters of Care for Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or Other Craniofacial Conditions",
+   "year": "2024 update, v2.0 uploaded 2026",
+   "url": "https://acpacares.org/wp-content/uploads/2026/11/2024-ACPA_ParametersOfCare_Final-v2.0-2026.pdf",
+   "verification_status": "PARTIALLY VERIFIED (bagian bedah belum dibaca)",
+   "use_note": "Standar organisasi profesi; cek versi dan isi spesifik.",
+   "role": "pendukung"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Yang belum diketahui",
+    "note": "EVIDENCE GAP / NEEDS SOURCE VERIFICATION (GAP-02). Blueprint menyebut faktor yang diteliti: merokok saat hamil, diabetes sebelum hamil, dan obat epilepsi tertentu. Daftar ini hanya berasal dari halaman CDC versi lama (S14, REQUIRES UPDATE) dan TIDAK ditampilkan di teks publik. Mohon tentukan sumber pengganti yang mutakhir sebelum daftar faktor risiko dimasukkan.",
+    "source_ids": [
+     "S14",
+     "S10"
+    ]
+   }
+  ],
+  "questions": [
+   "Faktor risiko (merokok, diabetes sebelum hamil, obat epilepsi tertentu) tidak ditampilkan karena hanya bersumber dari S14 versi lama (GAP-02). Sumber pengganti apa yang akan dipakai?",
+   "Apakah kalimat \"pada banyak bayi penyebab pastinya belum dapat ditentukan\" dapat dipertahankan hanya dengan S15 (ulasan untuk peneliti, 2011)?",
+   "Apakah penjelasan sindromik dan nonsindromik perlu ditampilkan kepada orang tua, atau cukup di catatan reviewer?",
+   "Rujukan konseling genetik: apakah layanan ini tersedia di fasilitas rujukan aplikasi? Kalimat rujukan belum dipetakan ke sumber.",
+   "Peninjau psikolog atau konselor: apakah bahasa \"tanpa menyalahkan\" sudah tepat dan tidak menggurui?"
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S14",
+   "S15"
+  ],
+  "blueprint_sources_not_cited": [
+   "S14"
+  ]
+ }
+}

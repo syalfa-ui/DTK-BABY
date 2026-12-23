@@ -1,0 +1,258 @@
+{
+ "article_id": "ART-C10",
+ "legacy_ids": [],
+ "module": "Cleft Lip & Palate",
+ "category_id": "CLP-K6",
+ "priority": "P2",
+ "title": "Evaluasi Awal dan Persiapan Operasi",
+ "alt_title": "Langkah awal setelah bayi lahir",
+ "deck": "Bayi dengan celah sebaiknya dievaluasi oleh tim sedini mungkin. Artikel ini menjelaskan apa yang biasanya diperiksa pada evaluasi awal, bagaimana tim menilai kesiapan operasi, dan apa yang dapat Bunda siapkan.",
+ "paired_video_topic_ids": [
+  "VTOP-C08"
+ ],
+ "related": [
+  "ART-C11",
+  "ART-C04",
+  "ART-C05",
+  "ART-C14",
+  "VTOP-C08"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "read_minutes": 3,
+ "word_count": 409,
+ "hero": {
+  "asset_id": "PHOTO-002",
+  "file": "PHOTO_EDITORIAL/PHOTO-002_healthcare_worker_newborn.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-C10",
+  "file": "ARTICLE_THUMBNAILS/ART-C10.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Hari-hari pertama setelah bayi lahir dapat terasa penuh dengan informasi baru. Bila bayi memiliki celah, salah satu langkah awal yang penting adalah bertemu dengan tim yang akan merawatnya. Evaluasi tim sebaiknya dilakukan dalam beberapa minggu pertama setelah lahir, dan bila memungkinkan dalam beberapa hari pertama.",
+   "source_ids": [
+    "S11"
+   ]
+  },
+  {
+   "type": "lead",
+   "text": "Evaluasi awal membantu tim memahami kondisi bayi dan menyusun rencana perawatan bersama keluarga. Bunda tidak perlu menyiapkan semuanya sendiri; tim akan memandu langkah demi langkah.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mengapa evaluasi perlu dilakukan sedini mungkin"
+  },
+  {
+   "type": "paragraph",
+   "text": "Evaluasi yang dilakukan lebih awal memberi kesempatan bagi tim untuk membantu hal-hal yang paling dibutuhkan bayi sejak awal, terutama cara minum. Bayi dengan celah langit-langit biasanya memerlukan sistem minum khusus, sehingga tim dapat membantu memilih alat dan posisi yang sesuai sejak awal.",
+   "source_ids": [
+    "S11"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Apa yang biasanya diperiksa"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pada evaluasi awal, tim biasanya memeriksa beberapa hal:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Jenis celah dan kondisi mulut bayi.",
+    "Cara bayi minum, termasuk alat dan posisi yang sesuai.",
+    "Pertumbuhan bayi, misalnya berat badan dan panjang badan.",
+    "Pendengaran bayi melalui skrining pendengaran. Bila hasil skrining belum lolos, evaluasi pendengaran lengkap sebaiknya dilakukan sebelum bayi berusia 3 bulan."
+   ],
+   "source_ids": [
+    "S10",
+    "S11"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Tim juga akan menanyakan kesehatan bayi secara umum dan menjelaskan rencana perawatan berikutnya.",
+   "source_ids": []
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-CLP-005",
+   "file": "MEDICAL_FIGURES/PNG/FIG-CLP-005.png",
+   "alt": "Lima ikon tenaga kesehatan dalam tim celah: bedah plastik, dokter anak, dokter gigi, THT dan pendengaran, serta terapi bicara",
+   "caption": "Perawatan celah melibatkan tim dari berbagai bidang. Keterlibatan setiap profesi menyesuaikan kebutuhan dan tahap perawatan anak.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Bagaimana tim menilai kesiapan operasi"
+  },
+  {
+   "type": "paragraph",
+   "text": "Operasi untuk memperbaiki celah dilakukan bertahap dan waktunya ditentukan oleh tim. Sebelum operasi, tim akan menilai apakah kondisi bayi sudah siap. Salah satu acuan yang dipakai PNPK untuk operasi bibir adalah berat badan bayi sekitar 5 kg. Selain berat badan, tim juga mempertimbangkan kesehatan bayi secara keseluruhan.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Angka ini adalah acuan umum dalam pedoman, bukan target yang harus Bunda kejar sendiri. Bila Bunda khawatir tentang berat badan bayi, bicarakan dengan tim. Mereka akan membantu menyesuaikan rencana pemberian minum. Perkiraan usia operasi dijelaskan di artikel \"Operasi Bibir dan Operasi Langit-Langit\".",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Persiapan yang dapat Bunda lakukan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Untuk membantu kunjungan evaluasi dan persiapan operasi, Bunda dapat menyiapkan:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Buku KIA dan dokumen kesehatan bayi, termasuk hasil pemeriksaan sebelumnya.",
+    "Catatan minum dan berat badan bayi.",
+    "Daftar obat atau perawatan yang sedang dijalani bayi, bila ada.",
+    "Daftar pertanyaan untuk tim."
+   ],
+   "source_ids": []
+  },
+  {
+   "type": "paragraph",
+   "text": "Contoh pertanyaan yang dapat diajukan:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Apa jenis celah bayi saya, dan apa artinya bagi rencana perawatan?",
+    "Cara minum apa yang paling sesuai untuk bayi saya saat ini?",
+    "Kapan perkiraan operasi pertama, dan apa yang perlu dipenuhi sebelumnya?",
+    "Apa yang perlu kami siapkan sebelum dan sesudah operasi?",
+    "Siapa yang dapat kami hubungi bila ada pertanyaan di antara jadwal kontrol?"
+   ],
+   "source_ids": []
+  },
+  {
+   "type": "paragraph",
+   "text": "Pertanyaan tentang perawatan setelah operasi sebaiknya ditanyakan langsung kepada tim, karena petunjuknya mengikuti protokol masing-masing fasilitas.",
+   "source_ids": []
+  },
+  {
+   "type": "callout",
+   "text": "Bila bayi sering tersedak, batuk saat minum, napasnya cepat, atau menolak minum, hubungi tenaga kesehatan tanpa menunggu jadwal evaluasi. Bila bayi tampak membiru atau sulit bernapas, segera cari pertolongan darurat.",
+   "source_ids": [
+    "S10"
+   ],
+   "title": "Bila bayi sulit minum sebelum evaluasi"
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Cleft lip (celah bibir)",
+   "definition": "Celah atau bukaan pada bibir atas yang terjadi ketika bagian wajah tidak menyatu sepenuhnya selama perkembangan janin.",
+   "glossary_id": "GLS-CLP-01"
+  },
+  {
+   "term": "Cleft palate (celah langit-langit)",
+   "definition": "Celah pada atap rongga mulut yang terjadi ketika bagian langit-langit tidak menyatu sepenuhnya selama perkembangan janin.",
+   "glossary_id": "GLS-CLP-02"
+  },
+  {
+   "term": "Cheiloplasty",
+   "definition": "Istilah medis untuk operasi perbaikan celah bibir.",
+   "glossary_id": "GLS-CLP-08"
+  },
+  {
+   "term": "Palatoplasty",
+   "definition": "Istilah medis untuk operasi perbaikan celah langit-langit.",
+   "glossary_id": "GLS-CLP-09"
+  },
+  {
+   "term": "Evaluasi tim",
+   "definition": "Pemeriksaan dan diskusi oleh tim tenaga kesehatan dari berbagai bidang untuk menyusun rencana perawatan anak.",
+   "glossary_id": null
+  },
+  {
+   "term": "Skrining pendengaran",
+   "definition": "Pemeriksaan awal untuk mengetahui apakah pendengaran bayi perlu diperiksa lebih lanjut.",
+   "glossary_id": null
+  },
+  {
+   "term": "Kesiapan operasi",
+   "definition": "Penilaian tim apakah kondisi bayi sudah memungkinkan untuk menjalani operasi dengan aman.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S11",
+   "author": "ACPA",
+   "title": "Parameters of Care for Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or Other Craniofacial Conditions",
+   "year": "2024 update, v2.0 uploaded 2026",
+   "url": "https://acpacares.org/wp-content/uploads/2026/11/2024-ACPA_ParametersOfCare_Final-v2.0-2026.pdf",
+   "verification_status": "PARTIALLY VERIFIED (bagian bedah belum dibaca)",
+   "use_note": "Standar organisasi profesi; cek versi dan isi spesifik.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S10",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Bibir Sumbing dan Lelangit, KMK HK.01.07/Menkes/321/2019",
+   "year": "2019",
+   "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3212019",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor, judul, tanggal penetapan, dan status berlaku terlihat pada JDIH Kemenkes.",
+   "role": "primer"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Apa yang biasanya diperiksa",
+    "note": "Perawatan sebelum operasi seperti NAM, nasal stent, dan retainer tidak dibahas di artikel ini karena ART-C07, C08, dan C09 berstatus BLOCKED / NEEDS CLINICAL PROTOCOL (GAP-01). Alasan mengapa evaluasi dini penting diringkas dari S11 (evaluasi tim pertama dan sistem minum khusus) tanpa klaim manfaat tambahan.",
+    "source_ids": []
+   },
+   {
+    "section": "Bagaimana tim menilai kesiapan operasi",
+    "note": "Acuan berat sekitar 5 kg berasal dari PNPK untuk operasi bibir (bersama usia sekitar 3 bulan). Mohon konfirmasi bahwa acuan ini boleh ditampilkan dan bahwa kalimat \"bukan target yang harus dikejar sendiri\" cukup untuk mencegah penafsiran sebagai target individual.",
+    "source_ids": [
+     "S10"
+    ]
+   }
+  ],
+  "questions": [
+   "Apakah daftar pemeriksaan awal (jenis celah, cara minum, pertumbuhan, skrining pendengaran) sudah sesuai dengan praktik tim celah di Indonesia?",
+   "Acuan berat sekitar 5 kg untuk operasi bibir (PNPK): boleh ditampilkan kepada orang tua? Apakah perlu disandingkan dengan usia sekitar 3 bulan di artikel ini atau cukup di ART-C11?",
+   "Apakah kalimat \"operasi dilakukan bertahap dan waktunya ditentukan tim\" cukup tanpa menyebut prosedur lain?",
+   "Perawatan prabedah (NAM, nasal stent, retainer) sengaja tidak dibahas karena C07–C09 BLOCKED. Perlukah kalimat netral bahwa sebagian bayi mungkin mendapat perawatan tambahan sebelum operasi sesuai penilaian tim?",
+   "Petunjuk perawatan pascaoperasi tidak ditulis (C12 BLOCKED, GAP-04). Mohon konfirmasi."
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S10",
+   "S11"
+  ],
+  "blueprint_sources_not_cited": []
+ }
+}

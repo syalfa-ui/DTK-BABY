@@ -1,0 +1,294 @@
+{
+ "article_id": "ART-X03",
+ "legacy_ids": [],
+ "module": "Shared",
+ "category_id": "SHARED-FEEDING",
+ "priority": "P2",
+ "title": "Memerah dan Memberikan ASI Perah",
+ "alt_title": "Tetap memberi ASI saat menyusu langsung sulit",
+ "deck": "Ada saatnya bayi belum dapat menyusu langsung dengan cukup, misalnya karena celah langit-langit atau selama perawatan kuning. Memerah ASI membantu Bunda tetap memberikan ASI dan mempertahankan produksinya, sesuai rencana yang disepakati bersama tenaga kesehatan.",
+ "paired_video_topic_ids": [
+  "VTOP-B04",
+  "VTOP-C03"
+ ],
+ "related": [
+  "ART-C04",
+  "ART-C05",
+  "ART-B05",
+  "ART-B14",
+  "VTOP-C03",
+  "VTOP-B04"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "read_minutes": 3,
+ "word_count": 421,
+ "hero": {
+  "asset_id": "PHOTO-001",
+  "file": "PHOTO_EDITORIAL/PHOTO-001_newborn_swaddled_parent.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-X03",
+  "file": "ARTICLE_THUMBNAILS/ART-X03.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Bunda mungkin sudah membayangkan menyusui bayi secara langsung sejak awal. Namun, ada keadaan ketika menyusu langsung belum cukup atau perlu dihentikan sementara. Dalam keadaan seperti ini, Bunda tetap dapat memberikan ASI dengan memerahnya. Memerah membantu mempertahankan produksi ASI selama bayi belum dapat menyusu langsung dengan cukup.",
+   "source_ids": [
+    "S05"
+   ]
+  },
+  {
+   "type": "lead",
+   "text": "Artikel ini menjelaskan kapan ASI perah dapat membantu, bagaimana ASI perah dapat diberikan, dan mengapa rencananya sebaiknya disepakati bersama tenaga kesehatan. Artikel ini dipakai bersama oleh modul Bilirubin dan modul Bibir Sumbing dan Celah Langit-Langit.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Kapan ASI perah dapat membantu"
+  },
+  {
+   "type": "paragraph",
+   "text": "Beberapa keadaan yang sering membuat ASI perah menjadi bagian dari rencana pemberian minum:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Bayi dengan celah, terutama celah langit-langit. Menyusu langsung secara eksklusif sangat menantang pada bayi dengan celah langit-langit. Bila menyusu langsung tidak cukup, ASI perah lebih diutamakan daripada susu formula.",
+    "Bayi kuning yang memerlukan tambahan minum. Keputusan pemberian minum tambahan dibuat oleh tenaga kesehatan untuk masing-masing bayi, dan pilihannya dapat berupa ASI perah, ASI donor, atau susu formula.",
+    "Saat menyusu langsung perlu dihentikan sementara. Pada kuning yang berkaitan dengan ASI, penghentian sementara jarang diperlukan. Bila tenaga kesehatan memintanya, produksi ASI dapat dipertahankan dengan memerah."
+   ],
+   "source_ids": [
+    "S11",
+    "S12",
+    "S05"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mengapa memerah secara teratur"
+  },
+  {
+   "type": "paragraph",
+   "text": "Memerah secara teratur selama bayi belum menyusu langsung dengan cukup membantu menjaga produksi ASI sampai bayi siap menyusu lagi.",
+   "source_ids": [
+    "S05"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Cara memerah, baik dengan tangan maupun dengan pompa, serta seberapa sering memerah, sebaiknya dibicarakan dengan bidan atau konselor laktasi. Mereka dapat menyesuaikan anjuran dengan kondisi Bunda dan bayi.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cara memberikan ASI perah"
+  },
+  {
+   "type": "paragraph",
+   "text": "ASI perah dapat diberikan kepada bayi melalui beberapa cara:",
+   "source_ids": [
+    "S12"
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    "Cangkir kecil.",
+    "Sendok.",
+    "Botol, termasuk botol khusus untuk bayi dengan celah.",
+    "Spuit (alat suntik tanpa jarum)."
+   ],
+   "source_ids": []
+  },
+  {
+   "type": "paragraph",
+   "text": "Setiap cara memerlukan teknik yang aman, terutama untuk bayi dengan celah langit-langit. Karena itu, pilih cara bersama tenaga kesehatan dan minta mereka menunjukkan caranya. Bukti penelitian tentang alat minum untuk bayi dengan celah masih terbatas, sehingga pilihan alat perlu disesuaikan dengan bayi dan dipantau bersama tim.",
+   "source_ids": [
+    "S13"
+   ]
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-CLP-004",
+   "file": "MEDICAL_FIGURES/PNG/FIG-CLP-004.png",
+   "alt": "Dua ikon: botol dengan sistem khusus, serta pengasuh yang mendukung posisi minum bayi",
+   "caption": "Pilihan alat dan cara memberi minum disesuaikan dengan kebutuhan bayi dan arahan tenaga kesehatan. Ilustrasi umum, bukan petunjuk teknik pemberian minum.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Menyusun rencana bersama tenaga kesehatan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Rencana pemberian minum sebaiknya disusun bersama tenaga kesehatan, misalnya bidan, konselor laktasi, dokter anak, atau tim celah. Rencana ini dapat mencakup:",
+   "source_ids": []
+  },
+  {
+   "type": "list",
+   "items": [
+    "Cara memberikan ASI perah yang dipilih.",
+    "Kapan bayi dicoba menyusu langsung.",
+    "Kapan tambahan minum lain diperlukan, bila ada.",
+    "Bagaimana kecukupan minum dan berat badan bayi dipantau."
+   ],
+   "source_ids": [
+    "S12"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Catat rencana dan perkembangannya di Buku KIA atau aplikasi, dan bawa catatan tersebut saat kontrol.",
+   "source_ids": []
+  },
+  {
+   "type": "callout",
+   "text": "Saat memberikan ASI perah, hentikan sejenak bila bayi tersedak, batuk terus, napasnya cepat, atau menolak minum, lalu hubungi tenaga kesehatan bila sering terjadi. Bila bayi tampak membiru atau sulit bernapas, segera cari pertolongan darurat.",
+   "source_ids": [
+    "S10"
+   ],
+   "title": "Hentikan dan cari bantuan bila bayi kesulitan"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Penutup"
+  },
+  {
+   "type": "paragraph",
+   "text": "ASI perah memungkinkan Bunda tetap memberikan ASI saat menyusu langsung sulit. Dengan memerah secara teratur dan menyusun rencana bersama tenaga kesehatan, Bunda dapat menyesuaikan cara pemberian minum dengan kebutuhan bayi.",
+   "source_ids": []
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "ASI perah",
+   "definition": "Air susu ibu yang dikeluarkan dari payudara dengan tangan atau pompa untuk diberikan kepada bayi kemudian.",
+   "glossary_id": "GLS-SH-01"
+  },
+  {
+   "term": "Cleft palate (celah langit-langit)",
+   "definition": "Celah pada atap rongga mulut yang terjadi ketika bagian langit-langit tidak menyatu sepenuhnya selama perkembangan janin.",
+   "glossary_id": "GLS-CLP-02"
+  },
+  {
+   "term": "Fototerapi",
+   "definition": "Terapi menggunakan cahaya khusus untuk membantu menurunkan kadar bilirubin pada bayi yang memenuhi indikasi.",
+   "glossary_id": "GLS-BIL-09"
+  },
+  {
+   "term": "Memerah",
+   "definition": "Mengeluarkan ASI dari payudara, dengan tangan atau dengan pompa, untuk diberikan kepada bayi dengan cara lain.",
+   "glossary_id": null
+  },
+  {
+   "term": "Produksi ASI",
+   "definition": "Jumlah ASI yang dihasilkan payudara. Produksi ASI dapat dipertahankan dengan mengeluarkan ASI secara teratur.",
+   "glossary_id": null
+  },
+  {
+   "term": "ASI donor",
+   "definition": "ASI dari ibu lain yang diberikan melalui jalur yang ditentukan tenaga kesehatan.",
+   "glossary_id": null
+  },
+  {
+   "term": "Rencana pemberian minum",
+   "definition": "Kesepakatan dengan tenaga kesehatan tentang cara, alat, dan jadwal memberi minum bayi.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S05",
+   "author": "CDC",
+   "title": "Jaundice and Breastfeeding",
+   "year": "Reviewed 8 Dec 2025",
+   "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/jaundice.html",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Keputusan suplementasi bersifat case-by-case oleh provider.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S11",
+   "author": "ACPA",
+   "title": "Parameters of Care for Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or Other Craniofacial Conditions",
+   "year": "2024 update, v2.0 uploaded 2026",
+   "url": "https://acpacares.org/wp-content/uploads/2026/11/2024-ACPA_ParametersOfCare_Final-v2.0-2026.pdf",
+   "verification_status": "PARTIALLY VERIFIED (bagian bedah belum dibaca)",
+   "use_note": "Standar organisasi profesi; cek versi dan isi spesifik.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S12",
+   "author": "Boyce JO et al.; Academy of Breastfeeding Medicine",
+   "title": "ABM Clinical Protocol #17: Guidelines for Breastfeeding Infants with Cleft Lip, Cleft Palate, or Cleft Lip and Palate—Revised 2019",
+   "year": "2019",
+   "url": "https://doi.org/10.1089/bfm.2019.29132.job",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Protokol klinis; adaptasi individual tetap melalui tim.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S13",
+   "author": "Bessell A et al.",
+   "title": "Feeding interventions for growth and development in infants with cleft lip, cleft palate or cleft lip and palate",
+   "year": "2011",
+   "url": "https://doi.org/10.1002/14651858.CD003315.pub3",
+   "verification_status": "PARTIALLY VERIFIED (versi terbaru 16 Feb 2011)",
+   "use_note": "Cochrane review; baca batasan bukti sebelum klaim efektivitas.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S10",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Bibir Sumbing dan Lelangit, KMK HK.01.07/Menkes/321/2019",
+   "year": "2019",
+   "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3212019",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor, judul, tanggal penetapan, dan status berlaku terlihat pada JDIH Kemenkes.",
+   "role": "primer"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Mengapa memerah secara teratur",
+    "note": "EVIDENCE GAP / NEEDS SOURCE VERIFICATION. Teknik memerah (tangan atau pompa), frekuensi memerah, serta cara dan lama penyimpanan ASI perah tidak ada di evidence mapping dan karena itu tidak ditulis. Mohon tentukan sumber (misalnya pedoman laktasi nasional atau Buku KIA) bila bagian ini akan ditambahkan.",
+    "source_ids": [
+     "S05"
+    ]
+   }
+  ],
+  "questions": [
+   "Teknik memerah, frekuensi, dan penyimpanan ASI perah tidak ditulis karena belum bersumber. Perlukah bagian ini ditambahkan, dan dengan sumber apa?",
+   "Apakah ASI donor perlu dijelaskan lebih lanjut (ketersediaan dan jalurnya di Indonesia)? Saat ini hanya disebut sebagai pilihan dari S05.",
+   "S11 dipakai untuk \"menyusu langsung secara eksklusif sangat menantang pada celah langit-langit\", dan S10 untuk tanda berhenti. Keduanya tidak tercantum di daftar sumber blueprint ART-X03 (S05, S12, S13). Apakah dapat ditambahkan?",
+   "Apakah FIG-CLP-004 tepat sebagai visual artikel lintas modul, atau perlu ilustrasi ILL-10?",
+   "Peninjau yang disarankan: konselor laktasi."
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S05",
+   "S12",
+   "S13"
+  ],
+  "blueprint_sources_not_cited": []
+ }
+}

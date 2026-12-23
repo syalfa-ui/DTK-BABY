@@ -1,0 +1,304 @@
+{
+ "article_id": "ART-C02",
+ "legacy_ids": [],
+ "module": "Cleft Lip & Palate",
+ "category_id": "CLP-K2",
+ "priority": "P1",
+ "title": "Jenis-Jenis Celah Bibir dan Langit-Langit",
+ "alt_title": "Mengenal jenis celah",
+ "deck": "Dokter membedakan celah menurut bagian yang terkena, satu atau dua sisi, dan seberapa lengkap celahnya. Artikel ini menjelaskan istilah-istilah yang mungkin Bunda dengar, agar lebih mudah memahami penjelasan tim yang merawat bayi.",
+ "paired_video_topic_ids": [
+  "VTOP-C01"
+ ],
+ "related": [
+  "ART-C01",
+  "ART-C10",
+  "ART-C11",
+  "ART-C04",
+  "VTOP-C01"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "read_minutes": 2,
+ "word_count": 367,
+ "hero": {
+  "asset_id": "PHOTO-002",
+  "file": "PHOTO_EDITORIAL/PHOTO-002_healthcare_worker_newborn.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-C02",
+  "file": "ARTICLE_THUMBNAILS/ART-C02.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Saat pemeriksaan, dokter mungkin memakai istilah seperti \"unilateral\", \"komplet\", atau \"submukosa\". Istilah-istilah ini menjelaskan jenis celah pada bayi. Memahaminya dapat membantu Bunda mengikuti penjelasan tim dan menanyakan hal yang belum jelas.",
+   "source_ids": []
+  },
+  {
+   "type": "lead",
+   "text": "Pedoman Nasional Pelayanan Kedokteran (PNPK) Kementerian Kesehatan membedakan celah berdasarkan bagian yang terkena, jumlah sisi, dan seberapa lengkap celahnya. Jenis celah pada bayi Bunda ditentukan oleh dokter berdasarkan pemeriksaan.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Celah bibir satu sisi (unilateral)"
+  },
+  {
+   "type": "paragraph",
+   "text": "Celah bibir unilateral adalah celah yang terdapat pada satu sisi bibir atas. PNPK membagi celah bibir unilateral menjadi tiga bentuk:",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    "Microform, yaitu bentuk yang sangat ringan.",
+    "Inkomplet, yaitu celah yang tidak memanjang penuh.",
+    "Komplet, yaitu celah yang memanjang penuh."
+   ],
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Celah bibir dua sisi (bilateral)"
+  },
+  {
+   "type": "paragraph",
+   "text": "Celah bibir bilateral adalah celah yang terdapat pada kedua sisi bibir atas. Celah bilateral juga dapat berupa celah inkomplet atau komplet.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-CLP-001",
+   "file": "MEDICAL_FIGURES/PNG/FIG-CLP-001.png",
+   "alt": "Enam diagram skematik mulut bayi: tanpa celah, celah bibir satu sisi, celah bibir dua sisi, celah langit-langit, celah bibir dan langit-langit satu sisi, serta dua sisi",
+   "caption": "Gambaran jenis celah bibir dan langit-langit. Diagram skematik untuk edukasi; jenis celah bayi ditetapkan oleh tenaga kesehatan.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Celah langit-langit"
+  },
+  {
+   "type": "paragraph",
+   "text": "Celah langit-langit dapat ditemukan dalam beberapa bentuk:",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    "Bersama celah bibir, yaitu celah yang mengenai bibir dan langit-langit sekaligus.",
+    "Terisolasi, yaitu celah langit-langit tanpa celah bibir.",
+    "Submukosa, yaitu celah langit-langit yang tertutup selaput lendir, sehingga tidak selalu tampak saat melihat ke dalam mulut."
+   ],
+   "source_ids": []
+  },
+  {
+   "type": "paragraph",
+   "text": "Karena celah submukosa tidak selalu terlihat, dokter dapat menemukannya melalui pemeriksaan yang lebih teliti. Bila bayi sering batuk atau tersedak saat minum, sampaikan kepada tenaga kesehatan.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "figure",
+   "source_ids": [],
+   "asset_id": "FIG-CLP-002",
+   "file": "MEDICAL_FIGURES/PNG/FIG-CLP-002.png",
+   "alt": "Dua diagram langit-langit mulut: langit-langit utuh dan langit-langit dengan celah di bagian tengah",
+   "caption": "Langit-langit utuh dibandingkan langit-langit dengan celah. Diagram konseptual; bukan pengganti pemeriksaan oleh tenaga kesehatan.",
+   "credit": "Ilustrasi skematik orisinal untuk edukasi (paket aset DTK-BABY), bukan figur jurnal atau foto pasien."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Pelajari lebih lanjut: klasifikasi Veau"
+  },
+  {
+   "type": "paragraph",
+   "text": "PNPK juga memakai klasifikasi Veau untuk menggolongkan celah langit-langit menjadi empat tingkat, yaitu Veau I sampai Veau IV. Bunda tidak perlu menghafal klasifikasi ini. Bila dokter menyebut \"Veau\" diikuti angka, Bunda dapat menanyakan bagian mana yang terkena dan apa artinya bagi rencana perawatan bayi.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Jenis celah bayi Bunda"
+  },
+  {
+   "type": "paragraph",
+   "text": "Gambar di aplikasi bersifat edukatif dan tidak dipakai untuk menentukan jenis celah bayi. Jenis celah ditentukan oleh dokter berdasarkan pemeriksaan. Di profil bayi, Bunda dapat mengisi jenis celah sesuai keterangan dokter. Bila belum tahu, pilih \"belum tahu\" dan tanyakan pada kunjungan berikutnya.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mengapa jenis celah penting"
+  },
+  {
+   "type": "paragraph",
+   "text": "Jenis celah memengaruhi beberapa hal dalam perawatan bayi. Pertama, cara minum. Celah bibir terutama memengaruhi pelekatan saat menyusu, sedangkan celah langit-langit menyulitkan bayi mengisap dan meningkatkan risiko aspirasi. Karena itu, bayi dengan celah langit-langit biasanya memerlukan sistem minum khusus.",
+   "source_ids": [
+    "S10",
+    "S11"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Kedua, rencana operasi. Celah bibir diperbaiki melalui operasi bibir (cheiloplasty), sedangkan celah langit-langit diperbaiki melalui operasi langit-langit (palatoplasty), yang dilakukan pada usia berbeda. Penjelasannya ada di artikel \"Operasi Bibir dan Operasi Langit-Langit\".",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Dengan memahami jenis celah bayi, Bunda dapat lebih mudah mengikuti alasan di balik saran tim, baik tentang cara minum maupun tahapan perawatan.",
+   "source_ids": []
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Cleft lip (celah bibir)",
+   "definition": "Celah atau bukaan pada bibir atas yang terjadi ketika bagian wajah tidak menyatu sepenuhnya selama perkembangan janin.",
+   "glossary_id": "GLS-CLP-01"
+  },
+  {
+   "term": "Cleft palate (celah langit-langit)",
+   "definition": "Celah pada atap rongga mulut yang terjadi ketika bagian langit-langit tidak menyatu sepenuhnya selama perkembangan janin.",
+   "glossary_id": "GLS-CLP-02"
+  },
+  {
+   "term": "Unilateral cleft",
+   "definition": "Celah yang terdapat pada satu sisi struktur bibir atau langit-langit yang dibahas.",
+   "glossary_id": "GLS-CLP-03"
+  },
+  {
+   "term": "Bilateral cleft",
+   "definition": "Celah yang terdapat pada kedua sisi struktur bibir atau area terkait.",
+   "glossary_id": "GLS-CLP-04"
+  },
+  {
+   "term": "Cheiloplasty",
+   "definition": "Istilah medis untuk operasi perbaikan celah bibir.",
+   "glossary_id": "GLS-CLP-08"
+  },
+  {
+   "term": "Palatoplasty",
+   "definition": "Istilah medis untuk operasi perbaikan celah langit-langit.",
+   "glossary_id": "GLS-CLP-09"
+  },
+  {
+   "term": "Komplet",
+   "definition": "Celah yang memanjang penuh, misalnya pada bibir sampai ke dasar hidung.",
+   "glossary_id": null
+  },
+  {
+   "term": "Inkomplet",
+   "definition": "Celah yang tidak memanjang penuh; sebagian jaringan masih tersambung.",
+   "glossary_id": null
+  },
+  {
+   "term": "Microform",
+   "definition": "Bentuk celah bibir yang sangat ringan, misalnya hanya berupa lekukan atau garis kecil pada bibir.",
+   "glossary_id": null
+  },
+  {
+   "term": "Submukosa",
+   "definition": "Celah langit-langit yang tertutup lapisan selaput lendir, sehingga tidak selalu terlihat dari luar.",
+   "glossary_id": null
+  },
+  {
+   "term": "Klasifikasi Veau",
+   "definition": "Cara penggolongan celah langit-langit menjadi empat tingkat (I sampai IV) yang dipakai di PNPK.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S10",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Bibir Sumbing dan Lelangit, KMK HK.01.07/Menkes/321/2019",
+   "year": "2019",
+   "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3212019",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor, judul, tanggal penetapan, dan status berlaku terlihat pada JDIH Kemenkes.",
+   "role": "primer"
+  },
+  {
+   "id": "S11",
+   "author": "ACPA",
+   "title": "Parameters of Care for Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or Other Craniofacial Conditions",
+   "year": "2024 update, v2.0 uploaded 2026",
+   "url": "https://acpacares.org/wp-content/uploads/2026/11/2024-ACPA_ParametersOfCare_Final-v2.0-2026.pdf",
+   "verification_status": "PARTIALLY VERIFIED (bagian bedah belum dibaca)",
+   "use_note": "Standar organisasi profesi; cek versi dan isi spesifik.",
+   "role": "pendukung"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": "Celah bibir dua sisi (bilateral)",
+    "note": "Perlukah dijelaskan bahwa kedua sisi celah bilateral dapat berbeda (misalnya satu sisi komplet, sisi lain inkomplet)? Kalimat ini tidak ditulis karena belum dipetakan ke S10. Contoh bentuk microform pada glosarium (\"lekukan atau garis kecil\") juga perlu dikonfirmasi.",
+    "source_ids": [
+     "S10"
+    ]
+   },
+   {
+    "section": "Celah langit-langit",
+    "note": "Tanda \"susu keluar dari hidung saat minum\" tidak ditulis karena belum dipetakan ke sumber. S10 menyebut tanda rujuk saat minum: koordinasi isap-telan-napas buruk, batuk, tersedak, menolak minum, napas cepat, sianosis.",
+    "source_ids": [
+     "S10"
+    ]
+   },
+   {
+    "section": "Pelajari lebih lanjut: klasifikasi Veau",
+    "note": "Rincian tiap tingkat Veau (I–IV) sengaja tidak ditulis karena evidence mapping hanya menyebut bahwa PNPK memakai klasifikasi Veau. Penjelasan bahwa tingkat lebih tinggi berarti celah lebih luas juga tidak ditulis sebelum dicocokkan dengan teks PNPK.",
+    "source_ids": [
+     "S10"
+    ]
+   }
+  ],
+  "questions": [
+   "Apakah penjelasan awam untuk microform, inkomplet, komplet, dan submukosa sudah tepat?",
+   "Kalimat tentang celah bilateral yang tidak simetris dan tanda \"susu keluar dari hidung\" tidak ditulis karena belum bersumber. Perlukah ditambahkan dengan sumber?",
+   "Apakah klasifikasi Veau perlu dijelaskan per tingkat, atau cukup disebut seperti sekarang?",
+   "Pilihan \"belum tahu\" di profil bayi: apakah sudah tersedia di aplikasi?",
+   "Label \"Normal\" pada FIG-CLP-001 sebaiknya diganti \"Tanpa celah\". Mohon keputusan tim desain.",
+   "S11 dipakai untuk kaitan jenis celah dengan cara minum dan perawatan, tetapi S14 (REQUIRES UPDATE) yang tercantum di daftar sumber blueprint tidak dipakai. Mohon konfirmasi."
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S10",
+   "S11",
+   "S14"
+  ],
+  "blueprint_sources_not_cited": [
+   "S14"
+  ]
+ }
+}

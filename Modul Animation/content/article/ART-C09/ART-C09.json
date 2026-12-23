@@ -1,0 +1,182 @@
+{
+ "article_id": "ART-C09",
+ "legacy_ids": [],
+ "module": "Cleft Lip & Palate",
+ "category_id": "CLP-K5",
+ "priority": "BLOCKED",
+ "title": "Tanda Iritasi, Luka, dan Masalah Alat",
+ "alt_title": "Kapan perlu menghubungi tim karena alat?",
+ "deck": "Alat pada bayi dengan celah dapat menimbulkan iritasi, atau terlepas dan hilang. Artikel ini membantu Bunda mengenali masalah yang perlu dilaporkan, sementara tingkat kegawatan dan langkah berikutnya selalu ditentukan oleh tim.",
+ "paired_video_topic_ids": [
+  "VTOP-C07"
+ ],
+ "related": [
+  "ART-C07",
+  "ART-C08",
+  "ART-C12",
+  "VTOP-C07"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "origin": "drafted_from_source_pack_v1.0",
+ "read_minutes": 2,
+ "word_count": 202,
+ "hero": {
+  "asset_id": "PHOTO-002",
+  "file": "PHOTO_EDITORIAL/PHOTO-002_healthcare_worker_newborn.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-C09",
+  "file": "ARTICLE_THUMBNAILS/ART-C09.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Bila bayi memakai alat seperti NAM atau retainer hidung, ada beberapa masalah yang perlu Bunda kenali dan laporkan kepada tim. Yang paling sering adalah iritasi pada kulit atau jaringan, serta alat yang terlepas atau hilang. Tim yang menentukan seberapa mendesak setiap masalah dan apa yang harus dilakukan.",
+   "source_ids": [
+    "S17",
+    "S18",
+    "S20"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Iritasi pada kulit dan jaringan"
+  },
+  {
+   "type": "paragraph",
+   "text": "Pada NAM, iritasi jaringan adalah masalah yang paling sering diperkirakan. Orang tua juga sering melaporkan masalah kulit karena plester. Bila Bunda melihat kemerahan, lecet, atau kulit yang tampak tidak biasa di sekitar alat atau plester, sampaikan kepada tim.",
+   "source_ids": [
+    "S17",
+    "S18"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Masalah pada alat"
+  },
+  {
+   "type": "paragraph",
+   "text": "Alat dapat terlepas, misalnya terdorong oleh lidah bayi. Alat juga bisa hilang atau tidak dapat dipasang kembali. Jangan memaksa memasang alat yang sulit dipasang. Simpan alat yang terlepas dan hubungi tim untuk menanyakan langkah berikutnya.",
+   "source_ids": [
+    "S17",
+    "S20"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Kapan menghubungi tim"
+  },
+  {
+   "type": "paragraph",
+   "text": "Hubungi tim bila Bunda menemukan luka, perdarahan, atau alat yang hilang. Hubungi juga tim bila alat tidak dapat dipasang kembali. Seberapa cepat bayi perlu diperiksa ditentukan oleh tim, jadi mintalah nomor kontak dan petunjuk tertulis sejak awal.",
+   "source_ids": [
+    "S20"
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Bila bayi tampak sangat lemas, sulit bernapas, atau kondisinya tampak darurat, jangan menunggu jawaban tim. Segera cari pertolongan di IGD.",
+   "source_ids": [],
+   "title": "Bila bayi tampak sakit"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Jangan lewatkan jadwal kontrol"
+  },
+  {
+   "type": "paragraph",
+   "text": "Janji kontrol yang terlewat termasuk masalah yang sering terjadi pada pemakaian NAM. Catat jadwal kontrol dan gunakan pengingat agar penyesuaian alat dapat dilakukan tepat waktu.",
+   "source_ids": [
+    "S17"
+   ]
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Iritasi",
+   "definition": "Kemerahan atau rasa tidak nyaman pada kulit atau jaringan karena gesekan atau perekat.",
+   "glossary_id": null
+  },
+  {
+   "term": "Lecet",
+   "definition": "Luka ringan di permukaan kulit.",
+   "glossary_id": null
+  },
+  {
+   "term": "Kontrol",
+   "definition": "Kunjungan terjadwal ke tim untuk memeriksa dan menyesuaikan alat.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S17",
+   "author": "Levy-Bercowski D et al.",
+   "title": "Complications and solutions in presurgical nasoalveolar molding therapy",
+   "year": "2009",
+   "url": "https://doi.org/10.1597/07-236.1",
+   "verification_status": "PARTIALLY VERIFIED (abstrak)",
+   "use_note": "Konteks komplikasi NAM; bukan panduan tindakan mandiri.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S18",
+   "author": "Naruse M et al.",
+   "title": "Survey of Parents Regarding Treatment with Presurgical Naso-Alveolar Molding",
+   "year": "2019",
+   "url": "https://doi.org/10.11411/jspd.57.1_37",
+   "verification_status": "PARTIALLY VERIFIED (abstrak)",
+   "use_note": "Survei pengalaman orang tua, bukan protokol.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S20",
+   "author": "AboutKidsHealth, SickKids",
+   "title": "Nasal stent after cleft lip surgery: Caring for your child at home",
+   "year": "Patient information",
+   "url": "https://www.aboutkidshealth.ca/nasal-stent-after-cleft-lip-surgery-caring-for-your-child-at-home",
+   "verification_status": "PARTIALLY VERIFIED (protokol satu rumah sakit)",
+   "use_note": "Perawatan harus mengikuti jenis alat dan fasilitas.",
+   "role": "pendukung"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": null,
+    "note": "ART-C09 berstatus protocol-gated. Atas keputusan PIC (22 Desember 2026) artikel ditulis untuk kelengkapan konten dan audio, tetap tidak dipublikasikan sampai tanda, respons, dan jalur kontak ditetapkan sesuai protokol fasilitas dan review klinisi. Artikel tidak menetapkan kategori urgensi atau tindakan mandiri.",
+    "source_ids": []
+   }
+  ],
+  "questions": [
+   "Status protocol-gated: tanda yang dilaporkan, respons, dan jalur kontak belum ditetapkan oleh fasilitas mitra. Apakah daftar luka, perdarahan, alat hilang, dan alat tidak dapat dipasang sudah sesuai?",
+   "Callout IGD memakai pesan keselamatan umum modul (tanda darurat umum). Apakah tim setuju dengan formulasi ini untuk konteks alat?",
+   "Apakah anjuran \"simpan alat yang terlepas\" sesuai protokol fasilitas?",
+   "Peninjau yang disarankan: tim celah, perawat."
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S10",
+   "S17",
+   "S18",
+   "S20"
+  ],
+  "blueprint_sources_not_cited": [
+   "S10"
+  ]
+ }
+}

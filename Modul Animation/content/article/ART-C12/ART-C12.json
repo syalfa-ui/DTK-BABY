@@ -1,0 +1,194 @@
+{
+ "article_id": "ART-C12",
+ "legacy_ids": [],
+ "module": "Cleft Lip & Palate",
+ "category_id": "CLP-K6",
+ "priority": "BLOCKED",
+ "title": "Perawatan Setelah Operasi",
+ "alt_title": "Merawat bayi setelah operasi",
+ "deck": "Setelah operasi bibir atau langit-langit, instruksi tertulis dari tim bedah adalah acuan utama Bunda. Artikel ini menjelaskan apa yang sudah diketahui tentang minum setelah operasi dan hal yang dipantau oleh dokter.",
+ "paired_video_topic_ids": [
+  "VTOP-C09"
+ ],
+ "related": [
+  "ART-C08",
+  "ART-C11",
+  "ART-X03",
+  "ART-C13",
+  "VTOP-C09"
+ ],
+ "review_status": "DRAFT — NEEDS CLINICAL REVIEW",
+ "version": "0.1-draft",
+ "created": "2026-12-22",
+ "origin": "drafted_from_source_pack_v1.0",
+ "read_minutes": 2,
+ "word_count": 246,
+ "hero": {
+  "asset_id": "PHOTO-001",
+  "file": "PHOTO_EDITORIAL/PHOTO-001_newborn_swaddled_parent.png",
+  "credit": "Foto editorial buatan AI (AI-generated), bukan foto pasien."
+ },
+ "thumbnail": {
+  "asset_id": "TH-ART-C12",
+  "file": "ARTICLE_THUMBNAILS/ART-C12.png"
+ },
+ "audio": {
+  "mode": "planned",
+  "voice_profile": "BUMILIY-VOICE-ARTICLE-C",
+  "status": "not produced — menunggu content QA dan review naskah"
+ },
+ "content_blocks": [
+  {
+   "type": "lead",
+   "text": "Mengapa instruksi tim bedah menjadi acuan utama setelah operasi? Karena perawatan setelah operasi bergantung pada jenis operasi, kondisi bayi, dan cara kerja tim yang merawatnya. Petunjuk tertulis yang Bunda terima saat pulang adalah pegangan yang paling tepat untuk bayi.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "lead",
+   "text": "Artikel ini menjelaskan apa yang sudah diketahui dari sumber tentang minum setelah operasi, hal yang dipantau oleh dokter, dan mengapa perawatan di rumah selalu mengikuti petunjuk tim.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Instruksi tim Bunda"
+  },
+  {
+   "type": "paragraph",
+   "text": "Simpan instruksi tertulis dari tim bedah dan bacalah bersama keluarga yang ikut merawat bayi. Bila ada bagian yang belum jelas, tanyakan sebelum pulang. Bila ada perbedaan antara artikel ini dan instruksi tim, ikuti instruksi tim.",
+   "source_ids": []
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Minum setelah operasi"
+  },
+  {
+   "type": "paragraph",
+   "text": "Menurut protokol menyusui dari Academy of Breastfeeding Medicine, menyusu dapat dilanjutkan segera setelah operasi bibir. Setelah operasi langit-langit, menyusu dapat dilanjutkan sekitar satu hari kemudian bila tidak ada komplikasi. Waktu dan cara minum untuk bayi Bunda tetap mengikuti arahan tim.",
+   "source_ids": [
+    "S12"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Yang dipantau oleh dokter"
+  },
+  {
+   "type": "paragraph",
+   "text": "Setelah operasi, dokter memantau kemungkinan komplikasi. Contohnya luka yang terbuka kembali atau dehisensi, fistula, infeksi, dan nekrosis jaringan. Bila Bunda melihat perubahan pada luka atau khawatir dengan kondisi bayi, hubungi tim sesuai petunjuk yang diberikan.",
+   "source_ids": [
+    "S10"
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Bila bayi tampak sangat lemas, sulit bernapas, atau kondisinya tampak darurat, segera cari pertolongan di IGD.",
+   "source_ids": [],
+   "title": "Bila bayi tampak sakit"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Retainer hidung"
+  },
+  {
+   "type": "paragraph",
+   "text": "Bila setelah operasi bibir bayi memakai retainer hidung, ikuti cara perawatan yang diajarkan tim. Gambaran umumnya ada di artikel tentang perawatan nasal stent.",
+   "source_ids": [
+    "S20"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Perawatan di rumah"
+  },
+  {
+   "type": "paragraph",
+   "text": "Perawatan luka dan kegiatan sehari-hari setelah operasi tidak dirinci di artikel ini, karena harus mengikuti protokol bedah fasilitas. Mintalah petunjuk tertulis tentang perawatan luka, posisi tidur, alat minum, dan jadwal kontrol.",
+   "source_ids": []
+  }
+ ],
+ "glossary_terms": [
+  {
+   "term": "Dehisensi",
+   "definition": "Luka operasi yang terbuka kembali.",
+   "glossary_id": null
+  },
+  {
+   "term": "Fistula",
+   "definition": "Lubang yang tersisa atau muncul kembali, misalnya pada langit-langit setelah operasi.",
+   "glossary_id": null
+  },
+  {
+   "term": "Infeksi",
+   "definition": "Masuknya kuman yang menimbulkan peradangan pada luka.",
+   "glossary_id": null
+  },
+  {
+   "term": "Nekrosis",
+   "definition": "Kematian jaringan pada area luka.",
+   "glossary_id": null
+  }
+ ],
+ "references": [
+  {
+   "id": "S10",
+   "author": "Kementerian Kesehatan RI",
+   "title": "PNPK Tata Laksana Bibir Sumbing dan Lelangit, KMK HK.01.07/Menkes/321/2019",
+   "year": "2019",
+   "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3212019",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Nomor, judul, tanggal penetapan, dan status berlaku terlihat pada JDIH Kemenkes.",
+   "role": "primer"
+  },
+  {
+   "id": "S12",
+   "author": "Boyce JO et al.; Academy of Breastfeeding Medicine",
+   "title": "ABM Clinical Protocol #17: Guidelines for Breastfeeding Infants with Cleft Lip, Cleft Palate, or Cleft Lip and Palate—Revised 2019",
+   "year": "2019",
+   "url": "https://doi.org/10.1089/bfm.2019.29132.job",
+   "verification_status": "PARTIALLY VERIFIED",
+   "use_note": "Protokol klinis; adaptasi individual tetap melalui tim.",
+   "role": "pendukung"
+  },
+  {
+   "id": "S20",
+   "author": "AboutKidsHealth, SickKids",
+   "title": "Nasal stent after cleft lip surgery: Caring for your child at home",
+   "year": "Patient information",
+   "url": "https://www.aboutkidshealth.ca/nasal-stent-after-cleft-lip-surgery-caring-for-your-child-at-home",
+   "verification_status": "PARTIALLY VERIFIED (protokol satu rumah sakit)",
+   "use_note": "Perawatan harus mengikuti jenis alat dan fasilitas.",
+   "role": "pendukung"
+  }
+ ],
+ "glossary_component": "GLS-01",
+ "internal_review": {
+  "display": false,
+  "notes": [
+   {
+    "section": null,
+    "note": "ART-C12 berstatus protocol-gated. Atas keputusan PIC (22 Desember 2026) artikel ditulis untuk kelengkapan konten dan audio, tetap tidak dipublikasikan sampai protokol bedah fasilitas diterima dan direview klinisi. Langkah perawatan pascaoperasi di rumah tidak ditulis (EVIDENCE GAP: panduan rinci PNPK belum tertangkap).",
+    "source_ids": []
+   }
+  ],
+  "questions": [
+   "Status protocol-gated: protokol bedah fasilitas mitra belum diterima. Apakah ringkasan ABM (S12) tentang waktu menyusu boleh ditampilkan apa adanya?",
+   "Tanda yang perlu dilaporkan setelah operasi belum dirinci (hanya \"perubahan pada luka\"); mohon tim bedah menetapkan daftar tanda sesuai protokol fasilitas.",
+   "Daftar hal yang perlu ditanyakan sebelum pulang (perawatan luka, posisi tidur, alat minum, jadwal kontrol) perlu disetujui tim bedah.",
+   "Peninjau yang disarankan: tim bedah celah, perawat, konselor laktasi."
+  ],
+  "sources_not_for_final_claims": [],
+  "blueprint_sources": [
+   "S10",
+   "S12",
+   "S20"
+  ],
+  "blueprint_sources_not_cited": []
+ }
+}
